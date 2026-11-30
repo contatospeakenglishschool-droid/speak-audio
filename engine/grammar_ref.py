@@ -2315,3 +2315,21 @@ def generic_articles(b):
 <p class="small" style="margin:.6mm 0"><b>Pronunciation:</b> <i>the</i> = /ðə/ before a consonant sound (<i>the radio</i>) and /ði/ before a vowel sound (<i>the elderly, the internet, the airplane</i>).</p>
 {_dont([("The life is short.", "<b>Life</b> is short."), ("The technology changes very fast.", "<b>Technology</b> changes very fast."), ("I love the music. (in general)", "I love <b>music</b>."), ("The elderlies use tablets.", "<b>The elderly</b> use tablets. (no -s)"), ("The Brazilians love soccer. (in general)", "<b>Brazilians</b> love soccer.")])}""",
     30, """<p>Portuguese puts an article before general nouns, so Brazilians say <i>The life is short</i> or <i>The people are strange</i>. Ask: <i>In general, or which ones?</i> Drill: say a noun (<i>coffee, the coffee in this café, the piano, the young</i>); the student makes a true sentence. With instruments, American English often drops <i>the</i> in a band context (<i>He plays saxophone</i>); <i>the</i> is always safe.</p>""")
+
+
+def make_do(b):
+    """B1 Unit 64: make or do: do for work, jobs and housework (do the dishes, do the laundry, do a load); make for creating or producing something (make coffee, make a noise, make the bed, make a mistake, make a decision); common fixed phrases; do = general activity (do something, do everything)."""
+    b.page(f"""{b.sec("+", "Grammar reference: make or do?", "")}
+<div class="box" style="margin-top:0"><h4>ONE VERB IN PORTUGUESE, TWO IN ENGLISH</h4>Portuguese uses one verb for both. In English, <b>do</b> is usually about <b>work, tasks and activities</b>; <b>make</b> is usually about <b>creating or producing</b> something new. Many phrases are fixed: learn them as chunks.<br>
+<span class="small"><i>It <b>does</b> a full load in forty minutes. · <b>Doing the laundry</b> takes forever. · My vacuum cleaner <b>makes</b> a terrible noise. · You're <b>making</b> the coffee tonight.</i></span></div>
+{_h("1. THE GENERAL IDEA")}
+{_tbl(["", "do", "make"], [
+    ["idea", "an action, a job, a task (often repeated)", "a result: something exists that didn't exist before"],
+    ["housework", "<i><b>do</b> the dishes · the laundry · the ironing · the cleaning · the shopping · housework</i>", "<i><b>make</b> the bed · dinner · coffee · a cake · a mess</i>"],
+    ["work and study", "<i><b>do</b> your homework · an exercise · a course · a good job · business</i>", "<i><b>make</b> money · a plan · a list · progress · an appointment</i>"],
+    ["general", "<i><b>do</b> something / nothing / everything · <b>What do you do?</b></i>", "<i><b>make</b> a phone call · a noise · a mistake · a decision · a complaint · friends</i>"]], "8.1pt")}
+{_h("2. USEFUL PHRASES")}
+<p class="small" style="margin:.5mm 0"><b>do</b> someone a favor · do your best · do exercise · do damage · do without (= live without) · <b>make</b> sure · make sense · make a difference · make an effort · make up your mind · make room<br>
+<b>Careful:</b> <i>make</i> + person + verb/adjective = cause: <i>The noise <b>makes</b> Pipoca <b>run</b> away. · Coffee <b>makes</b> me nervous.</i></p>
+{_dont([("I need to make my homework.", "I need to <b>do</b> my homework."), ("I did a mistake.", "I <b>made</b> a mistake."), ("Can you make me a favor?", "Can you <b>do</b> me a favor?"), ("Who makes the dishes at your house?", "Who <b>does</b> the dishes?"), ("Don't do noise, please.", "Don't <b>make</b> (any) noise, please.")])}""",
+    30, """<p>Portuguese uses one verb for both, so this is a classic Brazilian mistake. Give the general idea (task vs result), but insist on chunks: the student should learn <i>do the dishes</i> and <i>make a mistake</i> as whole phrases. Drill: say a noun (<i>the bed, a favor, a decision, the ironing</i>); the student answers with <i>make</i> or <i>do</i> in a true sentence.</p>""")

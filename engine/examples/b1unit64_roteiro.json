@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Salesperson": "en-US-Chirp3-HD-Charon",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-64": {
+   "64.1 At the appliance store": "Salesperson: Good morning! Can I help you?\nMrs. Lima: Yes, please. My washing machine finally died after fifteen years. I run a hostel, so I need a new one today.\nSalesperson: Of course. This one is very popular. It does a full load in forty minutes, and you can set it to start automatically at night.\nMrs. Lima: Does it make a lot of noise? My guests sleep upstairs.\nSalesperson: Hardly any. And it doesn't use up much water or energy.\nDanny: Can it be operated from your phone?\nSalesperson: Yes, there's an app. You can turn it on and off from anywhere.\nMrs. Lima: I don't need that. I'm always at home! What about a dryer? Doing the laundry for twenty guests takes forever.\nSalesperson: This clothes dryer is great. You just put the clothes in, press this button, and it does everything.\nDanny: And what's this little machine used for?\nSalesperson: That's a milk frother. It's used for making foam for your coffee.\nMrs. Lima: Very nice, but no. Now, my vacuum cleaner makes a terrible noise, and Pipoca hates it.\nSalesperson: Then you'll love this one. It's a robot vacuum cleaner. It runs on a battery, and it goes back to charge by itself.\nDanny: Pipoca is going to chase it all day!\nMrs. Lima: Good. He needs the exercise. One more thing: do you install the machines?\nSalesperson: Yes. We deliver and install them for free, and we take the old machine away.\nMrs. Lima: Perfect. I'll take the washing machine, the dryer and the robot. Danny, you're making the coffee tonight. I've just spent all my money!",
+   "64.2 Repeat: stress in compound nouns": "Narrator: We need a new washing machine.\nNarrator: Put the plates in the dishwasher.\nNarrator: Where's the hair dryer?\nNarrator: I can't find the can opener.\nNarrator: The coffee maker is broken.\nNarrator: The vacuum cleaner makes a terrible noise."
+  }
+ },
+ "images": {
+  "b1-unit-64": {
+   "A": "toaster kitchen counter",
+   "B": "washing machine laundry room",
+   "C": "robot vacuum cleaner floor",
+   "D": "blender smoothie kitchen"
+  }
+ }
+}
