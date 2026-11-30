@@ -1860,5 +1860,5 @@ def congiuntivo_indipendente_b2(b):
 <p class="small" style="margin:.5mm 0"><b>magari</b> + <b>congiuntivo</b> = desiderio:<br><i>Magari <b>avessi</b> una terrazza! Magari <b>fosse</b> vero!</i><br><b>magari</b> + <b>indicativo</b> = forse:<br><i>Magari sabato <b>vengo</b> anch'io. Magari <b>ha</b> ragione lui.</i><br><b>Magari!</b> da solo = «lo vorrei tanto!»: <i>— Hai vinto? — Magari!</i></p></div>
 <div>{_h("3. FORMULE FISSE")}
 {_tbl(["formula", "significa"], ff, "7.6pt", ["38mm", None])}</div></div>
-{_dont([("Che io so, no.", "Che io <b>sappia</b>, no."), ("Magari viene! (= tomara)", "Magari <b>venisse</b>!"), ("Sia come è…", "<b>Sia come sia</b>…"), ("Non che è difficile.", "Non che <b>sia</b> difficile.")])}""",
+{_dont([("Che io so, no.", "Che io <b>sappia</b>, no."), ("Magari viene! (desiderio)", "Magari <b>venisse</b>!"), ("Sia come è…", "<b>Sia come sia</b>…"), ("Non che è difficile.", "Non che <b>sia</b> difficile.")])}""",
     28, """<p>Il portoghese aiuta (<i>que eu saiba, seja como for, custe o que custar</i>). Il punto critico è <i>magari</i>: con l'indicativo vuol dire «forse», con il congiuntivo imperfetto o trapassato esprime un desiderio. <i>Tomara que venha</i> si traduce meglio con <i>speriamo che venga</i>; <i>magari venisse</i> è un desiderio meno probabile.</p>""")
