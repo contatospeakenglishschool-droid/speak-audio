@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-65": {
+   "65.1 Danny's blog: four generations, one lunch": "Danny: Four generations, one lunch. Last Sunday, Ana invited me to lunch with her family: four generations at one table. Grandma Lourdes, Ana's mother Rosa, Ana, and Ana's son Leo. I learned more about generations in one afternoon than any article could teach me.\nDanny: Lourdes grew up on a farm, where the only screen was a window. She wrote letters to her cousins, and it took weeks for an answer to arrive. \"We spent hours waiting for the mail,\" she told me. \"And we were happy to wait.\"\nDanny: Rosa remembers the family's first landline. The whole street used to come to their house to make calls. She has trouble understanding why young people are always looking at their phones, and she thinks they're out of touch with real life.\nDanny: Ana is somewhere in the middle. She grew up with a computer at school, but she didn't have a smartphone until college. She uses apps for everything, but she still prefers calling to texting. \"I'm too busy reading messages to answer them,\" she says.\nDanny: Leo has grown up with technology all around him. He has never seen a landline working, and he couldn't believe that people once had to wait a week for their photos to be printed. \"What was the point of taking them?\" he asked.\nDanny: Of course, everyone criticized someone. Rosa said Leo wastes too much time playing games on his tablet. Leo said Grandma Rosa sends too many good-morning messages. Lourdes just laughed. \"Every generation thinks the next one is lazy,\" she said. \"There's no point arguing about it.\"\nDanny: Then something nice happened. Leo spent twenty minutes teaching Lourdes how to make a video call, and Lourdes taught Leo a card game she learned on the farm. Nobody looked at a phone for an hour. I couldn't help taking a photo.",
+   "65.2 Repeat: spend, waste, have trouble": "Narrator: We spent hours waiting for the mail.\nNarrator: She has trouble understanding it.\nNarrator: I'm too busy reading messages.\nNarrator: He wastes too much time playing games.\nNarrator: There's no point arguing about it.\nNarrator: It took weeks to arrive."
+  }
+ },
+ "images": {
+  "b1-unit-65": {
+   "A": "grandmother and grandson tablet",
+   "B": "family lunch table",
+   "C": "old letters envelopes",
+   "D": "playing cards on table"
+  }
+ }
+}

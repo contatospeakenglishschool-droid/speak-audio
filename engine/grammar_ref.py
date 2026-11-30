@@ -2333,3 +2333,24 @@ def make_do(b):
 <b>Careful:</b> <i>make</i> + person + verb/adjective = cause: <i>The noise <b>makes</b> Pipoca <b>run</b> away. · Coffee <b>makes</b> me nervous.</i></p>
 {_dont([("I need to make my homework.", "I need to <b>do</b> my homework."), ("I did a mistake.", "I <b>made</b> a mistake."), ("Can you make me a favor?", "Can you <b>do</b> me a favor?"), ("Who makes the dishes at your house?", "Who <b>does</b> the dishes?"), ("Don't do noise, please.", "Don't <b>make</b> (any) noise, please.")])}""",
     30, """<p>Portuguese uses one verb for both, so this is a classic Brazilian mistake. Give the general idea (task vs result), but insist on chunks: the student should learn <i>do the dishes</i> and <i>make a mistake</i> as whole phrases. Drill: say a noun (<i>the bed, a favor, a decision, the ironing</i>); the student answers with <i>make</i> or <i>do</i> in a true sentence.</p>""")
+
+
+def time_effort_patterns(b):
+    """B1 Unit 65: patterns for time and effort: spend / waste + time + -ing; have trouble / difficulty / problems + -ing; it takes (someone) + time + to; be busy + -ing; there's no point + -ing; can't help + -ing."""
+    b.page(f"""{b.sec("+", "Grammar reference: spend time -ing, have trouble -ing", "")}
+<div class="box" style="margin-top:0"><h4>TALKING ABOUT TIME AND EFFORT</h4>English has fixed patterns to say how we use our time and how hard something is. Most of them are followed by <b>-ing</b>; <b>it takes</b> is followed by <b>to</b> + verb.<br>
+<span class="small"><i>We <b>spent hours waiting</b> for the mail. · She <b>has trouble understanding</b> it. · <b>It took weeks</b> for an answer <b>to arrive</b>.</i></span></div>
+{_h("1. THE PATTERNS")}
+{_tbl(["pattern", "meaning", "example"], [
+    ["<b>spend</b> + time + -ing", "use time doing something", "<i>Leo <b>spent twenty minutes teaching</b> Lourdes.</i>"],
+    ["<b>waste</b> + time + -ing", "use time badly", "<i>He <b>wastes too much time playing</b> games.</i>"],
+    ["<b>have trouble / difficulty / problems</b> + -ing", "find something difficult", "<i>Rosa <b>has trouble understanding</b> young people.</i>"],
+    ["<b>be busy</b> + -ing", "be occupied with an activity", "<i>I'm <b>too busy reading</b> messages to answer them.</i>"],
+    ["<b>there's no point</b> + -ing", "it's useless", "<i><b>There's no point arguing</b> about it.</i>"],
+    ["<b>can't help</b> + -ing", "can't stop yourself", "<i>I <b>couldn't help taking</b> a photo.</i>"],
+    ["<b>it takes</b> (+ person) + time + <b>to</b> + verb", "how long something needs", "<i><b>It took</b> Lourdes <b>twenty minutes to learn</b> video calls. · <b>It takes</b> weeks <b>to</b> arrive.</i>"]], "8.0pt")}
+{_h("2. QUESTIONS AND NEGATIVES")}
+<p class="small" style="margin:.5mm 0"><i><b>How long does it take</b> to get there? · <b>How much time do you spend</b> on your phone? · <b>Do you have trouble</b> sleeping? · I <b>don't spend</b> much time cooking.</i><br>
+Remember: <b>spend money on</b> something, but <b>spend time -ing</b>: <i>I spend a lot <b>on</b> books. · I spend a lot of time <b>reading</b>.</i></p>
+{_dont([("I spend two hours to study every day.", "I spend two hours <b>studying</b> every day."), ("I have difficulty to understand him.", "I have difficulty <b>understanding</b> him."), ("It takes me two hours for arrive.", "It takes me two hours <b>to arrive</b>."), ("Lose time playing games", "<b>Waste</b> time playing games."), ("I can't help to laugh.", "I can't help <b>laughing</b>.")])}""",
+    30, """<p>Brazilians translate word for word and use <i>to</i> after <i>spend</i> or <i>have difficulty</i>, and say <i>lose time</i> for <i>waste time</i>. Drill: ask personal questions (<i>How much time do you spend…? What do you have trouble…? How long does it take you to…?</i>); the student answers with the full pattern.</p>""")
