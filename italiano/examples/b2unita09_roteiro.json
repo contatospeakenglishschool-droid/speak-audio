@@ -1,0 +1,23 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus"
+ },
+ "pauses": {"09.2": 3000},
+ "images": {
+  "it-b2-unita-09": {
+   "A": "calculator notebook budget pen",
+   "B": "city park spring trees path",
+   "C": "house keys hand",
+   "D": "paint roller wall renovation"
+  }
+ },
+ "units": {
+  "it-b2-unita-09": {
+   "09.1 Volendo, si può": "Narrator: Martedì 25 aprile, festa della Liberazione. Júlia e Marco passeggiano ai Giardini Margherita.\nMarco: Allora, il casone con la terrazza? Ci pensi ancora?\nJúlia: Sempre. Pur sapendo che è troppo grande per me, non riesco a dimenticare quella terrazza.\nMarco: E i conti? Li hai fatti?\nJúlia: Ieri sera, col mio quaderno. Avendo messo da parte la tredicesima e un po' ogni mese, l'anticipo ce l'ho. Il resto, ovviamente, è un mutuo.\nMarco: Il prezzo però è alto. Trattando, secondo me, si può scendere un po'.\nJúlia: Lo dice anche Davide. E volendo, la terza stanza potrei affittarla a uno studente.\nMarco: Così il casone si paga in parte da solo!\nJúlia: Più o meno. E i lavori... pur essendo lavoroni, li progetto io. Sono un'architetta, no?\nMarco: E li facciamo insieme, nei fine settimana. Pur di vederti finalmente su una terrazza vera, porto anche il trapano.\nJúlia: Grazie, Marco. Pur non essendo un'esperta di mutui, una cosa la so: la rata non deve superare un terzo dello stipendio.\nMarco: Allora la domanda è una sola. Andando in banca con un contratto a tempo indeterminato, quanto ti danno?\nJúlia: Lunedì chiamo la banca. E chiedo all'agente una seconda visita.\nMarco: E la signora Rossi?\nJúlia: Pur volendole un mondo di bene, prima o poi glielo devo dire. Ma non adesso. Pur di non vederla triste, aspetto di avere le chiavi.\nMarco: Attenta: a Bologna i segreti durano poco.\nJúlia: Lo so. Volendo, si può tutto... tranne nascondere qualcosa alla signora Rossi.",
+   "09.2 Ripeti": "Narrator: Volendo, si può.\nNarrator: Pur sapendo che è troppo grande, non dimentico la terrazza.\nNarrator: Trattando, si può scendere un po'.\nNarrator: Avendo messo da parte la tredicesima, l'anticipo ce l'ho.\nNarrator: Pur di avere una terrazza, prendo anche il casone.\nNarrator: Pur volendole bene, glielo devo dire."
+  }
+ }
+}
