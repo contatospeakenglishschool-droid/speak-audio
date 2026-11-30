@@ -1,0 +1,24 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus"
+ },
+ "pauses": {"07.2": 3000},
+ "images": {
+  "it-b2-unita-07": {
+   "A": "family lunch table food sunday",
+   "B": "lasagna baking dish",
+   "C": "handwritten recipe notebook kitchen",
+   "D": "rolling pin fresh pasta dough"
+  }
+ },
+ "units": {
+  "it-b2-unita-07": {
+   "07.1 Il mangiare e il bere": "Narrator: Domenica 16 aprile, Pasqua. Pranzo a casa della signora Rossi, con Júlia e suo fratello Bruno.\nSignora Rossi: Accomodatevi! Oggi lasagne verdi, agnello con le patate e, per finire, la colomba di Giulia.\nBruno: Signora, il Suo cucinare è un pericolo. Torno in Brasile con cinque chili in più.\nSignora Rossi: Per me il cucinare per gli altri è il modo più semplice di voler bene. E il mangiare insieme è sacro.\nJúlia: Ha ragione. Quando sono arrivata mi sembrava strano lo stare a tavola due ore. Adesso mi sembra strano il contrario.\nBruno: In Brasile durante la settimana si mangia in fretta. Ma la domenica, in famiglia, è uguale: riso, fagioli, carne alla griglia... e lo stare insieme.\nSignora Rossi: Vedi? Cambia il piatto, ma il piacere è lo stesso. E tu, Júlia, che cosa ti manca del mangiare brasiliano?\nJúlia: La frutta, e il succo fresco al mattino. Ma il mio bere il caffè al banco, in piedi, ormai è italianissimo.\nBruno: E il suo continuo lamentarsi di chi prende il cappuccino dopo pranzo? Quello è da bolognese doc!\nSignora Rossi: Brava. Ognuno ha i suoi doveri e i suoi piaceri. Le lasagne, per esempio, sono un dovere.\nJúlia: Signora, come fa a fare la sfoglia così sottile?\nSignora Rossi: Col passare degli anni. Nel tirare la sfoglia ci vuole pazienza, e un buon mattarello. L'anno prossimo la insegno a te, qui, in questa cucina.\nBruno: L'anno prossimo? Ma Júlia l'anno prossimo...\nJúlia: ...sarà ancora a Bologna, certo! Bruno, passami l'acqua, per favore.\nSignora Rossi: Che cosa c'è? Sembrate due che nascondono qualcosa.\nJúlia: Niente, signora. Assaggiamo la colomba?",
+   "07.2 Ripeti": "Narrator: Il cucinare per gli altri è il modo più semplice di voler bene.\nNarrator: Il mangiare insieme è sacro.\nNarrator: Mi sembrava strano lo stare a tavola due ore.\nNarrator: Ognuno ha i suoi doveri e i suoi piaceri.\nNarrator: Col passare degli anni.\nNarrator: Nel tirare la sfoglia sottile con il mattarello ci vuole pazienza."
+  }
+ }
+}

@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 07 "Il mangiare e il bere" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 07", audio_json=os.path.join(HERE, "audio_it-b2-unita-07.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-07", "07.1 Il mangiare e il bere", "07.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="07", title="Il mangiare e il bere", subtitle="Pasqua dalla signora Rossi · <b>l'infinito come nome e la nominalizzazione</b>",
+    cover=[("SAI FARE", "parlare del cibo e di che cosa dice di te"),
+           ("LINGUA", "il mangiare · lo stare insieme · nel tirare · col passare"),
+           ("PRONUNCIA", "le doppie: <i>agnello, mattarello, cappuccino</i>")],
+    t1="il cibo e chi sei",
+    start=["Guarda la foto. Com'è il pranzo della domenica a casa tua?", "Quale piatto ti fa pensare subito alla tua famiglia?",
+           "Quando sei all'estero, che cosa ti manca di più da mangiare?"],
+    kw=[("la pasta all'uovo stesa sottile per lasagne e tortellini", "la sfoglia"), ("il dolce di Pasqua a forma di uccello", "la colomba"),
+        ("il lunedì dopo Pasqua, giorno di gite", "Pasquetta"), ("molto importante, quasi religioso", "sacro"),
+        ("provare un cibo per sentire il sapore", "assaggiare"), ("il bastone di legno per stendere la pasta", "il mattarello")],
+    use_words=["Che cosa assaggi sempre quando visiti un paese nuovo?", "C'è un momento della settimana che per te è sacro?"],
+    n1=["A: <i>assaggiare</i> = provar (comida) · <i>sacro</i> = sagrado · <i>Pasquetta</i> = segunda-feira depois da Páscoa (feriado na Itália).", "Ripresa: la colomba di Giulia (B1) e il segreto di Júlia con la signora Rossi (B2 05)."],
+    aims=["Il mangiare e il bere: Pasqua dalla signora Rossi · Parliamone", "l'infinito come nome (il mangiare, lo stare, nel + infinito, col passare di) · dal verbo al nome",
+          "Il cibo e chi sono · ripeti (07.2) · le doppie", "I consigli della signora Rossi · trasforma · scrittura (150–200 parole)"],
+    story="Domenica 16 aprile 2028, Pasqua. Pranzo dalla signora Rossi con Júlia e Bruno: lasagne verdi, agnello con le patate, la colomba di Giulia. Per la signora il cucinare per gli altri è «il modo più semplice di voler bene» e il mangiare insieme è sacro. Júlia: all'inizio le sembrava strano lo stare a tavola due ore, ora le sembra strano il contrario; del mangiare brasiliano le mancano la frutta e il succo fresco, ma il suo bere il caffè al banco è italianissimo (e si lamenta di chi prende il cappuccino dopo pranzo). Bruno: in Brasile la domenica in famiglia è uguale (riso, fagioli, carne alla griglia e lo stare insieme). La signora promette: «L'anno prossimo la sfoglia la insegno a te, in questa cucina.» Bruno quasi rivela il segreto («Ma Júlia l'anno prossimo…»); Júlia lo ferma. La signora sospetta qualcosa.",
+    prob="Il portoghese ha la stessa forma (<i>o comer e o beber, o viver</i>), quindi è facile capire. Gli errori: 1) l'<b>infinito personale</b> non esiste: <i>o fato de eles chegarem</i> → <i>il fatto <b>che arrivino</b></i> o <i>il loro arrivare</i>; 2) <i>ao + infinito</i> (<i>ao tirar</i>) → <b>nel</b> + infinito (<i>nel tirare</i>), non <s>al tirare</s>; 3) <i>com o passar do tempo</i> → <b>col passare del tempo</b> (con <i>di</i>); 4) l'articolo <b>lo</b> davanti a <i>s</i> + consonante: <i>lo stare</i>, non <s>il stare</s>.",
+    real="A Bologna la pasta fresca si fa con la <b>sfoglia</b> tirata a mano con il <b>mattarello</b>: chi la fa per mestiere è la <b>sfoglina</b>. Piatti delle feste: le <b>lasagne verdi</b> (spinaci nella sfoglia) e i <b>tortellini</b>. A Pasqua si mangia la <b>colomba</b>; il lunedì, <b>Pasquetta</b>, è festa e molti fanno una gita fuori porta. Il <b>cappuccino</b> si beve di solito la mattina, non dopo pranzo.",
+    tr=("Il mangiare e il bere", "Ripeti: l'infinito come nome"),
+    gist=("Domenica di Pasqua, dalla signora Rossi. Ascolta. Di che cosa parlano soprattutto?",
+          ["del cibo, dello stare insieme e di che cosa cambia tra Italia e Brasile", "di una nuova ricetta per il ristorante di Giulia", "del viaggio di Bruno in Brasile"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("La colomba l'ha fatta la signora Rossi.", "F"), ("Per la signora, cucinare per gli altri è un modo di voler bene.", "V"),
+             ("All'inizio a Júlia sembrava strano stare a tavola due ore.", "V"), ("A Júlia manca il caffè brasiliano.", "F"),
+             ("La signora vuole insegnare la sfoglia a Júlia l'anno prossimo.", "V"), ("Alla fine la signora Rossi scopre il segreto.", "F")]),
+    talk2=["Che cosa stava per dire Bruno? Perché Júlia lo ferma?", "«Cambia il piatto, ma il piacere è lo stesso.» Sei d'accordo?",
+           "Che cosa diresti tu alla signora Rossi al posto di Júlia?"],
+    n2=["B: 1 è di Giulia · 4 le mancano la frutta e il succo · 6 sospetta, ma non sa.", "Talk2: Bruno sa che Júlia vuole comprare casa e lasciare l'appartamento della signora (unità 16)."],
+    gref="infinito_sostantivato_b2",
+    t4="il mangiare, nel tirare",
+    pA=("Completa con l'articolo, la preposizione o il nome giusto.",
+        [("___ stare a tavola due ore mi sembrava strano.", "Lo"), ("Col ___ degli anni la sfoglia diventa facile.", "passare"),
+         ("___ tirare la sfoglia ci vuole pazienza.", "Nel"), ("La ___ (partire) del treno è alle nove.", "partenza"),
+         ("Ognuno ha i suoi ___ (dovere) e i suoi piaceri.", "doveri")]),
+    pAw="22mm",
+    pB=[("Mi piace ", ["lo", "il"], "lo", " stare insieme."),
+        ("Il ", ["suo continuo", "continuo suo"], "suo continuo", " lamentarsi mi stanca."),
+        ("I ", ["pareri", "parere"], "pareri", " degli esperti sono diversi.")],
+    rule="L'infinito diventa un <b>nome maschile</b> con l'articolo: <b>il</b> mangiare, <b>lo</b> stare, <b>l'</b>essere. Può avere un aggettivo o un possessivo (<i>il suo continuo lamentarsi</i>) e il complemento (<i>il bere il caffè al banco</i>). <b>Nel</b> + infinito = mentre (<i>nel tirare la sfoglia</i>); <b>col passare del</b> tempo. Alcuni sono nomi veri con il plurale: <i>i doveri, i piaceri, i pareri</i>. Dal verbo al nome: <i>arrivare → l'arrivo, partire → la partenza</i>.",
+    use=["Per te il mangiare è più un piacere o un dovere?", "Che cosa ti piace di più: il cucinare o il mangiare? Perché?",
+         "Col passare degli anni, che cosa è cambiato nel tuo modo di mangiare?", "Qual è il tuo piccolo piacere quotidiano?",
+         "Che cosa ti stanca nel comportamento degli altri a tavola? (Il loro…)"],
+    n4="A: 1 <i>lo</i> davanti a <i>st-</i> · 2 <i>col passare di</i> · 3 <i>nel</i> = mentre · 4 nominalizzazione · 5 plurale di un nome vero. B: il possessivo va prima dell'aggettivo (<i>il suo continuo</i>).",
+    t5="il cibo e chi sono",
+    fl=(["parlare di abitudini", "esprimere valori", "confrontare culture", "ricordare"],
+        ["Il mio bere il caffè… · Lo stare a tavola… · Il fare la spesa…", "Per me il mangiare insieme è… · Il cucinare per gli altri…",
+         "Cambia il piatto, ma… · Da noi… mentre qui…", "Col passare degli anni… · Nel preparare… mi ricordo di…"]),
+    pron=("Le doppie si tengono più a lungo: <i>agne-llo, matta-re-llo, cappu-cci-no, so-ttile</i>. Senza doppia cambia la parola: <i>pala / palla, caro / carro, sete / sette</i>.",
+          "Ascolta e ripeti. Poi leggi: «Nel tirare la sfoglia sottile con il mattarello ci vuole pazienza.»"),
+    task=("Il cibo e chi sono: l'insegnante ti intervista sul tuo rapporto con il cibo. Poi insieme preparate il menu di una domenica italo-brasiliana.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Che piatto ti rappresenta?</li><li>Com'è la tua domenica a tavola?</li><li>Che cosa ti manca all'estero?</li><li>Cucini per gli altri?</li><li>Che cosa è cambiato con gli anni?</li><li>Che cosa non mangeresti mai?</li></ul>",
+          "Insegnante: Che cos'è per te il mangiare insieme? Lo studente: Per me lo stare a tavola… · Il mio cucinare… · Col passare degli anni… · Nel preparare… Correggere <i>il stare</i> e <i>al</i> + infinito."),
+    talk5=["Il cibo è una parte importante dell'identità di un popolo? Perché?", "Le regole italiane sul cibo (niente cappuccino dopo pranzo…) sono tradizione o snobismo?"],
+    n5=["Far tenere bene le doppie; contrasto <i>pala / palla</i>.", "Pretendere almeno quattro infiniti sostantivati e una nominalizzazione (<i>l'arrivo, la partenza</i>). Il menu può mescolare piatti italiani e brasiliani."],
+    hA=("I consigli della signora Rossi a Júlia. Scegli la forma giusta.",
+        "<i>Cara Júlia, ecco i miei consigli per le lasagne. {0} tirare la sfoglia ci vuole pazienza; {1} passare del tempo diventerà facile, vedrai. E basta con {2} lamentarti che non hai tempo! {3} cucinare per gli altri è un piacere, non un dovere. E il segreto più importante è {4} stare insieme. Un abbraccio, la signora Rossi</i>",
+        [(["Nel", "Al"], "Nel"), (["col", "al"], "col"), (["il tuo", "tuo"], "il tuo"), (["Il", "Lo"], "Il"), (["lo", "il"], "lo")]),
+    hB=("Trasforma con il nome tra parentesi.",
+        [("Quando Júlia è arrivata, era inverno. (l'arrivo)", "All'arrivo di Júlia era inverno."),
+         ("Prima di partire, Bruno ha fatto la valigia. (la partenza)", "Prima della partenza Bruno ha fatto la valigia."),
+         ("Preparare le lasagne richiede tre ore. (la preparazione)", "La preparazione delle lasagne richiede tre ore.")]),
+    watch=[("Al tirare la sfoglia, ci vuole pazienza.", "<b>Nel</b> tirare la sfoglia ci vuole pazienza.", "<i>ao + infinito</i> → <i>nel</i> + infinito."),
+           ("Con il passare il tempo.", "Col passare <b>del</b> tempo.", "dopo l'infinito sostantivato: <i>di</i> + nome."),
+           ("Il fatto di loro arrivare tardi.", "Il fatto <b>che arrivino</b> tardi.", "in italiano non c'è l'infinito personale.")],
+    write=("Scrivi un breve articolo per un blog di cucina: un piatto o un'abitudine a tavola che dice chi sei (della tua famiglia, della tua città, del tuo paese).",
+           "Per me il mangiare…", ["almeno quattro infiniti usati come nome (<i>il cucinare, lo stare, nel preparare…</i>)",
+                                   "almeno due nomi derivati da verbi (<i>la preparazione, l'arrivo…</i>)", "un ricordo con <i>col passare degli anni</i>"]),
+    cando="So parlare del cibo e della mia identità usando l'infinito come nome e la nominalizzazione.",
+    nH="Prossima unità: <i>Una casetta o un casone?</i> (gli alterati; Júlia visita gli appartamenti).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 07 - Il mangiare e il bere")

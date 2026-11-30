@@ -1862,3 +1862,27 @@ def congiuntivo_indipendente_b2(b):
 {_tbl(["formula", "significa"], ff, "7.6pt", ["38mm", None])}</div></div>
 {_dont([("Che io so, no.", "Che io <b>sappia</b>, no."), ("Magari viene! (desiderio)", "Magari <b>venisse</b>!"), ("Sia come è…", "<b>Sia come sia</b>…"), ("Non che è difficile.", "Non che <b>sia</b> difficile.")])}""",
     28, """<p>Il portoghese aiuta (<i>que eu saiba, seja como for, custe o que custar</i>). Il punto critico è <i>magari</i>: con l'indicativo vuol dire «forse», con il congiuntivo imperfetto o trapassato esprime un desiderio. <i>Tomara que venha</i> si traduce meglio con <i>speriamo che venga</i>; <i>magari venisse</i> è un desiderio meno probabile.</p>""")
+
+
+def infinito_sostantivato_b2(b):
+    """B2 Indipendenza 07: infinito sostantivato (il mangiare, lo stare, nel + inf., col passare di), infiniti diventati nomi, prima nominalizzazione."""
+    fm = [("articolo + infinito", "<i><b>Il</b> mangiare insieme è sacro. Mi sembrava strano <b>lo</b> stare a tavola due ore.</i>"),
+          ("+ aggettivo o possessivo", "<i><b>Il Suo</b> cucinare è un pericolo. <b>Il suo continuo</b> lamentarsi mi stanca.</i>"),
+          ("+ complemento", "<i>Il bere il caffè al banco · il fare la spesa al mercato</i>"),
+          ("<b>nel</b> + infinito (= mentre)", "<i><b>Nel</b> tirare la sfoglia ci vuole pazienza.</i>"),
+          ("<b>col</b> / <b>con il</b> + infinito + <b>di</b>", "<i><b>Col</b> passare <b>degli</b> anni diventa facile.</i>")]
+    lx = [("il dovere → i doveri", "il piacere → i piaceri"), ("il parere → i pareri", "il potere → i poteri"), ("il sapere", "l'essere → gli esseri")]
+    nm = [("arrivare", "l'arrivo"), ("partire", "la partenza"), ("cambiare", "il cambiamento"), ("preparare", "la preparazione"), ("spendere", "la spesa"), ("assaggiare", "l'assaggio")]
+    lxr = [(a, c) for a, c in lx]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: l'infinito come nome", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>L'infinito può diventare un <b>nome maschile</b>: <i>il mangiare, il bere, lo stare insieme</i>. Indica l'azione in generale, come attività o abitudine. Prende l'articolo (<b>il</b>, <b>lo</b>, <b>l'</b>), può avere un aggettivo o un possessivo, e conserva il suo complemento.</div>
+{_h("1. LE FORME")}
+{_tbl(["struttura", "esempio"], fm, "7.8pt", ["50mm", None])}
+<div class="two"><div>{_h("2. INFINITI DIVENTATI NOMI (CON IL PLURALE)")}
+{_tbl(["", ""], lxr, "7.6pt", ["40mm", None])}
+<p class="small" style="margin:.5mm 0">Questi sono nomi veri: hanno il plurale e l'aggettivo normale: <i>i pareri della Soprintendenza, i piccoli piaceri</i>.</p></div>
+<div>{_h("3. DAL VERBO AL NOME")}
+{_tbl(["verbo", "nome"], nm, "7.6pt", ["28mm", None])}
+<p class="small" style="margin:.5mm 0">Nello scritto il nome rende la frase più compatta: <i>Quando Júlia è arrivata… → <b>All'arrivo</b> di Júlia…</i></p></div></div>
+{_dont([("Al tirare la sfoglia…", "<b>Nel</b> tirare la sfoglia…"), ("Con il passare il tempo.", "Col passare <b>del</b> tempo."), ("Il fatto di loro arrivare tardi.", "Il fatto <b>che arrivino</b> tardi."), ("Mi piace il stare insieme.", "Mi piace <b>lo</b> stare insieme.")])}""",
+    28, """<p>Il portoghese conosce la forma (<i>o comer e o beber</i>), ma non c'è l'<b>infinito personale</b>: <i>o fato de eles chegarem</i> → <i>il fatto che arrivino</i> / <i>il loro arrivare</i>. <i>Ao + infinito</i> → <i>nel</i> (o <i>al</i> solo in poche formule: <i>al calar del sole</i>). Ricordare l'articolo <i>lo</i> davanti a <i>s</i> + consonante.</p>""")
