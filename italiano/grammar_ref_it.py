@@ -1913,3 +1913,26 @@ def alterati_b2(b):
 <p class="small" style="margin:.5mm 0">Sembrano alterati ma sono parole autonome. Alcuni alterati sono diventati <b>nomi a sé</b>: <i>{', '.join(a + ', ' + c for a, c in lx)}</i>.</p></div></div>
 {_dont([("Il terrazzino è grandissimo!", "Il terrazzino è <b>piccolo</b> (o: la terrazza è grandissima)."), ("La portona del palazzo.", "<b>Il portone</b> del palazzo."), ("Un lagoetto.", "Un <b>laghetto</b>."), ("Che tempoaccio!", "Che <b>tempaccio</b>!")])}""",
     28, """<p>Il portoghese usa molto <i>-inho</i> e <i>-ão</i>, ma in italiano ogni nome sceglie il suo suffisso: <i>casinha</i> → <i>casetta</i> (non <i>casina</i>), <i>portão</i> → <i>cancello</i> (il <i>portone</i> è la porta del palazzo). Attenzione ai falsi alterati (<i>mattone, rubinetto, bottone</i>) e al cambio di genere con <i>-one</i>.</p>""")
+
+
+def gerundio_ipotetico_b2(b):
+    """B2 Indipendenza 09: gerundio ipotetico, concessivo (pur + gerundio), causale (gerundio composto), pur di + infinito."""
+    fm = [("ipotetico (= se)", "<i><b>Volendo</b>, la terza stanza potrei affittarla.</i>", "Se vuoi / se volessi…"),
+          ("concessivo: <b>pur</b> + gerundio (= anche se)", "<i><b>Pur sapendo</b> che è grande, non dimentico la terrazza.</i>", "Anche se so…"),
+          ("causale (= siccome)", "<i><b>Avendo messo</b> da parte la tredicesima, ho l'anticipo.</i>", "Siccome ho messo…"),
+          ("modale / mezzo (= in questo modo)", "<i><b>Trattando</b>, si può scendere un po'.</i>", "Se si tratta…")]
+    fo = [("semplice", "volendo, sapendo, essendo", "contemporaneo"), ("composto", "avendo risparmiato, essendo arrivata", "prima della principale")]
+    pd = [("<b>pur di</b> + infinito", "<i>Pur di avere una terrazza, prendo anche il casone.</i>"),
+          ("= a qualsiasi costo, per", "<i>Pur di non vederla triste, aspetto.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: volendo · pur sapendo · pur di", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Il gerundio sostituisce una frase intera e rende il discorso più compatto: può esprimere un'<b>ipotesi</b> (<i>volendo</i>), una <b>concessione</b> (<i>pur sapendo</i>), una <b>causa</b> (<i>avendo risparmiato</i>) o un <b>modo</b> (<i>trattando</i>). Il soggetto del gerundio è normalmente lo <b>stesso</b> della frase principale.</div>
+{_h("1. I VALORI DEL GERUNDIO")}
+{_tbl(["valore", "esempio", "in altre parole"], fm, "7.6pt", ["46mm", None, "34mm"])}
+<div class="two"><div>{_h("2. SEMPLICE O COMPOSTO")}
+{_tbl(["forma", "esempi", "tempo"], fo, "7.4pt", ["18mm", None, "26mm"])}
+<p class="small" style="margin:.5mm 0">I pronomi si attaccano al gerundio: <i>volend<b>ole</b> bene, mettend<b>olo</b> da parte, avend<b>ne</b> parlato</i>.</p></div>
+<div>{_h("3. PUR DI + INFINITO")}
+{_tbl(["struttura", "esempio"], pd, "7.4pt", ["28mm", None])}
+<p class="small" style="margin:.5mm 0">Non confondere: <b>pur</b> + gerundio = <i>anche se</i>; <b>pur di</b> + infinito = <i>a qualsiasi costo</i>.</p></div></div>
+{_dont([("Pur di sapendo che è caro…", "<b>Pur sapendo</b> che è caro…"), ("Pur avere la terrazza…", "<b>Pur di</b> avere la terrazza…"), ("Volendo le bene…", "<b>Volendole</b> bene…"), ("Uscendo dalla banca, il telefono ha squillato.", "<b>Mentre uscivo</b> dalla banca, il telefono ha squillato.")])}""",
+    28, """<p>In portoghese il gerundio ipotetico esiste (<i>querendo, dá</i>), ma lo studente non usa <i>pur</i>: <i>mesmo sabendo</i> → <i>pur sapendo</i>. <i>Nem que seja / custe o que custar</i> → <i>pur di</i> + infinito. Ricordare: soggetto del gerundio = soggetto della principale; pronomi attaccati.</p>""")

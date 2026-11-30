@@ -1,0 +1,86 @@
+# Speak! Indipendenza B2 - Unità 09 "Volendo, si può" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 09", audio_json=os.path.join(HERE, "audio_it-b2-unita-09.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-09", "09.1 Volendo, si può", "09.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="09", title="Volendo, si può", subtitle="Júlia fa i conti · <b>il gerundio ipotetico e concessivo, pur di</b>",
+    cover=[("SAI FARE", "valutare una scelta: soldi, rischi, rinunce"),
+           ("LINGUA", "volendo · pur sapendo · avendo messo · pur di"),
+           ("PRONUNCIA", "<i>-ando, -endo</i>: il gruppo <i>nd</i>")],
+    t1="una grande spesa",
+    start=["Guarda la foto. Fai spesso i conti prima di comprare qualcosa?", "Qual è la spesa più grande che hai fatto (o che vorresti fare)?",
+           "A che cosa rinunceresti per realizzare un sogno?"],
+    kw=[("la parte del prezzo che si paga subito", "l'anticipo"), ("il prestito della banca per comprare casa", "il mutuo"),
+        ("la somma che si paga ogni mese alla banca", "la rata"), ("lo stipendio in più che arriva a dicembre", "la tredicesima"),
+        ("risparmiare e tenere i soldi per dopo", "mettere da parte"), ("lo strumento elettrico per fare buchi nel muro", "il trapano")],
+    use_words=["Per che cosa stai mettendo da parte dei soldi?", "Nel tuo paese è facile avere un mutuo?"],
+    n1=["A: <i>anticipo</i> = entrada · <i>mutuo</i> = financiamento imobiliário · <i>rata</i> = parcela · <i>mettere da parte</i> = guardar (dinheiro).", "Ripresa: il casone con la terrazza (B2 08) e il quaderno del budget (B2 05)."],
+    aims=["Volendo, si può: Júlia fa i conti con Marco · Parliamone", "il gerundio ipotetico, concessivo (pur + gerundio) e causale · pur di + infinito",
+          "Il consulente sincero · ripeti (09.2) · il gruppo nd", "I conti di Júlia · trasforma · scrittura (150–200 parole)"],
+    story="Martedì 25 aprile 2028, festa della Liberazione. Júlia e Marco passeggiano ai Giardini Margherita. Pur sapendo che il casone del B2 08 è troppo grande, Júlia non dimentica la terrazza. Ha fatto i conti: avendo messo da parte la tredicesima e un po' ogni mese, l'anticipo ce l'ha; il resto sarà un mutuo. Trattando si può scendere sul prezzo; volendo, la terza stanza la può affittare a uno studente. I lavori li progetta lei, e Marco si offre di farli insieme nei fine settimana («pur di vederti su una terrazza vera, porto anche il trapano»). Regola: la rata non deve superare un terzo dello stipendio. Lunedì Júlia chiama la banca (unità 11) e chiede una seconda visita (unità 12). La signora Rossi ancora non sa niente: «pur di non vederla triste, aspetto di avere le chiavi». Marco: «a Bologna i segreti durano poco».",
+    prob="Il portoghese ha il gerundio ipotetico (<i>querendo, dá</i>), quindi <i>volendo</i> è facile. Gli errori: 1) <i>mesmo sabendo</i> → <b>pur sapendo</b> (non <s>anche sapendo</s> in senso concessivo); 2) <i>custe o que custar / só para</i> → <b>pur di</b> + infinito, non <s>pur avere</s> né <s>pur di avendo</s>; 3) i <b>pronomi</b> si attaccano al gerundio: <i>volendole bene</i>; 4) il soggetto del gerundio è quello della principale: <s>uscendo dalla banca, il telefono ha squillato</s> → <i>mentre uscivo…</i>.",
+    real="Il <b>25 aprile</b> è la festa della Liberazione (1945), giorno festivo nazionale. In Italia le banche finanziano di solito fino all'<b>80%</b> del valore della casa: il resto è l'anticipo. Una regola prudente molto diffusa: la <b>rata</b> del mutuo non dovrebbe superare circa <b>un terzo</b> del reddito netto. La <b>tredicesima</b> è una mensilità in più pagata a dicembre ai lavoratori dipendenti.",
+    tr=("Volendo, si può", "Ripeti: il gerundio"),
+    gist=("Júlia e Marco al parco. Ascolta. Che cosa decide Júlia alla fine?",
+          ["di chiamare la banca e chiedere una seconda visita", "di rinunciare al casone e cercare un'altra casa", "di dire tutto subito alla signora Rossi"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Júlia pensa che il casone sia della misura giusta per lei.", "F"), ("Per l'anticipo ha usato anche la tredicesima.", "V"),
+             ("Júlia potrebbe affittare una stanza a uno studente.", "V"), ("Marco si offre di pagare una parte dei lavori.", "F"),
+             ("Secondo Júlia la rata deve essere al massimo un terzo dello stipendio.", "V"), ("Júlia dirà tutto alla signora Rossi lunedì.", "F")]),
+    talk2=["Júlia fa bene ad aspettare per dirlo alla signora Rossi? Perché?", "Affittare una stanza a uno studente: buona idea o rischio?",
+           "Tu rinunceresti a qualcosa «pur di» avere una terrazza?"],
+    n2=["B: 1 sa che è troppo grande · 4 si offre di aiutare con i lavori · 6 aspetta di avere le chiavi.", "Talk2: la signora Rossi saprà del trasloco nell'unità 16; la banca è nell'unità 11."],
+    gref="gerundio_ipotetico_b2",
+    t4="volendo, pur sapendo, pur di",
+    pA=("Completa con il gerundio (semplice o composto), <i>pur</i> + gerundio o <i>pur di</i>.",
+        [("___ (volere), potresti affittare una stanza.", "Volendo"), ("___ (sapere) che è caro, lo compro lo stesso.", "Pur sapendo"),
+         ("___ (risparmiare) per tre anni, ora ho l'anticipo.", "Avendo risparmiato"), ("___ avere la terrazza, rinuncio al secondo bagno.", "Pur di"),
+         ("___ (trattare), il prezzo può scendere.", "Trattando")]),
+    pAw="30mm",
+    pB=[("", ["Pur essendo", "Pur di essere"], "Pur essendo", " stanca, è venuta alla visita."),
+        ("", ["Volendole", "Volendo le"], "Volendole", " bene, non voglio farla soffrire."),
+        ("", ["Pur di", "Pur"], "Pur di", " non pagare l'agenzia, cerco casa da solo.")],
+    rule="Il <b>gerundio</b> sostituisce una frase: <b>ipotesi</b> (<i>volendo</i> = se vuoi), <b>modo</b> (<i>trattando</i>), <b>causa</b> con il gerundio composto (<i>avendo messo da parte</i> = siccome ho messo). <b>Pur</b> + gerundio = anche se (<i>pur sapendo</i>). <b>Pur di</b> + infinito = a qualsiasi costo (<i>pur di avere una terrazza</i>). Il soggetto è lo stesso della principale; i pronomi si attaccano: <i>volendole bene</i>.",
+    use=["Volendo, che cosa potresti cambiare nella tua vita già quest'anno?", "Che cosa fai, pur sapendo che non è una buona idea?",
+         "A che cosa rinunceresti pur di vivere in Italia?", "Avendo più tempo libero, che cosa faresti?",
+         "C'è qualcosa che hai fatto pur non avendone voglia?"],
+    n4="A: 1 ipotesi · 2 concessione · 3 causa (composto: azione prima) · 4 <i>pur di</i> + infinito · 5 modo. B: <i>pur</i> + gerundio; pronome attaccato; <i>pur di</i> + infinito.",
+    t5="il consulente sincero",
+    fl=(["dare opzioni", "ammettere un limite", "insistere su un obiettivo", "consigliare"],
+        ["Volendo, potresti… · Trattando, si può…", "Pur sapendo che… · Pur non essendo un esperto…",
+         "Pur di avere… rinuncerei a… · Costi quel che costi…", "Avendo già…, ti conviene… · Andando avanti così…"]),
+    pron=("Nel gerundio il gruppo <i>nd</i> si pronuncia chiaro, senza nasalizzare la vocale come in portoghese: <i>vo-LEN-do, trat-TAN-do, a-VEN-do</i>.",
+          "Ascolta e ripeti. Poi leggi: «Pur sapendo che è caro, trattando si può scendere.»"),
+    task=("Il consulente sincero: lo studente racconta un grande progetto (casa, viaggio, studio, cambio di lavoro); l'insegnante fa il consulente e propone opzioni e rinunce. Poi si scambiano i ruoli.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Quanto costa?</li><li>Quanto hai già messo da parte?</li><li>Che rischi ci sono?</li><li>A che cosa puoi rinunciare?</li><li>Chi ti può aiutare?</li><li>Entro quando?</li></ul>",
+          "Insegnante: Volendo, potresti… · Pur sapendo che è caro… Lo studente: Pur di… rinuncerei a… · Avendo già risparmiato… Correggere <i>anche sapendo</i> (concessivo) e <i>pur</i> + infinito."),
+    talk5=["Meglio fare un mutuo di trent'anni o aspettare e risparmiare? Perché?", "Si può essere felici «pur di» qualcosa? Quali rinunce valgono la pena?"],
+    n5=["Far pronunciare bene <i>nd</i> senza vocale nasale (<i>volendo</i>, non <i>volẽdo</i>).", "Pretendere almeno due gerundi concessivi, uno composto e un <i>pur di</i>."],
+    hA=("I conti di Júlia sul suo quaderno. Scegli la forma giusta.",
+        "<i>Casa con terrazza. {0} messo da parte la tredicesima, l'anticipo ce l'ho. {1} che è grande, mi piace. {2}, la terza stanza la affitto. {3} avere la terrazza, rinuncio alle vacanze in Brasile quest'anno. Lunedì: banca. E la signora Rossi? {4} bene, devo dirglielo. Ma non ancora.</i>",
+        [(["Avendo", "Pur avendo"], "Avendo"), (["Pur sapendo", "Pur di sapere"], "Pur sapendo"), (["Volendo", "Pur volendo"], "Volendo"),
+         (["Pur di", "Pur"], "Pur di"), (["Pur volendole", "Pur di volerle"], "Pur volendole")]),
+    hB=("Trasforma con il gerundio o con <i>pur di</i>.",
+        [("Anche se so che è difficile, ci provo. (pur)", "Pur sapendo che è difficile, ci provo."),
+         ("Siccome ho finito il lavoro, esco. (gerundio composto)", "Avendo finito il lavoro, esco."),
+         ("Farei qualsiasi cosa per avere una terrazza. (pur di)", "Pur di avere una terrazza, farei qualsiasi cosa.")]),
+    watch=[("Anche sapendo che è caro, lo compro.", "<b>Pur sapendo</b> che è caro, lo compro.", "concessione = <i>pur</i> + gerundio."),
+           ("Pur avere la terrazza, rinuncio al bagno.", "<b>Pur di</b> avere la terrazza, rinuncio al bagno.", "<i>pur di</i> + infinito = a qualsiasi costo."),
+           ("Volendo le bene, aspetto.", "<b>Volendole</b> bene, aspetto.", "il pronome si attacca al gerundio.")],
+    write=("Scrivi una mail a un amico: stai pensando a una grande spesa o a un grande cambiamento. Spiega i conti, i dubbi e a che cosa sei disposto a rinunciare.",
+           "Caro…, ti scrivo perché…", ["almeno due gerundi concessivi (<i>pur sapendo, pur non avendo…</i>)",
+                                       "un gerundio ipotetico e uno composto (<i>volendo, avendo risparmiato</i>)", "almeno un <i>pur di</i> + infinito"]),
+    cando="So valutare una scelta importante usando il gerundio ipotetico, concessivo e causale e pur di.",
+    nH="Prossima unità: <i>Ripasso 1</i> (unità 01–09).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 09 - Volendo, si puo")
