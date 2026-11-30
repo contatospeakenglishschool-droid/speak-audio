@@ -1,0 +1,35 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Ana": "en-US-Neural2-F",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Paula": "en-US-Studio-O",
+  "Agent": "en-US-Chirp3-HD-Charon",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-review-7": {
+   "R7.1 Saturday dinner at the hostel": "Mrs. Lima: Dinner's almost ready. Who's going to do the dishes tonight?\nBruno: Danny will. He always offers.\nDanny: Hey! You're always saying that, and you keep leaving your plates in the sink.\nMrs. Lima: Boys, please. The new washing machine does the laundry, the robot cleans the floor... maybe I need a robot for the dishes too.\nAna: My grandmother says the microwave was the robot of her generation. A magazine once promised her that robots would cook!\nDanny: Speaking of Lourdes, Leo spent twenty minutes teaching her video calls.\nAna: And now she has trouble stopping! She calls me every evening.\nBruno: So, did the internet company ever call back?\nMrs. Lima: No. But the list on the fridge saved us, and over the last week, Pipoca has hardly touched a cable.\nAna: Bruno, what was your uncle's big news? Danny says you kept getting cut off.\nBruno: Uncle Beto's coming to São Paulo next month, and he wants to take us to dinner. I can't wait to see him.\nDanny: Is he going to bring his photos of the jaguar?\nBruno: I hope so!\nMrs. Lima: Ana, is Carol really coming for Christmas?\nAna: I think so. She found cheap flights, but she speaks so fast on the phone that I can hardly follow her.\nBruno: And what about your bucket list, Danny? The Amazon?\nDanny: I've always dreamed of sleeping in a hammock in the rainforest. I'm still saving.\nMrs. Lima: Now, let me take a selfie of all of us. Pipoca, sit!\nBruno: It's hard to take a good selfie with four people and a dog.\nMrs. Lima: Look! You can only see my forehead again.\nAna: It's perfect.\nMrs. Lima: It's kind of you to say that. It isn't.\nDanny: OK, I'll do the dishes. And I'll make the coffee too.",
+   "R7.2 Dictation: weak forms": "Narrator: Number one. He keeps leaving his plates in the sink.\nNarrator: Number two. I've always dreamed of sleeping in a hammock.\nNarrator: Number three. It took me an hour to fix it.\nNarrator: Number four. I can hardly hear you.\nNarrator: Number five. It's nice of you to say that.\nNarrator: Number six. The list is on the fridge.",
+   "R7.3 Dialogues": "Narrator: Dialogue one.\nDanny: Hello? Who's this?\nPaula: Hi Danny. It's Paula, from your Thursday group. Is this a good time?\nDanny: I think so. Sorry, I didn't catch that. Can you speak up?\nPaula: Sorry! I'm on the bus. I'll call you back later.\nNarrator: Dialogue two.\nAgent: Good morning. How can I help?\nMrs. Lima: I've been on hold for twenty minutes! My Wi-Fi stopped working on Monday.\nAgent: I'm sorry about that. Let me transfer you to technical support.\nMrs. Lima: Thank you. But the chat on your website says you can help me right away."
+  }
+ },
+ "pauses": {
+  "R7.2": 6000
+ },
+ "images": {
+  "b1-review-7": {
+   "A": "crossword puzzle pencil",
+   "B": "hot air balloon sky",
+   "C": "microwave oven kitchen",
+   "D": "washing machine",
+   "E": "old rotary telephone",
+   "F": "phone charger cable",
+   "G": "road tunnel",
+   "H": "wifi router",
+   "I": "friends dinner table kitchen"
+  }
+ }
+}
