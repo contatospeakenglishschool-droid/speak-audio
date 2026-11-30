@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 06 "Che io sappia" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 06", audio_json=os.path.join(HERE, "audio_it-b2-unita-06.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-06", "06.1 Che io sappia", "06.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="06", title="Che io sappia", subtitle="Voci di corridoio allo studio · <b>il congiuntivo nelle frasi principali e magari</b>",
+    cover=[("SAI FARE", "reagire alle voci, esprimere desideri e dubbi"),
+           ("LINGUA", "che io sappia · magari fosse · vada come vada"),
+           ("PRONUNCIA", "<i>Magari!</i> (desiderio) e <i>magari</i> (forse)")],
+    t1="le voci di corridoio",
+    start=["Guarda la foto. Nel tuo lavoro (o nella tua scuola) girano molte voci?", "Dove nascono di solito le voci: alla macchinetta del caffè, in chat, a pranzo?",
+           "Hai mai sentito una voce su di te? Era vera?"],
+    kw=[("una notizia che gira tra colleghi, senza conferma", "la voce di corridoio"), ("vendere un'azienda a un'altra società", "cedere"),
+        ("di umore negativo, nervoso", "di cattivo umore"), ("non dire una cosa a qualcuno, tenerla segreta", "nascondere"),
+        ("una persona che non racconta mai i segreti", "una tomba"), ("questa volta, finalmente, va bene", "la volta buona")],
+    use_words=["Sei una tomba o racconti tutto? Fai un esempio.", "In che cosa speri che questa sia la volta buona?"],
+    n1=["A: <i>sono una tomba</i> = sou um túmulo (não conto nada) · <i>la volta buona</i> = desta vez vai.", "Ripresa: l'articolo sull'albergo e la piscina «inventata» (B2 04); Júlia cerca casa (B2 05)."],
+    aims=["Che io sappia: voci di corridoio allo studio · Parliamone", "congiuntivo nella frase principale: che io sappia, magari, che sia…?, non che, formule fisse",
+          "Voci di corridoio · ripeti (06.2) · Magari! e magari", "Il messaggio di Marco · riscrivi · scrittura (150–200 parole)"],
+    story="Lunedì 3 aprile 2028, allo studio, alla macchinetta del caffè (Júlia e Marco). Voce di corridoio: il capo vorrebbe vendere lo studio a una società di Milano (la nuova collega l'avrebbe sentito al telefono). Marco: «Che io sappia, no.» Il capo è di cattivo umore perché Galli ha letto l'articolo (B2 04) e ha telefonato tre volte: vuole una rettifica e, già che c'è, la piscina sul tetto; Marco ha risposto che la Soprintendenza non la permetterebbe mai. Se lo studio venisse venduto? Marco: «Diciamo che ci ho pensato. Vada come vada…» (primo segnale: Marco pensa a mettersi in proprio, unità 31). Júlia sabato vede il primo appartamento (annuncio: due camere e un terrazzino, unità 08); «costi quel che costi», una terrazza la vuole. «Che rimanga tra noi.» «Sono una tomba.»",
+    prob="Il portoghese aiuta: <i>que eu saiba</i> = <b>che io sappia</b>, <i>seja como for</i> = <b>sia come sia</b>, <i>custe o que custar</i> = <b>costi quel che costi</b>. Il problema è <b>magari</b>: per i brasiliani suona come <i>tomara</i>, ma con l'<b>indicativo</b> vuol dire <b>forse</b> (<i>magari vengo</i> = talvez eu vá). Per un desiderio serve il <b>congiuntivo imperfetto</b> (<i>magari venisse!</i>) o trapassato (<i>magari l'avesse detto!</i>); per <i>tomara que venha</i> si dice anche <i>speriamo che venga</i>. E <i>será que é por isso?</i> → <b>che sia</b> per questo?",
+    real="La pausa alla <b>macchinetta del caffè</b> è il luogo classico delle voci in ufficio («voci di corridoio»). Se un'azienda viene venduta, la legge italiana (codice civile, art. 2112, <b>trasferimento d'azienda</b>) prevede che i contratti dei dipendenti continuino con il nuovo proprietario. A chi deve affrontare una prova si dice «<b>In bocca al lupo!</b>» e si risponde «<b>Crepi!</b>»",
+    tr=("Che io sappia", "Ripeti: congiuntivo da solo"),
+    gist=("Lunedì, allo studio. Ascolta. Di che cosa parlano Júlia e Marco?",
+          ["di una voce sullo studio, di Galli e della casa di Júlia", "del nuovo progetto di Milano", "delle vacanze di Pasqua"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("La voce arriva dalla nuova collega.", "V"), ("Marco è sicuro al cento per cento che lo studio non sarà venduto.", "F"),
+             ("Galli ha telefonato tre volte dopo l'articolo.", "V"), ("Marco ha detto a Galli che la piscina si può fare.", "F"),
+             ("Marco ha già pensato a che cosa farebbe se lo studio venisse venduto.", "V"), ("L'appartamento di sabato ha una grande terrazza.", "F")]),
+    talk2=["Secondo te, Marco nasconde qualcosa? Che cosa?", "Che cosa faresti tu se la tua azienda venisse venduta?",
+           "Júlia fa bene a volere una terrazza «costi quel che costi»?"],
+    n2=["B: 2 «Non che io sappia tutto» · 4 la Soprintendenza non la permetterebbe · 6 un terrazzino.", "Talk2: non svelare il piano di Marco (studio suo, unità 31): lasciare le ipotesi aperte."],
+    gref="congiuntivo_indipendente_b2",
+    t4="che io sappia, magari",
+    pA=("Completa con il congiuntivo.",
+        [("Che io ___ (sapere), il capo non vende.", "sappia"), ("Magari ___ (avere, io) una terrazza!", "avessi"),
+         ("___ come vada, sabato vedo la casa.", "Vada"), ("Non che ___ (essere) difficile, ma è lungo.", "sia"),
+         ("Magari ___ (arrivare, tu) prima! Adesso è tardi.", "fossi arrivato/a")]),
+    pAw="24mm",
+    pB=[("Non lo so ancora: magari sabato ", ["vengo", "venissi"], "vengo", " anch'io."),
+        ("Magari ", ["avessi", "ho"], "avessi", " più tempo! Ma non ce l'ho."),
+        ("Che ", ["sia", "è"], "sia", " per questo che è nervoso?")],
+    rule="Il congiuntivo può stare <b>da solo</b>: <b>che io sappia / che io ricordi</b> (limita quello che sai); <b>magari</b> + congiuntivo imperfetto o trapassato = desiderio (<i>magari fosse vero, magari l'avesse detto</i>), ma <b>magari</b> + indicativo = forse; <b>che</b> + congiuntivo? = dubbio (<i>che sia malato?</i>); <b>non che</b> + congiuntivo; formule fisse: <b>vada come vada, sia come sia, costi quel che costi</b>.",
+    use=["Che tu sappia, che cosa cambierà nella tua città quest'anno?", "Completa con tre desideri: Magari…!",
+         "Un rimpianto leggero: Magari avessi… / Magari fossi…", "C'è una cosa che vuoi fare, costi quel che costi?",
+         "Un collega è strano oggi. Fai due ipotesi con Che sia…?"],
+    n4="A: 2 desiderio → congiuntivo imperfetto · 3 formula fissa · 5 passato → trapassato (rimpianto). B: 1 <i>magari</i> = forse → indicativo · 2 desiderio → congiuntivo · 3 dubbio → congiuntivo.",
+    t5="le voci di corridoio",
+    fl=(["limitare quello che sai", "desiderare", "fare un'ipotesi", "accettare"],
+        ["Che io sappia… · Che io ricordi… · Per quanto ne so…", "Magari fosse vero! · Magari avessi… · Magari!",
+         "Che sia…? · Non che sia…, ma… · Magari ha ragione lui.", "Vada come vada. · Sia come sia. · Costi quel che costi."]),
+    pron=("<i>Magari!</i> come desiderio è un'esclamazione: voce alta e lunga su <i>-GA-</i>, poi scende (<i>ma-GAA-ri!</i>). <i>Magari</i> = forse è piatto e veloce, senza enfasi: <i>magari vengo</i>.",
+          "Ascolta e ripeti. Poi leggi: «Magari fosse uno scherzo! Magari sabato è la volta buona.»"),
+    task=("Voci di corridoio: l'insegnante ti racconta tre voci sul tuo lavoro, sulla tua scuola o sulla tua città. Reagisci a ognuna: che cosa sai, che cosa speri, che ipotesi fai. Poi inventa tu tre voci per l'insegnante.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Dicono che chiudano l'ufficio.</li><li>Pare che arrivi un nuovo capo.</li><li>Si dice che aumentino gli stipendi.</li><li>Gira voce che apra un nuovo bar.</li><li>Pare che cambino gli orari.</li><li>Dicono che ci sia una sorpresa.</li></ul>",
+          "Insegnante: Hai sentito? Dicono che… Lo studente: Che io sappia… · Magari fosse vero! · Che sia per…? · Non che…, ma… · Vada come vada. Correggere <i>magari</i> + indicativo usato come desiderio."),
+    talk5=["Le voci di corridoio fanno male a un'azienda o servono a qualcosa?", "Meglio sapere tutto subito, anche le brutte notizie, o vivere tranquilli?"],
+    n5=["Far sentire la differenza tra <i>Magari!</i> e <i>magari</i> (forse).", "Pretendere almeno una frase per ogni colonna della tabella; ripresa delle voci (B2 04): <i>pare che, si dice che</i> + congiuntivo."],
+    hA=("La sera Marco scrive a Júlia. Scegli la forma giusta.",
+        "<i>Júlia, ho parlato con il capo: lo studio non si vende, {0} io sappia. Magari me l'{1} detto prima, ho dormito male per una settimana! Galli ha richiamato: vuole ancora la piscina. {2} come vada, domani gli rispondo io. Non {3} sia arrabbiato con lui, ma sono stanco. E sabato… {4} sia la volta buona! Marco</i>",
+        [(["che", "per"], "che"), (["avesse", "avrebbe"], "avesse"), (["Vada", "Va"], "Vada"), (["che", "perché"], "che"), (["Che", "Magari"], "Che")]),
+    hB=("Riscrivi con l'espressione tra parentesi.",
+        [("Non sono sicuro, ma la riunione è domani. (che io sappia)", "Che io sappia, la riunione è domani."),
+         ("Vorrei tanto avere più tempo! (magari)", "Magari avessi più tempo!"),
+         ("Forse è nervoso per questo? (che + congiuntivo)", "Che sia nervoso per questo? / Che sia per questo che è nervoso?")]),
+    watch=[("Magari viene il capo! (desiderio)", "Magari <b>venisse</b> il capo!", "desiderio: <i>magari</i> + congiuntivo; con l'indicativo = forse."),
+           ("Che io so, no.", "Che io <b>sappia</b>, no.", "formula fissa con il congiuntivo."),
+           ("Sia come è, domani parto.", "<b>Sia come sia</b>, domani parto.", "<i>seja como for</i> → <i>sia come sia</i>.")],
+    write=("Scrivi un messaggio lungo a un amico o a un'amica: racconta una voce che gira nel tuo lavoro, nella tua scuola o nella tua città, che cosa ne sai e che cosa speri.",
+           "Hai sentito l'ultima?", ["almeno tre frasi con il congiuntivo da solo (<i>che io sappia, magari…!, che sia…?, non che…</i>)",
+                                     "almeno una formula fissa (<i>vada come vada, sia come sia, costi quel che costi</i>)", "almeno due voci con <i>pare che / si dice che</i> + congiuntivo"]),
+    cando="So reagire alle voci, esprimere desideri e dubbi con il congiuntivo nella frase principale e con magari.",
+    nH="Prossima unità: <i>Il mangiare e il bere</i> (infinito sostantivato; il cibo e l'identità).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 06 - Che io sappia")

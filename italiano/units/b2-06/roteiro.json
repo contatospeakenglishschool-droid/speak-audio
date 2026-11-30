@@ -1,0 +1,23 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus"
+ },
+ "pauses": {"06.2": 3000},
+ "images": {
+  "it-b2-unita-06": {
+   "A": "two women whispering secret",
+   "B": "coffee vending machine office",
+   "C": "hand holding smartphone message",
+   "D": "office corridor empty"
+  }
+ },
+ "units": {
+  "it-b2-unita-06": {
+   "06.1 Che io sappia": "Narrator: Lunedì 3 aprile, allo studio, davanti alla macchinetta del caffè.\nJúlia: Marco, hai sentito? Dicono che il capo voglia vendere lo studio a una società di Milano.\nMarco: Chi l'ha detto?\nJúlia: La nuova collega. L'avrebbe sentito al telefono.\nMarco: Che io sappia, il capo non vende niente. Non che io sappia tutto, eh.\nJúlia: Che sia per questo che è sempre di cattivo umore?\nMarco: Macché. È di cattivo umore perché Galli ha letto l'articolo e ha telefonato tre volte.\nJúlia: Tre volte! Che cosa voleva?\nMarco: Una rettifica sul giornale. E la piscina sul tetto, già che c'era.\nJúlia: Ma dai! Magari fosse uno scherzo.\nMarco: Purtroppo no. Gli ho detto che la Soprintendenza non la permetterebbe mai. Che io ricordi, prima non l'aveva mai chiesta.\nJúlia: Magari non avesse letto quell'articolo! Ma senti, e se lo studio venisse venduto davvero? Che cosa faresti?\nMarco: Io? Boh. Diciamo che ci ho pensato. Vada come vada, il mio lavoro lo so fare.\nJúlia: Mi stai nascondendo qualcosa?\nMarco: Io? Figurati. Sia come sia, adesso pensiamo all'albergo. E tu? La casa?\nJúlia: Sabato vado a vedere il primo appartamento. L'annuncio dice: due camere e un terrazzino.\nMarco: Un terrazzino? Tu che sogni una terrazza enorme?\nJúlia: Costi quel che costi, una terrazza la voglio. Magari sabato è la volta buona.\nMarco: Allora in bocca al lupo. E non dire niente alla collega, eh. Che rimanga tra noi.\nJúlia: Crepi! Tranquillo, sono una tomba.",
+   "06.2 Ripeti": "Narrator: Che io sappia, il capo non vende niente.\nNarrator: Che sia per questo che è di cattivo umore?\nNarrator: Magari fosse uno scherzo!\nNarrator: Magari non avesse letto quell'articolo!\nNarrator: Vada come vada, il mio lavoro lo so fare.\nNarrator: Costi quel che costi, una terrazza la voglio."
+  }
+ }
+}

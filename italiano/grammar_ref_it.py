@@ -1840,3 +1840,25 @@ def comparativi_frase_b2(b):
 <p class="small" style="margin:.5mm 0"><b>sempre più / sempre meno</b> + aggettivo: <i>le case sono <b>sempre più</b> care</i>.<br><b>sempre di più / di meno</b> con il verbo: <i>tutto costa <b>sempre di più</b></i>.<br><b>più…, più…</b> (senza <i>quanto</i>): <i><b>Più</b> aspetto, <b>più</b> spendo. <b>Meno</b> esco, <b>più</b> risparmio.</i><br><b>più che</b> tra due aggettivi o verbi: <i>è più stanca <b>che</b> triste</i>.</p></div></div>
 {_dont([("È più caro che pensavo.", "È più caro <b>di quanto</b> pensassi."), ("Ogni volta più caro.", "<b>Sempre più</b> caro."), ("Quanto più aspetto, più spendo.", "<b>Più</b> aspetto, più spendo."), ("È più meglio di prima.", "È <b>meglio</b> di prima.")])}""",
     28, """<p>Partire dal portoghese <i>mais do que eu pensava</i>: in italiano serve <i>di</i> (non <i>che</i>) e, nella forma curata, il congiuntivo. Accettare <i>di quello che pensavo</i> nel parlato, ma chiedere <i>di quanto pensassi</i> nello scritto. <i>Cada vez mais</i> = <i>sempre più</i>; <i>quanto mais…, mais…</i> = <i>più…, più…</i>.</p>""")
+
+
+def congiuntivo_indipendente_b2(b):
+    """B2 Indipendenza 06: congiuntivo nelle frasi principali e nelle formule fisse (che io sappia, magari, che sia…?, non che, vada come vada)."""
+    fx = [("<b>che io sappia</b>, che io ricordi, per quanto ne sappia", "limita quello che dici", "<i>Che io sappia, il capo non vende.</i>"),
+          ("<b>magari</b> + cong. imperfetto", "desiderio (oggi)", "<i>Magari fosse uno scherzo!</i>"),
+          ("<b>magari</b> + cong. trapassato", "rimpianto (passato)", "<i>Magari l'avesse detto prima!</i>"),
+          ("<b>che</b> + congiuntivo?", "dubbio, ipotesi", "<i>Che sia per questo che è nervoso?</i>"),
+          ("<b>non che</b> + congiuntivo, ma…", "nega una spiegazione", "<i>Non che sia difficile, ma è lungo.</i>"),
+          ("<b>che</b> + congiuntivo!", "augurio, invito", "<i>Che rimanga tra noi!</i>")]
+    ff = [("vada come vada", "qualunque cosa succeda"), ("sia come sia", "in ogni caso"), ("costi quel che costi", "a qualunque prezzo"),
+          ("succeda quel che succeda", "qualunque cosa accada")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: il congiuntivo da solo · magari", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Di solito il congiuntivo dipende da un altro verbo (<i>penso che <b>sia</b></i>). Ma in alcune frasi e formule fisse sta <b>da solo</b>: per limitare quello che sai (<i>che io sappia</i>), per un desiderio (<i>magari <b>fosse</b> vero!</i>), per un dubbio (<i>che <b>sia</b> malato?</i>) o per accettare il futuro (<i>vada come vada</i>).</div>
+{_h("1. IL CONGIUNTIVO NELLA FRASE PRINCIPALE")}
+{_tbl(["forma", "a che cosa serve", "esempio"], fx, "7.7pt", ["58mm", "34mm", None])}
+<div class="two"><div>{_h("2. MAGARI: DUE SIGNIFICATI")}
+<p class="small" style="margin:.5mm 0"><b>magari</b> + <b>congiuntivo</b> = desiderio:<br><i>Magari <b>avessi</b> una terrazza! Magari <b>fosse</b> vero!</i><br><b>magari</b> + <b>indicativo</b> = forse:<br><i>Magari sabato <b>vengo</b> anch'io. Magari <b>ha</b> ragione lui.</i><br><b>Magari!</b> da solo = «lo vorrei tanto!»: <i>— Hai vinto? — Magari!</i></p></div>
+<div>{_h("3. FORMULE FISSE")}
+{_tbl(["formula", "significa"], ff, "7.6pt", ["38mm", None])}</div></div>
+{_dont([("Che io so, no.", "Che io <b>sappia</b>, no."), ("Magari viene! (= tomara)", "Magari <b>venisse</b>!"), ("Sia come è…", "<b>Sia come sia</b>…"), ("Non che è difficile.", "Non che <b>sia</b> difficile.")])}""",
+    28, """<p>Il portoghese aiuta (<i>que eu saiba, seja como for, custe o que custar</i>). Il punto critico è <i>magari</i>: con l'indicativo vuol dire «forse», con il congiuntivo imperfetto o trapassato esprime un desiderio. <i>Tomara que venha</i> si traduce meglio con <i>speriamo che venga</i>; <i>magari venisse</i> è un desiderio meno probabile.</p>""")
