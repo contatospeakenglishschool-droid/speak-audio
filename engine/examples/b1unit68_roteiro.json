@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-68": {
+   "68.1 Danny's blog: press one for patience": "Danny: Press one for patience. It's one of the most annoying things about modern life: you call a company, and a machine answers. This week, Mrs. Lima and I spent hours on the phone, and we learned a few things.\nDanny: Last Monday, the Wi-Fi at the hostel stopped working. Twenty guests and no internet: you can imagine. Mrs. Lima called the internet company, and a recorded voice gave her nine options. None of them was \"My Wi-Fi is dead and my guests are angry.\"\nDanny: She pressed three, then two, then four. Over the next forty minutes, she heard the same song eleven times. After navigating three menus, she finally got through to a real person, who said she was in the wrong department and transferred her back to the start.\nDanny: I was frustrated too, so I tried the website. At the bottom of the page there's a chat that claims to answer \"in seconds\". I waited for ages. It took twelve minutes, and then the chat sent me the same phone number.\nDanny: That night, Bruno had an idea. He made a list of the phone menus of every company the hostel calls: the internet company, the bank, the electricity company and the airline most guests use. Now the list is on the fridge, next to the Wi-Fi password.\nDanny: Over the last week, the list has saved us a lot of time. Guests add their own tips: which number to press, what time to call, and which options to skip. A guest from Recife wrote: \"Call at eight a.m. Nobody's waiting yet.\"\nDanny: And the Wi-Fi? A technician came on Thursday. The problem wasn't the company at all. It was a cable behind the sofa, and Pipoca had chewed it. Mrs. Lima says next time she'll press one for \"dog trainer\".",
+   "68.2 Repeat: customer service": "Narrator: I've been on hold for twenty minutes.\nNarrator: Could you transfer me to the right department?\nNarrator: I'd like to speak to a real person, please.\nNarrator: I've already explained this twice.\nNarrator: Can I have a reference number, please?\nNarrator: The information is on your website."
+  }
+ },
+ "images": {
+  "b1-unit-68": {
+   "A": "frustrated woman phone call laptop",
+   "B": "dog chewing cable",
+   "C": "notes on refrigerator door",
+   "D": "wifi router"
+  }
+ }
+}

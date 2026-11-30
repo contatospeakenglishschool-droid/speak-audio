@@ -2393,3 +2393,21 @@ def almost_hardly(b):
     ["<b>hardly ever</b>", "<i>I <b>hardly ever</b> check my voicemail.</i>", "= almost never"]], "8.0pt")}
 {_dont([("I can't hardly hear you.", "I can <b>hardly</b> hear you. (hardly is already negative)"), ("Almost people have a smartphone.", "<b>Almost everyone</b> / <b>Most people</b> have a smartphone."), ("I worked hardly all day.", "I worked <b>hard</b> all day. (hardly = almost not)"), ("I hardly have no credit.", "I have <b>hardly any</b> credit."), ("I almost always don't answer.", "I <b>almost never</b> answer.")])}""",
     30, """<p>Brazilians translate <i>quase</i> word for word and say <i>almost people</i> or <i>almost don't</i>; they also add a second negative (<i>I can't hardly</i>) and confuse <i>hard</i> (= a lot of effort) with <i>hardly</i> (= almost not). Drill: ask <i>How often do you…?</i> questions (<i>check your voicemail, call your bank, use a landline</i>); the student answers with <i>almost never / hardly ever / almost always</i>, then with <i>hardly any / almost all</i>.</p>""")
+
+
+def on_at_over(b):
+    """B1 Unit 68: prepositions on / at / over: media and surfaces (on the phone, on the website, on hold), exact points (at the bottom of the page, at an address), whole periods and areas (over the last week, all over the country), on the phone vs over the phone."""
+    b.page(f"""{b.sec("+", "Grammar reference: on, at, over", "")}
+<div class="box" style="margin-top:0"><h4>ONE PORTUGUESE WORD, THREE ENGLISH ONES</h4>Portuguese often uses <i>em / no / na</i> where English needs <b>on</b>, <b>at</b> or <b>over</b>. Think of the picture: <b>on</b> = a surface or a medium, <b>at</b> = one exact point, <b>over</b> = the whole of a period or an area.<br>
+<span class="small"><i>Mrs. Lima spent hours <b>on</b> the phone. · <b>At</b> the bottom of the page there's a chat. · <b>Over</b> the last week, the list has saved us a lot of time.</i></span></div>
+{_h("1. ON / AT / OVER")}
+{_tbl(["", "use", "examples"], [
+    ["<b>on</b>", "media and screens; surfaces; days", "<i>on the phone · on the website · on TV · on the radio · on the app · on page 5 · on the menu · on hold · on the fridge · on Thursday</i>"],
+    ["<b>at</b>", "an exact point: a place, an address, a time", "<i>at the bottom / top of the page · at the end of the street · at www.example.com · at 42 Palm Street · at eight a.m.</i>"],
+    ["<b>over</b>", "the whole of a period; every part of an area", "<i>over the last week · over the next forty minutes · over the weekend · all over the country · over three menu levels</i>"]], "8.0pt")}
+{_h("2. ON THE PHONE OR OVER THE PHONE?")}
+<p class="small" style="margin:.5mm 0"><b>on the phone</b> = talking now, or using the phone: <i>She's <b>on the phone</b> with the bank. · He's always <b>on the phone</b>.</i><br>
+<b>over the phone</b> = by phone (not in person): <i>I paid <b>over the phone</b>. · We sorted it out <b>over the phone</b>.</i><br>
+<b>Websites:</b> the information is <b>on</b> a website, but you find the website <b>at</b> an address: <i>Visit us <b>at</b> www.example.com. The prices are <b>on</b> our website.</i></p>
+{_dont([("I saw it in the website.", "I saw it <b>on</b> the website."), ("She's in the phone.", "She's <b>on</b> the phone."), ("The number is in the bottom of the page.", "The number is <b>at</b> the bottom of the page."), ("They have fans in all the country.", "They have fans <b>all over</b> the country."), ("They left me waiting in hold.", "They put me <b>on</b> hold.")])}""",
+    30, """<p>Brazilians use <i>in</i> for everything because Portuguese uses <i>em / no / na</i>: <i>in the website, in the phone, in the bottom of the page</i>. Note: <i>in the last five years</i> is also correct; <i>over</i> stresses the whole period. Drill: say a noun (<i>the app, the end of the street, the last month, the radio</i>); the student says the preposition and makes a sentence.</p>""")
