@@ -1,0 +1,24 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Agente": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {"08.2": 3000},
+ "images": {
+  "it-b2-unita-08": {
+   "A": "small balcony chair apartment",
+   "B": "rooftop terrace plants city",
+   "C": "small kitchen apartment",
+   "D": "old wooden front door building"
+  }
+ },
+ "units": {
+  "it-b2-unita-08": {
+   "08.1 Una casetta o un casone?": "Narrator: Sabato 22 aprile. Júlia va a vedere il secondo appartamento, in un vecchio palazzo fuori dal centro. La accompagna Davide, il suo vicino.\nDavide: Allora, com'era il primo, due settimane fa?\nJúlia: Un disastro. L'annuncio diceva: due camere e un terrazzino. La seconda camera era uno stanzino, e il terrazzino un balconcino dove ci stava una sedia. Una sola.\nDavide: Classico. Negli annunci tutto diventa carino.\nAgente: Buongiorno, benvenuti! Prego, il portone è aperto. L'ascensore è a destra: premete il bottone del quarto piano.\nAgente: Ecco: l'ingresso, il soggiorno, una cucinetta molto pratica, due camere, un bagnetto e... la terrazza.\nJúlia: Questa sì che è una terrazza! Altro che terrazzino!\nDavide: Però, scusi, la cucinetta... è un cucinotto. Ci si sta in uno alla volta. E il bagnetto è proprio piccolino.\nAgente: Ma in tutto la casa è grande, centoventi metri quadri. Quasi un casone.\nJúlia: Infatti è troppo grande per me. Che ci faccio con tutte queste stanze, da sola?\nDavide: E guarda qui: il rubinetto della cucina perde, e sulla terrazza i mattoni del muretto sono da rifare.\nAgente: Piccoli lavoretti, signora. Con un architetto in famiglia...\nJúlia: L'architetta sono io. E Le assicuro che questi lavoretti sono lavoroni.\nAgente: Comunque, a questo prezzo, è un affarone.\nJúlia: Un affarone? Costa più di quanto pensassi. Mi sembra più un affaraccio.\nNarrator: Fuori, davanti al portone.\nJúlia: Allora, Davide: una casetta con un balconcino, o un casone con una terrazza vera?\nDavide: Né l'uno né l'altro. Un appartamento normale, con una terrazza normale.\nJúlia: Facile a dirlo. Il mio budget è piccolino.\nDavide: Volendo, si può sempre trattare sul prezzo.",
+   "08.2 Ripeti": "Narrator: Il terrazzino era un balconcino.\nNarrator: La seconda camera era uno stanzino.\nNarrator: La cucinetta è un cucinotto.\nNarrator: Questa sì che è una terrazza!\nNarrator: Piccoli lavoretti? Sono lavoroni!\nNarrator: Una casetta o un casone?"
+  }
+ }
+}

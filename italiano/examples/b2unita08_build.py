@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 08 "Una casetta o un casone?" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 08", audio_json=os.path.join(HERE, "audio_it-b2-unita-08.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-08", "08.1 Una casetta o un casone?", "08.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="08", title="Una casetta o un casone?", subtitle="Júlia visita un appartamento · <b>gli alterati: -ino, -etto, -one, -accio</b>",
+    cover=[("SAI FARE", "descrivere una casa e capire un annuncio"),
+           ("LINGUA", "terrazzino · casone · affaraccio · portone"),
+           ("PRONUNCIA", "<i>-one / -ino</i>: l'accento sul suffisso")],
+    t1="la casa dei sogni",
+    start=["Guarda la foto. Ti piacerebbe vivere qui? Perché?", "Com'è la casa dove abiti adesso? Che cosa cambieresti?",
+           "Hai mai visto un annuncio di casa molto diverso dalla realtà?"],
+    kw=[("un piccolo balcone", "il balconcino"), ("una stanza molto piccola, senza finestra", "lo stanzino"),
+        ("una cucina piccolissima", "il cucinotto"), ("la grande porta d'ingresso del palazzo", "il portone"),
+        ("un ottimo acquisto, a buon prezzo", "un affarone"), ("discutere il prezzo per pagare meno", "trattare")],
+    use_words=["Che cosa metteresti sul tuo balconcino ideale?", "Qual è stato l'ultimo affarone che hai fatto?"],
+    n1=["A: <i>stanzino</i> = quartinho/depósito · <i>cucinotto</i> = cozinha minúscula · <i>trattare</i> = negociar (preço).", "Ripresa: l'annuncio con il terrazzino (B2 06) e il budget di Júlia (B2 05)."],
+    aims=["Una casetta o un casone? Júlia visita un appartamento · Parliamone", "gli alterati (-ino, -etto, -one, -accio, -uccio) · falsi alterati",
+          "L'agente immobiliare · ripeti (08.2) · accento sul suffisso", "L'annuncio di Júlia · trasforma · scrittura (150–200 parole)"],
+    story="Sabato 22 aprile 2028. Júlia visita il secondo appartamento, in un vecchio palazzo fuori dal centro, con Davide. Il primo (due settimane prima, l'annuncio del B2 06) era un disastro: la seconda camera era uno stanzino e il terrazzino un balconcino con una sola sedia. L'agente immobiliare usa diminutivi ovunque («una cucinetta molto pratica, un bagnetto»), ma Davide nota che la cucinetta è un cucinotto, il rubinetto perde e i mattoni del muretto sono da rifare. La terrazza è finalmente vera, però la casa è quasi un casone, troppo grande per lei, e costa più di quanto pensasse: per l'agente è un affarone, per Júlia un affaraccio. Davide: «Né l'uno né l'altro: un appartamento normale con una terrazza normale.» «Volendo, si può sempre trattare» (ponte all'unità 09).",
+    prob="Il portoghese usa molto <i>-inho</i> e <i>-ão</i>, e lo studente li traduce parola per parola. Gli errori: 1) ogni nome ha il suo suffisso: <i>casinha</i> → <i>casetta</i>, <i>quartinho</i> → <i>stanzino / cameretta</i>; 2) <i>-one</i> spesso porta al <b>maschile</b>: <i>la porta → il portone</i>; 3) i <b>falsi alterati</b>: <i>portão</i> = <i>cancello</i>, mentre <i>il portone</i> è la porta del palazzo; <i>mattone, rubinetto, bottone</i> non sono alterati; 4) ortografia: <i>lago → laghetto, barca → barchetta</i>.",
+    real="Negli annunci immobiliari italiani i metri sono <b>metri quadri</b> (mq) e le stanze si contano come <b>locali</b> (un trilocale = soggiorno + due camere). La <b>classe energetica</b> (da A4 a G) è obbligatoria nell'annuncio. Chi compra tramite agenzia paga di solito una <b>provvigione</b> all'agente. Il prezzo dell'annuncio non è definitivo: si fa una <b>proposta d'acquisto</b> e spesso si tratta.",
+    tr=("Una casetta o un casone?", "Ripeti: gli alterati"),
+    gist=("Júlia visita un appartamento con Davide. Ascolta. Alla fine, che cosa pensa Júlia della casa?",
+          ["ha una bella terrazza, ma è troppo grande e cara per lei", "è perfetta e vuole comprarla subito", "è piccola come la prima che ha visto"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Nel primo appartamento il terrazzino era in realtà un balconcino.", "V"), ("L'appartamento di oggi è al terzo piano.", "F"),
+             ("Secondo Davide la cucina è molto piccola.", "V"), ("Il rubinetto del bagno perde.", "F"),
+             ("Per Júlia i lavori da fare sono piccoli.", "F"), ("Davide consiglia di trattare sul prezzo.", "V")]),
+    talk2=["Perché l'agente usa tanti diminutivi? È onesto?", "«Un affarone» o «un affaraccio»: chi ha ragione, secondo te?",
+           "Che cosa faresti tu al posto di Júlia?"],
+    n2=["B: 2 è al quarto piano · 4 il rubinetto della cucina · 5 per lei sono lavoroni.", "Talk2: i diminutivi «addolciscono» i difetti; nell'unità 09 Júlia fa i conti (<i>volendo, si può</i>)."],
+    gref="alterati_b2",
+    t4="terrazzino, casone, affaraccio",
+    pA=("Completa con la forma alterata della parola tra parentesi.",
+        [("Sul ___ (balcone) ci sta una sola sedia.", "balconcino"), ("È una ___ (casa) piccola ma carina.", "casetta"),
+         ("Che ___ (tempo)! Piove da tre giorni.", "tempaccio"), ("Abita in un ___ (palazzo) di dodici piani.", "palazzone"),
+         ("Sono solo piccoli ___ (lavoro).", "lavoretti")]),
+    pAw="22mm",
+    pB=[("Apri ", ["il portone", "la portona"], "il portone", " del palazzo, per favore."),
+        ("Abbiamo fatto una gita al ", ["laghetto", "lagoetto"], "laghetto", "."),
+        ("Il ", ["rubinetto", "rubino"], "rubinetto", " della cucina perde.")],
+    rule="Gli <b>alterati</b> cambiano la sfumatura del nome: <b>-ino / -etto / -ello</b> = piccolo (<i>terrazzino, casetta</i>); <b>-one</b> = grande (<i>casone, palazzone</i>), spesso maschile (<i>la porta → il portone</i>); <b>-accio</b> = brutto o cattivo (<i>tempaccio, affaraccio</i>); <b>-uccio</b> = piccolo e caro (<i>casuccia</i>). Ortografia: <i>lago → laghetto</i>. Attenzione ai <b>falsi alterati</b>: <i>mattone, rubinetto, bottone, limone</i> sono parole autonome.",
+    use=["Com'era la tua prima casa? Usa almeno due alterati.", "Hai mai fatto un affarone? E un affaraccio?",
+         "Che cosa preferisci: una casetta in centro o un casone in periferia?", "Che tempaccio ti ricordi in modo particolare?",
+         "Hai un posticino preferito nella tua città?"],
+    n4="A: 1 <i>-one → -oncino</i> · 2 diminutivo · 3 peggiorativo · 4 accrescitivo · 5 plurale di <i>lavoretto</i>. B: <i>il portone</i> (maschile), <i>laghetto</i> (gh), <i>rubinetto</i> è un falso alterato.",
+    t5="l'agente immobiliare",
+    fl=(["presentare una casa", "notare i difetti", "trattare sul prezzo", "decidere"],
+        ["C'è un soggiorno luminoso, una cucinetta… · È un affarone!", "Però il bagnetto è piccolino… · Il rubinetto perde…",
+         "Costa più di quanto pensassi. · Sarebbe disposto a scendere a…?", "Ci devo pensare. · Questa sì che è una terrazza!"]),
+    pron=("Nei suffissi l'accento cade sul suffisso: <i>terrazZIno, casETta, caSOne, tempAccio</i>. La parola base perde il suo accento: <i>CAsa → caSEtta</i>.",
+          "Ascolta e ripeti. Poi leggi: «Il terrazzino era un balconcino e la cucinetta un cucinotto.»"),
+    task=("L'agente immobiliare: l'insegnante è l'agente e presenta una casa usando molti alterati; tu sei il cliente, scopri i difetti e tratti sul prezzo.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Quante stanze ci sono?</li><li>Com'è la cucina?</li><li>C'è un terrazzo o un balcone?</li><li>Che lavori servono?</li><li>Com'è la zona?</li><li>Il prezzo è trattabile?</li></ul>",
+          "Insegnante (agente): Ecco una cucinetta molto pratica, un bagnetto… e un prezzo da affarone! Lo studente: Una cucinetta? È un cucinotto! · Costa più di quanto pensassi… Poi si scambiano i ruoli. Correggere <i>la portona</i> e i suffissi tradotti dal portoghese."),
+    talk5=["Gli annunci immobiliari dovrebbero avere regole più severe? Perché?", "Meglio comprare casa o restare in affitto? Dipende dall'età?"],
+    n5=["Far mettere l'accento sul suffisso (<i>caSOne</i>, non <i>CAsone</i>).", "Pretendere almeno sei alterati diversi e un falso alterato. Nel cambio di ruoli lo studente fa l'agente."],
+    hA=("Il messaggio di Júlia a Marco dopo la visita. Scegli la forma giusta.",
+        "<i>Ciao Marco! Ho visto il secondo appartamento. La terrazza è vera, finalmente, non un {0}! Però la cucina è un {1}, il {2} perde e i lavori non sono lavoretti, sono {3}. L'agente dice che è un affarone; per me è un {4}. Domani ti racconto tutto. Júlia</i>",
+        [(["balconcino", "balconetto"], "balconcino"), (["cucinotto", "cucinone"], "cucinotto"), (["rubinetto", "rubino"], "rubinetto"),
+         (["lavoroni", "lavoracci"], "lavoroni"), (["affaraccio", "affaretto"], "affaraccio")]),
+    hB=("Trasforma con un alterato.",
+        [("È una casa piccola e carina. (-etta)", "È una casetta."), ("Fa un tempo bruttissimo. (-accio)", "Fa un tempaccio."),
+         ("Vive in un palazzo molto grande. (-one)", "Vive in un palazzone.")]),
+    watch=[("La portona del palazzo è chiusa.", "<b>Il portone</b> del palazzo è chiuso.", "con <i>-one</i> il nome spesso diventa maschile."),
+           ("Vorrei una casina in centro.", "Vorrei una <b>casetta</b> in centro.", "ogni nome ha il suo suffisso: <i>casa → casetta</i>."),
+           ("Il portone del giardino.", "Il <b>cancello</b> del giardino.", "il <i>cancello</i> è del giardino; il <i>portone</i> è del palazzo.")],
+    write=("Sei Júlia (o te stesso): scrivi un annuncio onesto per vendere o affittare una casa, poi una mail a un amico per raccontare una visita a una casa.",
+           "Vendesi trilocale…", ["almeno sei alterati diversi (<i>-ino, -etto, -one, -accio</i>)",
+                                   "almeno un falso alterato (<i>portone, rubinetto, mattone…</i>)", "una frase con <i>più di quanto pensassi</i>"]),
+    cando="So descrivere una casa, capire un annuncio e usare gli alterati per dare una sfumatura.",
+    nH="Prossima unità: <i>Volendo, si può</i> (gerundio ipotetico e concessivo, <i>pur di</i>; Júlia fa i conti).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 08 - Una casetta o un casone")
