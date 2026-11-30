@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Ana": "en-US-Neural2-F",
+  "Carol": "en-US-Chirp3-HD-Leda",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-67": {
+   "67.1 Three phone calls": "Narrator: Call one.\nMrs. Lima: Hello?\nDanny: Hi, it's Danny. Listen, I'm calling about dinner, but I need to be quick. My battery is almost dead.\nMrs. Lima: I'm afraid I didn't catch that.\nDanny: I said my battery is nearly dead! I'm stuck in traffic, so I'll be late for dinner.\nMrs. Lima: Speak up, dear. I can hardly hear you!\nDanny: Never mind. I'll text you.\nNarrator: Call two.\nAna: Hello?\nCarol: Hi Ana! Did you get my message? I sent it last night in a big rush.\nAna: I've barely had time to look at my phone. I'm at the hospital.\nCarol: OK, so I found cheap flights for December and I was thinking I could fly in on the twentieth and stay until New Year's, unless you've got other guests, and in that case I could stay at a hotel near your place and...\nAna: Sorry, you're much too fast for me. I don't quite follow you. Can you say that more slowly?\nCarol: Sorry! I'll slow down. I want to come to São Paulo for Christmas.\nAna: Oh, that's wonderful! But hang on, the signal is very weak down here. I'm in the basement. I'll call you back from upstairs.\nNarrator: Call three.\nDanny: Hi Bruno. What's up?\nBruno: Hey Danny! I'm on the train, and I've got some exciting news. You know my Uncle Beto? The one who took me to the Pantanal? He called this morning... next month... and he wants us to...\nDanny: I can't hear you. Are you going through a tunnel?\nBruno: No, but the signal is weak. Hang on, I'll move to another car... Is that any better?\nDanny: Yeah, a bit. Go on.\nBruno: So Uncle Beto is... and he wants us to...\nDanny: Hang on. I still can't hear you properly. We keep getting cut off. Why don't we hang up and I'll call you back in a minute?\nBruno: Danny? I can hardly hear you. I'm going to hang up and call you back when I get off the train.",
+   "67.2 Repeat: phone problems": "Narrator: I'm afraid I didn't catch that.\nNarrator: Can you speak up, please?\nNarrator: I don't quite follow you.\nNarrator: Can you say that more slowly?\nNarrator: Hang on, the signal is weak here.\nNarrator: We keep getting cut off.\nNarrator: My battery is almost dead.\nNarrator: I can hardly hear you."
+  }
+ },
+ "images": {
+  "b1-unit-67": {
+   "A": "smartphone low battery",
+   "B": "man talking on phone on train",
+   "C": "woman talking on phone frustrated"
+  }
+ }
+}

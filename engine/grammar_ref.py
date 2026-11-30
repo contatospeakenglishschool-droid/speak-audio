@@ -2372,3 +2372,24 @@ def so_not_substitution(b):
 <b>Intonation:</b> <i>I think so</i> with a falling voice = fairly sure; with a rising, slow voice = not very sure. <i>I'm afraid not</i> sounds kind and polite.</p>
 {_dont([("\"Are you coming?\" \"I think yes.\"", "\"I think <b>so</b>.\""), ("\"Will it rain?\" \"I hope no.\"", "\"I hope <b>not</b>.\""), ("\"Is it free?\" \"I'm afraid no.\"", "\"I'm afraid <b>not</b>.\""), ("\"Is he home?\" \"I think not so.\"", "\"I <b>don't think so</b>.\""), ("\"Did you call?\" \"I hope.\"", "\"I hope <b>so</b>.\" (hope needs so / not)")])}""",
     30, """<p>Brazilians translate directly and say <i>I think yes, I hope no, I'm afraid no</i>, or answer only <i>I hope</i>. Drill: ask quick yes / no questions about the future (<i>Will you travel this year? Is it going to rain tomorrow? Will your team win?</i>); the student answers only with these short forms, then adds a reason.</p>""")
+
+
+def almost_hardly(b):
+    """B1 Unit 67: almost / nearly (= not completely) and hardly / barely (= almost not): position, hardly any / anyone / ever, almost no / never / everyone; no double negatives; hard vs hardly."""
+    b.page(f"""{b.sec("+", "Grammar reference: almost, nearly, hardly, barely", "")}
+<div class="box" style="margin-top:0"><h4>ALMOST YES, ALMOST NO</h4><b>Almost</b> and <b>nearly</b> mean <i>not completely</i>: the thing is very close to happening. <b>Hardly</b> and <b>barely</b> mean <i>almost not</i>: they already have a negative meaning.<br>
+<span class="small"><i>My battery is <b>almost</b> dead. (= it still has a little power) · I can <b>hardly</b> hear you. (= I almost can't hear you) · I've <b>barely</b> had time to look at my phone.</i></span></div>
+{_h("1. ALMOST / NEARLY")}
+{_tbl(["use", "example", "note"], [
+    ["+ adjective / number", "<i>It's <b>nearly</b> midnight. · The bus was <b>almost</b> empty. · <b>Nearly</b> two hours!</i>", "same meaning"],
+    ["+ verb (before the main verb)", "<i>I <b>almost</b> missed the train. · We've <b>nearly</b> finished.</i>", "it didn't happen / not finished yet"],
+    ["+ all / every / everyone", "<i><b>Almost all</b> my friends text. · <b>Nearly everyone</b> came.</i>", "never <i>almost people</i>"],
+    ["+ no / nobody / never / nothing", "<i><b>Almost nobody</b> calls me. · I <b>almost never</b> answer unknown numbers.</i>", "only <b>almost</b>, not <i>nearly</i>"]], "8.0pt")}
+{_h("2. HARDLY / BARELY")}
+{_tbl(["use", "example", "meaning"], [
+    ["after <b>can / be / have</b>, before the main verb", "<i>I can <b>hardly</b> hear you. · She's <b>barely</b> awake. · I <b>barely</b> slept.</i>", "almost not"],
+    ["<b>hardly any</b> + noun", "<i>I've got <b>hardly any</b> credit left.</i>", "= almost no"],
+    ["<b>hardly anyone / anything</b>", "<i><b>Hardly anyone</b> uses a landline now.</i>", "= almost nobody / nothing"],
+    ["<b>hardly ever</b>", "<i>I <b>hardly ever</b> check my voicemail.</i>", "= almost never"]], "8.0pt")}
+{_dont([("I can't hardly hear you.", "I can <b>hardly</b> hear you. (hardly is already negative)"), ("Almost people have a smartphone.", "<b>Almost everyone</b> / <b>Most people</b> have a smartphone."), ("I worked hardly all day.", "I worked <b>hard</b> all day. (hardly = almost not)"), ("I hardly have no credit.", "I have <b>hardly any</b> credit."), ("I almost always don't answer.", "I <b>almost never</b> answer.")])}""",
+    30, """<p>Brazilians translate <i>quase</i> word for word and say <i>almost people</i> or <i>almost don't</i>; they also add a second negative (<i>I can't hardly</i>) and confuse <i>hard</i> (= a lot of effort) with <i>hardly</i> (= almost not). Drill: ask <i>How often do you…?</i> questions (<i>check your voicemail, call your bank, use a landline</i>); the student answers with <i>almost never / hardly ever / almost always</i>, then with <i>hardly any / almost all</i>.</p>""")
