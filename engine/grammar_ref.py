@@ -2354,3 +2354,21 @@ def time_effort_patterns(b):
 Remember: <b>spend money on</b> something, but <b>spend time -ing</b>: <i>I spend a lot <b>on</b> books. · I spend a lot of time <b>reading</b>.</i></p>
 {_dont([("I spend two hours to study every day.", "I spend two hours <b>studying</b> every day."), ("I have difficulty to understand him.", "I have difficulty <b>understanding</b> him."), ("It takes me two hours for arrive.", "It takes me two hours <b>to arrive</b>."), ("Lose time playing games", "<b>Waste</b> time playing games."), ("I can't help to laugh.", "I can't help <b>laughing</b>.")])}""",
     30, """<p>Brazilians translate word for word and use <i>to</i> after <i>spend</i> or <i>have difficulty</i>, and say <i>lose time</i> for <i>waste time</i>. Drill: ask personal questions (<i>How much time do you spend…? What do you have trouble…? How long does it take you to…?</i>); the student answers with the full pattern.</p>""")
+
+
+def so_not_substitution(b):
+    """B1 Unit 66: so and not to avoid repeating a clause: I think so / I don't think so, I hope so / I hope not, I'm afraid so / I'm afraid not, I guess / suppose / expect so; if so / if not."""
+    b.page(f"""{b.sec("+", "Grammar reference: I think so, I hope not", "")}
+<div class="box" style="margin-top:0"><h4>SHORT ANSWERS WITHOUT REPEATING</h4>In conversation, we don't repeat the whole idea. We replace it with <b>so</b> (positive) or <b>not</b> (negative). Portuguese uses <i>yes</i> or <i>no</i> here, but English <b>never</b> says <i>I think yes</i> or <i>I hope no</i>.<br>
+<span class="small"><i>"Are you free tonight?" "I <b>think so</b>." (= I think I'm free) · "Is it going to be busy?" "I'm <b>afraid so</b>." · "Can you hear me now?" "I'm <b>afraid not</b>."</i></span></div>
+{_h("1. POSITIVE AND NEGATIVE")}
+{_tbl(["verb", "positive", "negative", "meaning"], [
+    ["<b>think</b>", "<i>I think so.</i>", "<i>I <b>don't</b> think so.</i> (not <i>I think not</i>, very formal)", "my opinion"],
+    ["<b>hope</b>", "<i>I hope so.</i>", "<i>I hope <b>not</b>.</i>", "I want it to be true / not true"],
+    ["<b>be afraid</b>", "<i>I'm afraid so.</i>", "<i>I'm afraid <b>not</b>.</i>", "bad news, politely"],
+    ["<b>guess · suppose · expect</b>", "<i>I guess so. · I suppose so. · I expect so.</i>", "<i>I don't suppose so. · I guess not. · I don't expect so.</i>", "probably (<i>guess</i> is very common in American English)"]], "8.0pt")}
+{_h("2. IF SO / IF NOT")}
+<p class="small" style="margin:.5mm 0"><i>Is the bar open on Mondays? <b>If so</b>, let's go. <b>If not</b>, let's watch the game at the hostel.</i> (= if it is / if it isn't)<br>
+<b>Intonation:</b> <i>I think so</i> with a falling voice = fairly sure; with a rising, slow voice = not very sure. <i>I'm afraid not</i> sounds kind and polite.</p>
+{_dont([("\"Are you coming?\" \"I think yes.\"", "\"I think <b>so</b>.\""), ("\"Will it rain?\" \"I hope no.\"", "\"I hope <b>not</b>.\""), ("\"Is it free?\" \"I'm afraid no.\"", "\"I'm afraid <b>not</b>.\""), ("\"Is he home?\" \"I think not so.\"", "\"I <b>don't think so</b>.\""), ("\"Did you call?\" \"I hope.\"", "\"I hope <b>so</b>.\" (hope needs so / not)")])}""",
+    30, """<p>Brazilians translate directly and say <i>I think yes, I hope no, I'm afraid no</i>, or answer only <i>I hope</i>. Drill: ask quick yes / no questions about the future (<i>Will you travel this year? Is it going to rain tomorrow? Will your team win?</i>); the student answers only with these short forms, then adds a reason.</p>""")

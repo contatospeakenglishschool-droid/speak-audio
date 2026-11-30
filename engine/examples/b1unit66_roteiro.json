@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Paula": "en-US-Studio-O",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-66": {
+   "66.1 Two phone calls": "Narrator: Call one.\nDanny: Hey Bruno, how's it going?\nBruno: Great! I'm just giving you a ring to see if you want to watch the game tonight. Are you free?\nDanny: I think so. My last class finishes at six. Where are you thinking of?\nBruno: The bar near the hostel. Rafa's coming too, I hope.\nDanny: Is it going to be busy?\nBruno: I'm afraid so. It's the final. I'll get there early, grab a table and text you the details. Bye for now!\nNarrator: Call two.\nDanny: Hello? Who's this?\nPaula: Hi Danny. It's Paula, from your Thursday conversation group.\nDanny: Oh, hi Paula! I didn't recognize the number. What can I do for you?\nPaula: You said to give you a call if I wanted to know more about Chicago. Is this a good time?\nDanny: I think so. I've got ten minutes before my next class.\nPaula: Great. My first question is about... hotels... is there one... you'd recommend...\nDanny: Paula, I can't hear you very well. You're breaking up.\nPaula: Sorry! Can you hear me now?\nDanny: I'm afraid not. Not very well.\nPaula: I think there's a problem with the network. I'm going to have to call you back this afternoon. Is that OK?\nDanny: Sure, but I'm teaching until six. Talk to you later!",
+   "66.2 Repeat: so and not": "Narrator: I think so.\nNarrator: I don't think so.\nNarrator: I hope so.\nNarrator: I hope not.\nNarrator: I'm afraid so.\nNarrator: I'm afraid not."
+  }
+ },
+ "images": {
+  "b1-unit-66": {
+   "A": "cracked smartphone screen",
+   "B": "man talking on phone city street",
+   "C": "hands texting smartphone",
+   "D": "phone charger cable"
+  }
+ }
+}
