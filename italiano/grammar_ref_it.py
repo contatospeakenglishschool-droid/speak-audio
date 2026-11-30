@@ -1886,3 +1886,30 @@ def infinito_sostantivato_b2(b):
 <p class="small" style="margin:.5mm 0">Nello scritto il nome rende la frase più compatta: <i>Quando Júlia è arrivata… → <b>All'arrivo</b> di Júlia…</i></p></div></div>
 {_dont([("Al tirare la sfoglia…", "<b>Nel</b> tirare la sfoglia…"), ("Con il passare il tempo.", "Col passare <b>del</b> tempo."), ("Il fatto di loro arrivare tardi.", "Il fatto <b>che arrivino</b> tardi."), ("Mi piace il stare insieme.", "Mi piace <b>lo</b> stare insieme.")])}""",
     28, """<p>Il portoghese conosce la forma (<i>o comer e o beber</i>), ma non c'è l'<b>infinito personale</b>: <i>o fato de eles chegarem</i> → <i>il fatto che arrivino</i> / <i>il loro arrivare</i>. <i>Ao + infinito</i> → <i>nel</i> (o <i>al</i> solo in poche formule: <i>al calar del sole</i>). Ricordare l'articolo <i>lo</i> davanti a <i>s</i> + consonante.</p>""")
+
+
+def alterati_b2(b):
+    """B2 Indipendenza 08: gli alterati (-ino/-etto/-ello, -one, -accio, -uccio), cambi di genere e ortografia, falsi alterati e alterati lessicalizzati."""
+    fm = [("diminutivo (piccolo)", "<b>-ino, -etto, -ello</b>", "<i>terrazz<b>ino</b>, cas<b>etta</b>, alber<b>ello</b></i>"),
+          ("accrescitivo (grande)", "<b>-one, -ona</b>", "<i>cas<b>one</b>, palazz<b>one</b>, ragazz<b>ona</b></i>"),
+          ("peggiorativo (brutto, cattivo)", "<b>-accio, -accia</b>", "<i>tempo → temp<b>accio</b>, parola → parol<b>accia</b></i>"),
+          ("vezzeggiativo (piccolo e caro)", "<b>-uccio, -uccia</b>", "<i>casa → cas<b>uccia</b>, caldo → cald<b>uccio</b></i>")]
+    rg = [("l'-o/-a finale cade", "<i>stanza → stanz<b>etta</b>, balcone → balcon<b>cino</b></i>"),
+          ("<b>c / g</b> + h davanti a <b>e, i</b>", "<i>lago → la<b>gh</b>etto, barca → bar<b>ch</b>etta</i>"),
+          ("-one spesso al maschile", "<i>la porta → <b>il</b> portone, la casa → <b>il</b> casone</i>"),
+          ("anche aggettivi e avverbi", "<i>bello → bell<b>ino</b>, bene → ben<b>ino</b>, poco → poch<b>ino</b></i>")]
+    fa = [("il portone", "la porta grande del palazzo"), ("il mattone", "il blocco per costruire"), ("il rubinetto", "da dove esce l'acqua"),
+          ("il bottone", "sulla camicia"), ("il limone", "il frutto giallo")]
+    lx = [("il panino", "il libretto"), ("il telefonino", "il fazzoletto"), ("lo spazzolino", "la cucina → il cucinotto")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: gli alterati", "")}
+<div class="box" style="margin-top:0"><h4>CHE COSA SONO?</h4>Con un suffisso il nome (o l'aggettivo) cambia sfumatura: più <b>piccolo</b>, più <b>grande</b>, più <b>brutto</b> o più <b>caro</b>. Non è una parola nuova: è la stessa cosa vista con un giudizio. Negli annunci, nelle conversazioni e nella pubblicità gli alterati sono ovunque, perché danno un tono affettuoso o ironico.</div>
+{_h("1. I SUFFISSI")}
+{_tbl(["valore", "suffisso", "esempio"], fm, "7.8pt", ["44mm", "30mm", None])}
+<div class="two"><div>{_h("2. REGOLE DI FORMA")}
+{_tbl(["", ""], rg, "7.4pt", ["34mm", None])}
+<p class="small" style="margin:.5mm 0">Non tutti i nomi accettano tutti i suffissi: <i>casetta</i> sì, <s>casina</s> ha un altro senso (piccola casa di campagna). Nel dubbio, si usa <i>piccolo / grande</i>.</p></div>
+<div>{_h("3. FALSI ALTERATI")}
+{_tbl(["parola", "significa"], fa, "7.4pt", ["24mm", None])}
+<p class="small" style="margin:.5mm 0">Sembrano alterati ma sono parole autonome. Alcuni alterati sono diventati <b>nomi a sé</b>: <i>{', '.join(a + ', ' + c for a, c in lx)}</i>.</p></div></div>
+{_dont([("Il terrazzino è grandissimo!", "Il terrazzino è <b>piccolo</b> (o: la terrazza è grandissima)."), ("La portona del palazzo.", "<b>Il portone</b> del palazzo."), ("Un lagoetto.", "Un <b>laghetto</b>."), ("Che tempoaccio!", "Che <b>tempaccio</b>!")])}""",
+    28, """<p>Il portoghese usa molto <i>-inho</i> e <i>-ão</i>, ma in italiano ogni nome sceglie il suo suffisso: <i>casinha</i> → <i>casetta</i> (non <i>casina</i>), <i>portão</i> → <i>cancello</i> (il <i>portone</i> è la porta del palazzo). Attenzione ai falsi alterati (<i>mattone, rubinetto, bottone</i>) e al cambio di genere con <i>-one</i>.</p>""")
