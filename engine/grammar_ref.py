@@ -2411,3 +2411,20 @@ def on_at_over(b):
 <b>Websites:</b> the information is <b>on</b> a website, but you find the website <b>at</b> an address: <i>Visit us <b>at</b> www.example.com. The prices are <b>on</b> our website.</i></p>
 {_dont([("I saw it in the website.", "I saw it <b>on</b> the website."), ("She's in the phone.", "She's <b>on</b> the phone."), ("The number is in the bottom of the page.", "The number is <b>at</b> the bottom of the page."), ("They have fans in all the country.", "They have fans <b>all over</b> the country."), ("They left me waiting in hold.", "They put me <b>on</b> hold.")])}""",
     30, """<p>Brazilians use <i>in</i> for everything because Portuguese uses <i>em / no / na</i>: <i>in the website, in the phone, in the bottom of the page</i>. Note: <i>in the last five years</i> is also correct; <i>over</i> stresses the whole period. Drill: say a noun (<i>the app, the end of the street, the last month, the radio</i>); the student says the preposition and makes a sentence.</p>""")
+
+
+def it_adjective_to(b):
+    """B1 Unit 69: introductory it: it's + adjective + to; for + person; of + person (behavior adjectives); find it + adjective + to; it's (not) worth + -ing."""
+    b.page(f"""{b.sec("+", "Grammar reference: it's hard to, it's nice of you", "")}
+<div class="box" style="margin-top:0"><h4>START WITH IT</h4>When the subject is a long idea (<i>to take a good selfie</i>), English usually puts <b>it</b> first and the idea at the end. An English sentence always needs a subject: <b>It's</b> difficult…, never <i>Is difficult…</i><br>
+<span class="small"><i><b>It's</b> hard not to like a photo of Pipoca. · <b>It's</b> nice <b>of him</b> to say it's beautiful. · He finds <b>it</b> important to show his progress.</i></span></div>
+{_h("1. PATTERNS")}
+{_tbl(["pattern", "example", "note"], [
+    ["<b>it's</b> + adjective + <b>to</b>", "<i>It's hard to take a good selfie. · Is it OK to airbrush a photo?</i>", "more natural than <i>To take… is hard</i>"],
+    ["<b>it's</b> + adjective + <b>for</b> + person + <b>to</b>", "<i>It's easier <b>for me</b> to send a selfie.</i>", "who finds it easy / hard / important"],
+    ["<b>it's</b> + adjective + <b>of</b> + person + <b>to</b>", "<i>It's nice <b>of you</b> to say that. · It was silly <b>of her</b> to post it.</i>", "an opinion about someone's behavior: <i>nice, kind, silly, rude, generous, smart</i>"],
+    ["<b>find it</b> + adjective + <b>to</b>", "<i>I <b>find it</b> strange to take selfies in museums.</i>", "my opinion or experience"],
+    ["<b>it's (not) worth</b> + -ing", "<i>It's not worth posting a photo if I look tired.</i>", "-ing, not <i>to</i>"]], "8.0pt")}
+<p class="small" style="margin:.8mm 0"><b>-ing subject:</b> <i>Taking selfies is fun.</i> is also correct, but <i>It's fun to take selfies.</i> sounds more natural in conversation. <b>Other uses:</b> <i>It's time to go. · It was a pleasure to meet you.</i></p>
+{_dont([("Is difficult to take a good photo.", "<b>It's</b> difficult to take a good photo."), ("It's easy for me take photos.", "It's easy for me <b>to</b> take photos."), ("It's nice for you to help me.", "It's nice <b>of</b> you to help me."), ("I find strange to post every day.", "I find <b>it</b> strange to post every day."), ("It's not worth to post it.", "It's not worth <b>posting</b> it.")])}""",
+    30, """<p>The biggest problem for Brazilians is the missing subject (<i>Is difficult, Is important to…</i>), because Portuguese doesn't need one. They also use <i>for</i> after <i>nice / kind</i> and leave out <i>it</i> after <i>find</i>. Drill: give an adjective (<i>easy, kind, strange, worth</i>) and a topic (<i>selfies, learning English, my city</i>); the student makes a sentence starting with <i>It's…</i> or <i>I find it…</i>.</p>""")

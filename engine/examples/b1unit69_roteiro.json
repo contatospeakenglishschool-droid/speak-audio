@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-69": {
+   "69.1 Danny's blog: vain trend or new language?": "Danny: Selfies: vain trend or new language? Are selfies going out of fashion, or are they a new way to communicate? I've been thinking about this all week, because everyone around me seems to have an opinion.\nDanny: Bruno takes a selfie after every run and shares it with his running group. He finds it important to show his progress, and he says it's not to draw attention to himself. I find it a little vain, but it's hard not to like a photo of Pipoca running beside him.\nDanny: Mrs. Lima took her first selfie last month, with Pipoca. It took her ten minutes, and in eight of the photos you can only see her forehead. She sent the best one to the family group, and her grandchild made a big fuss about it: twenty hearts. \"It's nice of him to say it's beautiful,\" she told me. \"It isn't.\"\nDanny: Carol is the opposite. She airbrushes every photo before she shares it. \"It's not worth posting a photo if I look tired,\" she says. Ana thinks it's silly of her. \"Nobody looks perfect after a twelve-hour shift,\" she says.\nDanny: Grandma Lourdes has only five or six photos of herself from when she was young, and in every one she's wearing her best dress. \"A photo was a special event,\" she told me. \"It was too expensive to waste on lunch.\"\nDanny: Rafa didn't bother with selfies until his band started playing at the bar near the hostel. Now a short video goes online after every gig. Last week, one of them almost went viral: two thousand people watched it in one day.\nDanny: So, vain trend or new language? I think it's both. A selfie is a convenient way to say \"I'm here, I'm OK, I'm thinking of you\" in one second, and the recipient understands it right away. It's easier for me to send my mom a selfie from Paulista Avenue than to write a long message, and she finds it easier to answer with a smile.",
+   "69.2 Repeat: it's hard to, it's nice of you": "Narrator: It's hard to take a good selfie.\nNarrator: It's nice of you to say that.\nNarrator: I find it a bit strange.\nNarrator: It's not worth posting.\nNarrator: It's easier for me to send a photo.\nNarrator: Is it OK to airbrush a photo?"
+  }
+ },
+ "images": {
+  "b1-unit-69": {
+   "A": "woman taking selfie",
+   "B": "man taking selfie with dog",
+   "C": "old vintage family photograph",
+   "D": "friends group selfie"
+  }
+ }
+}
