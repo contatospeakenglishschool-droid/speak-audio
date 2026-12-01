@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-71": {
+   "71.1 Danny's blog: down the rabbit hole": "Danny: Down the rabbit hole. Last Sunday I opened my browser to do one small job, and I closed it three hours later. Here's what happened.\nDanny: Bruno's Uncle Beto is coming to São Paulo next month, and he wants to take us to a steakhouse. Bruno was busy with work, so he asked me to find a good one near our street. \"Remember to check the reviews,\" he said. \"Uncle Beto is very serious about meat.\"\nDanny: So I entered \"steakhouse near Paulista Avenue\" in the search bar and scrolled down. I clicked on the first link, then the second, and I read about twenty reviews. One man had posted a photo of every dish. I zoomed in on his picture of the chocolate dessert and completely forgot to take notes.\nDanny: Then I stopped to look at a small ad: \"Sleep in a hammock in the Amazon.\" Of course I clicked on it. That was the beginning of the rabbit hole. Soon I was watching videos of river boats, reading travel blogs and downloading a packing list I don't need yet.\nDanny: At some point the videos stopped loading. Twenty guests were online at the hostel, and everyone was using bandwidth at the same time. I tried closing a few tabs, and I tried restarting the router. Nothing. Mrs. Lima says our internet provider wants her to pay more for a faster plan. \"I pay for the internet, not for a fast lane,\" she says. I think she has a point.\nDanny: Meanwhile, Bruno sent me a message: \"Did you find the restaurant?\" I remember reading the name of a great place, but I couldn't remember the name itself. I had to start again. Rafa just laughed. He set up a website for his band last month, and he spends hours on it too. He says it's the only way to reach new listeners.\nDanny: In the end I found the steakhouse: four and a half stars, and a table for three on the night Uncle Beto arrives. I also subscribed to two travel blogs about the Amazon. Next time, I'll try setting a timer. Or I'll stop reading reviews of desserts.",
+   "71.2 Repeat: internet verbs and linking": "Narrator: Click on the link.\nNarrator: Zoom in on the photo.\nNarrator: I stopped to look at it.\nNarrator: I remember reading it.\nNarrator: Try restarting the router.\nNarrator: Don't forget to check the reviews."
+  }
+ },
+ "images": {
+  "b1-unit-71": {
+   "A": "hands typing laptop keyboard night",
+   "B": "hammock rainforest",
+   "C": "wifi router",
+   "D": "grilled steak on wooden board"
+  }
+ }
+}
