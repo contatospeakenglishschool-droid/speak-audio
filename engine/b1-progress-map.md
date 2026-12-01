@@ -92,12 +92,30 @@ Audio per unit: NN.1 (slow + natural), NN.2, NN.3 pronunciation (title with "Rep
 | 71 | Surfing the net | 63 Surfing the net |
 | 72 | Troubleshooting | 64 Troubleshooting |
 | 73 | Slow television | 65 Slow television |
-| 74 | Extra Speak! unit (topic chosen later) | — |
-| 75 | Extra Speak! unit (topic chosen later) | — |
-| 76 | Extra Speak! unit (topic chosen later) | — |
-| 77 | Extra Speak! unit (topic chosen later) | — |
-| 78 | Extra Speak! unit (topic chosen later) | — |
-| 79 | Extra Speak! unit (topic chosen later) | — |
+| 74 | Social networking | VtG 20 Social networking |
+| 75 | Learning languages | VtG 9 Learning languages |
+| 76 | Say and tell | VtG 28 Say and tell |
+| 77 | Vacation or holidays? | VtG 27 Vacation or holidays? |
+| 78 | Winter words | VtG 31 Winter words |
+| 79 | Phrasal verbs | VtG 24 Phrasal verbs 1 |
 | 80 | **Review 8** (units 71–79) | — |
 
 B1 Progress = 80 units (8 blocks of 10).
+
+## Block 8 (71–79 + Review 8): "Countdown to Christmas" (set 2026-12-01)
+Units 74–79 use Linguahouse *English Vocabulary to Go*, Intermediate (B1-B2) (`General English Course/5 English Vocabulary to Go (A2-C1)/2 Intermediate (B1-B2)/`); VtG lessons are vocabulary only, so each unit gets its own new B1 grammar point (none of these is in grammar_ref.py yet; check again before writing).
+Story arc (one thread, late November → New Year): Uncle Beto (Bruno's uncle, from Porto Alegre; new voice, test a free Chirp 3 HD male, e.g. Iapetus) is coming to São Paulo and will take Danny & Bruno to dinner at a steakhouse; Carol flies in on December 20 for Christmas; Danny finishes his Portuguese course by Christmas and keeps saving for the Amazon.
+
+| Unit | Source | Story | Grammar (new) |
+|---|---|---|---|
+| 71 Surfing the net | EfL 63 | Bruno and Danny research online for Beto's visit (steakhouse reviews, things to do); Danny falls down a rabbit hole reading about the Amazon | stop / remember / forget / try + to vs -ing |
+| 72 Troubleshooting | EfL 64 | Beto's new phone/laptop: Bruno helps him by phone to set up video calls (Beto's first speaking part); Danny helps Lourdes with her tablet | -ever words (whatever, whenever, wherever, whoever, however) + keep -ing |
+| 73 Slow television | EfL 65 | Fictional slow-TV channel: a whole-day bus ride; Mrs. Lima and Lourdes love it, Bruno can't stand it; Danny records a 'slow' podcast walk on Paulista | cleft sentences: What I love is…, It's the … that… |
+| 74 Social networking | VtG 20 | Beto joins social media and comments on everything Bruno posts; Mrs. Lima doesn't want Pipoca's photos online; Rafa's band page | would rather + past, it's time + past |
+| 75 Learning languages | VtG 9 | Danny's last weeks of Portuguese classes; Carol's app; Beto 'speaks' Spanish, not English; Leo and Carol teach each other | mixed conditionals |
+| 76 Say and tell | VtG 28 | THE STEAKHOUSE DINNER: Beto tells stories and jokes about Bruno as a kid, says what he thinks, Bruno says sorry for… | vague / spoken language: kind of, sort of, or so, -ish, and stuff like that |
+| 77 Vacation or holidays? | VtG 27 | A British guest at the hostel and Danny compare US vs UK words; Carol packs for a summer Christmas (Ana: you don't need to bring a coat) | need: don't need to, didn't need to (+ was going to but didn't); 'needn't (have)' only as a British form to recognize |
+| 78 Winter words | VtG 31 | Carol arrives (Dec 20); video call with Rita in a snowy Chicago vs a hot São Paulo Christmas; Danny's first Christmas in São Paulo (last year he was in Patagonia) | contrast: whereas, while, unlike, compared with |
+| 79 Phrasal verbs | VtG 24 | Christmas Eve at Ana's family (Lourdes, Carol, Danny invited); catching up, looking forward to the New Year | three-part phrasal verbs (look forward to, catch up with, come up with, run out of, get on with) |
+| 80 Review 8 | — | New Year's Eve at the hostel: everyone together; Danny's plans for the Amazon and next year (closes B1) | review of 71–79 |
+
