@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Giulia": "it-IT-Chirp3-HD-Leda",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus"
+ },
+ "pauses": {"R1.2": 5500},
+ "units": {
+  "it-b2-ripasso-1": {
+   "R1.1 Conversazione": "Narrator: Domenica 30 aprile, sera. Aperitivo al Bar Giulia con Júlia, Bruno, Davide e Marco.\nGiulia: Allora, che cosa vi porto? Il primo giro lo offro io: è un mese che non vi vedo tutti insieme!\nMarco: Magari succedesse più spesso! Il cantiere ci ha mangiato tutto il tempo.\nBruno: E il palazzo di Galli? È andato avanti?\nMarco: Il terzo piano è finito. Però i prezzi del legno sono saliti ancora, e Galli è corso in studio con il giornale in mano.\nGiulia: L'ho letto anch'io! Secondo il giornale, sul tetto ci sarebbe una piscina, e l'apertura sarebbe slittata a novembre.\nMarco: Che io sappia, si apre sempre a settembre. E la piscina, la Soprintendenza non la permetterà mai.\nJúlia: Davide, a proposito di lavoro: com'è il lavoro nuovo?\nDavide: Faticoso, ma bello. Mi sono abituato ad alzarmi alle sei, e l'ingegnera Rinaldi è più esigente di quanto pensassi. Però ho imparato più in un mese che in un anno di università.\nBruno: E il mangiare? Tu che ti dimentichi sempre di pranzare!\nDavide: Il pranzo me lo porto da casa. È stata Giulia a insegnarmi a fare i panini!\nGiulia: E tu, Júlia? Pare che tu stia cercando casa...\nJúlia: E chi te l'ha detto?\nGiulia: A Bologna i segreti durano poco, cara.\nJúlia: Va bene, è vero. Ho visto due appartamenti: uno con un terrazzino che in realtà era un balconcino, e un casone con una terrazza vera.\nDavide: Il casone costa più di quanto pensasse. Ma trattando, si può scendere.\nJúlia: Pur sapendo che è troppo grande, pur di avere quella terrazza farei qualsiasi cosa. Volevo chiamare la banca lunedì, ma è il primo maggio! La chiamo martedì.\nBruno: E la signora Rossi?\nJúlia: Per ora non deve saperlo. Lo stare a tavola con lei la domenica... mi mancherà tantissimo.\nMarco: Allora un brindisi: alla casetta, al casone e alla terrazza!\nGiulia: Il secondo giro, però, lo paga chi compra casa!",
+   "R1.2 Dettato": "Narrator: Ascolta e scrivi le frasi.\nNarrator: Uno. I prezzi del legno sono aumentati del dieci per cento.\nNarrator: Due. È stato Marco a parlare con il Comune.\nNarrator: Tre. Davide si è abituato ad alzarsi alle sei.\nNarrator: Quattro. Secondo il giornale, l'albergo avrebbe venti camere.\nNarrator: Cinque. Bologna è più cara di quanto pensassi.\nNarrator: Sei. Che io sappia, lo studio non è in vendita.\nNarrator: Sette. Nel tirare la sfoglia ci vuole pazienza.\nNarrator: Otto. Il terrazzino era in realtà un balconcino.\nNarrator: Nove. Pur sapendo che è caro, lo compro lo stesso.",
+   "R1.3 Dialoghi": "Narrator: Dialogo uno. Allo studio.\nMarco: Júlia, il preventivo per Galli l'hai mandato?\nJúlia: Sì, l'ho mandato stamattina. Il cantiere è cominciato in ritardo, e lui vuole sapere perché.\nMarco: Pare che sia di nuovo arrabbiato per l'articolo.\nJúlia: Che io sappia, l'articolo non l'abbiamo scritto noi!\nNarrator: Dialogo due. Al bar.\nGiulia: Davide, ti sei abituato ad alzarti presto?\nDavide: Sì, ormai mi alzo alle sei. Il lavoro però è più faticoso di quanto pensassi.\nGiulia: Se vuoi, ogni mattina ti preparo un caffè da portare via.\nDavide: Grazie! Pur di non arrivare tardi, lo bevo anche per strada."
+  }
+ }
+}
