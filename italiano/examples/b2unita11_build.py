@@ -1,0 +1,86 @@
+# Speak! Indipendenza B2 - Unità 11 "Il mutuo" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 11", audio_json=os.path.join(HERE, "audio_it-b2-unita-11.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-11", "11.1 Il mutuo", "11.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="11", title="Il mutuo", subtitle="Júlia in banca · <b>il periodo ipotetico misto, qualora, nel caso che, ammesso che</b>",
+    cover=[("SAI FARE", "chiedere un mutuo e discutere le condizioni"),
+           ("LINGUA", "se avessi risparmiato, adesso avrei · qualora"),
+           ("PRONUNCIA", "le doppie: <i>avessi, sarebbe</i>")],
+    t1="in banca",
+    start=["Guarda la foto. Che cosa sta firmando questa persona, secondo te?", "Hai mai chiesto un prestito o un finanziamento? Com'è andata?",
+           "Che cosa ti rende nervoso quando devi firmare un contratto?"],
+    kw=[("il foglio con lo stipendio del mese", "la busta paga"), ("la persona della banca che segue i clienti", "il consulente"),
+        ("la valutazione della casa fatta da un tecnico", "la perizia"), ("interesse che non cambia per tutta la durata", "il tasso fisso"),
+        ("la somma da pagare se non si rispetta un contratto", "la penale"), ("l'offerta scritta per comprare una casa", "la proposta d'acquisto")],
+    use_words=["Nel tuo paese le banche chiedono la busta paga per un prestito?", "Preferiresti un tasso fisso o variabile? Perché?"],
+    n1=["A: <i>busta paga</i> = holerite · <i>perizia</i> = avaliação do imóvel · <i>tasso fisso</i> = juros fixos · <i>penale</i> = multa contratual.", "Ripresa: la regola della rata (un terzo dello stipendio, B2 09) e «martedì chiamo la banca» (Ripasso 1)."],
+    aims=["Il mutuo: Júlia dal consulente · Parliamone", "il periodo ipotetico misto · qualora, nel caso che, ammesso che + congiuntivo",
+          "In banca · ripeti (11.2) · le doppie del congiuntivo", "Il messaggio di Júlia · trasforma · scrittura (150–200 parole)"],
+    story="Giovedì 4 maggio 2028. Júlia incontra un consulente in banca, ma ha portato solo due buste paga su tre («se l'avesse portata, adesso potremmo…»). Anticipo di circa il 20%, contratto a tempo indeterminato. Rimpiange di non aver risparmiato prima. Sceglie il tasso fisso. Prossimi passi: proposta d'acquisto, perizia, risposta in alcune settimane; la rata starebbe sotto un terzo dello stipendio. Uscendo incontra la signora Rossi e mente: «dovevo pagare una bolletta». Prossima unità: seconda visita al casone (B2 12).",
+    prob="O português tem o misto (<i>se eu tivesse economizado, agora teria</i>), então o conceito é fácil; os erros são de forma: 1) <s>se avrei</s> → <b>se avessi</b> (nunca condicional depois de <i>se</i>); 2) <i>caso os juros subam</i> → <b>qualora / nel caso che</b> + congiuntivo, não <s>caso</s> nem <s>qualora salgono</s>; 3) <s>se qualora</s>: <i>qualora</i> já substitui o <i>se</i>; 4) duplas: <i>avessi, fossi, sarebbe</i> (o aluno lê <i>avesi</i>, porque em português <i>tivesse</i> não tem som duplo).",
+    real="Per il mutuo la banca chiede di solito le ultime <b>buste paga</b> e il contratto (ai cittadini non europei anche il permesso di soggiorno). Un tecnico fa la <b>perizia</b> della casa. Dal 2007 (decreto Bersani) il mutuo per la casa si può restituire in anticipo <b>senza penali</b>. <b>Fisso</b>: rata sempre uguale; <b>variabile</b>: segue i tassi di mercato.",
+    tr=("Il mutuo", "Ripeti: il periodo ipotetico"),
+    gist=("Júlia parla con il consulente della banca. Ascolta. Che tasso sceglie Júlia?",
+          ["il tasso fisso", "il tasso variabile", "non decide ancora"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Júlia ha portato tutte e tre le buste paga.", "F"), ("La banca di solito finanzia fino all'80% del valore.", "V"),
+             ("Per restituire prima una parte del mutuo ci sono penali.", "F"), ("Prima della risposta, un tecnico valuterà l'appartamento.", "V"),
+             ("In venticinque anni la rata supererebbe un terzo dello stipendio.", "F"), ("Júlia dice alla signora Rossi che ha pagato una bolletta.", "V")]),
+    talk2=["Júlia fa bene a scegliere il tasso fisso? Perché?", "Perché Júlia non dice la verità alla signora Rossi? Tu che cosa avresti fatto?",
+           "Che cosa vorresti chiedere a un consulente prima di firmare un mutuo?"],
+    n2=["B: 1 ne ha portate due · 3 non ci sono penali · 5 starebbe sotto un terzo.", "Talk2: la signora Rossi scoprirà tutto nell'unità 16; la proposta d'acquisto arriva dopo la seconda visita (B2 12)."],
+    gref="periodo_ipotetico_misto_b2",
+    t4="se avessi…, adesso avrei · qualora",
+    pA=("Completa con il verbo alla forma giusta.",
+        [("Se ___ (risparmiare) di più, adesso avrei un anticipo più alto.", "avessi risparmiato"), ("Se fossi più organizzata, ___ (portare) tutte le buste paga.", "avrei portato"),
+         ("Qualora i tassi ___ (salire), la rata resterebbe uguale.", "salissero"), ("Nel caso che lei ___ (volere) restituire una parte prima, non ci sono penali.", "voglia"),
+         ("Ammesso che la perizia ___ (confermare) il prezzo, la risposta arriva presto.", "confermi")]),
+    pAw="32mm",
+    pB=[("Se ", ["avessi studiato", "avrei studiato"], "avessi studiato", " economia, oggi capirei tutto."),
+        ("Qualora ", ["avesse", "ha"], "avesse", " bisogno di aiuto, mi chiami."),
+        ("Se fosse più prudente, ", ["avrebbe scelto", "abbia scelto"], "avrebbe scelto", " il tasso fisso.")],
+    rule="Nel <b>periodo ipotetico misto</b> i tempi si incrociano. Passato → presente: <b>se</b> + congiuntivo trapassato → <b>condizionale presente</b> (<i>se avessi risparmiato, adesso avrei…</i>). Presente → passato: <b>se</b> + congiuntivo imperfetto → <b>condizionale passato</b> (<i>se fossi organizzata, avrei portato…</i>). <b>Qualora</b>, <b>nel caso che</b> e <b>ammesso che</b> vogliono il <b>congiuntivo</b> (<i>qualora i tassi salissero, nel caso che lei voglia</i>). Mai il condizionale dopo <i>se</i>.",
+    use=["Se avessi studiato un'altra cosa, che lavoro faresti adesso?", "Se fossi più coraggioso, che cosa avresti fatto l'anno scorso?",
+         "Qualora vincessi un premio importante, che cosa compreresti?", "Che cosa porti sempre con te, nel caso che succeda qualcosa?",
+         "Ammesso che tu possa vivere in un'altra città, quale sceglieresti?"],
+    n4="A: 1 passato → adesso · 2 presente → ieri · 3 cong. imperfetto · 4–5 cong. presente. B: mai il condizionale dopo <i>se</i>.",
+    t5="in banca",
+    fl=(["chiedere informazioni", "porre una condizione", "fare un'ipotesi sul passato", "rassicurare / chiudere"],
+        ["Quanto tempo ci vuole? · Che cosa devo portare? · E nel caso che…?", "Qualora… · Ammesso che… · A patto che…",
+         "Se avessi…, adesso… · Se fossi…, avrei…", "Non si preoccupi. · Qualora decidesse, mi chiami. · Ci sentiamo presto."]),
+    pron=("Nel congiuntivo imperfetto e nel condizionale ci sono molte <b>doppie</b>: <i>a-VES-si, FOS-si, sa-REB-be, po-TREB-be-ro</i>. Tieni la consonante più lunga.",
+          "Ascolta e ripeti. Poi leggi: «Se avessi risparmiato prima, adesso avrei un anticipo più alto.»"),
+    task=("In banca: lo studente chiede un finanziamento per un grande progetto (casa, auto, studio all'estero); l'insegnante fa il consulente, pone condizioni e chiede documenti. Poi si scambiano i ruoli.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Che cosa vuoi comprare?</li><li>Quanto hai già?</li><li>Che documenti hai?</li><li>Tasso fisso o variabile?</li><li>Per quanti anni?</li><li>E se qualcosa va storto?</li></ul>",
+          "Consulente: Qualora i tassi salissero… · Ammesso che… Lo studente: Se avessi portato… · Nel caso che… Correggere <i>se avrei</i> e <i>qualora</i> + indicativo."),
+    talk5=["Meglio comprare casa con un mutuo o vivere in affitto? Perché?", "C'è una scelta del passato che oggi faresti in un altro modo? Che cosa avresti adesso?"],
+    n5=["Far tenere lunghe le doppie (<i>avessi</i>, non <i>avesi</i>; <i>sarebbe</i>, non <i>sarebe</i>).", "Pretendere almeno un misto in ogni direzione e due congiunzioni tra <i>qualora / nel caso che / ammesso che</i>."],
+    hA=("Il messaggio di Júlia a Marco dopo la banca. Scegli la forma giusta.",
+        "<i>Marco! Appena uscita dalla banca. Se {0} la terza busta paga, avremmo già fatto la simulazione. Pazienza. Ho scelto il fisso: {1} i tassi salissero, la rata non cambierebbe. {2} che la perizia vada bene, la risposta arriva in alcune settimane. Se non {3} così prudente, avrei preso il variabile! E indovina chi ho incontrato uscendo? La signora Rossi. Nel caso che te lo {4}: io stavo pagando una bolletta.</i>",
+        [(["avessi portato", "avrei portato"], "avessi portato"), (["qualora", "anche se"], "qualora"), (["Ammesso", "Pur"], "Ammesso"),
+         (["fossi", "sarei"], "fossi"), (["chieda", "chiede"], "chieda")]),
+    hB=("Trasforma con il periodo ipotetico misto o con qualora.",
+        [("Non ho risparmiato da giovane, quindi adesso non ho un anticipo alto. (se)", "Se avessi risparmiato da giovane, adesso avrei un anticipo alto."),
+         ("Non sono organizzata, quindi non ho portato tutti i documenti. (se)", "Se fossi organizzata, avrei portato tutti i documenti."),
+         ("Se i tassi salgono, la rata resta uguale. (qualora)", "Qualora i tassi salissero, la rata resterebbe uguale.")]),
+    watch=[("Se avrei risparmiato, adesso avrei…", "Se <b>avessi risparmiato</b>, adesso avrei…", "dopo <i>se</i> mai il condizionale."),
+           ("Se avessi risparmiato, adesso avessi…", "…adesso <b>avrei</b>…", "nella conseguenza va il condizionale."),
+           ("Qualora i tassi salgono…", "Qualora i tassi <b>salissero</b>…", "<i>qualora</i> + congiuntivo.")],
+    write=("Scrivi una mail a un amico: racconta una decisione importante del passato (studio, casa, lavoro, trasferimento). Che cosa sarebbe diverso adesso se avessi scelto in un altro modo? E che cosa faresti qualora potessi cambiare?",
+           "Caro…, sai a che cosa penso spesso?", ["due periodi ipotetici misti, uno per direzione (<i>se avessi…, adesso…</i> / <i>se fossi…, avrei…</i>)",
+                                       "almeno una frase con <i>qualora</i> e una con <i>nel caso che</i> o <i>ammesso che</i>", "un'opinione finale: rifaresti la stessa scelta?"]),
+    cando="So chiedere un mutuo, discutere le condizioni e fare ipotesi miste tra passato e presente.",
+    nH="Prossima unità: <i>Come se fosse casa mia</i> (B2 12).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 11 - Il mutuo")
