@@ -1,0 +1,24 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Consulente": "it-IT-Chirp3-HD-Charon",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux"
+ },
+ "pauses": {"11.2": 3000},
+ "images": {
+  "it-b2-unita-11": {
+   "A": "bank advisor desk meeting office",
+   "B": "signing contract pen paper",
+   "C": "percent sign symbol",
+   "D": "documents folder paperwork desk"
+  }
+ },
+ "units": {
+  "it-b2-unita-11": {
+   "11.1 Il mutuo": "Narrator: Giovedì 4 maggio, ore diciotto. Júlia è in banca, davanti a un consulente.\nConsulente: Buonasera, signora. Si accomodi. Allora, lei vorrebbe un mutuo per la prima casa.\nJúlia: Sì. Ho visto un appartamento in un palazzo antico: quarto piano, centoventi metri quadri, con una terrazza vera.\nConsulente: Bene. Ha portato le ultime tre buste paga?\nJúlia: Ehm... due. La terza l'ho lasciata a casa, sulla scrivania.\nConsulente: Peccato. Se l'avesse portata, adesso potremmo fare la simulazione completa.\nJúlia: Lo so. Se fossi una persona più organizzata, le avrei messe tutte nella cartella.\nConsulente: Non si preoccupi, intanto facciamo una valutazione preliminare. Contratto a tempo indeterminato, giusto?\nJúlia: Sì. E ho l'anticipo: circa il venti per cento.\nConsulente: Ottimo. Di solito finanziamo fino all'ottanta per cento del valore.\nJúlia: Ci penso spesso: se avessi cominciato a risparmiare appena arrivata in Italia, adesso avrei un anticipo più alto.\nConsulente: Tutti dicono così, mi creda. Allora: tasso fisso o variabile? Con il fisso, qualora i tassi salissero, la sua rata resterebbe uguale.\nJúlia: E nel caso che i tassi scendano?\nConsulente: Con il variabile pagherebbe meno. Ma nessuno sa che cosa succederà.\nJúlia: Allora il fisso. Dormo più tranquilla.\nConsulente: Scelta molto comune. E nel caso che lei voglia restituire una parte prima, per la casa non ci sono penali.\nJúlia: Perfetto. E quanto tempo ci vuole?\nConsulente: Prima la proposta d'acquisto, poi la perizia: un tecnico valuta l'appartamento. Ammesso che la perizia confermi il prezzo, la risposta arriva in alcune settimane.\nJúlia: E la rata?\nConsulente: In venticinque anni, starebbe sotto un terzo del suo stipendio.\nJúlia: Davvero? Se Davide non mi avesse accompagnata alle visite, adesso non saprei nemmeno che cosa chiederle!\nConsulente: Allora mi porti la terza busta paga. E qualora decidesse di fare una proposta, mi chiami subito.\nNarrator: Uscendo dalla banca, Júlia sente una voce conosciuta.\nSignora Rossi: Júlia! Che cosa ci fa in banca a quest'ora?\nJúlia: Ehm... dovevo pagare una bolletta.\nSignora Rossi: Una bolletta? Va bene, va bene. Qualora le servisse qualcosa, sa dove trovarmi.\nNarrator: Júlia sorride. Ma il cuore le batte forte.",
+   "11.2 Ripeti": "Narrator: Se l'avessi portata, adesso potremmo fare la simulazione.\nNarrator: Se fossi più organizzata, le avrei messe tutte nella cartella.\nNarrator: Se avessi risparmiato prima, adesso avrei un anticipo più alto.\nNarrator: Qualora i tassi salissero, la rata resterebbe uguale.\nNarrator: Nel caso che lei voglia restituire una parte prima, non ci sono penali.\nNarrator: Ammesso che la perizia confermi il prezzo, la risposta arriva presto."
+  }
+ }
+}

@@ -1936,3 +1936,27 @@ def gerundio_ipotetico_b2(b):
 <p class="small" style="margin:.5mm 0">Non confondere: <b>pur</b> + gerundio = <i>anche se</i>; <b>pur di</b> + infinito = <i>a qualsiasi costo</i>.</p></div></div>
 {_dont([("Pur di sapendo che è caro…", "<b>Pur sapendo</b> che è caro…"), ("Pur avere la terrazza…", "<b>Pur di</b> avere la terrazza…"), ("Volendo le bene…", "<b>Volendole</b> bene…"), ("Uscendo dalla banca, il telefono ha squillato.", "<b>Mentre uscivo</b> dalla banca, il telefono ha squillato.")])}""",
     28, """<p>In portoghese il gerundio ipotetico esiste (<i>querendo, dá</i>), ma lo studente non usa <i>pur</i>: <i>mesmo sabendo</i> → <i>pur sapendo</i>. <i>Nem que seja / custe o que custar</i> → <i>pur di</i> + infinito. Ricordare: soggetto del gerundio = soggetto della principale; pronomi attaccati.</p>""")
+
+
+def periodo_ipotetico_misto_b2(b):
+    """B2 Indipendenza 11: periodo ipotetico misto; qualora, nel caso che, ammesso che + congiuntivo."""
+    tp = [("reale", "se + indicativo → indicativo", "<i>Se porta la busta paga, facciamo la simulazione.</i>"),
+          ("possibile", "se + cong. imperfetto → condizionale presente", "<i>Se i tassi salissero, la rata resterebbe uguale.</i>"),
+          ("irreale (passato)", "se + cong. trapassato → condizionale passato", "<i>Se avessi saputo, le avrei portate.</i>")]
+    mx = [("passato → presente", "se + <b>cong. trapassato</b> → <b>condizionale presente</b>", "<i>Se avessi risparmiato prima, <b>adesso avrei</b> un anticipo più alto.</i>"),
+          ("presente → passato", "se + <b>cong. imperfetto</b> → <b>condizionale passato</b>", "<i>Se fossi più organizzata, <b>avrei portato</b> tutte le buste paga.</i>")]
+    cg = [("<b>qualora</b>", "formale, = se per caso", "<i>Qualora i tassi salissero…</i>"),
+          ("<b>nel caso che / in caso</b>", "= se succede che", "<i>Nel caso che lei voglia restituire prima…</i>"),
+          ("<b>ammesso che</b>", "= se è vero che (con un dubbio)", "<i>Ammesso che la perizia confermi il prezzo…</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: il periodo ipotetico misto", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Nel periodo ipotetico <b>misto</b> la condizione e la conseguenza sono in due tempi diversi: un fatto del <b>passato</b> che ha effetti <b>oggi</b>, oppure una situazione di <b>sempre</b> che ha avuto effetti <b>ieri</b>. Con <b>qualora</b>, <b>nel caso che</b> e <b>ammesso che</b> si usa sempre il <b>congiuntivo</b>.</div>
+{_h("1. RIPASSO: I TRE TIPI")}
+{_tbl(["tipo", "forma", "esempio"], tp, "7.4pt", ["26mm", "62mm", None])}
+{_h("2. IL PERIODO IPOTETICO MISTO")}
+{_tbl(["tempo", "forma", "esempio"], mx, "7.4pt", ["26mm", "62mm", None])}
+<p class="small" style="margin:.5mm 0">Parole spia: <i>adesso, oggi, ora</i> nella conseguenza → condizionale presente; <i>ieri, quella volta</i> → condizionale passato.</p>
+{_h("3. ALTRE CONGIUNZIONI IPOTETICHE + CONGIUNTIVO")}
+{_tbl(["congiunzione", "significato", "esempio"], cg, "7.4pt", ["36mm", "44mm", None])}
+<p class="small" style="margin:.5mm 0">Presente o imperfetto? <i>Nel caso che lei <b>voglia</b></i> (ipotesi probabile) · <i>qualora i tassi <b>salissero</b></i> (ipotesi meno probabile). La principale segue: indicativo/imperativo o condizionale.</p>
+{_dont([("Se avrei risparmiato…", "Se <b>avessi risparmiato</b>…"), ("Se avessi risparmiato, adesso avessi…", "…adesso <b>avrei</b>…"), ("Qualora i tassi salgono…", "Qualora i tassi <b>salgano / salissero</b>…"), ("Se qualora…", "<b>Qualora</b>… (senza se)")])}""",
+    28, """<p>Em português o misto é natural (<i>se eu tivesse economizado, agora teria</i>), então o problema é a forma: nunca condicional depois de <i>se</i>; <i>caso</i> + subjuntivo vira <i>qualora / nel caso che</i>, não <i>caso</i>. Insistir nas duplas: <i>avessi, fossi, sarebbe</i>.</p>""")
