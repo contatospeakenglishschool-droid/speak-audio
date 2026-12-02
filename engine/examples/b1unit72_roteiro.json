@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Beto": "en-US-Chirp3-HD-Iapetus",
+  "Lourdes": "en-US-Chirp3-HD-Gacrux",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-72": {
+   "72.1 Two calls for help": "Narrator: Call one. Uncle Beto calls Bruno from Porto Alegre.\nBruno: Hi Uncle Beto! Is everything OK?\nBeto: Hi Bruno. I have a problem with my new phone. I'm calling from the landline, because whatever I press, nothing happens.\nBruno: What's wrong with it exactly?\nBeto: The screen keeps going black. And whenever I try to make a video call, it asks for a password.\nBruno: Did you try restarting it?\nBeto: Yes, three times. It didn't help.\nBruno: Hmm. Maybe it's the battery. Is it charged?\nBeto: It's charging right now, and the little light is on. So it's not that.\nBruno: OK, then there must be something wrong with the settings. Do you think it could be the password for your account? Whoever set up the phone probably wrote it down somewhere.\nBeto: The man at the store set it up! He wrote the password on the box... and I threw the box away.\nBruno: Oh no. Well, the best thing to do is to take it back to the store. They can reset it for you.\nBeto: All right. But however long it takes, I want to see your face on this screen before I fly to São Paulo.\nBruno: Deal. And Uncle Beto? Keep the next box!\nNarrator: Call two. Grandma Lourdes calls Danny. Ana is at the hospital.\nDanny: Hello?\nLourdes: Danny, dear, it's Lourdes. Ana is at work and I don't want to bother her. Something's wrong with my tablet.\nDanny: Of course. What's the problem?\nLourdes: It won't turn on. Whatever I do, the screen stays black. And Ana calls me on it every evening at seven.\nDanny: OK. Is it connected to the electric socket?\nLourdes: Yes. The cable is in the socket next to my armchair, like always.\nDanny: Hmm. Maybe the cable stopped working. Or it might be the socket. Did you try plugging it into a different socket?\nLourdes: No... Wait, let me try the one in the kitchen. Oh! There's a little battery on the screen. It's charging!\nDanny: So it was the socket. The best thing to do is to call an electrician about that one. Until then, you can charge it wherever you like, just not next to the armchair.\nLourdes: That socket has worked for fifty years! Thank you, dear. You're a better technician than whoever made this thing.\nDanny: Anytime! Talk to you soon.",
+   "72.2 Repeat: troubleshooting": "Narrator: I have a problem with my phone.\nNarrator: Did you try restarting it?\nNarrator: It might be the battery.\nNarrator: There must be something wrong with the settings.\nNarrator: Whatever I press, nothing happens.\nNarrator: The best thing to do is to take it back."
+  }
+ },
+ "images": {
+  "b1-unit-72": {
+   "A": "frustrated man laptop",
+   "B": "senior woman using tablet",
+   "C": "broken smartphone screen"
+  }
+ }
+}

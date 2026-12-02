@@ -2444,3 +2444,22 @@ def to_or_ing_meaning(b):
 <p class="small" style="margin:.8mm 0"><b>Also:</b> <i>regret</i> + -ing = be sorry about the past: <i>I regret <b>clicking</b> on that ad.</i> · <b>Don't forget</b> + to = <b>Remember</b> + to: <i>Don't forget to book the table.</i></p>
 {_dont([("I stopped to smoke last year.", "I stopped <b>smoking</b> last year. (I don't smoke now)"), ("Remember checking the reviews tomorrow.", "Remember <b>to check</b> the reviews tomorrow."), ("I remember to read it last week.", "I remember <b>reading</b> it last week."), ("Try to restart the router. (a tip)", "Try <b>restarting</b> the router. (see if it works)"), ("I forgot of sending the link.", "I forgot <b>to send</b> the link.")])}""",
     28, """<p>In Portuguese the same verb changes only its preposition, so <i>stop to</i> vs <i>stop -ing</i> is a classic trap: <i>I stopped to smoke</i> means the opposite of what Brazilians want to say. With <i>remember</i>, ask <i>Before or after?</i>: a job still to do = <i>to</i>; a memory = <i>-ing</i>. Drill: say a situation (<i>you walked past a bakery and went in</i>; <i>you don't drink coffee now</i>; <i>the Wi-Fi is down, give me a tip</i>); the student answers with the right verb and form.</p>""")
+
+
+def ever_words(b):
+    """B1 Unit 72: -ever words (whatever, whenever, wherever, whoever, however + adjective/adverb) = it doesn't matter what/when...; keep + -ing for repeated annoying actions."""
+    b.page(f"""{b.sec("+", "Grammar reference: whatever, whenever, wherever, whoever, however", "")}
+<div class="box" style="margin-top:0"><h4>IT DOESN'T MATTER WHAT…</h4>Add <b>-ever</b> to a question word and it means <b>any… / it doesn't matter which…</b>. The result is always the same. We use these words a lot to complain about problems that don't go away.<br>
+<span class="small"><i><b>Whatever</b> I press, nothing happens. · <b>Whenever</b> I try to make a video call, it asks for a password. · <b>However long</b> it takes, I want to see your face.</i></span></div>
+{_h("1. THE -EVER WORDS")}
+{_tbl(["word", "meaning", "example"], [
+    ["<b>whatever</b>", "any thing / it doesn't matter what", "<i>Whatever I do, the screen stays black. · Take whatever you need.</i>"],
+    ["<b>whenever</b>", "every time / at any time", "<i>Whenever I open the app, it crashes. · Call me whenever you want.</i>"],
+    ["<b>wherever</b>", "any place / it doesn't matter where", "<i>You can charge it wherever you like.</i>"],
+    ["<b>whoever</b>", "any person / the person who (we don't know who)", "<i>Whoever set up the phone wrote the password down.</i>"],
+    ["<b>however</b> + adjective / adverb", "it doesn't matter how (long, hard, much…)", "<i>However long it takes… · However hard I try, it doesn't work.</i>"]], "8.0pt")}
+{_h("2. KEEP + -ING: IT HAPPENS AGAIN AND AGAIN")}
+<p class="small" style="margin:.5mm 0"><i>The screen <b>keeps going</b> black. · The app <b>keeps asking</b> for a password. · We <b>keep getting</b> cut off.</i> Often annoying. Not <i>keep to go</i>.</p>
+<p class="small" style="margin:.8mm 0"><b>Careful:</b> <i>However,</i> + comma at the start of a sentence = <i>but</i> (<i>However, it didn't help.</i>). <i>Whatever!</i> alone is informal and can sound rude (= I don't care).</p>
+{_dont([("What I press, nothing happens.", "<b>Whatever</b> I press, nothing happens."), ("Whenever I will call, it crashes.", "Whenever I <b>call</b>, it crashes. (present, not will)"), ("However it takes long, I'll wait.", "<b>However long</b> it takes, I'll wait."), ("Who set it up wrote it down.", "<b>Whoever</b> set it up wrote it down."), ("The screen keeps to go black.", "The screen keeps <b>going</b> black.")])}""",
+    28, """<p>Brazilians usually translate this structure word by word and end up with <i>What I press…</i> or <i>Any thing I press…</i>; the -ever word is shorter and more natural. Also check the present after <i>whenever / however long</i> when talking about the future (<i>whenever you arrive</i>, not <i>will arrive</i>). Drill: give a complaint (<i>my laptop, the printer, my neighbor's dog</i>); the student makes a sentence with an -ever word or <i>keep -ing</i>.</p>""")
