@@ -1,0 +1,86 @@
+# Speak! Indipendenza B2 - Unità 12 "Come se fosse casa mia" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 12", audio_json=os.path.join(HERE, "audio_it-b2-unita-12.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-12", "12.1 Come se fosse casa mia", "12.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="12", title="Come se fosse casa mia", subtitle="La seconda visita · <b>come se + congiuntivo imperfetto e trapassato</b>",
+    cover=[("SAI FARE", "descrivere impressioni e fare paragoni irreali"),
+           ("LINGUA", "come se fosse · come se avessi firmato"),
+           ("PRONUNCIA", "l'intonazione ironica")],
+    t1="una casa vuota",
+    start=["Guarda la foto. Che cosa immagini in questa stanza vuota?", "Ti è mai capitato di sentirti a casa in un posto nuovo? Dove?",
+           "Che cosa guardi per primo quando visiti una casa?"],
+    kw=[("la persona a cui appartiene la casa", "il proprietario"), ("la stanza dove si sta insieme, con il divano", "il soggiorno"),
+        ("lo strumento per misurare le stanze", "il metro"), ("discutere per abbassare il prezzo", "trattare"),
+        ("la struttura sopra un terrazzo, per le piante e l'ombra", "la pergola"), ("quello che si paga all'agenzia immobiliare", "la provvigione")],
+    use_words=["In casa tua, qual è la stanza più importante? Perché?", "Ti piace trattare sul prezzo? In quali situazioni lo fai?"],
+    n1=["A: <i>metro</i> = trena · <i>trattare</i> = negociar · <i>provvigione</i> = comissão · <i>pergola</i> = pergolado.", "Ripresa: il casone con la terrazza (B2 08), la banca (B2 11)."],
+    aims=["Come se fosse casa mia: la seconda visita · Parliamone", "come se + congiuntivo imperfetto e trapassato · come se niente fosse",
+          "La visita · ripeti (12.2) · l'intonazione ironica", "Il messaggio di Marco · trasforma · scrittura (150–200 parole)"],
+    story="Sabato 6 maggio 2028. Seconda visita al casone, con Marco «per i lavori eventuali». Júlia cammina come se fosse già casa sua; Marco misura il soggiorno (quasi sei metri), nota il rubinetto e il muretto. L'agente parla di «piccoli lavori» e rivela che il proprietario ha già comprato una casa al mare: è disposto a trattare. In terrazza Marco immagina una pergola e un tavolo per dieci. Júlia racconta l'incontro con la signora Rossi (B2 11): «mi ha guardata come se sapesse già tutto». Júlia decide: proposta più bassa del prezzo richiesto, da firmare in agenzia (risposta entro venerdì).",
+    prob="O português tem <i>como se fosse</i>, então o conceito é fácil. Erros típicos: 1) <s>come se è / come se sarebbe</s> → <b>come se fosse</b>; 2) congiuntivo presente depois de verbo no presente: <s>mi guarda come se sappia</s> → <b>sapesse</b>; 3) anterioridade: <s>come se ho firmato</s> → <b>come se avessi firmato</b>; 4) <b>come</b> + indicativo (modo real: <i>fai come vuoi</i>) ≠ <b>come se</b> + congiuntivo.",
+    real="In Italia chi vuole comprare casa firma una <b>proposta d'acquisto</b>, spesso in agenzia e di solito con un assegno come deposito: se il venditore la accetta, diventa vincolante. Poi si firma il <b>compromesso</b> (contratto preliminare) e infine il <b>rogito</b> dal notaio. All'agenzia si paga una <b>provvigione</b>, una percentuale del prezzo.",
+    tr=("Come se fosse casa mia", "Ripeti: come se"),
+    gist=("Júlia e Marco visitano di nuovo il casone. Ascolta. Che cosa decide Júlia alla fine?",
+          ["di fare una proposta più bassa del prezzo", "di pagare il prezzo richiesto", "di aspettare la risposta della banca"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Marco accompagna Júlia per valutare i lavori.", "V"), ("Secondo l'agente, i lavori sono piccoli.", "V"),
+             ("Il proprietario non vuole trattare sul prezzo.", "F"), ("Dalla terrazza si vedono i tetti della città.", "V"),
+             ("Alla signora Rossi Júlia ha raccontato tutto.", "F"), ("Il proprietario vuole una risposta entro lunedì.", "F")]),
+    talk2=["Perché il proprietario è disposto a trattare? È un vantaggio per Júlia?", "Secondo te la signora Rossi sa già tutto? Da che cosa lo capisci?",
+           "Tu faresti una proposta più bassa? Di quanto, più o meno?"],
+    n2=["B: 3 è disposto a trattare (ha già comprato una casa al mare) · 5 ha fatto come se niente fosse · 6 entro venerdì.", "Talk2: la proposta si firma lunedì in agenzia; il rogito è nell'unità 14, il trasloco nell'unità 16."],
+    gref="come_se_b2",
+    t4="come se fosse, come se avessi firmato",
+    pA=("Completa con il congiuntivo imperfetto o trapassato.",
+        [("Fate come se ___ (essere) a casa vostra.", "foste"), ("Parli come se ___ (firmare) già!", "avessi firmato"),
+         ("Il rubinetto perde come se nessuno lo ___ (riparare) mai.", "avesse riparato"), ("Mi ha guardata come se ___ (sapere) già tutto.", "sapesse"),
+         ("Con la signora Rossi ho fatto come se niente ___ (essere).", "fosse")]),
+    pAw="32mm",
+    pB=[("Ne parla come se ", ["fossero", "sono"], "fossero", " dieci minuti di lavoro."),
+        ("È come se ", ["l'avessi", "l'avrei"], "l'avessi", " sempre conosciuta."),
+        ("Fai ", ["come", "come se"], "come", " vuoi: la casa è tua.")],
+    rule="<b>Come se</b> introduce un paragone <b>irreale</b> e vuole sempre il congiuntivo: <b>imperfetto</b> per un'azione contemporanea (<i>come se fosse casa mia</i>), <b>trapassato</b> per un'azione precedente (<i>come se avessi già firmato</i>). Il tempo della principale non cambia niente: <i>mi guarda / mi ha guardata come se sapesse</i>. Con un modo reale si usa <b>come</b> + indicativo: <i>fai come vuoi</i>.",
+    use=["C'è un posto dove ti senti come se fossi a casa tua?", "Conosci qualcuno che parla come se sapesse tutto?",
+         "Ti è mai capitato di fare come se niente fosse? Quando?", "C'è una persona che senti come se la conoscessi da sempre?",
+         "Quale città conosci come se ci fossi nato?"],
+    n4="A: 1, 4, 5 imperfetto · 2, 3 trapassato. B: <i>come</i> + indicativo = modo reale.",
+    t5="la visita",
+    fl=(["descrivere un'impressione", "ironizzare", "immaginare", "decidere e proporre"],
+        ["È come se… · Mi sento come se… · Sembra quasi che…", "Ne parla come se fosse… · Parli come se avessi già…",
+         "La vedo già come se fosse finita. · Qui metterei…", "Facciamo una proposta. · Sarei disposto/a a offrire…"]),
+    pron=("Le frasi con <i>come se</i> sono spesso <b>ironiche</b>: la voce sale su <i>come se</i> e poi scende alla fine. Esagera un po' il tono.",
+          "Ascolta e ripeti. Poi leggi con ironia: «Parli come se avessi già firmato!»"),
+    task=("La visita: l'insegnante fa l'agente immobiliare e presenta una casa (o un ufficio, un negozio) con troppo entusiasmo; lo studente visita, ironizza sui difetti e alla fine fa una proposta. Poi si scambiano i ruoli.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Com'è la luce?</li><li>Che lavori servono?</li><li>Che cosa ci metteresti?</li><li>Che difetti vedi?</li><li>Il prezzo è giusto?</li><li>Che proposta fai?</li></ul>",
+          "Agente: Faccia come se fosse a casa sua! · Sono piccoli lavori. Lo studente: Ne parla come se fossero… · È come se… Correggere <i>come se è</i> e <i>come se sappia</i>."),
+    talk5=["Quando visiti un posto nuovo, ti fidi della prima impressione? Perché?", "Meglio una casa perfetta o una casa da sistemare? Perché?"],
+    n5=["Far esagerare l'intonazione ironica, poi farla più naturale.", "Pretendere almeno tre <i>come se</i>, uno con il trapassato, e un <i>come se niente fosse</i> o <i>è come se</i>."],
+    hA=("Il messaggio di Marco a Davide dopo la visita. Scegli la forma giusta.",
+        "<i>Davide, stamattina ho visto il casone con Júlia. Cammina {0} già casa sua. L'agente parlava dei lavori come se {1} dieci minuti di lavoro. Il rubinetto perde come se nessuno l'{2} mai riparato. Con la signora Rossi Júlia ha fatto {3} niente fosse, ma la Rossi l'ha guardata come se {4} tutto. Lunedì proposta! Porti anche tu il trapano?</i>",
+        [(["come se fosse", "come se è"], "come se fosse"), (["fossero", "sono"], "fossero"), (["avesse", "abbia"], "avesse"),
+         (["come se", "come"], "come se"), (["sapesse", "saprebbe"], "sapesse")]),
+    hB=("Trasforma con come se.",
+        [("Sembra già casa tua, ma non lo è. (come se)", "È come se fosse già casa tua."),
+         ("Parla dei lavori come di cose facili, ma non lo sono. (come se)", "Parla dei lavori come se fossero facili."),
+         ("Mi sembra di aver sempre vissuto qui. (come se)", "È come se avessi sempre vissuto qui.")]),
+    watch=[("Come se è casa mia.", "Come se <b>fosse</b> casa mia.", "<i>come se</i> + congiuntivo imperfetto."),
+           ("Parli come se hai già firmato.", "Parli come se <b>avessi</b> già <b>firmato</b>.", "azione precedente = trapassato."),
+           ("Mi guarda come se sappia tutto.", "Mi guarda come se <b>sapesse</b> tutto.", "mai il congiuntivo presente dopo <i>come se</i>.")],
+    write=("Scrivi una mail a un amico: racconta la prima volta che sei entrato in un posto importante per te (una casa, una città, un ufficio, una scuola). Che impressione hai avuto? Ti sei sentito come se…?",
+           "Caro…, ti ricordi quando…?", ["almeno tre frasi con <i>come se</i> (una con il trapassato)",
+                                       "un'espressione fissa (<i>come se niente fosse, è come se, come se non bastasse</i>)", "un finale: come ti senti oggi in quel posto?"]),
+    cando="So descrivere impressioni e fare paragoni irreali con come se e il congiuntivo imperfetto e trapassato.",
+    nH="Prossima unità: <i>Pensavo che fosse già finito</i> (B2 13).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 12 - Come se fosse casa mia")
