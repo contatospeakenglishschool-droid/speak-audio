@@ -1960,3 +1960,29 @@ def periodo_ipotetico_misto_b2(b):
 <p class="small" style="margin:.5mm 0">Presente o imperfetto? <i>Nel caso che lei <b>voglia</b></i> (ipotesi probabile) · <i>qualora i tassi <b>salissero</b></i> (ipotesi meno probabile). La principale segue: indicativo/imperativo o condizionale.</p>
 {_dont([("Se avrei risparmiato…", "Se <b>avessi risparmiato</b>…"), ("Se avessi risparmiato, adesso avessi…", "…adesso <b>avrei</b>…"), ("Qualora i tassi salgono…", "Qualora i tassi <b>salgano / salissero</b>…"), ("Se qualora…", "<b>Qualora</b>… (senza se)")])}""",
     28, """<p>Em português o misto é natural (<i>se eu tivesse economizado, agora teria</i>), então o problema é a forma: nunca condicional depois de <i>se</i>; <i>caso</i> + subjuntivo vira <i>qualora / nel caso che</i>, não <i>caso</i>. Insistir nas duplas: <i>avessi, fossi, sarebbe</i>.</p>""")
+
+
+def come_se_b2(b):
+    """B2 Indipendenza 12: come se + congiuntivo imperfetto / trapassato; come se niente fosse, quasi, come."""
+    fm = [("contemporaneo (adesso / allora)", "come se + <b>congiuntivo imperfetto</b>", "<i>Cammini come se <b>fosse</b> già casa tua.</i>"),
+          ("anteriore (prima)", "come se + <b>congiuntivo trapassato</b>", "<i>Parli come se <b>avessi</b> già <b>firmato</b>.</i>")]
+    pr = [("presente", "<i>Mi guarda come se <b>sapesse</b> tutto.</i>"), ("passato prossimo", "<i>Mi ha guardata come se <b>sapesse</b> tutto.</i>"),
+          ("imperfetto", "<i>Mi guardava come se <b>sapesse</b> tutto.</i>"), ("futuro / imperativo", "<i>Fate come se <b>foste</b> a casa vostra.</i>")]
+    ex = [("<b>come se niente fosse</b>", "con calma, senza mostrare niente", "<i>Ho fatto come se niente fosse.</i>"),
+          ("<b>come se non bastasse</b>", "in più (di negativo)", "<i>E, come se non bastasse, il rubinetto perde.</i>"),
+          ("<b>è come se…</b>", "per descrivere una sensazione", "<i>È come se l'avessi sempre conosciuta.</i>"),
+          ("<b>quasi</b> + congiuntivo", "registro più formale", "<i>Ne parla quasi fossero piccoli lavori.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: come se", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4><b>Come se</b> introduce un paragone con una situazione <b>non reale</b> o solo immaginata. Vuole sempre il <b>congiuntivo imperfetto</b> o <b>trapassato</b>, qualunque sia il tempo della frase principale. Si usa per descrivere impressioni, per ironizzare e per parlare di sensazioni.</div>
+{_h("1. LE DUE FORME")}
+{_tbl(["rapporto di tempo", "forma", "esempio"], fm, "7.4pt", ["40mm", "50mm", None])}
+<div class="two"><div>{_h("2. LA PRINCIPALE NON CAMBIA NIENTE")}
+{_tbl(["principale", "esempio"], pr, "7.4pt", ["28mm", None])}
+<p class="small" style="margin:.5mm 0">Diverso dalla concordanza normale: dopo <i>come se</i> mai il presente o il passato del congiuntivo.</p></div>
+<div>{_h("3. COME O COME SE?")}
+<p class="small" style="margin:.5mm 0"><b>come</b> + indicativo = paragone reale o modo: <i>Fai <b>come</b> vuoi. Ha fatto <b>come</b> le avevo detto.</i></p>
+<p class="small" style="margin:.5mm 0"><b>come se</b> + congiuntivo = paragone irreale: <i>Fai <b>come se</b> fossi a casa tua</i> (ma non lo sei).</p></div></div>
+{_h("4. ESPRESSIONI UTILI")}
+{_tbl(["espressione", "significato", "esempio"], ex, "7.4pt", ["36mm", "44mm", None])}
+{_dont([("Come se è casa mia.", "Come se <b>fosse</b> casa mia."), ("Come se sarebbe facile.", "Come se <b>fosse</b> facile."), ("Parli come se hai già firmato.", "…come se <b>avessi</b> già <b>firmato</b>."), ("Mi guarda come se sappia tutto.", "…come se <b>sapesse</b> tutto.")])}""",
+    28, """<p>Em português é igual (<i>como se fosse</i>), então o aluno acerta o conceito; os erros são <i>come se è / sarebbe</i> e o congiuntivo presente (<i>come se sappia</i>) depois de um verbo no presente. Treinar também <i>come se niente fosse</i> (= como se nada fosse).</p>""")

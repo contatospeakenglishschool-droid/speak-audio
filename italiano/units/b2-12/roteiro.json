@@ -1,0 +1,24 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Agente": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {"12.2": 3000},
+ "images": {
+  "it-b2-unita-12": {
+   "A": "empty apartment room sunlight window",
+   "B": "tape measure hand wall",
+   "C": "terrace pergola plants table",
+   "D": "red roofs old town italy"
+  }
+ },
+ "units": {
+  "it-b2-unita-12": {
+   "12.1 Come se fosse casa mia": "Narrator: Sabato 6 maggio, mattina. Júlia torna a vedere l'appartamento con la terrazza. Questa volta c'è anche Marco.\nAgente: Buongiorno! Che piacere rivederla. E lei è...?\nMarco: Marco, un collega. Sono qui per i lavori... eventuali.\nAgente: Prego, entrate. Fate come se foste a casa vostra.\nJúlia: Grazie. Guarda, Marco: la luce entra come se non ci fossero muri.\nMarco: Vero. Ma tu cammini come se fosse già casa tua.\nJúlia: Un po' lo è. Qui metto il tavolo, lì la libreria, e in quell'angolo la mia scrivania.\nMarco: Parli come se avessi già firmato! Aspetta, prendo il metro... Il soggiorno è quasi sei metri.\nAgente: Il proprietario dice che la cucina va benissimo così.\nMarco: Mah. Il rubinetto perde come se nessuno l'avesse mai riparato. E il muretto della terrazza va rifatto.\nAgente: Piccoli lavori.\nJúlia: Piccoli? Ne parla come se fossero dieci minuti di lavoro.\nAgente: Diciamo che il proprietario è disposto a trattare. Ha già comprato un'altra casa, al mare.\nMarco: Ah. Quindi ha un po' di fretta.\nJúlia: Andiamo in terrazza?\nNarrator: Sulla terrazza c'è il sole. Si vedono i tetti rossi e, in lontananza, le torri.\nJúlia: Marco... è come se l'avessi sempre conosciuta, questa terrazza.\nMarco: E io la vedo già come se fosse finita: piante, una pergola, un tavolo per dieci persone.\nJúlia: Per dieci? Vuoi invitare tutto lo studio?\nMarco: Come minimo! E la signora Rossi, naturalmente.\nJúlia: Non ricordarmelo. Giovedì, uscendo dalla banca, l'ho incontrata. Ho fatto come se niente fosse.\nMarco: E lei?\nJúlia: Mi ha guardata come se sapesse già tutto.\nAgente: Allora, signora? Il proprietario vorrebbe una risposta entro venerdì.\nJúlia: Facciamo una proposta. Più bassa del prezzo richiesto, naturalmente.\nAgente: Naturalmente. La preparo lunedì e la firmiamo in agenzia.\nMarco: Ecco. Adesso sì che parli come se fosse casa tua.",
+   "12.2 Ripeti": "Narrator: Fate come se foste a casa vostra.\nNarrator: Cammini come se fosse già casa tua.\nNarrator: Parli come se avessi già firmato!\nNarrator: Ne parla come se fossero dieci minuti di lavoro.\nNarrator: È come se l'avessi sempre conosciuta.\nNarrator: Ho fatto come se niente fosse."
+  }
+ }
+}
