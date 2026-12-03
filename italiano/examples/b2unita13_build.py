@@ -1,0 +1,86 @@
+# Speak! Indipendenza B2 - Unità 13 "Pensavo che fosse già finito" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 13", audio_json=os.path.join(HERE, "audio_it-b2-unita-13.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-13", "13.1 Pensavo che fosse già finito", "13.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="13", title="Pensavo che fosse già finito", subtitle="Ritardi in cantiere · <b>la concordanza dei tempi</b>",
+    cover=[("SAI FARE", "parlare di ritardi, aspettative e sorprese"),
+           ("LINGUA", "pensavo che fosse · aveva detto che sarebbero arrivati"),
+           ("PRONUNCIA", "l'accento: <i>arrivassero, cominciassimo</i>")],
+    t1="un cantiere",
+    start=["Guarda la foto. A che punto sono i lavori, secondo te?", "Ti è mai successo che un lavoro (a casa, in ufficio) finisse in ritardo?",
+           "Chi aspetta di più, secondo te: il cliente o chi lavora? Perché?"],
+    kw=[("il responsabile dei lavori in un cantiere", "il capocantiere"), ("finestre e porte con i loro telai", "gli infissi"),
+        ("l'azienda che vende e consegna il materiale", "il fornitore"), ("acqua, luce, gas e riscaldamento di un edificio", "gli impianti"),
+        ("il tempo in più previsto per gli imprevisti", "il margine"), ("il contratto preliminare prima del notaio", "il compromesso")],
+    use_words=["Nel tuo lavoro c'è sempre un margine per gli imprevisti?", "Hai mai avuto problemi con un fornitore o con una consegna?"],
+    n1=["A: <i>infissi</i> = esquadrias · <i>impianti</i> = instalações · <i>margine</i> = folga · <i>compromesso</i> = contrato de promessa de compra e venda.", "Ripresa: il cantiere di Galli (Ripasso 1: terzo piano finito, apertura a settembre) e la proposta (B2 12)."],
+    aims=["Pensavo che fosse già finito: il cantiere · Parliamone", "la concordanza dei tempi: congiuntivo, indicativo e futuro nel passato",
+          "Il ritardo · ripeti (13.2) · l'accento delle forme lunghe", "Il diario di Júlia · trasforma · scrittura (150–200 parole)"],
+    story="Mercoledì 10 maggio 2028, cantiere dell'hotel. Galli trova il terzo piano coperto di teli: «pensavo che fosse già finito!». Gli infissi dovevano arrivare a fine aprile, sono arrivati lunedì e metà sono della misura sbagliata (qualcuno ha letto male una misura). Il fornitore li rifà in tre settimane. Marco propone di andare avanti con gli impianti; Júlia rivela che avevano previsto un mese di margine: l'apertura resta a settembre. Galli: «sarò tranquillo quando vedrò le finestre». Scendendo, l'agente chiama: il proprietario ha accettato la proposta; prossimo passo il compromesso in agenzia. Stasera si festeggia.",
+    prob="No português falado o brasileiro troca o subjuntivo pelo indicativo (<i>achava que estava pronto</i>) e leva isso para o italiano: <s>pensavo che era finito</s> → <b>fosse</b>. Outros erros: 1) principal no passado + subjuntivo presente: <s>pensavo che sia</s>; 2) futuro do pretérito: <i>disse que chegariam</i> → <b>sarebbero arrivati</b>, nunca <s>arriverebbero</s>; 3) anterioridade: <s>credevo che ha ricevuto</s> → <b>avesse ricevuto</b>.",
+    real="Il <b>compromesso</b> (contratto preliminare) obbliga le due parti a firmare poi il rogito. Di solito l'acquirente versa una <b>caparra confirmatoria</b>: se si ritira, la perde; se si ritira il venditore, deve restituirla <b>doppia</b> (art. 1385 del Codice civile). Il compromesso va registrato all'Agenzia delle Entrate.",
+    tr=("Pensavo che fosse già finito", "Ripeti: la concordanza"),
+    gist=("Júlia e Marco in cantiere con Galli. Ascolta. Qual è il problema?",
+          ["metà degli infissi è della misura sbagliata", "il terzo piano non è ancora costruito", "il fornitore è fallito"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Il fornitore aveva promesso gli infissi per fine aprile.", "V"), ("Il fornitore non aveva ricevuto i disegni.", "F"),
+             ("I nuovi infissi arriveranno fra tre settimane.", "V"), ("Secondo Júlia l'apertura sarà a novembre.", "F"),
+             ("Galli vuole ancora la piscina.", "F"), ("Il proprietario ha accettato la proposta di Júlia.", "V")]),
+    talk2=["Di chi è la colpa del ritardo, secondo te?", "Galli fa bene a preoccuparsi? Che cosa gli diresti?",
+           "Júlia non credeva che il proprietario accettasse. Perché, secondo te?"],
+    n2=["B: 2 li aveva ricevuti a febbraio · 4 a settembre (c'è un mese di margine) · 5 «niente piscina, lo so».", "Talk2: il compromesso si firma in agenzia; il notaio è nell'unità 14."],
+    gref="concordanza_tempi_b2",
+    t4="pensavo che fosse, sarebbero arrivati",
+    pA=("Completa con il tempo giusto (congiuntivo, indicativo o condizionale passato).",
+        [("Pensavo che il terzo piano ___ (essere) già finito.", "fosse"), ("Credevo che il fornitore ___ (ricevere) i disegni a febbraio.", "avesse ricevuto"),
+         ("Ci aveva detto che gli infissi ___ (arrivare) a fine aprile.", "sarebbero arrivati"), ("Pare che qualcuno ___ (leggere) male una misura.", "abbia letto"),
+         ("Speravo che a giugno ___ (cominciare, noi) con gli interni.", "cominciassimo")]),
+    pAw="34mm",
+    pB=[("Non sapevo che l'", ["aveste", "avete"], "aveste", " previsto."),
+        ("Il fornitore dice che li ", ["rifaranno", "rifarebbero"], "rifaranno", " in tre settimane."),
+        ("Non credevo che ", ["sarebbe successo", "succederà"], "sarebbe successo", " così presto.")],
+    rule="Il tempo della dipendente dipende dalla <b>principale</b> e dal <b>rapporto</b> tra le azioni. Principale al presente: cong. passato (prima), cong. presente (stesso momento), futuro (dopo). Principale al passato: cong. <b>trapassato</b>, cong. <b>imperfetto</b>, <b>condizionale passato</b>. Con <i>dire, sapere</i> si usa l'indicativo, ma il futuro nel passato è sempre il condizionale passato: <i>aveva detto che sarebbero arrivati</i>.",
+    use=["Che cosa pensavi dell'Italia prima di studiare l'italiano?", "Che cosa ti avevano detto della tua città che poi non era vero?",
+         "Una cosa che speravi che succedesse e che non è successa?", "Che cosa pensi che farai l'anno prossimo?",
+         "Quando eri piccolo, che lavoro credevi che avresti fatto?"],
+    n4="A: 1, 5 contemporaneo · 2, 4 anteriore · 3 futuro nel passato.",
+    t5="il ritardo",
+    fl=(["esprimere sorpresa", "riferire promesse", "spiegare la causa", "rassicurare"],
+        ["Pensavo che fosse già… · Non credevo che…", "Ci aveva detto che sarebbe… · Aveva promesso che…",
+         "Pare che qualcuno abbia… · È successo che…", "Avevamo previsto un margine. · Pensiamo che riusciremo a…"]),
+    pron=("Nelle forme lunghe l'accento resta sulla sillaba del congiuntivo: <i>ar-ri-VAS-se-ro, co-min-CIAS-si-mo, a-VES-si-mo</i>. Non spostarlo alla fine.",
+          "Ascolta e ripeti. Poi leggi: «Speravo che a giugno cominciassimo con gli interni.»"),
+    task=("Il ritardo: l'insegnante è un cliente arrabbiato per un lavoro in ritardo (casa, sito web, evento); lo studente è il responsabile, spiega che cosa era previsto, che cosa è successo e che cosa succederà. Poi si scambiano i ruoli.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Che cosa era previsto?</li><li>Che cosa è successo?</li><li>Di chi è la colpa?</li><li>Quando finirà?</li><li>Che cosa si può fare ora?</li><li>Come rimediare?</li></ul>",
+          "Cliente: Pensavo che fosse già… · Mi avevate detto che… Responsabile: Il fornitore aveva detto che sarebbe… · Pensiamo che finiremo… Correggere <i>pensavo che era</i> e <i>diceva che arriverebbe</i>."),
+    talk5=["Gli italiani hanno fama di essere in ritardo nei lavori. E nel tuo paese?", "È meglio promettere poco e fare di più, o il contrario? Perché?"],
+    n5=["Correggere l'accento spostato (<i>arrivassèro</i>) con il battito delle mani sulla sillaba giusta.", "Pretendere almeno un congiuntivo trapassato, un imperfetto e un futuro nel passato."],
+    hA=("Il diario di Júlia, la sera. Scegli la forma giusta.",
+        "<i>Giornata incredibile. Galli pensava che il terzo piano {0} già finito; il fornitore aveva detto che gli infissi {1} ad aprile, e invece metà sono sbagliati. Per fortuna Galli non sapeva che noi {2} un mese di margine. Poi la telefonata: il proprietario ha accettato! Credevo che {3} più soldi. Marco dice che lui sapeva che {4} così. Stasera brindiamo.</i>",
+        [(["fosse", "sia"], "fosse"), (["sarebbero arrivati", "arriverebbero"], "sarebbero arrivati"), (["avevamo previsto", "avremmo previsto"], "avevamo previsto"),
+         (["volesse", "voglia"], "volesse"), (["sarebbe andata", "andrebbe"], "sarebbe andata")]),
+    hB=("Trasforma al passato.",
+        [("Penso che il lavoro sia finito.", "Pensavo che il lavoro fosse finito."),
+         ("Il fornitore dice che gli infissi arriveranno a giugno.", "Il fornitore diceva che gli infissi sarebbero arrivati a giugno."),
+         ("Credo che abbiano letto male una misura.", "Credevo che avessero letto male una misura.")]),
+    watch=[("Pensavo che era finito.", "Pensavo che <b>fosse</b> finito.", "opinione al passato = cong. imperfetto."),
+           ("Aveva detto che arriverebbero.", "Aveva detto che <b>sarebbero arrivati</b>.", "futuro nel passato = condizionale passato."),
+           ("Credevo che ha ricevuto i disegni.", "Credevo che <b>avesse ricevuto</b> i disegni.", "azione precedente = cong. trapassato.")],
+    write=("Scrivi una mail a un amico: racconta una situazione in cui le cose sono andate in modo diverso da come pensavi (un viaggio, un lavoro, un trasloco, un esame). Che cosa pensavi, che cosa ti avevano detto, che cosa è successo davvero?",
+           "Caro…, non ci crederai, ma…", ["almeno due congiuntivi dopo un verbo al passato (<i>pensavo che fosse, credevo che avesse…</i>)",
+                                       "almeno un futuro nel passato (<i>mi avevano detto che sarebbe…</i>)", "una frase al presente sul futuro (<i>penso che…</i> + futuro)"]),
+    cando="So parlare di ritardi, aspettative e sorprese usando la concordanza dei tempi.",
+    nH="Prossima unità: <i>Dal notaio</i> (B2 14).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 13 - Pensavo che fosse gia finito")

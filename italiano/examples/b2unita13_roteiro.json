@@ -1,0 +1,26 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Galli": "it-IT-Chirp3-HD-Rasalgethi",
+  "Capocantiere": "it-IT-Chirp3-HD-Charon",
+  "Agente": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {"13.2": 3000},
+ "images": {
+  "it-b2-unita-13": {
+   "A": "construction site building scaffolding",
+   "B": "window frame installation worker",
+   "C": "hard hat blueprints table",
+   "D": "prosecco glasses toast"
+  }
+ },
+ "units": {
+  "it-b2-unita-13": {
+   "13.1 Pensavo che fosse già finito": "Narrator: Mercoledì 10 maggio. Cantiere dell'hotel. Júlia e Marco incontrano il signor Galli e il capocantiere.\nGalli: Architetti, buongiorno. Salgo e trovo il terzo piano pieno di teli di plastica. Pensavo che fosse già finito!\nMarco: Le strutture sono finite, signor Galli. Mancano le finestre.\nCapocantiere: Il problema sono gli infissi. Il fornitore ci aveva detto che sarebbero arrivati a fine aprile.\nGalli: E invece?\nCapocantiere: Sono arrivati lunedì. Ma metà sono della misura sbagliata.\nJúlia: Sbagliata? Credevo che il fornitore avesse ricevuto i nostri disegni a febbraio.\nCapocantiere: Li ha ricevuti. Ma pare che qualcuno abbia letto male una misura.\nGalli: Pare che, pare che... Io voglio sapere quando arrivano quelli giusti.\nCapocantiere: Il fornitore dice che li rifaranno in tre settimane.\nGalli: Tre settimane! Speravo che a giugno cominciassimo con gli interni.\nMarco: Signor Galli, nel frattempo possiamo andare avanti con gli impianti al secondo piano. Non è necessario che aspettiamo le finestre per tutto.\nGalli: E l'apertura? Il giornale scrive di novembre... Non vorrei che avessero ragione loro.\nJúlia: Pensiamo che apriremo a settembre lo stesso. Avevamo previsto un mese di margine proprio per questo.\nGalli: Un mese di margine? Non sapevo che l'aveste previsto. Allora sono quasi tranquillo.\nMarco: Quasi?\nGalli: Sarò tranquillo quando vedrò le finestre. E niente piscina, lo so, lo so.\nNarrator: Mentre scendono le scale, il telefono di Júlia squilla. È l'agente immobiliare.\nAgente: Signora? Buone notizie. Il proprietario ha accettato la proposta.\nJúlia: Davvero? Pensavo che volesse più soldi... che non avrebbe mai accettato!\nAgente: Ha fretta, gliel'avevo detto. Ci vediamo in agenzia per il compromesso.\nMarco: Allora? Che cosa ti ha detto?\nJúlia: Ha accettato, Marco. Non credevo che sarebbe successo così presto.\nMarco: Io invece sapevo che sarebbe andata così. Stasera si festeggia!",
+   "13.2 Ripeti": "Narrator: Pensavo che fosse già finito.\nNarrator: Credevo che avesse ricevuto i disegni.\nNarrator: Ci aveva detto che sarebbero arrivati ad aprile.\nNarrator: Speravo che a giugno cominciassimo con gli interni.\nNarrator: Pare che qualcuno abbia letto male una misura.\nNarrator: Non credevo che sarebbe successo così presto."
+  }
+ }
+}
