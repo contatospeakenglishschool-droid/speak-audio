@@ -1986,3 +1986,23 @@ def come_se_b2(b):
 {_tbl(["espressione", "significato", "esempio"], ex, "7.4pt", ["36mm", "44mm", None])}
 {_dont([("Come se è casa mia.", "Come se <b>fosse</b> casa mia."), ("Come se sarebbe facile.", "Come se <b>fosse</b> facile."), ("Parli come se hai già firmato.", "…come se <b>avessi</b> già <b>firmato</b>."), ("Mi guarda come se sappia tutto.", "…come se <b>sapesse</b> tutto.")])}""",
     28, """<p>Em português é igual (<i>como se fosse</i>), então o aluno acerta o conceito; os erros são <i>come se è / sarebbe</i> e o congiuntivo presente (<i>come se sappia</i>) depois de um verbo no presente. Treinar também <i>come se niente fosse</i> (= como se nada fosse).</p>""")
+
+
+def concordanza_tempi_b2(b):
+    """B2 Indipendenza 13: concordanza dei tempi completa (indicativo e congiuntivo; anteriore, contemporaneo, posteriore)."""
+    cg = [("<b>presente</b><br><i>Penso che…</i>", "<i>abbia letto male</i><br>cong. passato", "<i>sia finito / arrivino</i><br>cong. presente", "<i>arriveranno</i><br>futuro (o cong. presente)"),
+          ("<b>passato</b><br><i>Pensavo / Ho pensato che…</i>", "<i>avesse ricevuto</i><br>cong. trapassato", "<i>fosse finito / volesse</i><br>cong. imperfetto", "<i>sarebbe successo</i><br>condizionale passato")]
+    ind = [("<b>presente</b><br><i>Dice che…</i>", "<i>sono arrivati</i><br>passato prossimo", "<i>arrivano</i><br>presente", "<i>li rifaranno</i><br>futuro"),
+           ("<b>passato</b><br><i>Diceva / Aveva detto che…</i>", "<i>erano arrivati</i><br>trapassato", "<i>arrivavano</i><br>imperfetto", "<i>sarebbero arrivati</i><br>condizionale passato")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: la concordanza dei tempi", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Il tempo della frase dipendente dipende da due cose: il <b>tempo della principale</b> (presente o passato) e il <b>rapporto</b> tra le due azioni: <b>prima</b> (anteriore), <b>nello stesso momento</b> (contemporaneo) o <b>dopo</b> (posteriore). Con i verbi di opinione, speranza e dubbio si usa il congiuntivo; con i verbi di dire e sapere l'indicativo.</div>
+{_h("1. CON IL CONGIUNTIVO (penso, credo, spero, pare, non vorrei…)")}
+{_tbl(["principale", "prima", "nello stesso momento", "dopo"], cg, "7.4pt", ["40mm", None, None, None])}
+{_h("2. CON L'INDICATIVO (dico, so, ha detto, sapevo…)")}
+{_tbl(["principale", "prima", "nello stesso momento", "dopo"], ind, "7.4pt", ["40mm", None, None, None])}
+<div class="two"><div>{_h("3. IL FUTURO NEL PASSATO")}
+<p class="small" style="margin:.5mm 0">Dopo una principale al passato, un'azione <b>successiva</b> va al <b>condizionale passato</b>, anche se è già avvenuta o avverrà ancora: <i>Ci aveva detto che <b>sarebbero arrivati</b> ad aprile.</i></p></div>
+<div>{_h("4. ATTENZIONE")}
+<p class="small" style="margin:.5mm 0">Il condizionale <b>presente</b> o il <b>futuro</b> dopo una principale al passato sono errori: non <i>diceva che arriverebbero</i>, ma <i>diceva che <b>sarebbero arrivati</b></i>.</p></div></div>
+{_dont([("Pensavo che sia finito.", "Pensavo che <b>fosse</b> finito."), ("Aveva detto che arriverebbero.", "…che <b>sarebbero arrivati</b>."), ("Credevo che il fornitore ha ricevuto…", "…che <b>avesse ricevuto</b>…"), ("Speravo che cominciamo a giugno.", "Speravo che <b>cominciassimo</b>…")])}""",
+    28, """<p>Em português a concordância é parecida (<i>achava que estivesse / que tivesse recebido</i>), mas no falado o brasileiro usa indicativo (<i>achava que estava</i>), e o aluno leva isso para o italiano. Atenção ao futuro do pretérito: <i>disse que chegariam</i> → <i>ha detto che <b>sarebbero arrivati</b></i>, nunca <i>arriverebbero</i>.</p>""")
