@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Beto": "en-US-Chirp3-HD-Iapetus",
+  "Waiter": "en-US-Chirp3-HD-Charon",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-76": {
+   "76.1 Dinner with Uncle Beto": "Narrator: Friday night. Uncle Beto has just arrived from Porto Alegre, and Danny has booked a table for three at the steakhouse.\nWaiter: Good evening. Are you ready to order?\nBeto: We're ready. Tell me the truth: is the picanha good tonight?\nWaiter: It's the best thing on the menu, sir.\nBeto: Then picanha for three, medium rare. And no sauce. Good meat doesn't need anything.\nBruno: Uncle Beto is kind of serious about meat.\nDanny: I can tell!\nBeto: So, Danny. Has Bruno told you about our trip to the Pantanal?\nDanny: A little. He said you saw a jaguar.\nBeto: A little? Let me tell you the whole story. It was twenty years ago or so. Bruno was eight-ish. We sat by the river for hours, with fishing rods, mosquito spray and stuff like that. He talked all the time. Then the jaguar came down to drink, and he didn't say a word for about an hour. The only quiet hour of his childhood!\nBruno: That's not true!\nBeto: Tell the truth, Bruno. And on the bus home he told everyone he was going to be a jaguar photographer.\nDanny: A photographer? He told me he wanted to be a soccer player.\nBeto: That was the next week. Every week it was sort of a new job. Firefighter, pilot, jaguar photographer...\nBruno: OK, OK. Danny, tell him a joke or something. Please.\nDanny: I'm terrible at telling jokes. But I love these stories.\nBeto: Then you'll love the sailor suit. His mother made him wear it to a wedding, and he was kind of angry all afternoon.\nBruno: Uncle Beto, you promised. No more old photos!\nBeto: I promised no more photos online. I didn't say anything about stories.\nWaiter: Here's your picanha.\nBeto: Ah! Now taste it, Danny. Can you tell the difference? This is real meat.\nDanny: It's amazing. Thank you so much for dinner.\nBeto: Don't thank me. Just tell your friends in Chicago about our meat!\nNarrator: Three hours or so later, the waiter is putting the chairs on the tables.\nBruno: Uncle Beto, it's late. Say goodbye. The man wants to go home.\nBeto: Just one more story!",
+   "76.2 Repeat: vague language and say or tell": "Narrator: It was kind of funny.\nNarrator: Twenty years ago or so.\nNarrator: He was eight-ish.\nNarrator: Fishing rods and stuff like that.\nNarrator: Tell me the truth.\nNarrator: He didn't say a word."
+  }
+ },
+ "images": {
+  "b1-unit-76": {
+   "A": "friends laughing dinner table",
+   "B": "steak sliced wooden board",
+   "C": "old photo album"
+  }
+ }
+}

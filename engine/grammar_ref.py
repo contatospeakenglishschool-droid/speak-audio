@@ -2524,3 +2524,24 @@ def mixed_conditionals(b):
 <p class="small" style="margin:.8mm 0"><b>Careful with 'd:</b> <i>If I<b>'d</b> started</i> = <i>had</i> (after <i>if</i>) · <i>I<b>'d</b> be</i> = <i>would</i> (in the result). Time words help: <i>now, today, still</i> (present result) · <i>yesterday, months ago, last year</i> (past result). <i>If I were you, I'd…</i> stays a second conditional (advice).</p>
 {_dont([("If I would have studied, I would speak.", "If I <b>had studied</b>, I would speak."), ("If I had started earlier, I would have been fluent now.", "…, I <b>would be</b> fluent now."), ("If she wasn't shy, she would join yesterday.", "…, she <b>would have joined</b> yesterday."), ("If I didn't move to Brazil, I wouldn't speak Portuguese now.", "If I <b>hadn't moved</b>…, I wouldn't speak… now.")])}""",
     28, """<p>The usual mistake is to put <i>would</i> in the if clause (<i>If I would have…</i>), or to keep the whole sentence in one time when the meaning changes. Always ask two questions: <i>When is the condition? When is the result?</i> Drill: give a true fact about the student's life (<i>You took English classes at school. · You live in…</i>); the student makes a mixed conditional: <i>If I hadn't…, I wouldn't… now.</i></p>""")
+
+
+def vague_language(b):
+    """B1 Unit 76: vague language in conversation: kind of / sort of, -ish, or so / about / around, and stuff like that / or something."""
+    b.page(f"""{b.sec("+", "Grammar reference: kind of, -ish, or so, and stuff like that", "")}
+<div class="box" style="margin-top:0"><h4>WHEN EXACT IS TOO EXACT</h4>In conversation, people are often <b>not exact on purpose</b>: they don't remember, the detail isn't important, or they want to sound softer and more relaxed. This "vague language" is very common in spoken English and sounds natural, not lazy.<br>
+<span class="small"><i>It was twenty years ago <b>or so</b>. Bruno was eight<b>-ish</b>. Fishing rods, mosquito spray <b>and stuff like that</b>.</i></span></div>
+{_h("1. NUMBERS, TIMES AND AGES")}
+{_tbl(["form", "example", "note"], [
+    ["<b>about / around</b> + number", "<i>for <b>about</b> an hour · <b>around</b> fifty people</i>", "before the number"],
+    ["number + <b>or so</b>", "<i>twenty years ago <b>or so</b> · three hours <b>or so</b> later</i>", "after the number"],
+    ["number + <b>-ish</b>", "<i>eight<b>-ish</b> · Let's meet at seven<b>-ish</b>.</i>", "ages and times; also colors: <i>greenish</i>"]], "8.0pt")}
+{_h("2. SOFTENING AND ENDING LISTS")}
+{_tbl(["form", "example", "meaning"], [
+    ["<b>kind of / sort of</b> + adjective or verb", "<i>He's <b>kind of</b> serious about meat. · I <b>sort of</b> understand.</i>", "a little, not completely"],
+    ["<b>a kind of / sort of a</b> + noun", "<i>It was <b>sort of a</b> new job every week.</i>", "something similar to"],
+    ["list + <b>and stuff like that / and things like that</b>", "<i>rods, spray <b>and stuff like that</b></i>", "and other similar things"],
+    ["<b>or something (like that)</b>", "<i>Tell him a joke <b>or something</b>.</i>", "or a similar thing"]], "8.0pt")}
+<p class="small" style="margin:.8mm 0"><b>Listen for it:</b> in fast speech <i>kind of</i> sounds like "kinda" and <i>sort of</i> like "sorta". Understand them, but write <i>kind of / sort of</i>. Don't use vague language in formal writing or when exact facts matter (prices, times of flights, medicine).</p>
+{_dont([("He's kind of a tired.", "He's <b>kind of tired</b>. (no <i>a</i> before an adjective)"), ("It cost fifty reais or something like it.", "…fifty reais <b>or something like that</b>."), ("We bought snacks, drinks and stuffs.", "…drinks <b>and stuff (like that)</b>. (<i>stuff</i>, no s)"), ("Let's meet at seven-ish o'clock.", "Let's meet at <b>seven-ish</b>.")])}""",
+    28, """<p>Brazilian learners often sound too exact in English (<i>It was 2004, at 3:15 p.m.</i>) or translate their own fillers word for word. Show that a few vague expressions make the student sound more fluent and relaxed. Drill: ask quick questions (<i>How old is your oldest friend? How long does it take you to get to work? What do you keep in your bag?</i>); the student must answer with one vague expression each time.</p>""")
