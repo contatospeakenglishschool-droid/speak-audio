@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 15 "Una tesi su…" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 15", audio_json=os.path.join(HERE, "audio_it-b2-unita-15.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-15", "15.1 Una tesi su...", "15.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="15", title="Una tesi su…", subtitle="Bruno sceglie la tesi · <b>la formazione delle parole e il participio presente</b>",
+    cover=[("SAI FARE", "proporre un progetto, capire e creare parole nuove"),
+           ("LINGUA", "irrealizzabile · cambiamento · disponibile · emigrante"),
+           ("PRONUNCIA", "l'accento in <i>-ibile</i>: <i>pos-SI-bi-le</i>")],
+    t1="gli studi",
+    start=["Guarda la foto. Ti piace studiare in biblioteca? Perché?", "Hai mai scritto una tesi o una relazione lunga? Su che cosa?",
+           "Se potessi studiare un argomento qualsiasi, quale sceglieresti?"],
+    kw=[("il professore che segue e guida la tesi", "il relatore"), ("il tema di cui si parla o si scrive", "l'argomento"),
+        ("l'elenco dei libri e degli articoli usati", "la bibliografia"), ("chi lascia il proprio paese per vivere altrove", "l'emigrante"),
+        ("rendere più piccolo, più preciso", "restringere"), ("che si può fare, realizzabile", "fattibile")],
+    use_words=["Conosci qualcuno con origini italiane? Che cosa sai della sua famiglia?", "Un tuo progetto che all'inizio sembrava troppo grande?"],
+    n1=["A: <i>il relatore</i> = orientador · <i>restringere</i> = delimitar, restringir · <i>fattibile</i> = viável.", "Ripresa: Bruno studia Storia dal 2025 e fa le visite guidate della Bologna medievale (B1 15)."],
+    aims=["Una tesi su…: Bruno dalla professoressa · Parliamone", "prefissi in-, dis-, s-, ri- · suffissi -mento, -zione, -ità, -bile · participio presente",
+          "Il ricevimento · ripeti (15.2) · l'accento in -ibile", "La mail di Bruno alla professoressa · forma le parole · scrittura (150–200 parole)"],
+    story="Martedì 27 giugno 2028, Dipartimento di Storia in via Zamboni, orario di ricevimento. Bruno propone una tesi triennale sull'emigrazione italiana in Brasile; la professoressa (senza nome, voce generica) la trova interessante ma irrealizzabile così: bisogna restringere il campo. Propone le lettere degli emigranti scritte dal Brasile a fine Ottocento, con una bibliografia sull'emigrazione veneta. Fa da relatrice se Bruno porta un indice entro fine luglio. Fuori, Chiara: «anche tu sei un emigrante». Battuta finale: Bruno manda solo vocali alla madre.",
+    prob="O português ajuda (<i>-mento, -ção, -dade, -vel</i>), mas a transferência literal falha: 1) <i>des-</i> → <b>s-</b> ou <b>dis-</b>: <s>descontento</s> → <b>scontento</b>; 2) <i>re-</i> → <b>ri-</b>: <s>refare</s> → <b>rifare</b>; 3) irregulares: <s>difficilità</s> → <b>difficoltà</b>; 4) <i>in-</i> → <b>im-</b> antes de <i>p, b</i>: <b>impossibile</b>; 5) as dobradas: <i>possibilità, leggibile</i>.",
+    real="La <b>laurea triennale</b> vale 180 crediti (CFU) e finisce con una <b>prova finale</b>, seguita da un professore, il <b>relatore</b>. Tra il 1876 e il 1915 circa 14 milioni di italiani emigrarono; il <b>Brasile</b> fu una delle mete principali, soprattutto per i veneti.",
+    tr=("Una tesi su…", "Ripeti: le parole derivate"),
+    gist=("Bruno incontra la professoressa. Ascolta. Che cosa succede?",
+          ["la professoressa gli fa restringere l'argomento", "la professoressa non vuole seguire la tesi", "Bruno decide di cambiare corso di laurea"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Bruno vuole scrivere sull'emigrazione italiana in Brasile.", "V"), ("Secondo la professoressa, il tema va bene così.", "F"),
+             ("Bruno deve ricominciare da capo.", "F"), ("La professoressa propone le lettere degli emigranti.", "V"),
+             ("Bruno deve portare l'indice entro la fine di luglio.", "V"), ("Chiara pensa che Bruno non sia adatto a questa tesi.", "F")]),
+    talk2=["Ti piace l'argomento di Bruno? Perché?", "Che cosa c'è di interessante nelle lettere degli emigranti?",
+           "Perché Chiara dice che Bruno è «la persona giusta»?"],
+    n2=["B: 2 è troppo ampio · 3 basta restringere il campo · 6 dice che è la persona giusta.", "Talk2: Bruno stesso è un emigrante; le lettere raccontano le persone, non solo le date."],
+    gref="formazione_parole_b2",
+    t4="irrealizzabile, cambiamento, emigrante",
+    pA=("Forma la parola giusta partendo da quella tra parentesi.",
+        [("Un tema troppo ampio è ___ (non realizzabile).", "irrealizzabile"), ("All'inizio Bruno era ___ (non contento).", "scontento"),
+         ("Per gli emigranti il ___ (cambiare) era enorme.", "cambiamento"), ("C'è la ___ (possibile) di usare lettere pubblicate.", "possibilità"),
+         ("Una tesi deve essere ___ (che si può leggere).", "leggibile")]),
+    pAw="30mm",
+    pB=[("Le servono volumi ", ["riguardanti", "riguardati"], "riguardanti", " l'emigrazione."),
+        ("Prima di consegnare bisogna ", ["rileggere", "releggere"], "rileggere", " tutto."),
+        ("Il tema della tesi è molto ", ["interessante", "interessato"], "interessante", ".")],
+    rule="Prefissi: <b>in-</b> (im-, il-, ir-), <b>dis-</b> e <b>s-</b> = il contrario (<i>impossibile, disfare, scontento</i>); <b>ri-</b> = di nuovo (<i>rileggere</i>). Suffissi: verbo → nome con <b>-mento</b> (m.) e <b>-zione</b> (f.); aggettivo → nome con <b>-ità</b> (f.); verbo → aggettivo con <b>-bile</b> (= che si può…). Participio presente: <b>-ante / -ente</b>, come nome (<i>l'emigrante</i>), aggettivo (<i>interessante</i>) o verbo formale (<i>riguardanti</i> = che riguardano).",
+    use=["Che cosa ti è sembrato irrealizzabile, e poi l'hai fatto?", "Qual è stato il cambiamento più importante della tua vita?",
+         "Quale libro o film vorresti rileggere o rivedere?", "Che cosa ti rende scontento nel tuo lavoro o nei tuoi studi?",
+         "Che cosa è indispensabile per studiare bene, secondo te?"],
+    n4="A: 2 <i>s-</i>, non <i>dis-</i> · 4 <i>-ità</i> femminile. B: 1 participio presente · 2 <i>ri-</i>, non <i>re-</i>.",
+    t5="il ricevimento",
+    fl=(["proporre un'idea", "obiettare", "restringere il campo", "accettare un consiglio"],
+        ["Vorrei occuparmi di… · Mi piacerebbe studiare…", "È interessante, ma… · Così è troppo ampio.",
+         "Potrebbe concentrarsi su… · E se partissimo da…?", "Ha ragione. · Non ci avevo pensato. · Mi sembra fattibile."]),
+    pron=("Negli aggettivi in <i>-ibile</i> l'accento cade sulla <i>i</i> prima di <i>-bile</i>: <i>pos-SI-bi-le, leg-GI-bi-le, fat-TI-bi-le, di-spo-NI-bi-le</i>. Nei nomi in <i>-ità</i> l'accento è sull'ultima: <i>pos-si-bi-li-TÀ</i>.",
+          "Ascolta e ripeti. Poi leggi: «Così è praticamente irrealizzabile.»"),
+    task=("Il ricevimento: lo studente propone un progetto (una tesi, un corso, un progetto di lavoro); l'insegnante fa il professore o il capo, lo trova troppo ampio e insieme restringete il campo. Poi si scambiano i ruoli.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Di che cosa si tratta?</li><li>Perché ti interessa?</li><li>È fattibile?</li><li>Quanto tempo serve?</li><li>Quali fonti o risorse?</li><li>Qual è il primo passo?</li></ul>",
+          "Studente: Vorrei occuparmi di… Insegnante: È interessante, ma è irrealizzabile in… Potrebbe concentrarsi su… Pretendere almeno tre parole derivate e un participio presente. Correggere <i>refare, inpossibile</i>."),
+    talk5=["È meglio scegliere un argomento che ci appassiona o uno utile per il lavoro?", "Perché, secondo te, molti italiani emigrarono in Brasile?"],
+    n5=["Controllare l'accento di <i>possibile, disponibile</i> (non <i>possibìle</i> sull'ultima).", "Nel riassunto pretendere almeno un prefisso, un suffisso e un participio presente."],
+    hA=("La mail di Bruno alla professoressa, a luglio. Scegli la forma giusta.",
+        "<i>Gentile professoressa, La ringrazio per la Sua {0}. Come mi ha consigliato, ho fatto un piccolo {1}: mi concentro sulle lettere scritte dal Brasile tra il 1880 e il 1900. Così il progetto mi sembra {2}. In biblioteca ho trovato due volumi {3} l'emigrazione veneta e sto {4} le lettere già pubblicate. Le allego l'indice. Cordiali saluti, Bruno</i>",
+        [(["disponibilità", "disponibile"], "disponibilità"), (["cambiamento", "cambiazione"], "cambiamento"), (["fattibile", "fattivo"], "fattibile"),
+         (["riguardanti", "riguardati"], "riguardanti"), (["rileggendo", "releggendo"], "rileggendo")]),
+    hB=("Forma la parola richiesta.",
+        [("trasferire → il nome", "il trasferimento"), ("realizzare → l'aggettivo (che si può…)", "realizzabile"),
+         ("curioso → il nome", "la curiosità")]),
+    watch=[("È inpossibile finire in tre mesi.", "È <b>impossibile</b> finire in tre mesi.", "<i>in-</i> → <i>im-</i> prima di <i>p, b, m</i>."),
+           ("La difficilità è trovare le fonti.", "La <b>difficoltà</b> è trovare le fonti.", "nome irregolare."),
+           ("Devo refare l'indice.", "Devo <b>rifare</b> l'indice.", "il prefisso è <i>ri-</i>.")],
+    write=("Scrivi una mail formale a un professore, a un capo o a un esperto: presenta un progetto che vorresti realizzare, spiega perché è interessante e fattibile e chiedi un consiglio.",
+           "Gentile…, vorrei proporLe…", ["almeno quattro parole con prefisso o suffisso (<i>in-, ri-, -mento, -zione, -ità, -bile</i>)",
+                                         "almeno un participio presente (<i>interessante, riguardante…</i>)", "una richiesta formale con il Lei"]),
+    cando="So proporre un progetto e capire e formare parole nuove con prefissi e suffissi.",
+    nH="Prossima unità: <i>Lasciami fare!</i> (B2 16).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 15 - Una tesi su")
