@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Reporter": "en-US-Studio-O",
+  "Lourdes": "en-US-Chirp3-HD-Gacrux",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-73": {
+   "73.1 Nothing happens, and thousands watch": "Reporter: Nothing happens, and thousands watch. Last Sunday a small public channel showed something unusual: a whole day on a bus.\nReporter: The camera sat next to the driver, and the program followed the bus from São Paulo to Florianópolis in real time. There was no host, no music and no story. It was the road that was the star.\nReporter: Slow television isn't a new genre. Over the years, channels in several countries have broadcast long train trips, boat journeys and even people knitting a sweater from start to finish. One famous program showed nothing but a log burning in a fireplace.\nReporter: So why do people watch? What viewers seem to love is the pace. Nobody shouts, nothing explodes, and you can look away for ten minutes without missing anything. Some viewers say it's the small details they enjoy: a dog asleep at a gas station, a mountain in the fog, the driver drinking his coffee at a stop.\nReporter: Not everyone is a fan, of course. One critic called it television for people who are already asleep. But the channel says the bus ride was its most popular broadcast of the year, and it is planning something even more epic for Christmas.\nLourdes: I watched every minute on my tablet! What I liked most was the rain on the window near Curitiba. At my age, it's the small things that matter.\nMrs. Lima: I had it on all day at the hostel. The guests laughed at first, but by the evening it was the guests who didn't want me to change the channel.\nBruno: Twelve hours on a bus? What I can't understand is why anyone would watch this. All that happens is that the bus stops for coffee.\nDanny: You're missing the point! What I'm going to do is a slow podcast: one hour walking down Paulista Avenue, just the sounds of the street. Subscribe if you like!",
+   "73.2 Repeat: stress in cleft sentences": "Narrator: What I love is the pace.\nNarrator: It was the road that was the star.\nNarrator: It's the small things that matter.\nNarrator: What I can't understand is why.\nNarrator: All that happens is that the bus stops.\nNarrator: What I'm going to do is a slow podcast."
+  }
+ },
+ "images": {
+  "b1-unit-73": {
+   "A": "remote control television sofa",
+   "B": "bus on highway",
+   "C": "knitting needles yarn",
+   "D": "burning log fireplace"
+  }
+ }
+}

@@ -2463,3 +2463,25 @@ def ever_words(b):
 <p class="small" style="margin:.8mm 0"><b>Careful:</b> <i>However,</i> + comma at the start of a sentence = <i>but</i> (<i>However, it didn't help.</i>). <i>Whatever!</i> alone is informal and can sound rude (= I don't care).</p>
 {_dont([("What I press, nothing happens.", "<b>Whatever</b> I press, nothing happens."), ("Whenever I will call, it crashes.", "Whenever I <b>call</b>, it crashes. (present, not will)"), ("However it takes long, I'll wait.", "<b>However long</b> it takes, I'll wait."), ("Who set it up wrote it down.", "<b>Whoever</b> set it up wrote it down."), ("The screen keeps to go black.", "The screen keeps <b>going</b> black.")])}""",
     28, """<p>Brazilians usually translate this structure word by word and end up with <i>What I press…</i> or <i>Any thing I press…</i>; the -ever word is shorter and more natural. Also check the present after <i>whenever / however long</i> when talking about the future (<i>whenever you arrive</i>, not <i>will arrive</i>). Drill: give a complaint (<i>my laptop, the printer, my neighbor's dog</i>); the student makes a sentence with an -ever word or <i>keep -ing</i>.</p>""")
+
+
+def cleft_sentences(b):
+    """B1 Unit 73: cleft sentences for emphasis: What I love is…, It's/It was … that/who…, All (that) happens is…, The thing (that) I…"""
+    b.page(f"""{b.sec("+", "Grammar reference: what I love is… · it's the… that…", "")}
+<div class="box" style="margin-top:0"><h4>PUTTING THE FOCUS ON ONE PART</h4>A cleft sentence takes a simple sentence and splits it in two, so the listener notices the <b>important part</b>. We use it to give opinions, to correct people and to sound more emphatic.<br>
+<span class="small"><i>Viewers love the pace. → <b>What viewers love is</b> the pace. · The road was the star. → <b>It was the road that</b> was the star.</i></span></div>
+{_h("1. WHAT + CLAUSE + BE + FOCUS")}
+{_tbl(["simple sentence", "cleft sentence", "note"], [
+    ["<i>I liked the rain most.</i>", "<i><b>What I liked most was</b> the rain.</i>", "<i>be</i> follows the tense of the first verb"],
+    ["<i>I can't understand why.</i>", "<i><b>What I can't understand is</b> why anyone watches it.</i>", "the focus can be a whole clause"],
+    ["<i>I'm going to record a podcast.</i>", "<i><b>What I'm going to do is</b> (to) record a podcast.</i>", "<i>What … do is</i> + infinitive (with or without <i>to</i>)"],
+    ["<i>Only the bus stops for coffee.</i>", "<i><b>All that happens is that</b> the bus stops.</i>", "<i>All</i> = the only thing"],
+    ["<i>I hate the music.</i>", "<i><b>The thing I hate is</b> the music.</i>", "also: <i>The reason… · The place… · The person…</i>"]], "8.0pt")}
+{_h("2. IT + BE + FOCUS + THAT / WHO")}
+{_tbl(["simple sentence", "cleft sentence", "use"], [
+    ["<i>The small things matter.</i>", "<i><b>It's</b> the small things <b>that</b> matter.</i>", "focus on a thing: <i>that</i>"],
+    ["<i>The guests didn't want to change the channel.</i>", "<i><b>It was</b> the guests <b>who</b> didn't want to change it.</i>", "focus on people: <i>who</i> or <i>that</i>"],
+    ["<i>I met him in Curitiba.</i>", "<i><b>It was</b> in Curitiba <b>that</b> I met him (not in São Paulo).</i>", "very useful to correct someone"]], "8.0pt")}
+<p class="small" style="margin:.8mm 0"><b>Say it:</b> put strong stress on the focus: <i>What I LOVE is the PACE. · It was the ROAD that was the star.</i></p>
+{_dont([("What I love it is the pace.", "What I love <b>is</b> the pace. (no extra <i>it</i>)"), ("Was the road that was the star.", "<b>It</b> was the road that was the star."), ("The thing what I hate is the music.", "The thing <b>(that)</b> I hate is the music."), ("It were the guests who…", "It <b>was</b> the guests who… (always <i>it is / it was</i>)"), ("What I'm going to do is a podcast record.", "What I'm going to do is <b>record a podcast</b>.")])}""",
+    28, """<p>Brazilian learners often add a second subject (<i>What I love it is…</i>) or drop <i>it</i> at the start (<i>Was the road that…</i>), because the subject can be left out in their first language. Point out that <i>it is / it was</i> never changes to <i>they are / were</i>, even with a plural focus. Drill: say a simple opinion (<i>I like the beach. · Bruno hates slow TV.</i>); the student says it again as a cleft with strong stress, first with <i>What…</i>, then with <i>It's… that…</i>.</p>""")
