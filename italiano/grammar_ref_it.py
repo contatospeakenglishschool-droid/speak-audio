@@ -2006,3 +2006,28 @@ def concordanza_tempi_b2(b):
 <p class="small" style="margin:.5mm 0">Il condizionale <b>presente</b> o il <b>futuro</b> dopo una principale al passato sono errori: non <i>diceva che arriverebbero</i>, ma <i>diceva che <b>sarebbero arrivati</b></i>.</p></div></div>
 {_dont([("Pensavo che sia finito.", "Pensavo che <b>fosse</b> finito."), ("Aveva detto che arriverebbero.", "…che <b>sarebbero arrivati</b>."), ("Credevo che il fornitore ha ricevuto…", "…che <b>avesse ricevuto</b>…"), ("Speravo che cominciamo a giugno.", "Speravo che <b>cominciassimo</b>…")])}""",
     28, """<p>Em português a concordância é parecida (<i>achava que estivesse / que tivesse recebido</i>), mas no falado o brasileiro usa indicativo (<i>achava que estava</i>), e o aluno leva isso para o italiano. Atenção ao futuro do pretérito: <i>disse que chegariam</i> → <i>ha detto che <b>sarebbero arrivati</b></i>, nunca <i>arriverebbero</i>.</p>""")
+
+
+def impersonale_avanzato_b2(b):
+    """B2 Indipendenza 14: si impersonale avanzato (ci si, si è + aggettivo plurale, tempi composti, si + modale, lo si / se ne)."""
+    fm = [("verbo riflessivo", "<b>ci si</b> + verbo (mai <i>si si</i>)", "<i><b>Ci si</b> presenta con un documento.</i>"),
+          ("<i>essere, diventare, sembrare</i> + aggettivo", "aggettivo / nome al <b>maschile plurale</b>", "<i>Dopo la firma <b>si è proprietari</b>. Alla fine <b>si è stanchi</b>.</i>"),
+          ("verbo modale", "<b>si</b> + modale + infinito", "<i><b>Si può</b> interrompere la lettura.</i>"),
+          ("modale + riflessivo", "<b>ci si</b> + modale + infinito", "<i><b>Ci si deve</b> presentare puntuali.</i>"),
+          ("con un pronome", "<b>lo / la / li si</b> · <b>se ne</b>", "<i>L'atto <b>lo si</b> legge tutto. <b>Se ne</b> parla molto.</i>")]
+    tc = [("verbo con <i>avere</i>", "<b>si è</b> + participio in <b>-o</b>", "<i>Si è lavorato molto. Si è parlato del prezzo.</i>"),
+          ("verbo con <i>essere</i>", "<b>si è</b> + participio in <b>-i</b>", "<i>Si è arrivati presto. Si è partiti tardi.</i>"),
+          ("verbo riflessivo", "<b>ci si è</b> + participio in <b>-i</b>", "<i>Ci si è trovati bene. Ci si è rivolti alla banca.</i>"),
+          ("con un oggetto (si passivante)", "accordo con l'<b>oggetto</b>", "<i>Si è firmato l'atto. Si sono pagate le imposte.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: il si impersonale avanzato", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Con il <b>si impersonale</b> parliamo di regole e procedure che valgono per <b>tutti</b>, senza dire chi fa l'azione (A2: <i>qui si paga prima</i>). Al livello B2 lo usiamo anche con i verbi riflessivi, con <i>essere</i> + aggettivo, con i modali e nei tempi composti. È molto frequente nei testi burocratici, nei regolamenti e nelle istruzioni.</div>
+{_h("1. LE FORME")}
+{_tbl(["con…", "forma", "esempio"], fm, "7.4pt", ["40mm", "50mm", None])}
+{_h("2. I TEMPI COMPOSTI: SEMPRE ESSERE")}
+{_tbl(["tipo di verbo", "forma", "esempio"], tc, "7.4pt", ["40mm", "50mm", None])}
+<div class="two"><div>{_h("3. ATTENZIONE AL PLURALE")}
+<p class="small" style="margin:.5mm 0">Il verbo resta al singolare (<i>si è</i>), ma aggettivi e participi dei verbi con <i>essere</i> vanno al <b>plurale</b>: <i>si è <b>stanchi</b>, si è <b>arrivati</b></i>. Al femminile, se si parla solo di donne: <i>si è <b>stanche</b></i>.</p></div>
+<div>{_h("4. NEL REGISTRO FORMALE")}
+<p class="small" style="margin:.5mm 0">Nei documenti si trovano anche <b>si è pregati di</b> + infinito, <b>si è tenuti a</b> + infinito (= è obbligatorio), <b>si rende noto che</b> (= si informa che).</p></div></div>
+{_dont([("Si si presenta alle dieci.", "<b>Ci si</b> presenta alle dieci."), ("Si è stanco dopo il rogito.", "Si è <b>stanchi</b> dopo il rogito."), ("Si ha firmato l'atto.", "Si <b>è</b> firmato l'atto."), ("Si deve presentarsi puntuali.", "<b>Ci si deve</b> presentare puntuali.")])}""",
+    28, """<p>O português usa <i>a gente</i> ou o <i>se</i> só com verbos não reflexivos, então o aluno não tem modelo para <i>ci si</i> (<i>a gente se apresenta</i> → <b>ci si presenta</b>) e diz <i>si si</i>. Outros pontos: o adjetivo no plural (<i>si è stanchi</i>, pois <i>a gente está cansada</i> induz ao singular), o auxiliar sempre <i>essere</i> nos tempos compostos (<i>si è firmato</i>, nunca <i>si ha</i>) e a posição do <i>ci si</i> antes do modal.</p>""")

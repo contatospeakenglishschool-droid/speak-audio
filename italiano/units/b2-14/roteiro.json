@@ -1,0 +1,21 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {"14.2": 3000},
+ "images": {
+  "it-b2-unita-14": {
+   "A": "signing contract pen document",
+   "B": "house keys hand",
+   "C": "rubber stamp document",
+   "D": "terrace apartment plants rooftops"
+  }
+ },
+ "units": {
+  "it-b2-unita-14": {
+   "14.1 Il giorno del rogito": "Narrator: Studio notarile. Promemoria per il giorno dell'atto. Il rogito: che cosa si deve sapere.\nNarrator: Gentile cliente, il giorno della firma dell'atto di compravendita ci si deve presentare allo studio con un documento d'identità valido e il codice fiscale. Si è pregati di arrivare con dieci minuti di anticipo: se una delle parti è in ritardo, l'appuntamento può slittare. Chi è sposato deve indicare il regime patrimoniale.\nNarrator: Il notaio legge l'atto ad alta voce, dall'inizio alla fine: è un obbligo di legge. Si può interrompere la lettura in qualsiasi momento per fare domande, e non si è tenuti a firmare finché tutto non è chiaro. Se una delle parti non conosce abbastanza bene l'italiano, si deve nominare un interprete.\nNarrator: Il prezzo si paga al momento della firma, con assegni circolari o con bonifico. Se ci si è rivolti a una banca per il mutuo, di solito il funzionario della banca firma l'atto di mutuo lo stesso giorno. Le imposte si versano tramite il notaio, che si occupa anche della registrazione e della trascrizione dell'atto.\nNarrator: Una volta firmato l'atto, si è proprietari a tutti gli effetti e, di solito, si ricevono le chiavi. Chi chiede le agevolazioni prima casa si impegna a trasferire la residenza nel comune entro diciotto mesi. Per qualsiasi dubbio, ci si può rivolgere alla segreteria dello studio.",
+   "14.2 Ripeti": "Narrator: Ci si deve presentare con un documento.\nNarrator: Si è pregati di arrivare in anticipo.\nNarrator: Si può interrompere la lettura.\nNarrator: Non si è tenuti a firmare subito.\nNarrator: Ci si è rivolti a una banca.\nNarrator: Dopo la firma si è proprietari."
+  }
+ }
+}
