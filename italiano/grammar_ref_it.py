@@ -2058,3 +2058,30 @@ def formazione_parole_b2(b):
 <p class="small" style="margin:.5mm 0">Alcune forme sono irregolari: <i>difficile → la difficoltà, facile → la facilità, fare → fattibile</i>. Non tutti i verbi hanno un participio presente usato: in caso di dubbio, usa <i>che</i> + verbo.</p></div></div>
 {_dont([("È inpossibile.", "È <b>impossibile</b>."), ("La difficilità è grande.", "La <b>difficoltà</b> è grande."), ("Devo refare l'indice.", "Devo <b>rifare</b> l'indice."), ("La cambiazione è difficile.", "Il <b>cambiamento</b> è difficile.")])}""",
     28, """<p>O português ajuda muito (<i>-mento, -ção, -dade, -vel, in-, des-</i>), e o aluno pode deduzir: <i>-ção → -zione, -dade → -tà, -vel → -bile</i>. Os erros vêm da transferência literal: <i>des-</i> vira <i>s-</i> ou <i>dis-</i> (<i>descontente → scontento</i>), <i>re-</i> vira <i>ri-</i> (<i>refazer → rifare</i>), e as formas irregulares (<i>dificuldade → difficoltà</i>). Lembrar também o <i>im-</i> antes de <i>p/b</i> e as consoantes dobradas (<i>possibilità, leggibile</i>).</p>""")
+
+
+def lasciare_vedere_sentire_b2(b):
+    """B2 Indipendenza 16: lasciare + infinito; vedere / sentire + infinito; pronomi, agente con a, accordo del participio."""
+    fm = [("<b>lasciare</b> + infinito", "permettere", "<i><b>Lasciami fare.</b> Non <b>lasciarla cadere</b>!</i>"),
+          ("<b>vedere</b> + infinito", "percepire con gli occhi", "<i>Ho <b>visto partire</b> un furgone.</i>"),
+          ("<b>sentire</b> + infinito", "percepire con le orecchie", "<i>Ho <b>sentito</b> qualcuno <b>trascinare</b> scatoloni.</i>")]
+    pr = [("verbo coniugato", "pronome <b>prima</b> del verbo", "<i><b>La</b> lascio portare. <b>L'</b>ho sentito arrivare.</i>"),
+          ("imperativo (tu, noi, voi)", "pronome <b>attaccato</b>", "<i>Lascia<b>mi</b> fare! Lasciate<b>mi</b> cucinare.</i>"),
+          ("imperativo negativo / infinito", "attaccato o prima", "<i>Non lasciar<b>la</b> cadere = Non <b>la</b> lasciare cadere.</i>"),
+          ("con un oggetto dell'infinito", "chi fa l'azione con <b>a</b>", "<i>Lascia portare la scatola <b>a Davide</b>. → <b>Gliela</b> lascio portare.</i>")]
+    ex = [("<b>lascia stare</b>", "non toccare, non preoccuparti", "<i>Lascia stare, faccio io.</i>"),
+          ("<b>lascia perdere</b>", "non insistere, rinuncia", "<i>Lascia perdere, non ne vale la pena.</i>"),
+          ("<b>lasciarsi andare</b>", "rilassarsi, non controllarsi", "<i>Ogni tanto bisogna lasciarsi andare.</i>"),
+          ("<b>far vedere / far sapere</b>", "mostrare / informare (B1)", "<i>Fammi vedere. Ti faccio sapere.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: lasciare, vedere, sentire + infinito", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Come <i>fare</i> + infinito (B1), anche <b>lasciare</b>, <b>vedere</b> e <b>sentire</b> reggono direttamente un infinito, senza preposizione. Con <i>vedere</i> e <i>sentire</i> l'infinito descrive un'azione <b>completa</b> che percepiamo; con <i>vedere / sentire</i> + <b>che</b> + imperfetto l'azione è <b>in corso</b>: <i>ho visto Davide <b>che portava</b> una scatola</i>.</div>
+{_h("1. LE FORME")}
+{_tbl(["verbo", "significato", "esempio"], fm, "7.4pt", ["40mm", "36mm", None])}
+{_h("2. DOVE VA IL PRONOME?")}
+{_tbl(["con…", "regola", "esempio"], pr, "7.4pt", ["40mm", "40mm", None])}
+<div class="two"><div>{_h("3. L'ACCORDO DEL PARTICIPIO")}
+<p class="small" style="margin:.5mm 0">Con <b>lo, la, li, le</b> prima di <i>avere</i> il participio si accorda: <i>la signora? <b>L'ho vista</b> uscire · i vicini? <b>Li ho sentiti</b> salire</i>. Con <i>mi, ti, ci, vi</i> l'accordo è facoltativo: <i>ti ho visto / vista</i>.</p></div>
+<div>{_h("4. ESPRESSIONI UTILI")}
+{_tbl(["espressione", "significato", "esempio"], ex, "7pt", ["24mm", "26mm", None])}</div></div>
+{_dont([("Lascia io fare.", "<b>Lasciami</b> fare."), ("Lascio portarla a Davide.", "<b>La</b> lascio portare a Davide."), ("Ho sentito lui arrivare.", "<b>L'ho sentito</b> arrivare."), ("Le ho visto partire.", "Le ho <b>viste</b> partire.")])}""",
+    28, """<p>O brasileiro fala <i>deixa eu fazer, deixa eu ver</i> e traduz <i>lascia io fare</i>: em italiano é sempre o pronome átono, <b>lasciami fare / fammi vedere</b>. Também <i>vi ele sair</i> vira <i>ho visto lui uscire</i>: o natural é <b>l'ho visto uscire</b>, com o pronome antes do auxiliar e a concordância do particípio (<i>l'ho vista, li ho sentiti</i>). Atenção à posição: <i>la lascio portare</i>, nunca <i>lascio portarla</i>.</p>""")
