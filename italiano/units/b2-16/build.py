@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 16 "Lasciami fare!" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 16", audio_json=os.path.join(HERE, "audio_it-b2-unita-16.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-16", "16.1 Lasciami fare!", "16.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="16", title="Lasciami fare!", subtitle="Il trasloco · <b>lasciare, vedere, sentire + infinito</b>",
+    cover=[("SAI FARE", "offrire e rifiutare aiuto, raccontare che cosa hai visto e sentito"),
+           ("LINGUA", "lasciami fare · l'ho vista entrare · ho sentito arrivare"),
+           ("PRONUNCIA", "l'accento con i pronomi: <i>LA-scia-mi</i>")],
+    t1="il trasloco",
+    start=["Guarda la foto. Quante volte hai cambiato casa nella tua vita?", "Che cosa ti piace e che cosa odi di un trasloco?",
+           "Chi ti aiuterebbe a traslocare?"],
+    kw=[("cambiare casa con tutte le proprie cose", "il trasloco"), ("una grande scatola di cartone", "lo scatolone"),
+        ("un veicolo per trasportare mobili e merci", "il furgone"), ("lo spazio davanti alle porte, a ogni piano delle scale", "il pianerottolo"),
+        ("tirare per terra qualcosa di pesante", "trascinare"), ("preparare la tavola per mangiare", "apparecchiare")],
+    use_words=["Che cosa metteresti nel primo scatolone?", "Che rapporto hai con i tuoi vicini di pianerottolo?"],
+    n1=["A: <i>il pianerottolo</i> = patamar do andar · <i>trascinare</i> = arrastar · <i>apparecchiare</i> = pôr a mesa.", "Ripresa: il rogito (B2 14) e la sfoglia promessa dalla Signora Rossi a Pasqua (B2 07)."],
+    aims=["Lasciami fare!: il trasloco · Parliamone", "lasciare / vedere / sentire + infinito · pronomi e accordo",
+          "Il trasloco · ripeti (16.2) · l'accento con i pronomi", "Il biglietto di Júlia alla Signora Rossi · trasforma · scrittura (150–200 parole)"],
+    story="Sabato 1° luglio 2028. Júlia porta le prime cose nella casa nuova: Marco ha noleggiato un furgone, Davide porta gli scatoloni (libri di architettura). La Signora Rossi, che dalle otto sente trascinare scatoloni e ha visto partire il furgone, chiede che cosa succede. Júlia confessa: ha comprato casa. Rossi lo sapeva già (a Pasqua Bruno è arrossito; la settimana scorsa ha visto Júlia entrare dal notaio). Per il contratto: «lasciami fare, ne parliamo con calma». Poi cucina per tutti e insegnerà la sfoglia nella cucina nuova.",
+    prob="O brasileiro diz <i>deixa eu fazer / deixa eu ver</i> e traduz <s>lascia io fare</s> → <b>lasciami fare, fammi vedere</b>. Outros erros: 1) <i>vi ela entrar</i> → <s>ho visto lei entrare</s> → <b>l'ho vista entrare</b> (pronome átono + concordância); 2) posição: <s>lascio portarla</s> → <b>la lascio portare</b>; 3) quem faz a ação vem com <b>a</b>: <i>lascia portare la scatola <b>a</b> Davide</i>.",
+    real="Chi cambia casa in Italia deve dichiarare il <b>cambio di residenza</b> all'anagrafe del comune entro 20 giorni; poi la polizia locale può controllare che si abiti davvero lì. Nel centro storico di Bologna c'è una <b>ZTL</b>: per il furgone del trasloco serve un permesso.",
+    tr=("Lasciami fare!", "Ripeti: lasciare, vedere, sentire"),
+    gist=("Júlia trasloca. Ascolta. Che cosa succede?",
+          ["la Signora Rossi scopre che Júlia ha comprato casa", "Júlia e Marco litigano per il trasloco", "la Signora Rossi chiede a Júlia di restare"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Marco ha noleggiato un furgone.", "V"), ("Nella scatola di Davide ci sono vestiti.", "F"),
+             ("La Signora Rossi sente rumori dalle otto.", "V"), ("Júlia le aveva già detto del trasloco.", "F"),
+             ("La Signora Rossi ha visto Júlia entrare da un notaio.", "V"), ("Per pranzo mangiano un panino.", "F")]),
+    talk2=["Júlia ha fatto bene ad aspettare per dirlo alla Signora Rossi?", "Come reagisce la Signora Rossi? Te lo aspettavi?",
+           "Che cosa vuol dire «Chi trasloca deve mangiare»?"],
+    n2=["B: 2 libri di architettura · 4 voleva dirlo la sera · 6 la Signora Rossi cucina per tutti.", "Talk2: a Pasqua (B2 07) Bruno aveva quasi rivelato il segreto; la sfoglia ora sarà nella cucina nuova di Júlia."],
+    gref="lasciare_vedere_sentire_b2",
+    t4="lasciami fare, l'ho vista entrare",
+    pA=("Completa con la forma giusta di lasciare, vedere o sentire.",
+        [("Signora, mi ___ (lasciare, Lei) almeno apparecchiare!", "lasci"), ("Dalle otto ___ (sentire, io) qualcuno trascinare scatoloni.", "sento"),
+         ("La Signora Rossi? L'ho ___ (vedere) uscire poco fa.", "vista"), ("I vicini del terzo piano? Li ho ___ (sentire) litigare.", "sentiti"),
+         ("Davide, non ___ (lasciare) cadere la scatola!", "lasciare")]),
+    pAw="30mm",
+    pB=[("Davide, ", ["lasciami", "lascia io"], "lasciami", " fare!"),
+        ("La scatola? ", ["La lascio portare", "Lascio portarla"], "La lascio portare", " a Davide."),
+        ("Il furgone? ", ["L'ho visto", "Ho visto lui"], "L'ho visto", " partire.")],
+    rule="<b>Lasciare, vedere, sentire</b> + infinito, senza preposizione. Il pronome va <b>prima</b> del verbo coniugato (<i>la lascio portare, l'ho sentito arrivare</i>) o <b>attaccato</b> all'imperativo (<i>lasciami fare</i>). Se l'infinito ha un oggetto, chi fa l'azione va con <b>a</b>: <i>lascia portare la scatola a Davide</i>. Con <i>lo, la, li, le</i> il participio si accorda: <i>l'ho vista entrare</i>.",
+    use=["Che cosa non lasci mai fare agli altri?", "Che cosa hai visto succedere nella tua strada ultimamente?",
+         "Che rumori senti arrivare dai vicini?", "Da ragazzo, che cosa ti lasciavano fare i tuoi genitori?",
+         "Hai mai visto qualcuno fare una cosa incredibile? Racconta."],
+    n4="A: 1 imperativo con Lei: <i>mi lasci</i> · 3–4 accordo con <i>l', li</i>. B: pronome prima o attaccato.",
+    t5="il trasloco",
+    fl=(["offrire aiuto", "rifiutare con gentilezza", "insistere", "riferire che cosa hai visto o sentito"],
+        ["Lascia, faccio io! · Ti do una mano?", "Lascia stare, grazie. · Non si disturbi.",
+         "Lasciami fare! · Non se ne parla!", "Ho visto arrivare… · Ho sentito qualcuno…"]),
+    pron=("Con i pronomi attaccati l'accento non si sposta: <i>LA-scia-mi, LA-scia-la, la-SCIA-te-mi, FAM-mi</i>. La parola diventa più lunga, ma la sillaba forte resta la stessa.",
+          "Ascolta e ripeti. Poi leggi: «Lasciatemi cucinare! Lasciala lì e vieni a tavola.»"),
+    task=("Il trasloco: l'insegnante è un vicino o un parente troppo gentile che vuole aiutare in tutto; lo studente trasloca e vuole fare da solo. Poi si scambiano i ruoli. Alla fine raccontate che cosa avete visto e sentito durante il trasloco.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Ti do una mano?</li><li>Lascia, porto io!</li><li>Che cosa c'è qui dentro?</li><li>Dove la metto?</li><li>Hai sentito quel rumore?</li><li>Chi hai visto passare?</li></ul>",
+          "Vicino: Lasciami portare… · Fammi vedere… Studente: Lascia stare, grazie! · Lasciami fare da solo. Nel racconto: Ho visto cadere… · Ho sentito qualcuno… Correggere <i>lascia io</i> e <i>ho visto lui</i>."),
+    talk5=["Hai un vicino come la Signora Rossi? Com'è il rapporto?", "Quando è giusto lasciar fare agli altri, anche se tu sapresti fare meglio?"],
+    n5=["Insistere sull'accento: <i>LA-scia-mi</i>, non <i>la-scia-MI</i>.", "Nel racconto pretendere almeno due <i>vedere / sentire</i> + infinito con pronome e accordo."],
+    hA=("Il biglietto di Júlia alla Signora Rossi, la sera. Scegli la forma giusta.",
+        "<i>Cara Signora Rossi, grazie di cuore per il pranzo! Quando stamattina L'ho {0} uscire sul pianerottolo, ho avuto paura: avrei dovuto dirglielo prima. Grazie anche per il contratto: come mi ha chiesto, {1}. E quando L'ho {2} cantare in cucina, mi sono commossa. Davide, poi, L'ha {3} ridere per tutto il pranzo! Per la sfoglia, mi {4} sapere quando è libera. Un abbraccio, Júlia</i>",
+        [(["vista", "visto"], "vista"), (["La lascio fare", "lascio Lei fare"], "La lascio fare"), (["sentita", "sentito"], "sentita"),
+         (["fatta", "fatto"], "fatta"), (["faccia", "lasci"], "faccia")]),
+    hB=("Sostituisci la persona con un pronome.",
+        [("Ho visto la Signora Rossi uscire.", "L'ho vista uscire."), ("Lascia parlare Davide!", "Lascialo parlare!"),
+         ("Abbiamo sentito i vicini arrivare.", "Li abbiamo sentiti arrivare.")]),
+    watch=[("Lascia io fare!", "<b>Lasciami</b> fare!", "pronome attaccato all'imperativo."),
+           ("Ho visto lei entrare.", "<b>L'ho vista</b> entrare.", "pronome prima e accordo."),
+           ("Lascio portarla a Davide.", "<b>La lascio</b> portare a Davide.", "pronome prima di <i>lasciare</i>.")],
+    write=("Racconta un trasloco o un cambiamento importante (casa, città, lavoro): che cosa hai visto e sentito il primo giorno, chi ti ha aiutato, che cosa hai lasciato fare agli altri.",
+           "Il giorno del trasloco…", ["almeno due <i>vedere / sentire</i> + infinito (<i>ho visto arrivare…</i>)",
+                                      "almeno un <i>lasciare</i> + infinito con pronome (<i>l'ho lasciato fare</i>)", "un participio accordato (<i>l'ho vista, li ho sentiti</i>)"]),
+    cando="So offrire e rifiutare aiuto e raccontare che cosa ho visto e sentito con lasciare / vedere / sentire + infinito.",
+    nH="Prossima unità: <i>Un grande uomo, un uomo grande</i> (B2 17).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 16 - Lasciami fare")

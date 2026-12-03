@@ -1,0 +1,25 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux"
+ },
+ "pauses": {"16.2": 3000},
+ "images": {
+  "it-b2-unita-16": {
+   "A": "moving boxes apartment",
+   "B": "man carrying cardboard box",
+   "C": "apartment stairwell landing",
+   "D": "rolling pin pasta dough"
+  }
+ },
+ "units": {
+  "it-b2-unita-16": {
+   "16.1 Lasciami fare!": "Narrator: Sabato 1° luglio, mattina. Júlia comincia a portare le prime cose nella casa nuova. Marco ha noleggiato un furgone, e Davide, il vicino, aiuta con gli scatoloni.\nMarco: Júlia, lascia stare quella scatola, è pesantissima! Lasciala portare a Davide.\nDavide: Eh, grazie, Marco... Va bene, la porto io. Ma che cosa c'è dentro, mattoni?\nJúlia: Libri di architettura. Piano, Davide, non lasciarla cadere!\nNarrator: Sul pianerottolo, la porta della Signora Rossi si apre.\nSignora Rossi: Buongiorno, ragazzi. Sono le dieci e dalle otto sento qualcuno trascinare scatoloni per le scale. E poco fa ho visto partire un furgone. Júlia, che cosa succede?\nJúlia: Signora... Glielo volevo dire stasera, davvero. Ho comprato casa. Una casa con la terrazza, non lontano da qui.\nSignora Rossi: Ah... Lo sapevo, sai? A Pasqua ho visto Bruno diventare tutto rosso quando parlavamo di case. E la settimana scorsa ti ho vista entrare in uno studio notarile.\nJúlia: Mi dispiace, Signora. Non volevo che lo sapesse così. E per il contratto, per l'affitto...\nSignora Rossi: Non pensarci adesso. Per il contratto lasciami fare: ne parliamo con calma.\nJúlia: Lei è troppo gentile. Mi sono trovata benissimo qui, in questi anni.\nSignora Rossi: Lo so, cara. Su, adesso lasciatemi fare una cosa: preparo il pranzo per tutti. Chi trasloca deve mangiare.\nMarco: Signora, non si disturbi, mangiamo un panino...\nSignora Rossi: Un panino? Non se ne parla! Lasciatemi cucinare. E tu, Júlia, la sfoglia te la insegno lo stesso: nella tua cucina nuova.\nJúlia: Allora mi lasci almeno apparecchiare.\nSignora Rossi: Questo sì. Davide, fammi vedere quella scatola... Ma è pesantissima! Lasciala lì e vieni a tavola.",
+   "16.2 Ripeti": "Narrator: Lasciami fare!\nNarrator: Lasciala portare a Davide.\nNarrator: Non lasciarla cadere!\nNarrator: Ho visto partire un furgone.\nNarrator: Sento qualcuno trascinare scatoloni.\nNarrator: Ti ho vista entrare in uno studio notarile."
+  }
+ }
+}
