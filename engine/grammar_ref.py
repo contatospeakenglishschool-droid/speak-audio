@@ -2506,3 +2506,21 @@ def rather_time_past(b):
 <p class="small" style="margin:.8mm 0"><b>Remember:</b> the verb looks past, but the time is <b>now</b>: <i>It's time we left</i> = we should leave now. With <i>be</i>, people say <i>I'd rather it was…</i> in conversation (<i>were</i> is more formal).</p>
 {_dont([("I'd rather you don't post it.", "I'd rather you <b>didn't post</b> it."), ("I'd rather that he send me messages.", "I'd rather he <b>sent</b> me messages."), ("It's time to you go.", "It's time <b>you went</b>. / It's time <b>for you to go</b>."), ("It's time we leave.", "It's time we <b>left</b>."), ("I'd rather to stay home.", "I'd rather <b>stay</b> home.")])}""",
     28, """<p>Brazilian learners expect a present or a subjunctive after these expressions and say <i>I'd rather you don't…</i> or <i>It's time we leave</i>. Show that the past form here does not mean past time: it makes the sentence softer (with <i>would rather</i>) or stronger (with <i>it's about time</i>). Drill: give a situation (<i>your neighbor plays loud music · your friend is always late</i>); the student answers with <i>I'd rather he/she didn't…</i> and <i>It's time he/she…</i>.</p>""")
+
+
+def mixed_conditionals(b):
+    """B1 Unit 75: mixed conditionals: past condition → present result (If I had…, I would… now); present condition → past result (If I were…, I would have…)."""
+    b.page(f"""{b.sec("+", "Grammar reference: mixed conditionals", "")}
+<div class="box" style="margin-top:0"><h4>WHEN THE PAST AND THE PRESENT MEET</h4>In Unit 49 we used the third conditional for an imagined past with a past result. Sometimes the condition and the result are in <b>different times</b>. Then we <b>mix</b> the second and the third conditional.<br>
+<span class="small"><b>Reality:</b> <i>Carol didn't practice with real people (past), so she isn't fluent (now).</i> → <i>If she <b>had practiced</b> with real people, she <b>would be</b> more fluent now.</i></span></div>
+{_h("1. PAST CONDITION → PRESENT RESULT")}
+{_tbl(["if clause (past)", "result (now)", "the reality"], [
+    ["<b>If</b> + had + past participle<br><i>If I <b>hadn't moved</b> into a hostel,</i>", "<b>would</b> + base form<br><i>I <b>wouldn't speak</b> half as well.</i>", "<i>I moved there, so I speak well now.</i>"],
+    ["<i>If I <b>had started</b> earlier,</i>", "<i>I'<b>d be</b> fluent now.</i>", "<i>I started late, so I'm not fluent.</i>"]], "8.0pt")}
+{_h("2. PRESENT CONDITION → PAST RESULT")}
+{_tbl(["if clause (always / in general)", "result (past)", "the reality"], [
+    ["<b>If</b> + past simple<br><i>If he <b>weren't</b> so patient,</i>", "<b>would have</b> + past participle<br><i>I <b>would have given up</b> months ago.</i>", "<i>He is patient, so I didn't give up.</i>"],
+    ["<i>If I <b>weren't</b> so shy,</i>", "<i>I'<b>d have joined</b> the club months ago.</i>", "<i>I'm shy, so I didn't join.</i>"]], "8.0pt")}
+<p class="small" style="margin:.8mm 0"><b>Careful with 'd:</b> <i>If I<b>'d</b> started</i> = <i>had</i> (after <i>if</i>) · <i>I<b>'d</b> be</i> = <i>would</i> (in the result). Time words help: <i>now, today, still</i> (present result) · <i>yesterday, months ago, last year</i> (past result). <i>If I were you, I'd…</i> stays a second conditional (advice).</p>
+{_dont([("If I would have studied, I would speak.", "If I <b>had studied</b>, I would speak."), ("If I had started earlier, I would have been fluent now.", "…, I <b>would be</b> fluent now."), ("If she wasn't shy, she would join yesterday.", "…, she <b>would have joined</b> yesterday."), ("If I didn't move to Brazil, I wouldn't speak Portuguese now.", "If I <b>hadn't moved</b>…, I wouldn't speak… now.")])}""",
+    28, """<p>The usual mistake is to put <i>would</i> in the if clause (<i>If I would have…</i>), or to keep the whole sentence in one time when the meaning changes. Always ask two questions: <i>When is the condition? When is the result?</i> Drill: give a true fact about the student's life (<i>You took English classes at school. · You live in…</i>); the student makes a mixed conditional: <i>If I hadn't…, I wouldn't… now.</i></p>""")

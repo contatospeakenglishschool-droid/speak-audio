@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Carol": "en-US-Chirp3-HD-Leda",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-75": {
+   "75.1 Two learners, one call": "Narrator: Carol calls Danny from Orlando. She wants to practice before her trip to São Paulo.\nCarol: Danny! I've been practicing my greetings all morning. How are you?\nDanny: Hi Carol! Pretty good. How's the app going?\nCarol: Slowly. I've been using it for almost a year now, and I can still hardly say a word when people talk fast. If I had practiced with real people from the start, I'd be much more fluent now.\nDanny: Don't be so hard on yourself. You can already get by in a café. That's a lot.\nCarol: Maybe. What about you? Your course finishes this month, right?\nDanny: On December nineteenth, with an oral exam. I'm a bit nervous. The grammar is so complicated. The verbs have a different ending for every person!\nCarol: But your Portuguese has come a long way. Ana says you talk to the guests at the hostel in Portuguese now.\nDanny: That's true. Honestly, if I hadn't moved into a hostel, I wouldn't speak half as well. Mrs. Lima only answers me in Portuguese! And Bruno taught me all the slang. Some of it I can't repeat in class.\nCarol: Ha! Well, Leo is my secret teacher. He sends me voice messages with new words every day, and I correct his English homework.\nDanny: That's a great deal.\nCarol: It is! If he weren't so patient, I would have given up months ago.\nDanny: I know the feeling. If I weren't so shy, I would have joined the conversation club at school months ago. So what's the most challenging part for you?\nCarol: The pronunciation. Some sounds are completely alien to me. Those nasal sounds... I sound like I have a cold.\nDanny: Same here! At first I couldn't even pronounce the name of my own street.\nCarol: OK, here's my plan. I'm going to speak only Portuguese at Christmas.\nDanny: Then I'll be your translator. But if I were you, I'd master one sentence first: Can you say that more slowly, please?\nCarol: Perfect. See you on the twentieth!",
+   "75.2 Repeat: I'd and I'd": "Narrator: If I'd started earlier, I'd be fluent now.\nNarrator: If I hadn't moved, I wouldn't speak so well.\nNarrator: If he weren't so patient, I'd have given up.\nNarrator: If I weren't so shy, I'd have joined the club.\nNarrator: How do you say that in English?\nNarrator: Can you say that more slowly, please?"
+  }
+ },
+ "images": {
+  "b1-unit-75": {
+   "A": "dictionary open book study",
+   "B": "woman video call laptop",
+   "C": "flashcards study words"
+  }
+ }
+}
