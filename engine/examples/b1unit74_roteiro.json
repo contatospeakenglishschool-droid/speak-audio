@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Rafa": "en-US-Chirp3-HD-Umbriel",
+  "Beto": "en-US-Chirp3-HD-Iapetus",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-74": {
+   "74.1 Uncle Beto is online": "Narrator: Saturday morning in the hostel kitchen. Bruno is looking at his phone.\nDanny: You look worried. What's up?\nBruno: Uncle Beto has signed up for social media. He created a profile on Thursday, and he's already sent friend requests to everyone in the family.\nDanny: That's nice! He wants to stay in touch before his trip.\nBruno: Nice? He comments on everything I post. Look. My running photo: \"Too thin! Eat more meat!\" My sunset photo: \"Where is your jacket?\" And he tagged me in a picture of me at six years old, in a sailor suit.\nDanny: Ha! That one has forty likes.\nBruno: Exactly. It's time he learned how this works. I'd rather he sent me private messages.\nMrs. Lima: Good morning, boys. Bruno, about the photo you posted yesterday...\nBruno: The one with Pipoca after our run?\nMrs. Lima: Yes. I'd rather you didn't post Pipoca's photos where strangers can see them. He isn't a celebrity. And a man I don't know asked if he was for sale!\nBruno: Sorry, Mrs. Lima. I'll change the settings so only my friends can see.\nMrs. Lima: Thank you, dear. Your uncle commented on it, by the way. Three times.\nRafa: Morning! Hey Bruno, can you share the band's new page? We launched it on Monday and we only have twelve followers.\nBruno: Twelve? Who are they?\nRafa: Me, the band, my brother... and your uncle. Actually, he's our biggest fan. He wrote: \"It's about time this band played in Porto Alegre!\"\nDanny: Bruno, maybe it's time you stopped complaining. Your uncle just wants to be part of your life.\nBruno: You're right. But I'd still rather he didn't tag me in old photos.\nNarrator: That evening, Bruno gets a voice message.\nBeto: Bruno, it's your uncle. The young woman at the store taught me everything about this app. And Danny sent me a message about the tags. OK, OK, no more old photos. But it's time you called your old uncle! And tell Rafa I want a band T-shirt.",
+   "74.2 Repeat: I'd rather and it's time": "Narrator: I'd rather you didn't.\nNarrator: I'd rather he sent me a message.\nNarrator: It's time he learned.\nNarrator: It's about time.\nNarrator: It's time to log off.\nNarrator: Would you rather I called you?"
+  }
+ },
+ "images": {
+  "b1-unit-74": {
+   "A": "hand holding smartphone scrolling",
+   "B": "senior man using smartphone",
+   "C": "band playing on stage"
+  }
+ }
+}

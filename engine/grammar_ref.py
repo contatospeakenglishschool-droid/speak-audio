@@ -2485,3 +2485,24 @@ def cleft_sentences(b):
 <p class="small" style="margin:.8mm 0"><b>Say it:</b> put strong stress on the focus: <i>What I LOVE is the PACE. · It was the ROAD that was the star.</i></p>
 {_dont([("What I love it is the pace.", "What I love <b>is</b> the pace. (no extra <i>it</i>)"), ("Was the road that was the star.", "<b>It</b> was the road that was the star."), ("The thing what I hate is the music.", "The thing <b>(that)</b> I hate is the music."), ("It were the guests who…", "It <b>was</b> the guests who… (always <i>it is / it was</i>)"), ("What I'm going to do is a podcast record.", "What I'm going to do is <b>record a podcast</b>.")])}""",
     28, """<p>Brazilian learners often add a second subject (<i>What I love it is…</i>) or drop <i>it</i> at the start (<i>Was the road that…</i>), because the subject can be left out in their first language. Point out that <i>it is / it was</i> never changes to <i>they are / were</i>, even with a plural focus. Drill: say a simple opinion (<i>I like the beach. · Bruno hates slow TV.</i>); the student says it again as a cleft with strong stress, first with <i>What…</i>, then with <i>It's… that…</i>.</p>""")
+
+
+def rather_time_past(b):
+    """B1 Unit 74: would rather + subject + past (wishes about other people's actions), it's (about / high) time + subject + past, it's time to."""
+    b.page(f"""{b.sec("+", "Grammar reference: I'd rather you didn't · it's time you…", "")}
+<div class="box" style="margin-top:0"><h4>PAST FORM, PRESENT MEANING</h4>After <b>would rather + another person</b> and after <b>it's time + a person</b>, we use the <b>past simple</b>, but we are talking about <b>now or the future</b>. The past form makes the request softer and more polite.<br>
+<span class="small"><i>I'd rather you <b>didn't post</b> Pipoca's photos. (now / from now on) · It's time he <b>learned</b> how this works.</i></span></div>
+{_h("1. WOULD RATHER: ME OR SOMEONE ELSE?")}
+{_tbl(["structure", "example", "note"], [
+    ["<b>'d rather</b> + base form (same person)", "<i>I'd rather <b>stay</b> home tonight. · I'd rather <b>not</b> share my location.</i>", "Unit 15: no <i>to</i>"],
+    ["<b>'d rather</b> + other person + <b>past</b>", "<i>I'd rather he <b>sent</b> me private messages.</i>", "a wish about someone else's action"],
+    ["<b>'d rather</b> + other person + <b>didn't</b>", "<i>I'd rather you <b>didn't tag</b> me in old photos.</i>", "a polite way to say <i>please don't</i>"],
+    ["question", "<i><b>Would you rather I called</b> you later?</i>", "offering a choice"]], "8.0pt")}
+{_h("2. IT'S TIME… · IT'S ABOUT TIME… · IT'S HIGH TIME…")}
+{_tbl(["structure", "example", "meaning"], [
+    ["<b>it's time to</b> + base form", "<i>It's time <b>to log</b> off and go to bed.</i>", "the right moment (general)"],
+    ["<b>it's time</b> + person + <b>past</b>", "<i>It's time you <b>called</b> your old uncle!</i>", "this should happen now"],
+    ["<b>it's about time / it's high time</b> + person + past", "<i>It's about time this band <b>played</b> in Porto Alegre!</i>", "it's late: it should happen soon (often a complaint)"]], "8.0pt")}
+<p class="small" style="margin:.8mm 0"><b>Remember:</b> the verb looks past, but the time is <b>now</b>: <i>It's time we left</i> = we should leave now. With <i>be</i>, people say <i>I'd rather it was…</i> in conversation (<i>were</i> is more formal).</p>
+{_dont([("I'd rather you don't post it.", "I'd rather you <b>didn't post</b> it."), ("I'd rather that he send me messages.", "I'd rather he <b>sent</b> me messages."), ("It's time to you go.", "It's time <b>you went</b>. / It's time <b>for you to go</b>."), ("It's time we leave.", "It's time we <b>left</b>."), ("I'd rather to stay home.", "I'd rather <b>stay</b> home.")])}""",
+    28, """<p>Brazilian learners expect a present or a subjunctive after these expressions and say <i>I'd rather you don't…</i> or <i>It's time we leave</i>. Show that the past form here does not mean past time: it makes the sentence softer (with <i>would rather</i>) or stronger (with <i>it's about time</i>). Drill: give a situation (<i>your neighbor plays loud music · your friend is always late</i>); the student answers with <i>I'd rather he/she didn't…</i> and <i>It's time he/she…</i>.</p>""")
