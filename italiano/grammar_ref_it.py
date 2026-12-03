@@ -2031,3 +2031,30 @@ def impersonale_avanzato_b2(b):
 <p class="small" style="margin:.5mm 0">Nei documenti si trovano anche <b>si è pregati di</b> + infinito, <b>si è tenuti a</b> + infinito (= è obbligatorio), <b>si rende noto che</b> (= si informa che).</p></div></div>
 {_dont([("Si si presenta alle dieci.", "<b>Ci si</b> presenta alle dieci."), ("Si è stanco dopo il rogito.", "Si è <b>stanchi</b> dopo il rogito."), ("Si ha firmato l'atto.", "Si <b>è</b> firmato l'atto."), ("Si deve presentarsi puntuali.", "<b>Ci si deve</b> presentare puntuali.")])}""",
     28, """<p>O português usa <i>a gente</i> ou o <i>se</i> só com verbos não reflexivos, então o aluno não tem modelo para <i>ci si</i> (<i>a gente se apresenta</i> → <b>ci si presenta</b>) e diz <i>si si</i>. Outros pontos: o adjetivo no plural (<i>si è stanchi</i>, pois <i>a gente está cansada</i> induz ao singular), o auxiliar sempre <i>essere</i> nos tempos compostos (<i>si è firmato</i>, nunca <i>si ha</i>) e a posição do <i>ci si</i> antes do modal.</p>""")
+
+
+def formazione_parole_b2(b):
+    """B2 Indipendenza 15: formazione delle parole (prefissi in-, dis-, s-, ri-; suffissi -mento, -zione, -ità, -bile) e participio presente."""
+    pre = [("<b>in-</b> (<b>im-</b> prima di <i>p, b, m</i>; <b>il-, ir-</b> prima di <i>l, r</i>)", "il contrario", "<i>utile → <b>in</b>utile · possibile → <b>im</b>possibile · realizzabile → <b>ir</b>realizzabile</i>"),
+           ("<b>dis-</b>", "il contrario, separare", "<i>onesto → <b>dis</b>onesto · fare → <b>dis</b>fare · occupato → <b>dis</b>occupato</i>"),
+           ("<b>s-</b>", "il contrario, togliere", "<i>contento → <b>s</b>contento · coprire → <b>s</b>coprire · fortuna → <b>s</b>fortuna</i>"),
+           ("<b>ri-</b>", "di nuovo", "<i>leggere → <b>ri</b>leggere · cominciare → <b>ri</b>cominciare · fare → <b>ri</b>fare</i>")]
+    suf = [("verbo → nome", "<b>-mento</b> (maschile)", "<i>cambiare → il cambia<b>mento</b> · trasferire → il trasferi<b>mento</b></i>"),
+           ("verbo → nome", "<b>-zione</b> (femminile)", "<i>emigrare → l'emigra<b>zione</b> · iscrivere → l'iscri<b>zione</b></i>"),
+           ("aggettivo → nome", "<b>-ità / -tà</b> (femminile)", "<i>possibile → la possibil<b>ità</b> · curioso → la curios<b>ità</b></i>"),
+           ("verbo → aggettivo", "<b>-bile</b> (= che si può…)", "<i>leggere → leggi<b>bile</b> · fare → fatti<b>bile</b> · disporre → disponi<b>bile</b></i>")]
+    pp = [("<b>-are → -ante</b>", "<i>emigrare → emigr<b>ante</b> · insegnare → insegn<b>ante</b> · interessare → interess<b>ante</b></i>"),
+          ("<b>-ere / -ire → -ente</b>", "<i>dipendere → dipend<b>ente</b> · partire → part<b>ente</b> · seguire → segu<b>ente</b></i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: la formazione delle parole", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Con i <b>prefissi</b> (prima della parola) e i <b>suffissi</b> (dopo la radice) l'italiano crea parole nuove da parole che conosci già. Se conosci il meccanismo, capisci molte parole senza dizionario: <i>realizzare → realizzabile → irrealizzabile</i>.</div>
+{_h("1. I PREFISSI")}
+{_tbl(["prefisso", "significato", "esempi"], pre, "7.4pt", ["46mm", "30mm", None])}
+{_h("2. I SUFFISSI")}
+{_tbl(["da… a…", "suffisso", "esempi"], suf, "7.4pt", ["30mm", "40mm", None])}
+<div class="two"><div>{_h("3. IL PARTICIPIO PRESENTE")}
+{_tbl(["forma", "esempi"], pp, "7.4pt", ["30mm", None])}
+<p class="small" style="margin:.5mm 0">Si usa soprattutto come <b>nome</b> (<i>un emigrante, l'insegnante</i>) o come <b>aggettivo</b> (<i>un tema interessante</i>). Nei testi formali ha valore di verbo: <i>volumi <b>riguardanti</b> l'emigrazione</i> = che riguardano.</p></div>
+<div>{_h("4. ATTENZIONE")}
+<p class="small" style="margin:.5mm 0">Alcune forme sono irregolari: <i>difficile → la difficoltà, facile → la facilità, fare → fattibile</i>. Non tutti i verbi hanno un participio presente usato: in caso di dubbio, usa <i>che</i> + verbo.</p></div></div>
+{_dont([("È inpossibile.", "È <b>impossibile</b>."), ("La difficilità è grande.", "La <b>difficoltà</b> è grande."), ("Devo refare l'indice.", "Devo <b>rifare</b> l'indice."), ("La cambiazione è difficile.", "Il <b>cambiamento</b> è difficile.")])}""",
+    28, """<p>O português ajuda muito (<i>-mento, -ção, -dade, -vel, in-, des-</i>), e o aluno pode deduzir: <i>-ção → -zione, -dade → -tà, -vel → -bile</i>. Os erros vêm da transferência literal: <i>des-</i> vira <i>s-</i> ou <i>dis-</i> (<i>descontente → scontento</i>), <i>re-</i> vira <i>ri-</i> (<i>refazer → rifare</i>), e as formas irregulares (<i>dificuldade → difficoltà</i>). Lembrar também o <i>im-</i> antes de <i>p/b</i> e as consoantes dobradas (<i>possibilità, leggibile</i>).</p>""")

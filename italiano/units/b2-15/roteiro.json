@@ -1,0 +1,24 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Professoressa": "it-IT-Chirp3-HD-Vindemiatrix",
+  "Chiara": "it-IT-Chirp3-HD-Achernar"
+ },
+ "pauses": {"15.2": 3000},
+ "images": {
+  "it-b2-unita-15": {
+   "A": "student library books studying",
+   "B": "old handwritten letters",
+   "C": "professor office bookshelves desk",
+   "D": "bologna portico arcade"
+  }
+ },
+ "units": {
+  "it-b2-unita-15": {
+   "15.1 Una tesi su...": "Narrator: Martedì 27 giugno, Dipartimento di Storia, in via Zamboni. Bruno ha un appuntamento con la professoressa durante l'orario di ricevimento: deve scegliere l'argomento della tesi.\nProfessoressa: Avanti! Si accomodi. Allora, ha pensato a un argomento?\nBruno: Sì, professoressa. Vorrei scrivere sull'emigrazione italiana in Brasile. Sono brasiliano, e da noi ci sono milioni di discendenti di italiani.\nProfessoressa: È un tema molto interessante, ma così è troppo ampio. Per una tesi triennale è praticamente irrealizzabile: ci vorrebbero anni.\nBruno: Ah... Quindi devo ricominciare da capo?\nProfessoressa: No, no, non si scoraggi. Bisogna solo restringere il campo. Che cosa la incuriosisce di più?\nBruno: Le persone, direi. Chi partiva, le famiglie che restavano... come vivevano il cambiamento.\nProfessoressa: Allora le propongo una cosa fattibile: le lettere degli emigranti. Sono fonti affascinanti, e molte sono già pubblicate. Potrebbe analizzare un gruppo di lettere scritte dal Brasile alla fine dell'Ottocento.\nBruno: Lettere... E le posso trovare in biblioteca?\nProfessoressa: Molte sì. Le darò una bibliografia con alcuni volumi riguardanti l'emigrazione veneta, che fu la più numerosa. Mi raccomando: niente copia e incolla da internet. E la tesi deve essere leggibile, non un elenco di date.\nBruno: Certo. E... lei sarebbe disponibile a fare da relatrice?\nProfessoressa: Se mi porta un indice entro la fine di luglio, volentieri.\nNarrator: Fuori dal dipartimento, Chiara lo aspetta.\nChiara: Allora? Com'è andata? Hai una faccia...\nBruno: All'inizio ero scontento: ha detto che la mia idea era irrealizzabile. Poi però mi ha dato un'idea migliore: le lettere degli emigranti.\nChiara: Ma è bellissimo! E poi anche tu sei un emigrante, no? Sei la persona giusta.\nBruno: Un emigrante che studia altri emigranti... Chissà se fra cento anni qualcuno studierà le mie lettere.\nChiara: Le tue lettere? Ma se mandi solo messaggi vocali a tua madre!",
+   "15.2 Ripeti": "Narrator: possibile, impossibile, la possibilità.\nNarrator: realizzabile, irrealizzabile.\nNarrator: leggere, rileggere, leggibile.\nNarrator: cambiare, il cambiamento.\nNarrator: emigrare, l'emigrazione, l'emigrante.\nNarrator: Così è praticamente irrealizzabile."
+  }
+ }
+}
