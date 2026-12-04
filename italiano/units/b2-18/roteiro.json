@@ -1,0 +1,21 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {"18.2": 3000},
+ "images": {
+  "it-b2-unita-18": {
+   "A": "tourist suitcase old town street",
+   "B": "newspaper on table",
+   "C": "key lock box door",
+   "D": "people discussion meeting table"
+  }
+ },
+ "units": {
+  "it-b2-unita-18": {
+   "18.1 Caro direttore": "Narrator: Lettere al direttore, martedì 11 luglio. Il centro storico non è un albergo.\nNarrator: Caro direttore, siamo un gruppo di residenti di un condominio del centro storico. Le scriviamo dal momento che la situazione nel nostro palazzo è diventata difficile: su dodici appartamenti, cinque sono ormai affittati ai turisti per pochi giorni.\nNarrator: In primo luogo, la vita quotidiana è cambiata: valigie sulle scale a tutte le ore, chiavi in cassette accanto al portone, vicini che cambiano ogni due giorni. Inoltre, a fronte di un aumento continuo degli affitti brevi, le famiglie e gli studenti non trovano più casa a prezzi accettabili.\nNarrator: Non siamo contro il turismo, che porta lavoro e ricchezza alla città. Ciononostante, crediamo che un quartiere senza residenti perda la sua anima: chiudono le botteghe, aprono negozi di souvenir. D'altra parte, capiamo i proprietari: un affitto turistico rende di più e dà meno pensieri.\nNarrator: Pertanto chiediamo al Comune regole chiare: un numero massimo di alloggi turistici per palazzo e più controlli. Infine, invitiamo i proprietari a riflettere, affinché il centro resti un luogo dove si vive, e non solo un posto dove si dorme. Seguono le firme.",
+   "18.2 Ripeti": "Narrator: Le scriviamo dal momento che la situazione è difficile.\nNarrator: In primo luogo, la vita quotidiana è cambiata.\nNarrator: Inoltre, le famiglie non trovano più casa.\nNarrator: Ciononostante, crediamo che il quartiere perda la sua anima.\nNarrator: Pertanto, chiediamo regole chiare.\nNarrator: Affinché il centro resti un luogo dove si vive."
+  }
+ }
+}

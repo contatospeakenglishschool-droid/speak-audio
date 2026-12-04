@@ -2113,3 +2113,27 @@ def posizione_aggettivo_b2(b):
 {_tbl(["aggettivo", "forme"], fb, "7.2pt", ["22mm", None])}
 {_dont([("È un bello film.", "È un <b>bel</b> film."), ("Ho visto un italiano film.", "Ho visto un film <b>italiano</b>."), ("Una molto bella serata.", "Una serata <b>molto bella</b>."), ("Il regista è un uomo grande (= eccezionale).", "…è un <b>grande uomo</b>.")])}""",
     28, """<p>Aqui o português ajuda muito: <i>grande homem / homem grande, pobre rapaz / rapaz pobre, velho amigo, diversas pessoas / pessoas diversas, certa coisa / coisa certa</i> funcionam igual. Os erros são as formas curtas (<i>un bello film</i> → <b>un bel film</b>, <i>un buono film</i> → <b>un buon film</b>), a nacionalidade antes do nome e <i>molto</i> + adjetivo antes do nome.</p>""")
+
+
+def connettivi_formali_b2(b):
+    """B2 Indipendenza 18: connettivi del testo argomentativo formale (causa, conseguenza, contrasto, aggiunta, ordine, scopo, confronto)."""
+    cn = [("<b>ordine</b>", "in primo luogo, in secondo luogo, infine", "<i><b>In primo luogo</b>, la vita quotidiana è cambiata.</i>"),
+          ("<b>aggiunta</b>", "inoltre, per di più, oltretutto", "<i><b>Inoltre</b>, le famiglie non trovano casa.</i>"),
+          ("<b>causa</b>", "dal momento che, dato che, poiché, in quanto (+ ind.)", "<i>Le scriviamo <b>dal momento che</b> la situazione è difficile.</i>"),
+          ("<b>conseguenza</b>", "pertanto, di conseguenza, per cui", "<i><b>Pertanto</b> chiediamo regole chiare.</i>"),
+          ("<b>contrasto</b>", "ciononostante, tuttavia, eppure, d'altra parte", "<i><b>Ciononostante</b>, crediamo che il quartiere perda la sua anima.</i>"),
+          ("<b>concessione</b>", "nonostante, sebbene, benché (+ cong.)", "<i><b>Sebbene</b> il turismo porti lavoro, il centro si svuota.</i>"),
+          ("<b>scopo</b>", "affinché (+ cong.), al fine di (+ inf.)", "<i>Scriviamo <b>affinché</b> il centro resti vivo.</i>"),
+          ("<b>confronto</b>", "a fronte di (+ nome), rispetto a", "<i><b>A fronte di</b> un aumento degli affitti brevi…</i>")]
+    rg = [("quindi, perciò", "pertanto, di conseguenza"), ("però lo stesso", "ciononostante, tuttavia"), ("siccome, visto che", "dal momento che, poiché"),
+          ("anche", "inoltre, per di più"), ("perché (scopo)", "affinché, al fine di")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: i connettivi formali", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>I <b>connettivi</b> collegano le frasi e mostrano il ragionamento: perché, quindi, nonostante che cosa, con quale scopo. In un <b>testo argomentativo</b> (lettera al giornale, mail formale, relazione) servono a presentare il problema, aggiungere argomenti, ammettere un'obiezione e arrivare a una proposta.</div>
+{_h("1. I CONNETTIVI PER FUNZIONE")}
+{_tbl(["funzione", "connettivi", "esempio"], cn, "7.2pt", ["22mm", "58mm", None])}
+<div class="two"><div>{_h("2. QUOTIDIANO → FORMALE")}
+{_tbl(["nella conversazione", "nello scritto formale"], rg, "7.2pt", ["36mm", None])}</div>
+<div>{_h("3. ATTENZIONE")}
+<p class="small" style="margin:.5mm 0"><b>Congiuntivo</b> dopo <i>nonostante, sebbene, benché, affinché</i>: <i>affinché il centro <b>resti</b></i>. <b>Siccome</b> va solo all'inizio della frase. <b>Pertanto, ciononostante, inoltre</b> all'inizio vogliono la virgola. <b>A fronte di</b> + nome (<i>a fronte dell'aumento</i>).</p></div></div>
+{_dont([("Nonostante è caro, lo affittano.", "Nonostante <b>sia</b> caro…"), ("Scriviamo affinché il Comune interviene.", "…affinché il Comune <b>intervenga</b>."), ("A fronte l'aumento dei prezzi…", "<b>A fronte dell'</b>aumento…"), ("Le famiglie se ne vanno, siccome i prezzi salgono.", "<b>Siccome</b> i prezzi salgono, le famiglie se ne vanno.")])}""",
+    28, """<p>O português ajuda: <i>pertanto</i> = portanto, <i>dal momento che</i> = já que, <i>affinché</i> = a fim de que, <i>a fronte di</i> = diante de. Os erros são o indicativo depois de <i>nonostante, sebbene, affinché</i> (no português falado também se usa indicativo), <i>siccome</i> no meio da frase e o falso amigo <i>eppure</i> (= mesmo assim, não «e também»). Pedir ao aluno que sublinhe os conectores da carta antes da tabela.</p>""")
