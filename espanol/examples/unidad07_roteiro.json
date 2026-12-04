@@ -1,0 +1,30 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {"07.2": 2500, "07.3": 3000},
+ "units": {
+  "es-a1-unidad-07": {
+   "07.1 Diálogo": "Narradora: Diálogo uno.\nLucía: Pedro, ¿qué haces los fines de semana?\nPedro: Corro en el parque y cocino. ¿Y tú?\nLucía: Yo bailo salsa y leo mucho.\nNarradora: Diálogo dos.\nSofía: Pedro, ¿escuchas música en español?\nPedro: Sí, escucho música mexicana. ¿Y tú?\nSofía: Yo escribo un blog sobre México.\nPedro: ¿Un blog? ¡Qué interesante!\nNarradora: Diálogo tres.\nPedro: Doña Carmen, ¿qué hace usted los domingos?\nDoña Carmen: Camino en el parque y como con mi familia. ¿Y usted?\nPedro: Yo nado en una alberca cerca de aquí.\nDoña Carmen: ¡Qué bien!",
+   "07.2 Repite palabras": "Narradora: escribir\nNarradora: bailar\nNarradora: leer\nNarradora: cocinar\nNarradora: nadar\nNarradora: correr\nNarradora: escuchar música\nNarradora: caminar",
+   "07.3 Repite frases": "Narradora: ¿Qué haces los fines de semana?\nNarradora: Corro en el parque.\nNarradora: Bailo salsa y leo mucho.\nNarradora: Escribo un blog.\nNarradora: ¿Qué hace usted los domingos?\nNarradora: Nado en una alberca."
+  }
+ },
+ "images": {
+  "es-a1-unidad-07": {
+   "A": "woman writing notebook desk",
+   "B": "couple dancing salsa",
+   "C": "man reading book park",
+   "D": "man cooking kitchen",
+   "E": "swimmer pool",
+   "F": "man running park",
+   "G": "woman headphones music",
+   "H": "people walking park"
+  }
+ }
+}
