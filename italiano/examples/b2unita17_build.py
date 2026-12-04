@@ -1,0 +1,86 @@
+# Speak! Indipendenza B2 - Unità 17 "Un grande uomo, un uomo grande" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 17", audio_json=os.path.join(HERE, "audio_it-b2-unita-17.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-17", "17.1 Un grande uomo", "17.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="17", title='<span style="font-size:.74em">Un grande uomo, un uomo grande</span>', subtitle="Cinema all'aperto · <b>la posizione dell'aggettivo</b>",
+    cover=[("SAI FARE", "parlare di un film, consigliarlo o criticarlo"),
+           ("LINGUA", "un grande uomo · un vecchio amico · un bel film"),
+           ("PRONUNCIA", "le forme brevi: <i>un bel film, un gran film</i>")],
+    t1="il cinema",
+    start=["Guarda la foto. Quando sei andato al cinema l'ultima volta?", "Preferisci il cinema, la televisione o lo streaming? Perché?",
+           "Qual è un film che hai visto più di una volta?"],
+    kw=[("la persona che dirige un film", "il regista"), ("la storia raccontata in un film o in un libro", "la trama"),
+        ("il personaggio principale", "il protagonista"), ("fare una parte in un film o a teatro", "recitare"),
+        ("il testo scritto in basso sullo schermo", "i sottotitoli"), ("un articolo che giudica un film o un libro", "la recensione")],
+    use_words=["Preferisci i film doppiati o con i sottotitoli?", "Leggi le recensioni prima di scegliere un film?"],
+    n1=["A: <i>il regista</i> = diretor · <i>la trama</i> = enredo · <i>recitare</i> = atuar (falso amigo de <i>recitar</i>).", "Ripresa: la terrazza nuova di Júlia (B2 16) e i vecchi amici del gruppo."],
+    aims=["Un grande uomo: dopo il film · Parliamone", "posizione dell'aggettivo · cambio di significato · forme brevi bel, buon, gran",
+          "Il critico · ripeti (17.2) · le forme brevi", "La recensione di Chiara · spiega la differenza · scrittura (150–200 parole)"],
+    story="Giovedì 6 luglio 2028, sera, Piazza Maggiore: cinema all'aperto. Júlia, Davide, Bruno e Chiara hanno visto un vecchio film in bianco e nero (titolo non detto): tre ore, un povero contadino che perde tutto e ricomincia. Chiara e Bruno entusiasti («un gran film», «un grande uomo»); Davide si lamenta (lungo, sedie scomode, «la schiena di un uomo vecchio»). Proposta: sabato film sulla nuova terrazza di Júlia; sceglie Davide, ma niente film d'azione americani; il proiettore lo porta lui.",
+    prob="Aqui o português ajuda: <i>grande homem / homem grande, pobre rapaz / rapaz pobre, velho amigo, diversas pessoas / pessoas diversas</i> funcionam igual. Os erros são outros: 1) formas curtas: <s>un bello film</s> → <b>un bel film</b>, <s>un buono attore</s> → <b>un buon attore</b>; 2) nacionalidade antes: <s>un americano film</s> → <b>un film americano</b>; 3) <s>una molto bella serata</s> → <b>una serata molto bella</b>; 4) falso amigo: <i>recitare</i> = atuar.",
+    real="Ogni estate, da giugno ad agosto, la Cineteca di Bologna proietta film (spesso grandi classici restaurati) su un maxischermo in <b>Piazza Maggiore</b>, con ingresso gratuito: è <i>Sotto le stelle del Cinema</i>. In Italia i film stranieri sono quasi sempre <b>doppiati</b>.",
+    tr=("Un grande uomo", "Ripeti: prima o dopo?"),
+    gist=("Quattro amici escono dal cinema all'aperto. Ascolta. Di che cosa parlano?",
+          ["del film che hanno appena visto", "del prezzo dei biglietti", "di un attore che hanno incontrato"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Il film è in bianco e nero.", "V"), ("Secondo Davide, il film era corto.", "F"),
+             ("Il protagonista è un contadino che perde tutto.", "V"), ("Júlia non aveva mai visto l'attore principale.", "F"),
+             ("A Bruno è piaciuta la musica.", "V"), ("Sabato vedranno un film d'azione americano.", "F")]),
+    talk2=["Chi ha ragione: Chiara e Bruno o Davide? Perché?", "Ti piacciono i film vecchi in bianco e nero?",
+           "Che film proporresti per la serata sulla terrazza di Júlia?"],
+    n2=["B: 2 tre ore, «lungo» · 4 l'aveva visto in diversi film · 6 niente film d'azione americani.", "Gist: «un uomo grande e grosso» (Davide) vs «un grande uomo» (Bruno): partire da qui per la grammatica."],
+    gref="posizione_aggettivo_b2",
+    t4="un grande uomo, un uomo grande",
+    pA=("Metti nome e aggettivo nell'ordine giusto, con la forma giusta.",
+        [("Il protagonista è ___ (uomo / grande = eccezionale).", "un grande uomo"), ("Non aveva soldi: era ___ (uomo / povero = senza soldi).", "un uomo povero"),
+         ("Davide è ___ (amico / vecchio = da tanti anni).", "un vecchio amico"), ("Ho visto quell'attore in ___ (film / diverso = parecchi).", "diversi film"),
+         ("Che serata! Abbiamo visto ___ (film / bello).", "un bel film")]),
+    pAw="34mm",
+    pB=[("È l'", ["unico film", "film unico"], "unico film", " che ho visto due volte."),
+        ("Ieri ho visto un ", ["film italiano", "italiano film"], "film italiano", " molto bello."),
+        ("Che ", ["serata molto bella", "molto bella serata"], "serata molto bella", "!")],
+    rule="Di solito l'aggettivo va <b>dopo</b> il nome e lo distingue (<i>un film americano</i>); <b>prima</b> descrive in modo soggettivo (<i>una bella serata</i>). Colori, nazionalità, forma, participi e aggettivi con <i>molto</i> vanno sempre dopo. Alcuni cambiano significato: <i>un <b>grande</b> uomo</i> (eccezionale) / <i>un uomo <b>grande</b></i> (alto). Davanti al nome: <b>bel, buon, gran</b>.",
+    use=["Chi è, per te, un grande uomo o una grande donna? Perché?", "Hai un vecchio amico che vedi ancora? Da quanto lo conosci?",
+         "Qual è l'unico film che riguarderesti sempre?", "Ti ricordi un bel film visto in un posto speciale?",
+         "In quale situazione ti sei sentito una persona diversa?"],
+    n4="A: 1 eccezionale · 2 senza soldi · 5 <i>bel</i>. B: 2–3 sempre dopo il nome.",
+    t5="il critico",
+    fl=(["consigliare un film", "criticare", "descrivere i personaggi", "dare un giudizio"],
+        ["È un gran film! · Te lo consiglio.", "È un po' lento. · La trama non sta in piedi.",
+         "Il protagonista è un povero… · un uomo…", "Gli do quattro stelle su cinque. · Da vedere!"]),
+    pron=("Davanti al nome <i>bello, buono, grande</i> perdono la fine: <i>un bel film, un buon attore, un gran film</i>. Pronuncia il gruppo come una sola parola, senza pausa: <i>un-bel-FILM, un-gran-FILM</i>.",
+          "Ascolta e ripeti. Poi leggi: «Per me è un gran film, con un bel finale.»"),
+    task=("Il critico: lo studente racconta un film (o una serie) che ama o che odia; l'insegnante è un critico con l'opinione opposta. Discutete, poi date le stelle. Poi si scambiano i ruoli.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Di che cosa parla?</li><li>Chi è il protagonista?</li><li>Com'è la regia?</li><li>E la musica?</li><li>Quante stelle gli dai?</li><li>Lo consiglieresti?</li></ul>",
+          "Studente: È un gran film, il protagonista è un povero… Critico: Ma che dici? È un film lungo e lento… Pretendere almeno due coppie con cambio di significato. Correggere <i>un bello film</i>."),
+    talk5=["Meglio un film doppiato o in lingua originale con i sottotitoli? Perché?", "Un film può cambiare il modo di pensare di una persona? Hai un esempio?"],
+    n5=["Pretendere almeno due coppie con cambio di significato (<i>grande uomo / uomo grande</i>).", "Correggere <i>un bello film</i> e <i>una molto bella serata</i>."],
+    hA=("La recensione di Chiara sul suo profilo. Scegli la forma giusta.",
+        "<i>Ieri sera in Piazza Maggiore abbiamo visto un {0} in bianco e nero. Il protagonista è un {1}: perde tutto, ma non si arrende mai. L'attore l'avevo già visto in {2}, ma qui sembra un'altra persona. È l'{3} che ho guardato senza toccare il telefono. Solo Davide si è lamentato: per lui era lungo e lento. Ma Davide è un {4} e lo perdoniamo. Quattro stelle su cinque!</i>",
+        [(["bel film", "bello film"], "bel film"), (["grande uomo", "uomo grande"], "grande uomo"), (["diversi film", "film diversi"], "diversi film"),
+         (["unico film", "film unico"], "unico film"), (["vecchio amico", "amico vecchio"], "vecchio amico")]),
+    hB=("Spiega la differenza con parole tue.",
+        [("un povero ragazzo / un ragazzo povero", "un ragazzo sfortunato / un ragazzo senza soldi"),
+         ("diverse persone / persone diverse", "molte persone / persone differenti"),
+         ("un caro amico / un ristorante caro", "un amico a cui vuoi bene / un ristorante che costa molto")]),
+    watch=[("È un bello film.", "È un <b>bel</b> film.", "forma breve davanti al nome."),
+           ("Ho visto un italiano film.", "Ho visto un <b>film italiano</b>.", "la nazionalità va dopo."),
+           ("Una molto bella serata.", "Una <b>serata molto bella</b>.", "<i>molto</i> + aggettivo dopo il nome.")],
+    write=("Scrivi la recensione di un film o di una serie che hai visto: trama, personaggi, regia, musica e il tuo giudizio con le stelle.",
+           "Ieri ho visto…", ["almeno tre aggettivi prima del nome e tre dopo",
+                              "almeno due coppie con cambio di significato (<i>grande, povero, vecchio, diverso, unico…</i>)", "una forma breve (<i>bel, buon, gran</i>)"]),
+    cando="So parlare di un film e usare la posizione dell'aggettivo per cambiarne il significato.",
+    nH="Prossima unità: <i>Caro direttore</i> (B2 18).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 17 - Un grande uomo, un uomo grande")
