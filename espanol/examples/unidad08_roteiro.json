@@ -1,0 +1,30 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {"08.2": 2500, "08.3": 3000},
+ "units": {
+  "es-a1-unidad-08": {
+   "08.1 Diálogo": "Narradora: Diálogo uno.\nPedro: Javier, ¿dónde está Oaxaca?\nJavier: Está en el sur de México.\nPedro: ¿Y qué hay en Oaxaca?\nJavier: Hay montañas, playas y una ciudad muy bonita.\nNarradora: Diálogo dos.\nSofía: Pedro, ¿dónde está Cancún?\nPedro: Está en el este, en el Caribe. Hay playas muy bonitas.\nSofía: ¿Cuántas playas hay?\nPedro: ¡Muchas!\nNarradora: Diálogo tres.\nPedro: Lucía, ¿cómo es Monterrey?\nLucía: Es una ciudad grande. Está en el norte, cerca de Estados Unidos.\nPedro: ¿Hay montañas?\nLucía: Sí, hay montañas muy altas. Y hay muchas empresas.",
+   "08.2 Repite palabras": "Narradora: el lago\nNarradora: el volcán\nNarradora: la pirámide\nNarradora: la ciudad\nNarradora: la selva\nNarradora: la montaña\nNarradora: el desierto\nNarradora: la playa\nNarradora: el norte, el sur, el este, el oeste, el centro",
+   "08.3 Repite frases": "Narradora: ¿Dónde está Oaxaca?\nNarradora: Está en el sur de México.\nNarradora: ¿Qué hay en Cancún?\nNarradora: Hay playas muy bonitas.\nNarradora: ¿Cuántas playas hay?\nNarradora: ¿Cómo es Monterrey?"
+  }
+ },
+ "images": {
+  "es-a1-unidad-08": {
+   "A": "lake reflection mountains",
+   "B": "volcano mexico popocatepetl",
+   "C": "pyramid teotihuacan",
+   "D": "mexico city skyline",
+   "E": "tropical jungle",
+   "F": "mountains landscape",
+   "G": "desert cactus landscape",
+   "H": "caribbean beach turquoise"
+  }
+ }
+}
