@@ -2585,3 +2585,27 @@ def contrast_linkers(b):
 <p class="small" style="margin:.8mm 0"><b>Remember:</b> <i>while</i> also means "at the same time" (<i>I read <b>while</b> I wait</i>); the context tells you which. After <i>unlike</i> and <i>compared with</i>, use a noun, not a sentence: <i>Unlike <b>Chicago</b>…</i>, not <i>Unlike it is cold…</i>. <i>Compared with</i> and <i>compared to</i> are both correct.</p>
 {_dont([("Unlike in Chicago is cold, here is hot.", "<b>Unlike</b> Chicago, São Paulo is hot. / Chicago is cold, <b>whereas</b> São Paulo is hot."), ("Whereas I love winter.", "I love winter, <b>whereas</b> Danny loves summer. (two parts)"), ("Compared Orlando, it's hot.", "<b>Compared with</b> Orlando, it's hot."), ("Different of you, I like snow.", "<b>Unlike</b> you, I like snow.")])}""",
     28, """<p>Brazilian learners often say <i>different of</i> and know <i>while</i> only for time. Show the two families: <i>whereas / while</i> + two sentences; <i>unlike / compared with</i> + a noun. Drill: give two places (<i>Chicago and São Paulo in December · your city and the beach</i>); the student makes one sentence with each word. Accept <i>while</i> and <i>whereas</i> both; <i>whereas</i> sounds more written.</p>""")
+
+
+def three_part_phrasal(b):
+    """B1 Unit 79: three-part phrasal verbs (verb + particle + preposition): inseparable, object after the preposition, -ing after it."""
+    b.page(f"""{b.sec("+", "Grammar reference: three-part phrasal verbs", "")}
+<div class="box" style="margin-top:0"><h4>VERB + PARTICLE + PREPOSITION</h4>Some phrasal verbs have <b>three parts</b>. The three parts always stay <b>together</b>, and the object goes <b>after</b> the last word. After the preposition, use a <b>noun, a pronoun</b> or a <b>verb + -ing</b>.<br>
+<span class="small"><i>I <b>ran out of</b> time. · I couldn't <b>keep up with</b> her. · I'm <b>looking forward to</b> seeing you.</i></span></div>
+{_h("1. COMMON THREE-PART PHRASAL VERBS")}
+{_tbl(["phrasal verb", "meaning", "example"], [
+    ["<b>run out of</b>", "have no more of something", "<i>I <b>ran out of</b> time, so I bought a pie.</i>"],
+    ["<b>catch up on</b> / <b>catch up with</b>", "get the latest news / meet someone again", "<i>I want to <b>catch up on</b> your news. · Let's <b>catch up with</b> Rafa.</i>"],
+    ["<b>get along with</b>", "have a good relationship", "<i>Danny <b>gets along with</b> everyone.</i>"],
+    ["<b>come up with</b>", "think of (an idea, a plan)", "<i>He <b>came up with</b> a great idea.</i>"],
+    ["<b>keep up with</b>", "go at the same speed as", "<i>I can't <b>keep up with</b> her Portuguese.</i>"],
+    ["<b>put up with</b>", "accept something unpleasant", "<i>How do you <b>put up with</b> this heat?</i>"],
+    ["<b>cut down on</b>", "eat, drink or do less of", "<i>I'm going to <b>cut down on</b> dessert.</i>"],
+    ["<b>look forward to</b>", "feel happy about a future event", "<i>I'm <b>looking forward to</b> New Year's Eve.</i>"]], "7.9pt")}
+{_h("2. GRAMMAR")}
+{_tbl(["rule", "example"], [
+    ["the object goes at the end (never in the middle)", "<i>I <b>came up with</b> it.</i> ✗ <i>I came it up with.</i>"],
+    ["after the preposition: verb + <b>-ing</b>", "<i>I'm looking forward to <b>seeing</b> you.</i> ✗ <i>to see you</i>"],
+    ["questions: the preposition often goes at the end", "<i>What did he <b>come up with</b>? · Who do you <b>get along with</b>?</i>"]], "8.0pt")}
+{_dont([("I'm looking forward to see you.", "I'm looking forward to <b>seeing</b> you."), ("We ran out the milk.", "We ran out <b>of</b> milk."), ("I can't put up this heat.", "I can't put up <b>with</b> this heat."), ("She came an idea up with.", "She <b>came up with</b> an idea.")])}""",
+    28, """<p>Review two-part phrasal verbs first (A2 Unit 46: <i>take off, put out, come in</i>). Then show that three-part verbs never separate. Brazilian learners often drop the last preposition (<i>run out the milk, put up this</i>) and use the base form after <i>look forward to</i>. Drill: ask quick questions with each verb (<i>What do you often run out of? · Who do you get along with at work?</i>); the student answers with the full verb.</p>""")

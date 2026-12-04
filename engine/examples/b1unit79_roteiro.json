@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Lourdes": "en-US-Chirp3-HD-Gacrux",
+  "Carol": "en-US-Chirp3-HD-Leda",
+  "Ana": "en-US-Neural2-F",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-79": {
+   "79.1 Christmas Eve at Ana's": "Narrator: Scene one. Christmas Eve at Ana's house. Danny arrives.\nAna: Danny! Merry Christmas! Come in!\nDanny: Merry Christmas! Should I take off my shoes?\nAna: No, it's fine. You can keep them on. Everyone is in the living room.\nDanny: I brought a pie. I ran out of time, so I bought it at the bakery. I didn't bake it, sorry!\nAna: Don't worry. We never run out of food at Christmas! Grandma, this is Danny.\nLourdes: Finally! Sit down next to me, young man. I want to catch up on all your news.\nDanny: Well, I passed my Portuguese exam, and I'm still saving for my trip to the Amazon.\nLourdes: Good boy. Then we'll get along very well. Look what I came across in a drawer last week. A photo of my first Christmas in São Paulo.\nDanny: Is that you in the white dress?\nLourdes: My best dress! We didn't have a Christmas tree that year, so my husband came up with an idea. He decorated a banana plant!\nDanny: That's so creative! I love it.\nNarrator: Scene two. Later, Carol and Danny are in the kitchen.\nCarol: Danny, help me! Leo found his present and opened it before midnight. Now the snowman is singing and nobody can turn it off.\nDanny: He couldn't wait! Calm down, I'll take the batteries out later.\nCarol: And Grandma Lourdes asked me a question in Portuguese, but I couldn't keep up with her. She speaks so fast!\nDanny: Just ask her to slow down. That's what I do. How do you put up with this heat?\nCarol: I don't! I stay next to the fan. And I can't keep up with all this food. I'm going to cut down on dessert tomorrow.\nDanny: Good luck with that. Mrs. Lima made three cakes for the hostel.\nCarol: So, what are your plans for New Year's Eve?\nDanny: Everybody's coming to the hostel. Bruno, Rafa, Mrs. Lima... I'm really looking forward to it. You should come!\nCarol: I'd love to! I'm looking forward to my first New Year's in Brazil. I need to wear white, right?\nDanny: Right! Come on, it's almost midnight.\nAna: Everybody! It's midnight! Merry Christmas!",
+   "79.2 Repeat: three-part phrasal verbs": "Narrator: I ran out of time.\nNarrator: I want to catch up on all your news.\nNarrator: We'll get along very well.\nNarrator: My husband came up with an idea.\nNarrator: I couldn't keep up with her.\nNarrator: I'm really looking forward to it."
+  }
+ },
+ "images": {
+  "b1-unit-79": {
+   "A": "christmas dinner table candles",
+   "B": "old vintage photographs pile",
+   "C": "woman exercising in gym"
+  }
+ }
+}
