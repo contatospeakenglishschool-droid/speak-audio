@@ -1,0 +1,25 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Chiara": "it-IT-Chirp3-HD-Achernar"
+ },
+ "pauses": {"17.2": 3000},
+ "images": {
+  "it-b2-unita-17": {
+   "A": "open air cinema night",
+   "B": "old film reel",
+   "C": "popcorn bowl",
+   "D": "vintage film projector"
+  }
+ },
+ "units": {
+  "it-b2-unita-17": {
+   "17.1 Un grande uomo": "Narrator: Giovedì 6 luglio, sera. In Piazza Maggiore c'è il cinema all'aperto. Júlia, Davide, Bruno e Chiara hanno appena visto un vecchio film in bianco e nero.\nChiara: Allora? Vi è piaciuto? Per me è un gran film.\nDavide: Mah... bello, ma lungo. Tre ore! E il protagonista... un uomo grande e grosso che piange per tutto il film.\nBruno: Ma che dici? Il protagonista è un grande uomo! Un povero contadino che perde tutto e ricomincia da capo.\nDavide: Appunto: un povero uomo, d'accordo. Ma non era mica un uomo povero: alla fine compra mezzo paese!\nJúlia: Io ho notato una cosa: l'attore principale l'avevo già visto in diversi film, ma qui sembrava una persona diversa.\nChiara: È l'unico film in cui non parla quasi mai. Per questo è un film unico.\nBruno: E la musica! Un certo violino, alla fine... mi ha fatto venire i brividi.\nDavide: Va bene, va bene, ma una cosa è certa: le sedie erano scomodissime. Domani avrò la schiena di un uomo vecchio.\nJúlia: Davide, tu sei un vecchio amico, quindi te lo posso dire: ti lamenti sempre!\nChiara: Dai, la prossima volta scegli tu il film. Ma niente film d'azione americani!\nDavide: Allora sabato, sulla nuova terrazza di Júlia: il mio film, i miei popcorn e sedie comode.\nJúlia: La mia nuova terrazza... ancora non ci credo. Va bene, ma il proiettore lo porti tu.",
+   "17.2 Ripeti": "Narrator: un grande uomo, un uomo grande.\nNarrator: un povero uomo, un uomo povero.\nNarrator: un vecchio amico, un amico vecchio.\nNarrator: diversi film, una persona diversa.\nNarrator: l'unico film, un film unico.\nNarrator: un gran film, un bel film, un buon film."
+  }
+ }
+}

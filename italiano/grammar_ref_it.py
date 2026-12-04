@@ -2085,3 +2085,31 @@ def lasciare_vedere_sentire_b2(b):
 {_tbl(["espressione", "significato", "esempio"], ex, "7pt", ["24mm", "26mm", None])}</div></div>
 {_dont([("Lascia io fare.", "<b>Lasciami</b> fare."), ("Lascio portarla a Davide.", "<b>La</b> lascio portare a Davide."), ("Ho sentito lui arrivare.", "<b>L'ho sentito</b> arrivare."), ("Le ho visto partire.", "Le ho <b>viste</b> partire.")])}""",
     28, """<p>O brasileiro fala <i>deixa eu fazer, deixa eu ver</i> e traduz <i>lascia io fare</i>: em italiano é sempre o pronome átono, <b>lasciami fare / fammi vedere</b>. Também <i>vi ele sair</i> vira <i>ho visto lui uscire</i>: o natural é <b>l'ho visto uscire</b>, com o pronome antes do auxiliar e a concordância do particípio (<i>l'ho vista, li ho sentiti</i>). Atenção à posição: <i>la lascio portare</i>, nunca <i>lascio portarla</i>.</p>""")
+
+
+def posizione_aggettivo_b2(b):
+    """B2 Indipendenza 17: posizione dell'aggettivo; cambio di significato (grande, povero, vecchio, diverso, unico, certo, nuovo, caro, semplice); forme brevi bel/buon/gran."""
+    cs = [("<b>grande</b>", "un <b>grande</b> uomo = eccezionale", "un uomo <b>grande</b> = alto, grosso"),
+          ("<b>povero</b>", "un <b>povero</b> ragazzo = sfortunato", "un ragazzo <b>povero</b> = senza soldi"),
+          ("<b>vecchio</b>", "un <b>vecchio</b> amico = da tanti anni", "un amico <b>vecchio</b> = anziano"),
+          ("<b>diverso</b>", "<b>diversi</b> film = parecchi, vari", "persone <b>diverse</b> = differenti"),
+          ("<b>unico</b>", "l'<b>unico</b> film = il solo", "un film <b>unico</b> = speciale, irripetibile"),
+          ("<b>certo</b>", "un <b>certo</b> violino = un tale, non precisato", "una notizia <b>certa</b> = sicura"),
+          ("<b>nuovo</b>", "la mia <b>nuova</b> terrazza = un'altra, diversa da prima", "una terrazza <b>nuova</b> = appena costruita"),
+          ("<b>caro</b>", "un <b>caro</b> amico = a cui vuoi bene", "un ristorante <b>caro</b> = costoso"),
+          ("<b>semplice</b>", "un <b>semplice</b> impiegato = solo, niente di più", "un impiegato <b>semplice</b> = modesto, non complicato")]
+    fb = [("<b>bello</b>", "come l'articolo: <i>bel</i> film, <i>bell'</i>attore, <i>bello</i> spettacolo, <i>bei</i> film, <i>begli</i> attori"),
+          ("<b>buono</b>", "come <i>uno</i>: <i>buon</i> film, <i>buon'</i>idea, <i>buono</i> stipendio"),
+          ("<b>grande</b>", "<i>gran</i> davanti a consonante: un <i>gran</i> film, una <i>gran</i> serata")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: la posizione dell'aggettivo", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Di solito l'aggettivo va <b>dopo</b> il nome e lo <b>distingue</b> da altri (<i>un film italiano, una giacca rossa</i>). <b>Prima</b> del nome descrive in modo più soggettivo o affettivo (<i>una bella serata, un lungo viaggio</i>). Con alcuni aggettivi la posizione <b>cambia il significato</b>.</div>
+{_h("1. LO STESSO AGGETTIVO, DUE SIGNIFICATI")}
+{_tbl(["aggettivo", "prima del nome", "dopo il nome"], cs, "7.2pt", ["22mm", None, None])}
+<div class="two"><div>{_h("2. SEMPRE DOPO IL NOME")}
+<p class="small" style="margin:.5mm 0">colori, nazionalità, forma, materiale, participi e aggettivi con un complemento o un avverbio: <i>un film <b>americano</b>, un tavolo <b>rotondo</b>, una sedia <b>rotta</b>, un film <b>lungo tre ore</b>, una serata <b>molto bella</b></i>.</p></div>
+<div>{_h("3. DUE AGGETTIVI")}
+<p class="small" style="margin:.5mm 0">Uno prima e uno dopo, oppure tutti e due dopo con <i>e</i>: <i>un <b>bel</b> film <b>italiano</b> · un film <b>lungo e lento</b></i>.</p></div></div>
+{_h("4. LE FORME BREVI (DAVANTI AL NOME)")}
+{_tbl(["aggettivo", "forme"], fb, "7.2pt", ["22mm", None])}
+{_dont([("È un bello film.", "È un <b>bel</b> film."), ("Ho visto un italiano film.", "Ho visto un film <b>italiano</b>."), ("Una molto bella serata.", "Una serata <b>molto bella</b>."), ("Il regista è un uomo grande (= eccezionale).", "…è un <b>grande uomo</b>.")])}""",
+    28, """<p>Aqui o português ajuda muito: <i>grande homem / homem grande, pobre rapaz / rapaz pobre, velho amigo, diversas pessoas / pessoas diversas, certa coisa / coisa certa</i> funcionam igual. Os erros são as formas curtas (<i>un bello film</i> → <b>un bel film</b>, <i>un buono film</i> → <b>un buon film</b>), a nacionalidade antes do nome e <i>molto</i> + adjetivo antes do nome.</p>""")
