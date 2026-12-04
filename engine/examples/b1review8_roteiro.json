@@ -1,0 +1,29 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Ana": "en-US-Neural2-F",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Carol": "en-US-Chirp3-HD-Leda",
+  "Rafa": "en-US-Chirp3-HD-Umbriel",
+  "Hannah": "en-GB-Chirp3-HD-Kore",
+  "Uncle Beto": "en-US-Chirp3-HD-Iapetus",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-review-8": {
+   "R8.1 New Year's Eve at the hostel": "Narrator: New Year's Eve at the hostel. Everyone is wearing white.\nMrs. Lima: Come in, come in! Sit wherever you like. Carol, you look beautiful in white!\nCarol: Thank you! I brought some cookies. I didn't know if I needed to bring anything.\nMrs. Lima: You didn't need to, but thank you! Pipoca, those are not for you.\nBruno: Danny, remember to take the photo at midnight. And try not to cut off Mrs. Lima's head this time.\nDanny: That was one time!\nMrs. Lima: Bruno, I'd rather you didn't post my photos online. Or Pipoca's.\nBruno: Don't worry. Uncle Beto is the one who posts everything. He sent a voice message this morning. Happy New Year, and eat more meat!\nAna: What I love about New Year's Eve here is that everybody is outside. Unlike Christmas, it's a party for the whole street.\nRafa: And my band is finally playing for a real audience. Twenty people and a dog!\nCarol: Compared with Orlando, this is a very loud party. I love it!\nAna: So, Danny, what are your plans for next year?\nDanny: I've finally booked my trip to the Amazon! It's in February. Ten days on a river boat, and I'm going to sleep in a hammock.\nBruno: You've talked about it for months. It's about time you went!\nDanny: If I hadn't come to Brazil, I wouldn't speak Portuguese now. And I wouldn't know all of you.\nMrs. Lima: Oh, Danny. Don't make me cry before midnight.\nCarol: Are you going back to Chicago after the Amazon?\nDanny: I don't know yet. Maybe in May or so. My mom keeps asking. Whatever I decide, I'm really looking forward to next year.\nRafa: Everybody! Five minutes to midnight! Did we run out of cake?\nMrs. Lima: Never!\nDanny: OK, everybody, smile! Pipoca, look at the camera!",
+   "R8.2 Dictation: linking and weak forms": "Narrator: Number one. Remember to take the photo at midnight.\nNarrator: Number two. I'd rather you didn't post it online.\nNarrator: Number three. What I love is the music.\nNarrator: Number four. If I hadn't come, I wouldn't speak Portuguese.\nNarrator: Number five. You didn't need to bring anything.\nNarrator: Number six. I'm really looking forward to it.",
+   "R8.3 Dialogues": "Narrator: Dialogue one.\nHannah: Danny, I'm leaving tomorrow. Do I need to pay the bill now?\nDanny: You mean the check? No, you don't need to pay now. You can pay when you leave.\nHannah: Brilliant. You know, I hated the heat at first, whereas now I love it.\nDanny: And unlike most guests, you actually wore sunscreen!\nNarrator: Dialogue two.\nUncle Beto: Bruno, my phone keeps turning off!\nBruno: Try charging it, Uncle Beto. And whatever you do, don't throw the box away.\nUncle Beto: Too late. And I'd rather you didn't laugh.\nBruno: Sorry! Call me whenever you need help."
+  }
+ },
+ "pauses": {
+  "R8.2": 6000
+ },
+ "images": {
+  "b1-review-8": {
+   "I": "new year fireworks night sky"
+  }
+ }
+}
