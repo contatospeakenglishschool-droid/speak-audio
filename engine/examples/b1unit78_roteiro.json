@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Rita": "en-US-Chirp3-HD-Aoede",
+  "Carol": "en-US-Chirp3-HD-Leda",
+  "Ana": "en-US-Neural2-F",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-78": {
+   "78.1 Snowed in and a summer Christmas": "Narrator: Scene one. Saturday, December twentieth. Danny is on a video call with his mother, Rita, in Chicago.\nRita: Danny! Can you see me? Sorry, the connection is slow. We had a blizzard last night and we're snowed in.\nDanny: Snowed in? Mom, you're wearing a scarf and gloves inside the house!\nRita: The heating is on, but it's bitterly cold. It's minus fifteen with the wind chill. Look out the window. There's a blanket of snow on everything.\nDanny: It's beautiful. Here it's thirty-two degrees and I'm wearing shorts. Whereas you're drinking hot chocolate, I'm drinking coconut water.\nRita: Well, unlike you, I love winter. A blanket, the fireplace and a good movie... Your uncle Mike shoveled snow for two hours this morning, so he's staying indoors today.\nDanny: Poor Uncle Mike! So, guess what? I passed my Portuguese exam yesterday!\nRita: Danny, that's wonderful! I knew you could do it.\nDanny: Compared with my first day here, my Portuguese is a different language. The teacher said I speak like a local... a very slow local.\nRita: And how do you feel? It's your first Christmas away from home.\nDanny: A little strange. In Chicago, Christmas is cold and dark at five o'clock, while here the sun goes down at seven and people go to the beach.\nRita: Just promise me you'll stay out of the sun at noon.\nDanny: I promise. Oh, I have to go. Ana's cousin Carol arrives today, and I'm going to the airport with Ana.\nRita: Send me a photo! And keep warm... I mean, keep cool!\nNarrator: Scene two. That afternoon, at the airport.\nCarol: Ana! Danny! Oh my goodness, it's so hot! Compared with Orlando, this is a sauna.\nAna: Welcome back! But Florida is hot too, isn't it?\nCarol: Florida is warm in December, whereas São Paulo is on fire! I'm so glad I didn't bring a coat.\nDanny: My mom just called from Chicago. They're snowed in!\nCarol: Unlike your mom, I've never seen real snow. Only in movies. I've never built a snowman or thrown a snowball.\nAna: Leo has never seen snow either. He asks for snow every Christmas.\nCarol: Well, I have a present for him. A little snowman that sings! Don't tell him.\nAna: How was the flight?\nCarol: Long, but I spoke Portuguese the whole time with the woman next to me. Her English was perfect, whereas my Portuguese is... a work in progress.\nDanny: That's how I passed my exam. Talk, talk, talk!\nAna: Come on, the car is outside. My mom made lemonade, not hot chocolate!",
+   "78.2 Repeat: contrast and winter words": "Narrator: Whereas you're drinking hot chocolate, I'm drinking coconut water.\nNarrator: Unlike you, I love winter.\nNarrator: Compared with Orlando, this is a sauna.\nNarrator: It's bitterly cold.\nNarrator: We're snowed in.\nNarrator: A blizzard, a frosty morning, a foggy road."
+  }
+ },
+ "images": {
+  "b1-unit-78": {
+   "A": "snowy city street winter",
+   "B": "hot chocolate mug by fireplace",
+   "C": "pair of ice skates"
+  }
+ }
+}

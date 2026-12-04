@@ -2565,3 +2565,23 @@ def need_not_necessary(b):
 <p class="small" style="margin:.8mm 0"><b>British English (to recognize):</b> <i>You <b>needn't</b> worry.</i> = You don't need to worry. · <i>I <b>needn't have gone</b> to the airport.</i> = I went, but it wasn't necessary. Americans rarely say <i>needn't</i>: use <i>don't need to</i> and <i>didn't need to… but I did it anyway</i>. Don't confuse with <b>mustn't</b> (= it's not allowed).</p>
 {_dont([("You don't need bring a coat.", "You don't need <b>to</b> bring a coat."), ("I didn't needed it.", "I didn't <b>need</b> it."), ("You mustn't bring cash. (= it isn't necessary)", "You <b>don't need to</b> bring cash."), ("Do I need bring my passport?", "Do I need <b>to</b> bring my passport?")])}""",
     28, """<p>Brazilian learners drop <i>to</i> after <i>need</i> and use <i>mustn't</i> for "not necessary". Contrast clearly: <i>You mustn't smoke here</i> (not allowed) vs <i>You don't need to bring towels</i> (not necessary). For <i>didn't need to</i>, ask: <i>Did she do it or not?</i> The rest of the sentence gives the answer. Drill: give a travel situation (<i>a trip to the beach in January · a business trip to Chicago in winter</i>); the student says what you need to and don't need to pack.</p>""")
+
+
+def contrast_linkers(b):
+    """B1 Unit 78: contrast with whereas / while (two clauses), unlike + noun, compared with / to + noun."""
+    b.page(f"""{b.sec("+", "Grammar reference: whereas · while · unlike · compared with", "")}
+<div class="box" style="margin-top:0"><h4>TWO THINGS, TWO DIFFERENT FACTS</h4>We use these words to show a <b>contrast</b> between two people, places or things. <b>Whereas</b> and <b>while</b> join two full sentences (subject + verb). <b>Unlike</b> and <b>compared with</b> are followed by a <b>noun or pronoun</b>.<br>
+<span class="small"><i>Florida is warm in December, <b>whereas</b> São Paulo is on fire! · <b>Unlike</b> you, I love winter.</i></span></div>
+{_h("1. WHEREAS / WHILE + SENTENCE")}
+{_tbl(["position", "example", "note"], [
+    ["in the middle (with a comma)", "<i>Her English was perfect, <b>whereas</b> my Portuguese is a work in progress.</i>", "<i>whereas</i> is a little formal"],
+    ["at the start (comma after the first part)", "<i><b>Whereas</b> you're drinking hot chocolate, I'm drinking coconut water.</i>", ""],
+    ["<b>while</b> = whereas", "<i>In Chicago it's dark at five, <b>while</b> here the sun goes down at seven.</i>", "more common in speaking"]], "8.0pt")}
+{_h("2. UNLIKE / COMPARED WITH + NOUN")}
+{_tbl(["word", "example", "meaning"], [
+    ["<b>unlike</b> + noun / pronoun", "<i><b>Unlike</b> your mom, I've never seen real snow.</i>", "different from"],
+    ["<b>compared with / to</b> + noun", "<i><b>Compared with</b> Orlando, this is a sauna.</i>", "when we compare the two"],
+    ["<b>like</b> (opposite)", "<i><b>Like</b> Carol, Leo has never seen snow.</i>", "similar to"]], "8.0pt")}
+<p class="small" style="margin:.8mm 0"><b>Remember:</b> <i>while</i> also means "at the same time" (<i>I read <b>while</b> I wait</i>); the context tells you which. After <i>unlike</i> and <i>compared with</i>, use a noun, not a sentence: <i>Unlike <b>Chicago</b>…</i>, not <i>Unlike it is cold…</i>. <i>Compared with</i> and <i>compared to</i> are both correct.</p>
+{_dont([("Unlike in Chicago is cold, here is hot.", "<b>Unlike</b> Chicago, São Paulo is hot. / Chicago is cold, <b>whereas</b> São Paulo is hot."), ("Whereas I love winter.", "I love winter, <b>whereas</b> Danny loves summer. (two parts)"), ("Compared Orlando, it's hot.", "<b>Compared with</b> Orlando, it's hot."), ("Different of you, I like snow.", "<b>Unlike</b> you, I like snow.")])}""",
+    28, """<p>Brazilian learners often say <i>different of</i> and know <i>while</i> only for time. Show the two families: <i>whereas / while</i> + two sentences; <i>unlike / compared with</i> + a noun. Drill: give two places (<i>Chicago and São Paulo in December · your city and the beach</i>); the student makes one sentence with each word. Accept <i>while</i> and <i>whereas</i> both; <i>whereas</i> sounds more written.</p>""")
