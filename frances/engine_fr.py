@@ -49,7 +49,7 @@ def _fr_spacing(h):
 # Warm-up word bank (rule 2026-11-23): alphabetical order ignoring the article and accents (É, Ç must not go last).
 def bank_key(w):
     import unicodedata
-    w = re.sub(r"^(le |la |les |l'|un |une |des )", "", w.lower())
+    w = re.sub(r"^(le |la |les |l'|un |une |des |du |de la |de l')", "", w.lower())
     return unicodedata.normalize("NFD", w).encode("ascii", "ignore").decode()
 
 

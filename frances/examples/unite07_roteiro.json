@@ -1,0 +1,30 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Madame Lefèvre": "fr-FR-Studio-A",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {"07.2": 2500, "07.3": 3000},
+ "units": {
+  "fr-a1-unite-07": {
+   "07.1 Dialogue": "Narratrice: Dialogue un.\nThomas: Camila, qu'est-ce qu'on mange à midi ?\nCamila: Moi, je mange du pain et du fromage. Et toi ?\nThomas: Moi, je mange de la viande et des légumes.\nCamila: Et tu bois du vin ?\nThomas: Non ! À midi, je bois de l'eau.\nNarratrice: Dialogue deux.\nCamila: Hugo, le matin, qu'est-ce que tu manges ?\nHugo: Du pain et des fruits. Et je bois du café.\nCamila: Tu manges de la viande ?\nHugo: Non, je ne mange pas de viande. Je suis végétarien.\nNarratrice: Dialogue trois.\nMadame Lefèvre: Camila, vous aimez le poisson ?\nCamila: Oui, j'adore le poisson !\nMadame Lefèvre: Ce soir, il y a du poisson et des légumes. Bon appétit !\nCamila: Merci, madame ! Bon appétit !",
+   "07.2 Les aliments": "Narratrice: du café\nNarratrice: de l'eau\nNarratrice: du fromage\nNarratrice: des fruits\nNarratrice: des légumes\nNarratrice: du pain\nNarratrice: du poisson\nNarratrice: de la viande",
+   "07.3 Les phrases": "Narratrice: Qu'est-ce qu'on mange ?\nNarratrice: Je mange du pain et du fromage.\nNarratrice: Je bois de l'eau.\nNarratrice: Je ne mange pas de viande.\nNarratrice: J'adore le poisson.\nNarratrice: Bon appétit !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-07": {
+   "A": "baguette bread",
+   "B": "cheese platter",
+   "C": "fish fillet plate",
+   "D": "cup of coffee",
+   "E": "fresh fruit bowl",
+   "F": "steak meat plate",
+   "G": "glass of water",
+   "H": "fresh vegetables"
+  }
+ }
+}
