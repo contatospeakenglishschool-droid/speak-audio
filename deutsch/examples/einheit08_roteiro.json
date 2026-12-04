@@ -1,0 +1,18 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {"08.2": 2500, "08.3": 3000},
+ "units": {
+  "de-a1-einheit-08": {
+   "08.1 Dialog": "Narrator: Dialog eins. Im Büro.\nLena: Rafael, was machst du gern in der Freizeit?\nRafael: Ich lese gern. Und ich fahre gern Rad. Und du?\nLena: Ich tanze gern. Aber ich koche nicht gern!\nNarrator: Dialog zwei. Im Park.\nJonas: Kannst du Fußball spielen?\nRafael: Ja, natürlich! Ich bin Brasilianer!\nJonas: Und kannst du gut schwimmen?\nRafael: Nein, nicht so gut.\nNarrator: Dialog drei. Im Café.\nAylin: Rafael, sprichst du Englisch?\nRafael: Ja. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch.\nAylin: Sprichst du kein Spanisch?\nRafael: Doch! Ein bisschen.",
+   "08.2 Wiederhole Hobbys": "Narrator: Fußball spielen\nNarrator: kochen\nNarrator: lesen\nNarrator: Musik hören\nNarrator: Rad fahren\nNarrator: reisen\nNarrator: schwimmen\nNarrator: tanzen",
+   "08.3 Wiederhole Sätze": "Narrator: Ich lese gern.\nNarrator: Ich koche nicht gern.\nNarrator: Liest du gern?\nNarrator: Fährst du gern Rad?\nNarrator: Ich kann gut schwimmen.\nNarrator: Kannst du Fußball spielen?\nNarrator: Sprichst du Deutsch? Ein bisschen.\nNarrator: Sprichst du kein Spanisch? Doch!"
+  }
+ }
+}
