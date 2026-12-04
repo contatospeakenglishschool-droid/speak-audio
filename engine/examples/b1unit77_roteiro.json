@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Hannah": "en-GB-Chirp3-HD-Kore",
+  "Carol": "en-US-Chirp3-HD-Leda",
+  "Ana": "en-US-Neural2-F",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b1-unit-77": {
+   "77.1 Trainers, pants and a summer Christmas": "Narrator: Scene one. Saturday at the hostel. Hannah, a guest from Manchester, is talking to Danny in the kitchen.\nHannah: Danny, can you help me? I'm going to the beach next week, and I need to buy some trainers.\nDanny: Trainers? Oh, you mean sneakers! There's a good shoe store at the mall, near the subway station.\nHannah: Near the underground. Brilliant. I also need some new pants.\nDanny: Sure. They sell pants there too.\nHannah: Wait. Pants are underwear in England! I mean trousers.\nDanny: Ha! In America, pants are trousers. OK, sneakers and pants... I mean, trainers and trousers.\nHannah: And the shoe shop, is it on the ground floor? I don't want to wait for the lift. It's always full.\nDanny: It's on the first floor, so you don't need to take the elevator.\nHannah: The first floor? Then I do need to take the lift!\nDanny: No, no. In America, the first floor is the street level.\nHannah: That's our ground floor! No wonder I got lost in your country last year. By the way, I needn't have gone to the airport yesterday. I changed my flight online in two minutes.\nDanny: We'd say: I didn't need to go to the airport. But you went anyway!\nNarrator: Scene two. In Orlando, Carol is packing for her Christmas trip. She calls Ana.\nCarol: Ana, quick question. Do I need to bring a coat?\nAna: No, you don't need to bring a coat! It's summer here. It's thirty degrees or so.\nCarol: Thirty? That's freezing!\nAna: Celsius, Carol! It's about eighty-six Fahrenheit. Bring a bathing suit and sneakers.\nCarol: OK, no coat. Last year I took a sweater to the beach and I didn't need it at all.\nAna: And you don't need to buy presents for everyone. Grandma Lourdes only wants you to visit.\nCarol: Too late. I've already bought cookies and candy for the whole family.\nAna: You didn't need to do that! But Leo will be very happy.\nCarol: Should I bring some cash?\nAna: You don't need to bring much. You can pay with your card almost everywhere. Just don't forget your cellphone charger!\nCarol: Got it. See you on the twentieth!",
+   "77.2 Repeat: need and US English": "Narrator: You don't need to bring a coat.\nNarrator: I didn't need it at all.\nNarrator: You didn't need to do that!\nNarrator: Do I need to take the elevator?\nNarrator: I needn't have gone.\nNarrator: Sneakers, pants and an elevator."
+  }
+ },
+ "images": {
+  "b1-unit-77": {
+   "A": "suitcase packing clothes",
+   "B": "pair of sneakers",
+   "C": "fried shrimp plate"
+  }
+ }
+}

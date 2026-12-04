@@ -2545,3 +2545,23 @@ def vague_language(b):
 <p class="small" style="margin:.8mm 0"><b>Listen for it:</b> in fast speech <i>kind of</i> sounds like "kinda" and <i>sort of</i> like "sorta". Understand them, but write <i>kind of / sort of</i>. Don't use vague language in formal writing or when exact facts matter (prices, times of flights, medicine).</p>
 {_dont([("He's kind of a tired.", "He's <b>kind of tired</b>. (no <i>a</i> before an adjective)"), ("It cost fifty reais or something like it.", "…fifty reais <b>or something like that</b>."), ("We bought snacks, drinks and stuffs.", "…drinks <b>and stuff (like that)</b>. (<i>stuff</i>, no s)"), ("Let's meet at seven-ish o'clock.", "Let's meet at <b>seven-ish</b>.")])}""",
     28, """<p>Brazilian learners often sound too exact in English (<i>It was 2004, at 3:15 p.m.</i>) or translate their own fillers word for word. Show that a few vague expressions make the student sound more fluent and relaxed. Drill: ask quick questions (<i>How old is your oldest friend? How long does it take you to get to work? What do you keep in your bag?</i>); the student must answer with one vague expression each time.</p>""")
+
+
+def need_not_necessary(b):
+    """B1 Unit 77: need to / don't need to / didn't need to (+ did it anyway), need + noun; British needn't / needn't have (recognize only)."""
+    b.page(f"""{b.sec("+", "Grammar reference: you don't need to · I didn't need to", "")}
+<div class="box" style="margin-top:0"><h4>NECESSARY OR NOT?</h4>We use <b>need to</b> for things that are necessary, and <b>don't need to</b> for things that are <b>not necessary</b> (you can do them if you want). In the past, <b>didn't need to</b> says it wasn't necessary; the context tells us if the person did it or not.<br>
+<span class="small"><i>You <b>don't need to</b> bring a coat. It's summer here. · You <b>didn't need to</b> do that! (but Carol bought the presents)</i></span></div>
+{_h("1. PRESENT AND FUTURE")}
+{_tbl(["form", "example", "note"], [
+    ["<b>need to</b> + base form", "<i>I <b>need to</b> buy some sneakers.</i>", "necessary"],
+    ["<b>don't / doesn't need to</b> + base form", "<i>You <b>don't need to</b> take the elevator.</i>", "= <i>don't have to</i> (Unit 43, A2)"],
+    ["<b>Do I need to…?</b>", "<i><b>Do I need to</b> bring cash?</i>", "question"],
+    ["<b>need</b> + noun", "<i>I didn't <b>need</b> my sweater at all.</i>", "no <i>to</i> before a noun"]], "8.0pt")}
+{_h("2. PAST: DIDN'T NEED TO")}
+{_tbl(["situation", "example"], [
+    ["it wasn't necessary, so I didn't do it", "<i>It was sunny, so I <b>didn't need to</b> take an umbrella.</i>"],
+    ["it wasn't necessary, but I did it anyway", "<i>I <b>didn't need to</b> go to the airport, but I went anyway.</i> · <i>You <b>didn't need to</b> buy presents!</i>"]], "8.0pt")}
+<p class="small" style="margin:.8mm 0"><b>British English (to recognize):</b> <i>You <b>needn't</b> worry.</i> = You don't need to worry. · <i>I <b>needn't have gone</b> to the airport.</i> = I went, but it wasn't necessary. Americans rarely say <i>needn't</i>: use <i>don't need to</i> and <i>didn't need to… but I did it anyway</i>. Don't confuse with <b>mustn't</b> (= it's not allowed).</p>
+{_dont([("You don't need bring a coat.", "You don't need <b>to</b> bring a coat."), ("I didn't needed it.", "I didn't <b>need</b> it."), ("You mustn't bring cash. (= it isn't necessary)", "You <b>don't need to</b> bring cash."), ("Do I need bring my passport?", "Do I need <b>to</b> bring my passport?")])}""",
+    28, """<p>Brazilian learners drop <i>to</i> after <i>need</i> and use <i>mustn't</i> for "not necessary". Contrast clearly: <i>You mustn't smoke here</i> (not allowed) vs <i>You don't need to bring towels</i> (not necessary). For <i>didn't need to</i>, ask: <i>Did she do it or not?</i> The rest of the sentence gives the answer. Drill: give a travel situation (<i>a trip to the beach in January · a business trip to Chicago in winter</i>); the student says what you need to and don't need to pack.</p>""")
