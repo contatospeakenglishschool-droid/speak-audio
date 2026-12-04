@@ -1,0 +1,30 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Vendeur": "fr-FR-Chirp3-HD-Iapetus",
+  "Boulangère": "fr-FR-Chirp3-HD-Erinome",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {"08.2": 2500, "08.3": 3000},
+ "units": {
+  "fr-a1-unite-08": {
+   "08.1 Dialogue": "Narratrice: Dialogue un.\nVendeur: Bonjour, madame ! Vous désirez ?\nCamila: Bonjour ! Je voudrais des tomates, s'il vous plaît.\nVendeur: Vous en voulez combien ?\nCamila: Un kilo.\nVendeur: Et avec ça ?\nCamila: Des pommes. C'est combien, le kilo ?\nVendeur: Trois euros le kilo.\nCamila: Un kilo, s'il vous plaît. Ça fait combien ?\nVendeur: Ça fait cinq euros cinquante.\nNarratrice: Dialogue deux.\nHugo: Camila, pour la fête de Nadia, qu'est-ce qu'il y a dans le sac ?\nCamila: Il y a deux bouteilles d'eau, un paquet de pâtes et beaucoup de fromage !\nHugo: Beaucoup de fromage ? Super !\nNarratrice: Dialogue trois.\nBoulangère: Bonjour, madame ! Vous désirez ?\nCamila: Deux baguettes, s'il vous plaît. C'est combien ?\nBoulangère: Deux euros quarante.\nCamila: Voilà. Merci, au revoir !\nBoulangère: Merci, bonne journée !",
+   "08.2 Les courses": "Narratrice: une baguette\nNarratrice: une bouteille d'eau\nNarratrice: un kilo de tomates\nNarratrice: du lait\nNarratrice: des œufs\nNarratrice: un paquet de pâtes\nNarratrice: des pommes\nNarratrice: un pot de confiture",
+   "08.3 Les phrases": "Narratrice: C'est combien ?\nNarratrice: Je voudrais un kilo de pommes, s'il vous plaît.\nNarratrice: Vous en voulez combien ?\nNarratrice: Ça fait cinq euros cinquante.\nNarratrice: Deux euros quarante.\nNarratrice: Il y a beaucoup de fromage."
+  }
+ },
+ "images": {
+  "fr-a1-unite-08": {
+   "A": "pasta package spaghetti",
+   "B": "tomatoes market",
+   "C": "red apples",
+   "D": "baguette bread",
+   "E": "milk bottle",
+   "F": "jam jar",
+   "G": "water bottle",
+   "H": "eggs carton"
+  }
+ }
+}

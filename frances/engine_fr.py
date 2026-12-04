@@ -50,6 +50,7 @@ def _fr_spacing(h):
 def bank_key(w):
     import unicodedata
     w = re.sub(r"^(le |la |les |l'|un |une |des |du |de la |de l')", "", w.lower())
+    w = w.replace("œ", "oe").replace("æ", "ae")
     return unicodedata.normalize("NFD", w).encode("ascii", "ignore").decode()
 
 
