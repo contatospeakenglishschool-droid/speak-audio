@@ -1,0 +1,18 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Frau Krüger": "de-DE-Chirp3-HD-Leda",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {"07.2": 2500, "07.3": 3000},
+ "units": {
+  "de-a1-einheit-07": {
+   "07.1 Dialog": "Narrator: Dialog eins. Am Empfang.\nRafael: Entschuldigung, Frau Krüger. Ich brauche einen Laptop.\nFrau Krüger: Einen Laptop? Moment... Hier, bitte. Brauchen Sie auch eine Maus?\nRafael: Nein, danke. Ich habe eine Maus. Aber ich habe keinen Kuli.\nFrau Krüger: Hier sind zwei Kulis.\nRafael: Danke schön!\nNarrator: Dialog zwei. Im Büro.\nLena: Rafael, was suchst du?\nRafael: Ich suche den Drucker.\nLena: Der Drucker ist da, links.\nRafael: Ah, danke! Und hast du Papier?\nLena: Ja, hier.\nNarrator: Dialog drei. Am Abend.\nJonas: Hast du einen Computer zu Hause?\nRafael: Nein, ich habe keinen Computer. Ich habe einen Laptop und ein Handy.\nJonas: Ich brauche einen Drucker. Hast du einen?\nRafael: Nein, leider nicht.",
+   "07.2 Wiederhole Büro": "Narrator: der Bildschirm\nNarrator: der Computer\nNarrator: der Drucker\nNarrator: der Kalender\nNarrator: der Laptop\nNarrator: die Maus\nNarrator: die Tastatur\nNarrator: das Telefon",
+   "07.3 Wiederhole Sätze": "Narrator: Ich brauche einen Laptop.\nNarrator: Ich suche den Drucker.\nNarrator: Ich habe keinen Computer.\nNarrator: Ich brauche eine Maus.\nNarrator: Hast du ein Telefon?\nNarrator: eine Maus, zwei Mäuse\nNarrator: ein Kuli, zwei Kulis"
+  }
+ }
+}
