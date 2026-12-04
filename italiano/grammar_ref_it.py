@@ -2137,3 +2137,28 @@ def connettivi_formali_b2(b):
 <p class="small" style="margin:.5mm 0"><b>Congiuntivo</b> dopo <i>nonostante, sebbene, benché, affinché</i>: <i>affinché il centro <b>resti</b></i>. <b>Siccome</b> va solo all'inizio della frase. <b>Pertanto, ciononostante, inoltre</b> all'inizio vogliono la virgola. <b>A fronte di</b> + nome (<i>a fronte dell'aumento</i>).</p></div></div>
 {_dont([("Nonostante è caro, lo affittano.", "Nonostante <b>sia</b> caro…"), ("Scriviamo affinché il Comune interviene.", "…affinché il Comune <b>intervenga</b>."), ("A fronte l'aumento dei prezzi…", "<b>A fronte dell'</b>aumento…"), ("Le famiglie se ne vanno, siccome i prezzi salgono.", "<b>Siccome</b> i prezzi salgono, le famiglie se ne vanno.")])}""",
     28, """<p>O português ajuda: <i>pertanto</i> = portanto, <i>dal momento che</i> = já que, <i>affinché</i> = a fim de que, <i>a fronte di</i> = diante de. Os erros são o indicativo depois de <i>nonostante, sebbene, affinché</i> (no português falado também se usa indicativo), <i>siccome</i> no meio da frase e o falso amigo <i>eppure</i> (= mesmo assim, não «e também»). Pedir ao aluno que sublinhe os conectores da carta antes da tabela.</p>""")
+
+
+def segnali_discorsivi_b2(b):
+    """B2 Indipendenza 19: segnali discorsivi e registro colloquiale (cioè, tipo, praticamente, insomma, comunque, mi sa che, boh, dai, figurati, magari, vabbè)."""
+    sd = [("<b>cioè</b>", "riformulare, spiegare meglio", "<i>Una giornata lunga, <b>cioè</b>, lunghissima.</i>", "in altre parole, ossia"),
+          ("<b>tipo</b>", "fare un esempio; circa", "<i>Sono arrivata <b>tipo</b> alle sette.</i>", "per esempio, circa"),
+          ("<b>praticamente</b>", "riassumere; quasi", "<i><b>Praticamente</b> non mi sono mai seduta.</i>", "in pratica, quasi"),
+          ("<b>insomma</b>", "concludere; esitare", "<i><b>Insomma</b>, sei una di noi.</i>", "in conclusione"),
+          ("<b>comunque</b>", "tornare al punto, cambiare argomento", "<i><b>Comunque</b>, il medico mi ha detto «brava».</i>", "in ogni caso"),
+          ("<b>mi sa che</b> + ind.", "fare un'ipotesi", "<i><b>Mi sa che</b> gli sono simpatica.</i>", "credo che + cong."),
+          ("<b>boh</b>", "non sapere, indifferenza", "<i><b>Boh</b>, non lo so.</i>", "non lo so"),
+          ("<b>dai</b>", "incoraggiare; non credere", "<i><b>Dai</b>, racconta! · <b>Dai</b>, non ci credo!</i>", "su, forza · davvero?"),
+          ("<b>figurati</b>", "minimizzare, rispondere a un grazie", "<i>«Grazie!» «<b>Figurati</b>!»</i>", "si figuri, prego"),
+          ("<b>magari</b>", "forse; speranza", "<i><b>Magari</b> qualche volta. · «Vieni?» «<b>Magari</b>!»</i>", "forse · lo spero"),
+          ("<b>vabbè</b>", "accettare, rassegnarsi", "<i><b>Vabbè</b>, avete ragione.</i>", "va bene, d'accordo")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: i segnali discorsivi", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>I <b>segnali discorsivi</b> sono parole piccole che non cambiano il contenuto ma organizzano il parlato: servono a prendere tempo, riformulare, fare esempi, reagire, chiudere un discorso. Sono tipici del <b>parlato informale</b>, soprattutto dei giovani. Nello scritto formale si usano gli equivalenti dell'ultima colonna.</div>
+{_h("1. I SEGNALI PIÙ FREQUENTI")}
+{_tbl(["segnale", "a che cosa serve", "esempio", "nel registro formale"], sd, "7pt", ["24mm", "34mm", None, "30mm"])}
+<div class="two"><div>{_h("2. L'INTONAZIONE CAMBIA IL SENSO")}
+<p class="small" style="margin:.5mm 0"><i>Cioè?</i> (sale) = che cosa vuoi dire? · <i>Cioè…</i> (piatta) = voglio dire. <i>Dai!</i> (forte) = forza! · <i>Dai…</i> (lunga) = ma no, non ci credo.</p></div>
+<div>{_h("3. ATTENZIONE AL REGISTRO")}
+<p class="small" style="margin:.5mm 0">Con chi dai del <b>Lei</b>: <i>si figuri</i>, non <i>figurati</i>; <i>non lo so</i>, non <i>boh</i>. <b>Mi sa che</b> vuole l'indicativo (<i>mi sa che <b>è</b></i>); <b>credo che</b> il congiuntivo (<i>credo che <b>sia</b></i>).</p></div></div>
+{_dont([("Mi sa che sia stanco.", "Mi sa che <b>è</b> stanco."), ("Al capo: «Boh».", "Al capo: «<b>Non lo so</b>»."), ("A un cliente: «Figurati!»", "A un cliente: «<b>Si figuri!</b>»"), ("In una mail formale: «Cioè, tipo…»", "«<b>In altre parole</b>, <b>per esempio</b>…»")])}""",
+    28, """<p>O português falado tem marcadores parecidos (<i>tipo, praticamente, enfim, aí, né</i>), então o aluno entende rápido. Atenção aos falsos amigos: <i>magari</i> (= talvez / quem dera, não existe em português), <i>dai</i> (≠ <i>daí</i> = então), <i>comunque</i> (= de qualquer forma). O objetivo é reconhecer e usar com moderação, e saber trocar de registro: <i>mi sa che è</i> no WhatsApp, <i>credo che sia</i> na mail.</p>""")
