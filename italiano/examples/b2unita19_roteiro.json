@@ -1,0 +1,25 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Chiara": "it-IT-Chirp3-HD-Achernar"
+ },
+ "pauses": {"19.2": 3000},
+ "images": {
+  "it-b2-unita-19": {
+   "A": "young friends talking terrace evening",
+   "B": "friends laughing dinner outdoor",
+   "C": "smartphone voice message hand",
+   "D": "young people chatting cafe"
+  }
+ },
+ "units": {
+  "it-b2-unita-19": {
+   "19.1 Insomma, cioè...": "Narrator: Sabato 15 luglio, sera, sulla terrazza di Júlia. Davide, Bruno e Chiara sono venuti a cena.\nChiara: Ragazzi, oggi in ospedale... cioè, una giornata allucinante. Tipo, sono arrivata alle sette e praticamente non mi sono mai seduta.\nBruno: Dai, ma almeno ti hanno fatto fare qualcosa?\nChiara: Boh, insomma... ho misurato la pressione a trenta persone. Comunque, il medico mi ha detto «brava». Mi sa che gli sono simpatica.\nDavide: Figurati, a me la Rinaldi non ha mai detto «bravo». Cioè, una volta mi ha detto «non male». Praticamente una festa.\nJúlia: Scusate, ma voi parlate tutti così? «Tipo», «cioè», «boh»... Quando sono arrivata a Bologna non capivo niente.\nBruno: Júlia, sono quattro anni che sei qui! Anche tu dici «boh».\nJúlia: Io? Mai. ... Vabbè, magari qualche volta.\nDavide: E «mi sa che»? L'hai detto ieri al telefono, tipo tre volte.\nJúlia: Ma quello è normale! Mi sa che... va bene, avete ragione.\nChiara: Comunque è bellissimo: vuol dire che sei diventata bolognese.\nBruno: Insomma, praticamente sei una di noi.\nJúlia: Cioè... devo preoccuparmi?",
+   "19.2 Ripeti": "Narrator: Cioè, una giornata allucinante.\nNarrator: Tipo, sono arrivata alle sette.\nNarrator: Boh, non lo so.\nNarrator: Mi sa che gli sono simpatica.\nNarrator: Figurati!\nNarrator: Insomma, sei una di noi."
+  }
+ }
+}

@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 19 "Insomma, cioè…" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 19", audio_json=os.path.join(HERE, "audio_it-b2-unita-19.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-19", "19.1 Insomma, cioè...", "19.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="19", title="Insomma, cioè…", subtitle="Come parlano i giovani · <b>i segnali discorsivi e il registro colloquiale</b>",
+    cover=[("SAI FARE", "capire il parlato informale e cambiare registro"),
+           ("LINGUA", "cioè · tipo · mi sa che · insomma · boh"),
+           ("PRONUNCIA", "l'intonazione: <i>Cioè?</i> / <i>Cioè…</i>")],
+    t1="il parlato dei giovani",
+    start=["Guarda la foto. Di che cosa parlano, secondo te?", "Come parlano i giovani nel tuo paese? Usano parole che non capisci?",
+           "Nella tua lingua, quali parole usi quando non sai che cosa dire?"],
+    kw=[("voglio dire, in altre parole", "cioè"), ("per esempio; circa", "tipo"),
+        ("credo che, penso che (+ indicativo)", "mi sa che"), ("non lo so, chi lo sa", "boh"),
+        ("ma no, non c'è problema (risposta a un grazie)", "figurati"), ("incredibile, esagerato", "allucinante")],
+    use_words=["Che cosa ti è successo di allucinante quest'anno?", "Quando dici «boh»? Fai un esempio."],
+    n1=["A: <i>tipo</i> = tipo (igual ao português!) · <i>mi sa che</i> = acho que · <i>figurati</i> = imagina!", "Ripresa: Chiara studia Medicina; Davide lavora con l'ingegnera Rinaldi (B2 03); la terrazza di Júlia (B2 16)."],
+    aims=["Insomma, cioè…: cena in terrazza · Parliamone", "i segnali discorsivi · registro informale e formale",
+          "La chiacchierata · ripeti (19.2) · l'intonazione", "Il vocale di Chiara · riscrivi in formale · scrittura (150–200 parole)"],
+    story="Sabato 15 luglio 2028, sera, cena sulla terrazza di Júlia con Davide, Bruno e Chiara. Chiara racconta una giornata «allucinante» di tirocinio in ospedale (trenta pressioni misurate, il medico le ha detto «brava»); Davide: la Rinaldi gli ha detto al massimo «non male». Júlia nota che tutti dicono «tipo, cioè, boh»; Bruno e Davide le fanno notare che anche lei dice «boh» e «mi sa che». Chiara: «sei diventata bolognese». Júlia: «Cioè… devo preoccuparmi?»",
+    prob="O português falado tem marcadores parecidos (<i>tipo, praticamente, enfim, aí</i>), e o aluno entende rápido. Os erros: 1) falsos amigos: <b>magari</b> = talvez / quem dera, <b>dai</b> ≠ <i>daí</i>, <b>comunque</b> = de qualquer forma; 2) <s>mi sa che sia</s> → <b>mi sa che è</b> (indicativo); 3) registro: <i>figurati / boh</i> com quem se trata por Lei → <b>si figuri / non lo so</b>.",
+    real="L'<b>Accademia della Crusca</b>, fondata a Firenze nel 1583, studia la lingua italiana e risponde ai dubbi dei parlanti. Parole del parlato come <i>boh</i> sono registrate nei dizionari; molte parole dei giovani vengono dall'inglese (<i>postare, chattare, spoilerare</i>).",
+    tr=("Insomma, cioè…", "Ripeti: i segnali discorsivi"),
+    gist=("Quattro amici a cena. Ascolta. Di che cosa si accorge Júlia?",
+          ["che anche lei parla come i suoi amici italiani", "che Chiara vuole lasciare Medicina", "che Davide ha cambiato lavoro"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Chiara è arrivata in ospedale alle sette.", "V"), ("Chiara è stata seduta quasi tutto il giorno.", "F"),
+             ("Il medico ha detto «brava» a Chiara.", "V"), ("La Rinaldi dice spesso «bravo» a Davide.", "F"),
+             ("Júlia vive in Italia da quattro anni.", "V"), ("Júlia non dice mai «boh».", "F")]),
+    talk2=["Quali segnali discorsivi usa Chiara? E Davide?", "Ti è successo come a Júlia: hai preso le abitudini di un'altra lingua?",
+           "È un complimento dire a una straniera «sei diventata bolognese»?"],
+    n2=["B: 2 «praticamente non mi sono mai seduta» · 4 solo «non male» · 6 «magari qualche volta».", "Prima della grammatica: far elencare i segnali sentiti e indovinarne la funzione."],
+    gref="segnali_discorsivi_b2",
+    t4="cioè, tipo, mi sa che",
+    pA=("Al posto delle parole tra parentesi usa: cioè, tipo, mi sa che, insomma, comunque.",
+        [("Sono arrivata ___ (circa) alle sette.", "tipo"), ("___ (credo che) domani piove.", "Mi sa che"),
+         ("È stata una giornata lunga, ___ (voglio dire) lunghissima.", "cioè"), ("___ (in conclusione), sei una di noi.", "Insomma"),
+         ("Non so se viene. ___ (in ogni caso), noi cominciamo.", "Comunque")]),
+    pAw="30mm",
+    pB=[("Mi sa che Davide ", ["è", "sia"], "è", " stanco."),
+        ("Alla direttrice rispondi: «", ["Non lo so", "Boh"], "Non lo so", "».")  ,
+        ("Al cliente che ti ringrazia: «", ["Si figuri", "Figurati"], "Si figuri", "!»")],
+    rule="I <b>segnali discorsivi</b> organizzano il parlato informale: <b>cioè</b> (riformulare), <b>tipo</b> (esempio, circa), <b>praticamente</b> (quasi, in pratica), <b>insomma</b> (concludere), <b>comunque</b> (tornare al punto), <b>mi sa che</b> + indicativo (ipotesi), <b>boh</b> (non lo so), <b>figurati</b> (ma no, prego). Con il Lei e nello scritto formale si usano gli equivalenti: <i>in altre parole, per esempio, credo che + congiuntivo, si figuri</i>.",
+    use=["Quale segnale discorsivo usi di più nella tua lingua?", "Racconta la tua giornata con tipo, cioè e praticamente.",
+         "Mi sa che…: fai tre previsioni per la prossima settimana.", "Con chi non useresti mai «boh»?",
+         "Quali parole italiane ti sono «entrate in testa» e usi anche nella tua lingua?"],
+    n4="A: 1 circa · 2 + indicativo · 5 tornare al punto. B: 2–3 registro formale.",
+    t5="la chiacchierata",
+    fl=(["prendere tempo", "riformulare", "reagire", "chiudere"],
+        ["Allora… · Boh… · Diciamo che…", "Cioè… · Nel senso che… · Tipo…",
+         "Dai! · Figurati! · Allucinante!", "Insomma… · Comunque… · Vabbè."]),
+    pron=("L'intonazione cambia il senso: <i>Cioè?</i> (la voce sale) = che cosa vuoi dire? · <i>Cioè…</i> (piatta) = voglio dire. <i>Dai!</i> (breve e forte) = forza! · <i>Dai…</i> (lunga) = non ci credo. <i>Boh</i> si dice quasi a bocca chiusa.",
+          "Ascolta e ripeti. Poi leggi con l'intonazione giusta: «Cioè? Non ho capito.» · «Cioè, una giornata allucinante.»"),
+    task=("La chiacchierata: l'insegnante e lo studente si raccontano una giornata storta (lavoro, studio, viaggio) in modo informale, con almeno sei segnali discorsivi. Poi lo studente racconta la stessa storia in modo formale, come in una mail al capo.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Cioè?</li><li>Tipo?</li><li>E poi?</li><li>Dai, non ci credo!</li><li>Mi sa che…</li><li>Insomma, com'è finita?</li></ul>",
+          "Informale: Allora, cioè, tipo alle otto… Mi sa che… Formale: Desidero informarLa che… Credo che… Correggere <i>mi sa che sia</i> e i segnali nella versione formale."),
+    talk5=["I segnali discorsivi rendono la lingua più naturale o più povera?", "Il modo di parlare dei giovani cambia la lingua? È un male?"],
+    n5=["Nel racconto formale: nessun segnale discorsivo.", "Lavorare l'intonazione di <i>cioè?</i> (domanda) e <i>cioè…</i> (riformulazione)."],
+    hA=("Il messaggio vocale di Chiara a Júlia, trascritto. Scegli il segnale giusto.",
+        "<i>Ciao Júlia! Allora, ieri sera… {0}, una serata bellissima, grazie! Il tuo risotto era {1} il migliore della mia vita. {2} Bruno vuole comprare casa anche lui, ma figurati, è uno studente! {3}, sabato prossimo tocca a noi: venite in via Zamboni? {4} cucina Tommaso. Baci!</i>",
+        [(["cioè", "boh"], "cioè"), (["tipo", "comunque"], "tipo"), (["Mi sa che", "Figurati"], "Mi sa che"),
+         (["Comunque", "Tipo"], "Comunque"), (["Magari", "Boh"], "Magari")]),
+    hB=("Riscrivi in registro formale, senza segnali discorsivi.",
+        [("Boh, non so se vengo.", "Non so ancora se verrò."), ("Mi sa che il treno è in ritardo.", "Credo che il treno sia in ritardo."),
+         ("Cioè, tipo, il progetto è praticamente finito.", "In altre parole, il progetto è quasi finito.")]),
+    watch=[("Mi sa che sia stanco.", "Mi sa che <b>è</b> stanco.", "<i>mi sa che</i> + indicativo."),
+           ("Al capo: «Boh».", "Al capo: «<b>Non lo so</b>».", "<i>boh</i> è solo informale."),
+           ("A un cliente: «Figurati!»", "A un cliente: «<b>Si figuri!</b>»", "con il Lei: <i>si figuri</i>.")],
+    write=("Racconta un imprevisto della settimana due volte: in un messaggio a un amico (italiano parlato) e in una mail formale al tuo capo o professore.",
+           "Ciao! Allora, cioè… / Gentile…,", ["nel messaggio almeno sei segnali discorsivi (<i>cioè, tipo, mi sa che, insomma…</i>)",
+                                              "nella mail nessun segnale discorsivo e almeno due connettivi formali", "<i>mi sa che</i> + indicativo nel messaggio, <i>credo che</i> + congiuntivo nella mail"]),
+    cando="So capire il parlato informale dei giovani e scegliere il registro giusto.",
+    nH="Prossima unità: <i>Ripasso 2</i> (B2 20).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 19 - Insomma, cioe")
