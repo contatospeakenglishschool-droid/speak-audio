@@ -2162,3 +2162,29 @@ def segnali_discorsivi_b2(b):
 <p class="small" style="margin:.5mm 0">Con chi dai del <b>Lei</b>: <i>si figuri</i>, non <i>figurati</i>; <i>non lo so</i>, non <i>boh</i>. <b>Mi sa che</b> vuole l'indicativo (<i>mi sa che <b>è</b></i>); <b>credo che</b> il congiuntivo (<i>credo che <b>sia</b></i>).</p></div></div>
 {_dont([("Mi sa che sia stanco.", "Mi sa che <b>è</b> stanco."), ("Al capo: «Boh».", "Al capo: «<b>Non lo so</b>»."), ("A un cliente: «Figurati!»", "A un cliente: «<b>Si figuri!</b>»"), ("In una mail formale: «Cioè, tipo…»", "«<b>In altre parole</b>, <b>per esempio</b>…»")])}""",
     28, """<p>O português falado tem marcadores parecidos (<i>tipo, praticamente, enfim, aí, né</i>), então o aluno entende rápido. Atenção aos falsos amigos: <i>magari</i> (= talvez / quem dera, não existe em português), <i>dai</i> (≠ <i>daí</i> = então), <i>comunque</i> (= de qualquer forma). O objetivo é reconhecer e usar com moderação, e saber trocar de registro: <i>mi sa che è</i> no WhatsApp, <i>credo che sia</i> na mail.</p>""")
+
+
+def articoli_geografici_b2(b):
+    """B2 Indipendenza 21: articoli con i nomi geografici; in / a / da / di con i luoghi."""
+    art = [("continenti, stati", "<b>l'</b>Italia, <b>il</b> Brasile, <b>gli</b> Stati Uniti", "Città: <b>senza</b> articolo (Roma, Bologna)"),
+           ("regioni", "<b>la</b> Toscana, <b>il</b> Lazio, <b>le</b> Marche", "Eccezioni: <b>La</b> Spezia, <b>L'</b>Aquila, <b>Il</b> Cairo"),
+           ("isole grandi", "<b>la</b> Sicilia, <b>la</b> Sardegna", "Isole piccole: <b>senza</b> articolo (Capri, Ischia)"),
+           ("fiumi, laghi, monti, mari", "<b>il</b> Po, <b>il</b> Garda, <b>le</b> Alpi, <b>il</b> Tirreno", "Arcipelaghi: <b>le</b> Eolie, <b>le</b> Egadi")]
+    prep = [("<b>in</b> (senza articolo)", "stati, regioni e isole grandi femminili singolari", "<i>in Italia, in Puglia, in Sicilia, in Brasile</i>"),
+            ("<b>nel / nella / negli / nelle</b>", "nomi plurali, molte regioni maschili, nome + specificazione", "<i>negli Stati Uniti, nelle Marche, nel Lazio, nell'Italia del Sud</i>"),
+            ("<b>a</b>", "città e isole piccole", "<i>a Bologna, a Capri, a Ischia</i>"),
+            ("<b>al / alla / all' / alle</b>", "isole piccole con articolo, arcipelaghi, città con articolo", "<i>all'Elba, alle Eolie, alla Spezia, all'Aquila</i>"),
+            ("<b>da</b> (+ art.)", "provenienza; casa di una persona", "<i>torno da Roma, dal Brasile, dalla Sicilia · vado da mio fratello</i>"),
+            ("<b>di</b>", "origine con <i>essere</i> (città)", "<i>sono di Belo Horizonte · sono brasiliana</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: articoli e preposizioni con i luoghi", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>In italiano i nomi di <b>stati, regioni, isole grandi, fiumi e monti</b> hanno l'articolo (<i>l'Italia è bella</i>), le <b>città</b> no (<i>Roma è bella</i>). Con le preposizioni la regola cambia: <i>vado <b>in</b> Italia</i> (senza articolo), ma <i>vado <b>negli</b> Stati Uniti</i>. È un punto che anche gli studenti avanzati sbagliano.</div>
+{_h("1. L'ARTICOLO")}
+{_tbl(["tipo di luogo", "con l'articolo", "senza articolo / eccezioni"], art, "7.4pt", ["30mm", None, None])}
+{_h("2. LE PREPOSIZIONI: DOVE SEI, DOVE VAI, DA DOVE VIENI")}
+{_tbl(["preposizione", "con…", "esempi"], prep, "7.4pt", ["34mm", "56mm", None])}
+<div class="two"><div>{_h("3. L'ARTICOLO TORNA CON LA SPECIFICAZIONE")}
+<p class="small" style="margin:.5mm 0"><i>in Italia</i> → <i><b>nell'</b>Italia del Sud</i> · <i>in Puglia</i> → <i><b>nella</b> Puglia di Federico II</i> · <i>in Brasile</i> → <i><b>nel</b> Brasile degli anni Cinquanta</i>.</p></div>
+<div>{_h("4. REGIONI MASCHILI")}
+<p class="small" style="margin:.5mm 0"><i><b>nel</b> Lazio, <b>nel</b> Molise</i>; con altre si sentono le due forme: <i>in Piemonte / nel Piemonte, in Veneto / nel Veneto</i>. Al plurale sempre l'articolo: <i><b>nelle</b> Marche, <b>negli</b> Abruzzi</i> (oggi più spesso <i>in Abruzzo</i>).</p></div></div>
+{_dont([("Vado a Sicilia.", "Vado <b>in</b> Sicilia."), ("Sono stata in Capri.", "Sono stata <b>a</b> Capri."), ("Vivo in Stati Uniti.", "Vivo <b>negli</b> Stati Uniti."), ("Vengo di Brasile.", "Vengo <b>dal</b> Brasile. · Sono <b>di</b> Belo Horizonte.")])}""",
+    28, """<p>O português usa <i>em</i> + artigo para quase tudo (<i>na Itália, no Brasil, em Roma</i>), então o aluno erra nos dois sentidos: põe artigo onde o italiano não quer (<s>nella Italia</s>) e esquece onde ele é obrigatório (<s>in Stati Uniti</s>). Regra prática: país / região / ilha grande feminina no singular = <b>in</b> sem artigo; cidade e ilha pequena = <b>a</b>; plural ou especificação = preposição articulada. E <b>di</b> só para a origem com <i>essere</i> (<i>sono di Bologna</i>); com <i>venire</i>, <i>da</i> (<i>vengo da Bologna</i>).</p>""")

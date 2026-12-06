@@ -1,0 +1,23 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus"
+ },
+ "pauses": {"21.2": 3000},
+ "images": {
+  "it-b2-unita-21": {
+   "A": "italy relief map",
+   "B": "italian train platform station",
+   "C": "dolomites mountains summer meadow",
+   "D": "capri faraglioni sea"
+  }
+ },
+ "units": {
+  "it-b2-unita-21": {
+   "21.1 Lo Stivale": "Narrator: Lunedì 31 luglio, allo studio. Da domani lo studio chiude per tutto agosto. Júlia e Marco guardano una cartina dell'Italia.\nMarco: Allora, Júlia, dove vai di bello quest'anno?\nJúlia: Quest'anno voglio fare tutto lo Stivale! Prima vado in montagna con Davide e Camila, in Trentino. Poi torno a Bologna per Ferragosto, e il sedici parto da sola: Firenze, Roma, Napoli... e alla fine vado a Sicilia.\nMarco: In Sicilia. Con le regioni e le isole grandi si dice «in». Con le città e le isole piccole si dice «a»: a Palermo, a Capri.\nJúlia: Giusto. Allora a Capri e in Sicilia. E la Puglia? Davide dice che nella Puglia il mare è bellissimo.\nMarco: In Puglia, senza articolo. L'articolo torna solo se aggiungi qualcosa: nella Puglia del Sud, nell'Italia del Nord.\nJúlia: Che complicato! In Brasile non ci pensiamo mai.\nMarco: E poi ci sono le regioni al plurale: nelle Marche, negli Abruzzi... E qualche regione maschile: nel Lazio, nel Molise.\nJúlia: Va bene, professore. E tu, dove vai?\nMarco: Io vado da mio fratello, da Luca, a Firenze. E poi al mare, alla Spezia.\nJúlia: Alla Spezia? Con l'articolo?\nMarco: Sì, La Spezia è una delle poche città con l'articolo, come L'Aquila. Per questo si dice «alla Spezia», anche se molti dicono «a La Spezia».\nJúlia: Allora il mio sogno è questo: un giorno in Sardegna, all'Elba e alle Eolie.\nMarco: Brava, tutto perfetto! Sei pronta per lo Stivale. Mandami una cartolina da ogni regione.\nJúlia: Da tutte e venti? Mi sa che un mese non basta!",
+   "21.2 Ripeti": "Narrator: Vado in Sicilia, poi a Capri.\nNarrator: Nella Puglia del Sud.\nNarrator: Nel Lazio e nelle Marche.\nNarrator: Vado da mio fratello, a Firenze.\nNarrator: Al mare, alla Spezia.\nNarrator: Torno dal Brasile, sono di Belo Horizonte."
+  }
+ }
+}
