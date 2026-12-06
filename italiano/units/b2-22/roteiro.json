@@ -1,0 +1,25 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Camila": "it-IT-Chirp3-HD-Despina",
+  "Gestore": "it-IT-Chirp3-HD-Charon"
+ },
+ "pauses": {"22.2": 3000},
+ "images": {
+  "it-b2-unita-22": {
+   "A": "hikers dolomites trail",
+   "B": "mountain hut stone alps",
+   "C": "hiking boots pair",
+   "D": "corkscrew wine bottle"
+  }
+ },
+ "units": {
+  "it-b2-unita-22": {
+   "22.1 Le uova e le mura": "Narrator: Giovedì 3 agosto, nelle Dolomiti del Trentino. Júlia, Davide e Camila arrivano a un rifugio a duemila metri, dopo tre ore di salita.\nCamila: Basta, non ce la faccio più! Mi fanno male le gambe, le ginocchia... e anche le braccia, per colpa dei bastoncini.\nDavide: Dai, Camila, tre ore non sono niente. Io, in maratona...\nJúlia: Sì, lo sappiamo: quarantadue chilometri. Io invece ho le dita congelate. Alle sette di mattina c'erano otto gradi!\nGestore: Buongiorno, ragazzi! Volete mangiare? Oggi ci sono i canederli, la polenta e lo speck con le uova.\nCamila: Per me speck e due ovi, per favore.\nGestore: Due uova, signorina! L'uovo è maschile, ma al plurale diventa femminile: le uova.\nCamila: Come «il dito, le dita»? L'ha appena detto Júlia.\nGestore: Esatto. E anche «il paio, le paia». Quassù ne vedo centinaia, di paia di scarponi rotti!\nDavide: E da bere una bottiglia di rosso. Ah, no... abbiamo dimenticato il cavatappi!\nGestore: Tranquilli, di cavatappi qui ne ho tre.\nJúlia: Guardate questi muri: sono di pietra, spessi quasi un metro. Per questo il rifugio resiste alla neve.\nCamila: Muri o mura? Ieri a Trento hai detto «le mura».\nJúlia: Le mura sono quelle intorno a una città o a un castello. I muri sono quelli di una casa. E sotto, le fondamenta.\nDavide: Parla l'architetta! Anche in vacanza pensa al cantiere.\nCamila: E il plurale di capostazione? Ieri, alla stazione di Trento, ne abbiamo visti due.\nGestore: I capistazione! Cambia il capo, la stazione no.\nCamila: Che lingua! Mi arrendo... ma prima mangio le mie due uova.\nJúlia: Brava. E domani si sale ancora: altri ottocento metri.\nCamila: Domani? Domani le mie ginocchia restano qui, al rifugio!",
+   "22.2 Ripeti": "Narrator: Mi fanno male le ginocchia.\nNarrator: Ho le dita congelate.\nNarrator: Speck e due uova, per favore.\nNarrator: Centinaia di paia di scarponi.\nNarrator: Le mura della città, i muri della casa.\nNarrator: Due cavatappi, due capistazione."
+  }
+ }
+}

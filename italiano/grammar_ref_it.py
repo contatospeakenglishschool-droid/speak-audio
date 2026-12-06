@@ -2188,3 +2188,34 @@ def articoli_geografici_b2(b):
 <p class="small" style="margin:.5mm 0"><i><b>nel</b> Lazio, <b>nel</b> Molise</i>; con altre si sentono le due forme: <i>in Piemonte / nel Piemonte, in Veneto / nel Veneto</i>. Al plurale sempre l'articolo: <i><b>nelle</b> Marche, <b>negli</b> Abruzzi</i> (oggi più spesso <i>in Abruzzo</i>).</p></div></div>
 {_dont([("Vado a Sicilia.", "Vado <b>in</b> Sicilia."), ("Sono stata in Capri.", "Sono stata <b>a</b> Capri."), ("Vivo in Stati Uniti.", "Vivo <b>negli</b> Stati Uniti."), ("Vengo di Brasile.", "Vengo <b>dal</b> Brasile. · Sono <b>di</b> Belo Horizonte.")])}""",
     28, """<p>O português usa <i>em</i> + artigo para quase tudo (<i>na Itália, no Brasil, em Roma</i>), então o aluno erra nos dois sentidos: põe artigo onde o italiano não quer (<s>nella Italia</s>) e esquece onde ele é obrigatório (<s>in Stati Uniti</s>). Regra prática: país / região / ilha grande feminina no singular = <b>in</b> sem artigo; cidade e ilha pequena = <b>a</b>; plural ou especificação = preposição articulada. E <b>di</b> só para a origem com <i>essere</i> (<i>sono di Bologna</i>); com <i>venire</i>, <i>da</i> (<i>vengo da Bologna</i>).</p>""")
+
+
+def plurali_irregolari_b2(b):
+    """B2 Indipendenza 22: plurali irregolari, doppi plurali, nomi invariabili, nomi composti."""
+    fa = [("il dito → <b>le dita</b>", "l'uovo → <b>le uova</b>", "il braccio → <b>le braccia</b>"),
+          ("il ginocchio → <b>le ginocchia</b>", "il labbro → <b>le labbra</b>", "il lenzuolo → <b>le lenzuola</b>"),
+          ("il paio → <b>le paia</b>", "il centinaio → <b>le centinaia</b>", "il migliaio → <b>le migliaia</b>")]
+    dp = [("il muro", "<b>i muri</b> (di una casa)", "<b>le mura</b> (di una città, di un castello)"),
+          ("il fondamento", "<b>i fondamenti</b> (le basi di una teoria)", "<b>le fondamenta</b> (di un edificio)"),
+          ("il braccio", "<b>i bracci</b> (di una lampada, di una gru)", "<b>le braccia</b> (del corpo)"),
+          ("l'osso", "<b>gli ossi</b> (per il cane)", "<b>le ossa</b> (del corpo)"),
+          ("il filo", "<b>i fili</b> (della luce)", "<b>le fila</b> (di un discorso)")]
+    cp = [("verbo + nome", "il cavatappi, l'apriscatole, il portaombrelli", "<b>invariabile</b>: i cavatappi"),
+          ("verbo + nome maschile singolare", "il grattacielo, il passaporto", "cambia la fine: i grattacieli"),
+          ("capo + nome (chi comanda)", "il capostazione, il capocantiere", "cambia <b>capo</b>: i capistazione, i capicantiere"),
+          ("capo + nome (il primo, il migliore)", "il capolavoro, il capoluogo", "cambia la fine: i capolavori, i capoluoghi"),
+          ("nome + aggettivo", "la cassaforte", "cambiano tutti e due: le casseforti"),
+          ("nome + nome, aggettivo + nome", "l'arcobaleno, il francobollo", "cambia la fine: gli arcobaleni, i francobolli")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: plurali irregolari e nomi composti", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Quasi tutti i nomi italiani fanno il plurale in <b>-i</b> o <b>-e</b>. Alcuni nomi molto frequenti, soprattutto le <b>parti del corpo</b>, sono irregolari, e alcuni hanno <b>due plurali con due significati</b>. Anche i <b>nomi composti</b> (<i>cavatappi, capostazione</i>) seguono regole proprie.</div>
+{_h("1. MASCHILE AL SINGOLARE, FEMMINILE IN -A AL PLURALE")}
+{_tbl(["", "", ""], fa, "7.6pt", [None, None, None])}
+<p class="small" style="margin:.5mm 0">Altri irregolari: <i>l'uomo → <b>gli uomini</b>, la mano → <b>le mani</b>, il bue → <b>i buoi</b>, il dio → <b>gli dei</b></i>.</p>
+{_h("2. DUE PLURALI, DUE SIGNIFICATI")}
+{_tbl(["singolare", "plurale in -i", "plurale in -a"], dp, "7.4pt", ["24mm", None, None])}
+<div class="two"><div>{_h("3. NOMI INVARIABILI")}
+<p class="small" style="margin:.5mm 0">Finiscono con l'accento (<i>la città → le città</i>), sono abbreviati (<i>la foto, la bici, il cinema</i>), stranieri (<i>lo sport, il bar</i>), in <b>-i</b> (<i>la crisi</i>) o in <b>-ie</b> (<i>la serie</i>), monosillabi (<i>il re</i>).</p></div>
+<div>{_h("4. I NOMI COMPOSTI")}
+{_tbl(["tipo", "esempi", "plurale"], cp, "6.8pt", ["24mm", None, "30mm"])}</div></div>
+{_dont([("Ho mangiato due ovi.", "Ho mangiato due <b>uova</b>."), ("Mi fanno male i ginocchi.", "Mi fanno male <b>le ginocchia</b>."), ("I capostazioni", "I <b>capistazione</b>"), ("Le fote delle vacanze", "Le <b>foto</b> delle vacanze")])}""",
+    28, """<p>Em português <i>ovos, dedos, braços, joelhos</i> são masculinos plurais regulares, então o aluno faz <s>gli uovi, i diti</s>. Ensinar como vocabulário, em pares: <i>l'uovo / le uova</i>, e lembrar que o adjetivo fica feminino (<i>le uova fresche, le dita gelate</i>). <i>Le mura / i muri</i> e <i>le fondamenta</i> interessam a Júlia, que é arquiteta. Nos compostos com verbo o português também é invariável (<i>o saca-rolhas, os saca-rolhas</i>), o que ajuda; <i>capo-</i> é a parte nova.</p>""")
