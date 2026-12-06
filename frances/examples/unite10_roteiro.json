@@ -1,0 +1,30 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Vendeuse": "fr-FR-Chirp3-HD-Erinome",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {"10.2": 2500, "10.3": 3000},
+ "units": {
+  "fr-a1-unite-10": {
+   "10.1 Dialogue": "Narratrice: Dialogue un.\nVendeuse: Bonjour, madame ! Vous cherchez quelque chose ?\nCamila: Oui, je cherche une robe.\nVendeuse: Il y a des robes rouges, bleues et noires.\nCamila: Une robe noire, s'il vous plaît. C'est combien ?\nVendeuse: Trente euros, avec les soldes.\nCamila: Super ! Je prends la robe noire.\nNarratrice: Dialogue deux.\nNadia: Camila, regarde ! Un pull vert !\nCamila: Vert ? Non, je n'aime pas le vert. J'aime le bleu.\nNadia: Et les chaussures blanches ?\nCamila: Elles sont jolies ! Mais c'est cinquante euros. C'est cher !\nNarratrice: Dialogue trois.\nHugo: Camila, qu'est-ce que tu achètes aux soldes ?\nCamila: Une robe noire et un pull bleu. Et toi ?\nHugo: Moi, un tee-shirt blanc et un petit sac.\nCamila: Un petit sac ? Super !",
+   "10.2 Les vêtements": "Narratrice: des chaussures\nNarratrice: une chemise\nNarratrice: une jupe\nNarratrice: un manteau\nNarratrice: un pantalon\nNarratrice: un pull\nNarratrice: une robe\nNarratrice: un tee-shirt",
+   "10.3 Les phrases": "Narratrice: un pull noir... une robe noire\nNarratrice: un tee-shirt blanc... des chaussures blanches\nNarratrice: un petit sac... une petite robe\nNarratrice: Je cherche une robe.\nNarratrice: C'est combien ?\nNarratrice: Je prends la robe noire.\nNarratrice: C'est cher !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-10": {
+   "A": "knitted sweater folded",
+   "B": "skirt woman fashion",
+   "C": "dress woman summer",
+   "D": "shoes pair sneakers",
+   "E": "winter coat woman",
+   "F": "white t-shirt",
+   "G": "shirt men clothing",
+   "H": "jeans trousers"
+  }
+ }
+}
