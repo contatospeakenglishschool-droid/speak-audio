@@ -1,0 +1,18 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Vendeur": "fr-FR-Chirp3-HD-Iapetus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {"R1.2": 3800},
+ "units": {
+  "fr-a1-revision-1": {
+   "R1.1 Interview": "Narratrice: C'est décembre. Hugo est étudiant. Pour l'université, il fait un projet : « Les étrangers à Lyon ». Il pose des questions à Camila.\nHugo: Camila, tu t'appelles comment ? Ça s'écrit comment ?\nCamila: Je m'appelle Camila Souza. Souza : esse, o, u, zède, a.\nHugo: Tu es brésilienne ?\nCamila: Oui, je suis brésilienne, de Recife. J'ai trente-deux ans.\nHugo: Qu'est-ce que tu fais ?\nCamila: Je suis graphiste. Je travaille dans une agence, à Lyon.\nHugo: Qu'est-ce que tu aimes ?\nCamila: J'adore le tennis et j'aime le cinéma. Mais je déteste le football !\nHugo: Et dans le quartier, qu'est-ce qu'il y a ?\nCamila: Il y a une boulangerie, une pharmacie et des restaurants. Et le samedi, il y a le marché.\nHugo: Le matin, qu'est-ce que tu manges ?\nCamila: Du pain et des fruits. Et je bois du café. Je ne bois pas de lait.\nHugo: Et au marché, qu'est-ce que tu achètes ?\nCamila: Un kilo de tomates et des pommes. Ça fait cinq euros cinquante !\nHugo: Et en août, tu vas où ?\nCamila: Je vais au Brésil, à Recife !\nHugo: Merci, Camila !\nCamila: De rien, Hugo ! À bientôt !",
+   "R1.2 Dictée": "Narratrice: Écoutez et écrivez les nombres et les prix.\nNarratrice: Un. Le numéro de Camila : zéro six, douze, quinze, zéro huit, vingt.\nNarratrice: Deux. Hugo a vingt-deux ans.\nNarratrice: Trois. Camila habite appartement quatorze.\nNarratrice: Quatre. Un kilo de pommes : trois euros.\nNarratrice: Cinq. Deux baguettes : deux euros quarante.\nNarratrice: Six. Ça fait cinq euros cinquante.\nNarratrice: Sept. Camila a trente-deux ans.\nNarratrice: Huit. Le code wifi, c'est Lyon dix-neuf.",
+   "R1.3 Dialogues": "Narratrice: Dialogue un.\nVendeur: Bonjour, madame ! Vous désirez ?\nCamila: Je voudrais un kilo de tomates, s'il vous plaît.\nVendeur: Et avec ça ?\nCamila: Une bouteille d'eau.\nVendeur: Voilà.\nCamila: C'est combien ?\nVendeur: Ça fait quatre euros.\nCamila: Merci, au revoir !\nNarratrice: Dialogue deux.\nNadia: Bonsoir, Camila ! Qu'est-ce que tu manges ?\nCamila: Je mange du pain et du fromage.\nNadia: Tu aimes la salade ?\nCamila: Non, je n'aime pas la salade.\nNadia: Et ce soir, on va où ?\nCamila: On va au cinéma !"
+  }
+ }
+}
