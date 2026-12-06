@@ -1,0 +1,18 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Frau Krüger": "de-DE-Chirp3-HD-Leda",
+  "Verkäufer": "de-DE-Chirp3-HD-Charon",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {"W1.2": 4000},
+ "units": {
+  "de-a1-wiederholung-1": {
+   "W1.1 Interview": "Narrator: Lena schreibt für die Firmenzeitung: Neue Kollegen bei Nordlicht. Heute: Rafael.\nLena: Hallo, Rafael! Wie geht's?\nRafael: Gut, danke. Und dir?\nLena: Super. Also: Wie heißt du und woher kommst du?\nRafael: Ich heiße Rafael Costa. Ich komme aus Brasilien, aus Curitiba.\nLena: Wo wohnst du?\nRafael: Ich wohne in Hamburg, in Altona.\nLena: Und was bist du von Beruf?\nRafael: Ich bin Informatiker. Ich arbeite hier bei Nordlicht.\nLena: Wie alt bist du?\nRafael: Ich bin neunundzwanzig. Ich bin ledig.\nLena: Hast du Geschwister?\nRafael: Ja, eine Schwester. Sie heißt Bia. Meine Eltern wohnen in Curitiba.\nLena: Wie ist deine Wohnung?\nRafael: Klein, aber schön. Ich habe ein Sofa, ein Bett und eine Lampe vom Flohmarkt. Ich brauche noch einen Tisch.\nLena: Und was machst du gern in der Freizeit?\nRafael: Ich lese gern und ich fahre gern Rad. Und ich kann gut Fußball spielen!\nLena: Sprichst du kein Englisch?\nRafael: Doch! Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch.\nLena: Danke, Rafael!",
+   "W1.2 Diktat": "Narrator: Hör zu und schreib die Zahlen und Namen.\nNarrator: Eins. Rafael ist neunundzwanzig.\nNarrator: Zwei. Die Lampe kostet fünfzehn Euro.\nNarrator: Drei. Bia ist vierundzwanzig.\nNarrator: Vier. Das Sofa kostet neunzig Euro.\nNarrator: Fünf. Mein Name ist Krüger. Ka... Err... Ü... Geh... Eh... Err.\nNarrator: Sechs. Ich wohne in Altona. Ah... Ell... Teh... Oh... Enn... Ah.\nNarrator: Sieben. Max ist einundvierzig.\nNarrator: Acht. Der Tisch kostet sechsunddreißig Euro.",
+   "W1.3 Dialoge": "Narrator: Dialog eins. Auf dem Flohmarkt.\nRafael: Entschuldigung, was kostet der Stuhl?\nVerkäufer: Er kostet zwölf Euro.\nRafael: Und die Uhr?\nVerkäufer: Sie kostet acht Euro. Sie ist alt, aber schön.\nRafael: Gut, ich nehme die Uhr.\nNarrator: Dialog zwei. Am Empfang.\nFrau Krüger: Guten Morgen, Herr Costa! Wie geht es Ihnen?\nRafael: Gut, danke. Und Ihnen?\nFrau Krüger: Auch gut. Was brauchen Sie?\nRafael: Ich brauche einen Kalender und einen Kuli.\nFrau Krüger: Hier, bitte. Brauchen Sie auch eine Maus?\nRafael: Nein, danke. Ich habe eine Maus."
+  }
+ }
+}
