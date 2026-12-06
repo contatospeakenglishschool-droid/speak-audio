@@ -2630,3 +2630,23 @@ def negative_subject_questions(b):
     ["with which / what / how many", "<i><b>Which tour sells</b> best? · <b>Which tour do</b> guests <b>ask</b> for?</i>", "<i>The food tour.</i>"]], "8.0pt")}
 {_dont([("Who did tell you about me?", "Who <b>told</b> you about me?"), ("What did happen?", "What <b>happened</b>?"), ("“Isn't she Canadian?” “No, she is.”", "“<b>Yes</b>, she is.”"), ("Who you met at the party?", "Who <b>did you meet</b> at the party?")])}""",
     28, """<p>Brazilian learners answer negative questions as in Portuguese (<i>“Didn't you go?” “No, I went.”</i>), which confuses listeners: drill <i>Yes, I did / No, I didn't</i> with true facts. For subject questions, ask: <i>Is the question word the person who does the action?</i> If yes, no <i>did</i>. Drill: read a short story about the hostel and ask both types (<i>Who called Danny? / Who did Danny call?</i>).</p>""")
+
+
+def relative_prepositions_whose(b):
+    """B2 Unit 02: relative clauses with prepositions (informal: preposition at the end; formal: preposition + whom / which), whom, whose (people and things)."""
+    b.page(f"""{b.sec("+", "Grammar reference: relative clauses with prepositions · whom · whose", "")}
+<div class="box" style="margin-top:0"><h4>WHERE DOES THE PREPOSITION GO?</h4>When the verb in a relative clause has a preposition (<i>grow up with, rely on, talk to</i>), we can put it <b>at the end</b> (informal, normal in conversation) or <b>before whom / which</b> (formal, in writing and speeches).<br>
+<span class="small"><i>the friends we grew up with · the people on whom we used to rely</i></span></div>
+{_h("1. INFORMAL AND FORMAL")}
+{_tbl(["informal (preposition at the end)", "formal (preposition first)", "note"], [
+    ["<i>the friends (who / that) we grew up <b>with</b></i>", "<i>the friends <b>with whom</b> we grew up</i>", "after a preposition: <b>whom</b>, never <i>who</i> or <i>that</i>"],
+    ["<i>the app (that) I told you <b>about</b></i>", "<i>the app <b>about which</b> I told you</i>", "after a preposition: <b>which</b>, never <i>that</i>"],
+    ["<i>the city (where) I live <b>in</b></i>", "<i>the city <b>in which</b> I live</i> = <i>where</i> I live", "<i>where</i> = in / at which"],
+    ["<i>someone (who) I can talk <b>to</b></i>", "<i>someone <b>to whom</b> I can talk</i>", "informal: you can leave out <i>who / that</i>"]], "7.9pt")}
+{_h("2. WHOSE")}
+{_tbl(["use", "example"], [
+    ["<b>whose</b> + noun = possession (people)", "<i>a tour guide <b>whose podcast</b> I had been listening to</i> (= his podcast)"],
+    ["<b>whose</b> + noun for things and places too", "<i>an app <b>whose</b> whole purpose is to connect people</i> · <i>a city <b>whose</b> streets never sleep</i>"],
+    ["<b>whom</b> = object (formal)", "<i>Lucía, <b>whom</b> I met in Lima</i> · everyday English: <i>Lucía, <b>who</b> I met in Lima</i>"]], "8.0pt")}
+{_dont([("the people on who we rely", "the people on <b>whom</b> we rely"), ("the app about that I told you", "the app <b>about which</b> I told you / the app I told you <b>about</b>"), ("a woman who her kitchen is never empty", "a woman <b>whose</b> kitchen is never empty"), ("the friends with whom we grew up with", "the friends with whom we grew up (one preposition only)")])}""",
+    28, """<p>In Portuguese the preposition always comes first, so Brazilian learners produce formal sentences in conversation or forget the preposition at the end (<i>the friends we grew up</i>). Practice both: informal for speaking, formal for the writing homework. <i>Whose</i> is often replaced by <i>who + his / her</i>: drill with people in the story (<i>Danny is the guide whose podcast…</i>).</p>""")

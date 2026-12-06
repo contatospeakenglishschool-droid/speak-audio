@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Nadia": "en-US-Chirp3-HD-Zephyr",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Carol": "en-US-Chirp3-HD-Leda",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-02": {
+   "02.1 Hey, do you want to be friends?": "Nadia: Hey, do you want to be friends? Making friends when you travel alone. By Nadia Ross, travel writer.\nNadia: After three months on the road, I've learned that the hardest part of solo travel isn't the buses or the language. It's the evenings. You walk into a hostel where everyone already seems to know each other, and you suddenly feel self-conscious, like the new kid at school. Our phones make it worse: it's so much easier to scroll than to say hello to the person next to you.\nNadia: Of course, the problem doesn't start when you leave home. Many of us have grown apart from the friends we grew up with. Their lives moved in one direction and ours in another, and one day we realize that the people on whom we used to rely are now just names in a group chat. Making friends as an adult, at home or abroad, takes effort.\nNadia: So in Lima, I decided to take a risk. I tried a friendship app, one whose whole purpose is to connect people who aren't looking for romance. I was worried that I would come across as desperate. But everyone on the app is in the same position, so you know the other person is open to meeting. That's a good starting point. Through the app I met Lucía, a nurse with whom I spent a whole Sunday at a food market.\nNadia: In São Paulo, things happened more naturally. The owner of my hostel, a woman whose kitchen is never empty, introduced me to a tour guide whose podcast I had been listening to for months. Within a week, I had reached out to three people I would never have met online, and two of them had opened up about things they usually keep to themselves.\nNadia: My advice? Be the person who says hello first. Don't be judgmental: the quiet guest in the corner might be the most interesting person in the room. Be honest about what you can afford, so that money doesn't put a strain on a new friendship. And don't worry about saying the wrong thing. Nobody remembers the awkward first minute; they remember the person who made the effort.\nDanny: Ha! I'm the guide whose podcast she listens to. For the record, she was the one who said hello first.\nCarol: I tried an app like that in Orlando. Our first coffee was so awkward, but she's now a friend I can't live without.\nBruno: Rule number one: never let down a friend who invites you for coffee. Rule number two: bring the coffee.",
+   "02.2 Repeat: relative clauses": "Narrator: the friends we grew up with\nNarrator: the people on whom we used to rely\nNarrator: a woman whose kitchen is never empty\nNarrator: a guide whose podcast I love\nNarrator: someone I can talk to\nNarrator: a nurse with whom I spent a whole Sunday"
+  }
+ },
+ "images": {
+  "b2-unit-02": {
+   "A": "two friends talking over coffee cafe",
+   "B": "two women laughing at food market",
+   "C": "hands holding smartphone chatting"
+  }
+ }
+}
