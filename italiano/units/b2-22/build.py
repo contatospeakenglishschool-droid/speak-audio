@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 22 "Le uova e le mura" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 22", audio_json=os.path.join(HERE, "audio_it-b2-unita-22.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-22", "22.1 Le uova e le mura", "22.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="22", title="Le uova e le mura", subtitle="In montagna · <b>plurali irregolari e nomi composti</b>",
+    cover=[("SAI FARE", "raccontare una gita in montagna"),
+           ("LINGUA", "le dita · le uova · le mura / i muri · i capistazione"),
+           ("PRONUNCIA", "le doppie: <i>uova, paia, braccia</i>")],
+    t1="in montagna",
+    start=["Guarda la foto. Ti piace camminare in montagna?", "Che cosa porti nello zaino per una gita di un giorno?",
+           "Mare o montagna: che cosa preferisci in agosto? Perché?"],
+    kw=[("la casa in montagna dove si mangia e si dorme", "il rifugio"), ("la parte della gamba che si piega", "il ginocchio"),
+        ("le scarpe pesanti per la montagna", "gli scarponi"), ("lo strumento per aprire una bottiglia di vino", "il cavatappi"),
+        ("la strada che va verso l'alto", "la salita"), ("molto freddo, quasi ghiaccio", "congelato")],
+    use_words=["Hai mai dormito in un rifugio? Com'era?", "Che cosa ti fa male dopo una lunga salita?"],
+    n1=["A: <i>il rifugio</i> = abrigo de montanha · <i>gli scarponi</i> = botas de trilha · <i>la salita</i> = subida.", "Ripresa: il piano di Júlia (B2 21); Davide e la maratona (B1); Camila (A2–B1)."],
+    aims=["Le uova e le mura: al rifugio · Parliamone", "plurali in -a · doppi plurali · invariabili · nomi composti",
+          "Lo zaino · ripeti (22.2) · le doppie", "Il messaggio di Camila · scrittura (150–200 parole)"],
+    story="Giovedì 3 agosto 2028, Dolomiti del Trentino: Júlia, Davide e Camila arrivano a un rifugio a duemila metri dopo tre ore di salita. Camila ha male alle ginocchia e alle braccia, Júlia ha le dita congelate (otto gradi alle sette). Il gestore corregge Camila: «due uova», non «due ovi»; «le paia», «i capistazione». Davide ha dimenticato il cavatappi. Júlia spiega muri e mura (il giorno prima erano a Trento). Domani si sale ancora: Camila resta al rifugio.",
+    prob="Em português <i>ovos, dedos, braços, joelhos</i> são masculinos regulares: o aluno diz <s>gli uovi, i diti, i ginocchi</s> → <b>le uova, le dita, le ginocchia</b> (e o adjetivo no feminino: <i>le uova fresche</i>). Outros erros: <s>le fote</s> → <b>le foto</b> (invariável); <s>i capostazioni</s> → <b>i capistazione</b>; confundir <b>i muri</b> (de casa) e <b>le mura</b> (da cidade).",
+    real="Le <b>Dolomiti</b> sono Patrimonio dell'Umanità UNESCO dal 2009. Molti rifugi appartengono al <b>CAI</b> (Club Alpino Italiano, fondato a Torino nel 1863). In montagna la temperatura scende di circa <b>6 °C ogni mille metri</b>; i <b>canederli</b> sono un piatto tipico del Trentino-Alto Adige.",
+    tr=("Le uova e le mura", "Ripeti: i plurali"),
+    gist=("Tre amici arrivano a un rifugio. Ascolta. Di che cosa ridono?",
+          ["degli errori di Camila con i plurali", "del cibo del rifugio", "della maratona di Davide"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Sono arrivati al rifugio dopo tre ore di salita.", "V"), ("A Júlia fanno male le ginocchia.", "F"),
+             ("Alle sette di mattina c'erano otto gradi.", "V"), ("Il gestore non ha un cavatappi.", "F"),
+             ("I muri del rifugio sono di pietra.", "V"), ("Domani Camila vuole salire ancora.", "F")]),
+    talk2=["Quali errori fa Camila? Come la corregge il gestore?", "Perché Davide dice «Parla l'architetta!»?",
+           "Ti è mai successo di non farcela più durante una gita?"],
+    n2=["B: 2 a Camila (Júlia ha le dita congelate) · 4 ne ha tre · 6 resta al rifugio.", "Prima della grammatica: far trovare tutti i plurali nella trascrizione."],
+    gref="plurali_irregolari_b2",
+    t4="le uova, le mura",
+    pA=("Scrivi il plurale.",
+        [("un dito → dieci ___", "dita"), ("un paio di scarponi → tre ___ di scarponi", "paia"),
+         ("il ginocchio → le ___", "ginocchia"), ("il capostazione → i ___", "capistazione"),
+         ("la foto → le ___", "foto")]),
+    pAw="24mm",
+    pB=[("Le ", ["mura", "muri"], "mura", " di Lucca sono famose."),
+        ("Nel cassetto ci sono due ", ["apriscatole", "apriscatoli"], "apriscatole", "."),
+        ("Le uova sono ", ["fresche", "freschi"], "fresche", ".")],
+    rule="Alcuni nomi maschili fanno il plurale <b>femminile in -a</b>: <i>il dito → le dita, l'uovo → le uova, il braccio → le braccia, il ginocchio → le ginocchia, il paio → le paia</i> (l'aggettivo è femminile: <i>le uova fresche</i>). Alcuni hanno <b>due plurali</b>: <i>i muri</i> (di una casa) / <i>le mura</i> (di una città). Sono <b>invariabili</b> i nomi accentati, abbreviati, stranieri (<i>le città, le foto, gli sport</i>). Nei <b>composti</b> verbo + nome il plurale non cambia (<i>i cavatappi</i>); con <b>capo</b> + nome cambia capo (<i>i capistazione</i>).",
+    use=["Che cosa ti fa male dopo una giornata di lavoro?", "Quante paia di scarpe hai? E di scarponi?",
+         "Conosci una città con le mura? Descrivila.", "Come cucini le uova?",
+         "Quali oggetti composti (<i>cavatappi, apriscatole, portafoglio…</i>) hai in cucina o in borsa?"],
+    n4="A: 4 cambia capo · 5 invariabile. B: 2 invariabile · 3 femminile.",
+    t5="lo zaino",
+    fl=(["preparare", "chiedere", "lamentarsi", "consigliare"],
+        ["Porto due paia di calze… · le lenzuola…", "Hai preso il cavatappi? · le foto?",
+         "Mi fanno male le braccia · le ginocchia…", "Meglio portare… · Non dimenticare…"]),
+    pron=("Molti plurali irregolari hanno le doppie o i dittonghi: <i>bra<b>cc</b>ia, gino<b>cch</b>ia, <b>uo</b>va, p<b>ai</b>a</i>. Le doppie si tengono più a lungo: <i>dita</i> (una t) ma <i>braccia</i> (cc lunga). Attenzione a <i>le uova</i>: non si fa l'elisione (<i>l'uova</i> è sbagliato).",
+          "Ascolta e ripeti: «Mi fanno male le ginocchia.» · «Speck e due uova, per favore.» · «Centinaia di paia di scarponi.»"),
+    task=("Lo zaino: l'insegnante e lo studente preparano insieme lo zaino per tre giorni in rifugio. Ognuno fa una lista di almeno otto oggetti al plurale (due paia di…, le lenzuola, i cavatappi…) e poi la confronta con l'altro: che cosa manca? Che cosa è inutile?",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Quante paia di…?</li><li>Servono le lenzuola?</li><li>Chi porta il cavatappi?</li><li>E le foto?</li><li>Mi fanno male…</li><li>Non dimenticare…</li></ul>",
+          "Porto tre paia di calze, le lenzuola, due cavatappi… Correggere <i>i paii, le lenzuole, i cavatappis</i>."),
+    talk5=["Turismo in montagna: i rifugi devono avere tutte le comodità o restare semplici?", "Vacanze attive o vacanze di riposo?"],
+    n5=["Il rifugio CAI dà spesso il sacco letto: ottimo per <i>le lenzuola</i>.", "Ripresa B2 21: l'itinerario di Júlia."],
+    hA=("Il messaggio di Camila a Bruno, dal rifugio. Scegli la forma giusta.",
+        "<i>Ciao Bruno! Siamo in montagna da tre giorni. Ho fatto un sacco di {0}: guarda che panorama! Ieri ho mangiato speck con le {1} e oggi mi fanno male le {2}. Davide ha portato tre {3} di scarponi, Júlia studia le {4} di un vecchio castello. Baci, Camila</i>",
+        [(["foto", "fote"], "foto"), (["uova", "uovi"], "uova"), (["ginocchia", "ginocchi"], "ginocchia"),
+         (["paia", "paii"], "paia"), (["mura", "muri"], "mura")]),
+    hB=("Correggi le frasi.",
+        [("Ho le diti congelati.", "Ho le dita congelate."), ("A Milano ci sono tanti grattacielo.", "A Milano ci sono tanti grattacieli."),
+         ("I capostazioni sono in sciopero.", "I capistazione sono in sciopero.")]),
+    watch=[("Due ovi, per favore.", "Due <b>uova</b>, per favore.", "<i>l'uovo → le uova</i>."),
+           ("Mi fanno male i ginocchi.", "Mi fanno male <b>le ginocchia</b>.", "plurale femminile in <i>-a</i>."),
+           ("Le fote delle vacanze", "Le <b>foto</b> delle vacanze", "nome abbreviato: invariabile.")],
+    write=("Racconta una gita (in montagna, al mare, in campagna) in una mail a un amico: dove sei andato, che cosa hai portato, che cosa è andato storto.",
+           "Caro…, ti devo raccontare la gita di domenica!", ["almeno quattro plurali irregolari (<i>le dita, le uova, le paia…</i>)",
+                                                              "un nome composto al plurale (<i>i cavatappi, i capistazione…</i>)", "<i>muri</i> o <i>mura</i> usato bene"]),
+    cando="So raccontare una gita usando i plurali irregolari e i nomi composti.",
+    nH="Prossima unità: <i>Ce n'è per tutti</i> (B2 23).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 22 - Le uova e le mura")

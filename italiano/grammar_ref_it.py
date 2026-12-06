@@ -2213,9 +2213,9 @@ def plurali_irregolari_b2(b):
 <p class="small" style="margin:.5mm 0">Altri irregolari: <i>l'uomo → <b>gli uomini</b>, la mano → <b>le mani</b>, il bue → <b>i buoi</b>, il dio → <b>gli dei</b></i>.</p>
 {_h("2. DUE PLURALI, DUE SIGNIFICATI")}
 {_tbl(["singolare", "plurale in -i", "plurale in -a"], dp, "7.4pt", ["24mm", None, None])}
-<div class="two"><div>{_h("3. NOMI INVARIABILI")}
-<p class="small" style="margin:.5mm 0">Finiscono con l'accento (<i>la città → le città</i>), sono abbreviati (<i>la foto, la bici, il cinema</i>), stranieri (<i>lo sport, il bar</i>), in <b>-i</b> (<i>la crisi</i>) o in <b>-ie</b> (<i>la serie</i>), monosillabi (<i>il re</i>).</p></div>
-<div>{_h("4. I NOMI COMPOSTI")}
-{_tbl(["tipo", "esempi", "plurale"], cp, "6.8pt", ["24mm", None, "30mm"])}</div></div>
+{_h("3. NOMI INVARIABILI")}
+<p class="small" style="margin:.5mm 0">Finiscono con l'accento (<i>la città → le città</i>), sono abbreviati (<i>la foto, la bici, il cinema</i>), stranieri (<i>lo sport, il bar</i>), in <b>-i</b> (<i>la crisi</i>) o in <b>-ie</b> (<i>la serie</i>), monosillabi (<i>il re</i>).</p>
+{_h("4. I NOMI COMPOSTI")}
+{_tbl(["tipo", "esempi", "plurale"], cp, "7pt", ["52mm", "62mm", None])}
 {_dont([("Ho mangiato due ovi.", "Ho mangiato due <b>uova</b>."), ("Mi fanno male i ginocchi.", "Mi fanno male <b>le ginocchia</b>."), ("I capostazioni", "I <b>capistazione</b>"), ("Le fote delle vacanze", "Le <b>foto</b> delle vacanze")])}""",
     28, """<p>Em português <i>ovos, dedos, braços, joelhos</i> são masculinos plurais regulares, então o aluno faz <s>gli uovi, i diti</s>. Ensinar como vocabulário, em pares: <i>l'uovo / le uova</i>, e lembrar que o adjetivo fica feminino (<i>le uova fresche, le dita gelate</i>). <i>Le mura / i muri</i> e <i>le fondamenta</i> interessam a Júlia, que é arquiteta. Nos compostos com verbo o português também é invariável (<i>o saca-rolhas, os saca-rolhas</i>), o que ajuda; <i>capo-</i> é a parte nova.</p>""")
