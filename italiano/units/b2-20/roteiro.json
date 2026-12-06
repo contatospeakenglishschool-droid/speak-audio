@@ -1,0 +1,20 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Chiara": "it-IT-Chirp3-HD-Achernar"
+ },
+ "pauses": {"R2.2": 5500},
+ "units": {
+  "it-b2-ripasso-2": {
+   "R2.1 Conversazione": "Narrator: Domenica 23 luglio, mattina. Nella cucina nuova di Júlia, la Signora Rossi insegna a fare la sfoglia. Ci sono anche Marco, Bruno e Davide.\nSignora Rossi: Allora, Júlia, la farina la metti tu, le uova le rompo io. E lasciami fare la prima sfoglia: tu guarda.\nJúlia: Signora, lei si muove in questa cucina come se ci fosse sempre stata!\nSignora Rossi: Cara, in cucina ci si trova bene dappertutto. E poi, se non mi avessi invitata, adesso sarei da sola davanti alla televisione.\nMarco: Io pensavo che fosse più facile. Ho visto mia nonna tirare la sfoglia mille volte, ma non l'ho mai fatto.\nDavide: Cioè, tipo, quanto deve essere sottile?\nSignora Rossi: Così sottile che ci si deve vedere attraverso. E per il contratto, Júlia: ho trovato una nuova inquilina. Una studentessa di Medicina, non dei turisti!\nJúlia: Davvero? Allora la lettera al giornale è servita!\nSignora Rossi: Insomma... Dal momento che l'appartamento era vuoto, potevo affittarlo ai turisti. Ciononostante, ho preferito una persona che ci vive. Pertanto, cara, il contratto non è più un problema.\nBruno: Brava, Signora! E io ho quasi finito l'indice della tesi. La professoressa dice che è fattibile, ma devo rileggere tutto.\nMarco: E al cantiere gli infissi nuovi sono arrivati. Galli aveva detto che sarebbe stato tranquillo solo con le finestre montate. E infatti adesso è tranquillo.\nJúlia: Qualora finissimo i lavori in tempo, a settembre faremo una gran festa sulla terrazza.\nDavide: Una gran festa per un grande uomo: il dottor Galli!\nSignora Rossi: Silenzio, ragazzi, la sfoglia non si fa chiacchierando. Júlia, adesso tocca a te: vediamo se sei una vera bolognese.",
+   "R2.2 Dettato": "Narrator: Ascolta e scrivi le frasi.\nNarrator: Uno. Se avessi risparmiato di più, adesso avrei meno debiti.\nNarrator: Due. Cammina in cucina come se ci fosse sempre stata.\nNarrator: Tre. Pensavo che il cantiere fosse già finito.\nNarrator: Quattro. Dopo la firma si è proprietari a tutti gli effetti.\nNarrator: Cinque. Il progetto è fattibile, ma devo rileggere l'indice.\nNarrator: Sei. L'ho vista entrare in uno studio notarile.\nNarrator: Sette. Davide è un vecchio amico, non un amico vecchio.\nNarrator: Otto. Il turismo porta lavoro; ciononostante, il centro si svuota.\nNarrator: Nove. Mi sa che è stanco: ha lavorato tipo dieci ore.",
+   "R2.3 Dialoghi": "Narrator: Dialogo uno. Allo studio.\nMarco: Júlia, se avessi saputo dei ritardi, avrei ordinato gli infissi prima.\nJúlia: Pensavo che il fornitore avesse ricevuto i disegni.\nMarco: Anch'io. E Galli mi guardava come se fosse colpa mia.\nJúlia: Vabbè. Dal notaio si è firmato in un'ora, qui ci vogliono mesi!\nNarrator: Dialogo due. In via Zamboni.\nChiara: Allora, l'indice? La professoressa è stata disponibile?\nBruno: Sì, ma dice che il titolo era impossibile da capire.\nChiara: Lasciami leggere!\nBruno: Ecco. Nonostante sia lungo, a me piace.\nChiara: Mi sa che hai ragione: è un bel titolo."
+  }
+ }
+}
