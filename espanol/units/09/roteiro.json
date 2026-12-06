@@ -1,0 +1,19 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Señor": "es-US-Studio-B",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {"R1.2": 3800},
+ "units": {
+  "es-a1-repaso-1": {
+   "R1.1 Entrevista": "Narradora: Es diciembre. Sofía escribe un blog: «Extranjeros en México». Hoy entrevista a Pedro.\nSofía: Hola, Pedro. ¿Qué tal?\nPedro: Muy bien, gracias. ¿Y tú?\nSofía: Bien. Primera pregunta: ¿cómo te llamas y de dónde eres?\nPedro: Me llamo Pedro Almeida. Soy brasileño, de Recife.\nSofía: ¿Cómo se escribe Almeida?\nPedro: A... ele... eme... e... i... de... a.\nSofía: ¿Cuántos años tienes?\nPedro: Tengo treinta y dos años.\nSofía: ¿A qué te dedicas?\nPedro: Soy ingeniero. Trabajo en una oficina en el centro.\nSofía: ¿Por qué quieres aprender español?\nPedro: Porque trabajo en México. Y quiero viajar por América Latina.\nSofía: ¿Qué haces los fines de semana?\nPedro: Corro en el parque, cocino y nado. Los domingos leo.\nSofía: ¿Y qué quieres conocer en México?\nPedro: Oaxaca. Está en el sur. Hay montañas, playas... ¡y la comida de Paco!\nSofía: ¡Gracias, Pedro!",
+   "R1.2 Dictado": "Narradora: Escucha y escribe los números y los datos.\nNarradora: Uno. Tengo veintisiete años.\nNarradora: Dos. Mi número es el cincuenta y cinco, cuarenta y ocho, diecinueve, setenta y tres, cero seis.\nNarradora: Tres. En la clase hay quince estudiantes.\nNarradora: Cuatro. Mi correo es ana punto ruiz arroba correo punto com.\nNarradora: Cinco. Paco tiene cuarenta y cuatro años.\nNarradora: Seis. En la oficina hay sesenta personas.\nNarradora: Siete. Doña Carmen tiene sesenta y ocho años.\nNarradora: Ocho. Mi apellido se escribe: jota... u... a... erre... e... zeta.",
+   "R1.3 Diálogos": "Narradora: Diálogo uno.\nLucía: Buenos días. ¿Cómo se llama usted?\nSeñor: Me llamo Ernesto Ruiz. Mucho gusto.\nLucía: Igualmente. ¿De dónde es usted?\nSeñor: Soy colombiano, de Bogotá. Soy profesor.\nLucía: ¿Y dónde trabaja?\nSeñor: Trabajo en una escuela, cerca de aquí.\nNarradora: Diálogo dos.\nJavier: Pedro, ¿qué haces el sábado?\nPedro: Quiero ir a la playa. ¿Dónde está Acapulco?\nJavier: Está en el suroeste. Hay playas muy bonitas.\nPedro: ¡Perfecto! ¿Tú quieres ir?\nJavier: ¡Sí, claro!"
+  }
+ }
+}
