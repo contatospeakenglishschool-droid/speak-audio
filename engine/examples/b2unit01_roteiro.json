@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Nadia": "en-US-Chirp3-HD-Zephyr",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Carla": "en-US-Studio-O",
+  "Mr. Duarte": "en-US-Chirp3-HD-Charon",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-01": {
+   "01.1 New faces": "Narrator: Scene one. A Saturday morning in January, in the hostel kitchen.\nMrs. Lima: Danny, do you have a minute? Come and meet our new guest. Nadia, this is Danny, my favorite American.\nNadia: Hi Danny. You must be the famous tour guide. I've heard a lot about you.\nDanny: Uh-oh. Who told you about me?\nNadia: Mrs. Lima did. But wait... haven't I heard your voice before? Didn't you make a podcast about walking down Paulista Avenue?\nDanny: Slow Paulista! Don't tell me you've actually listened to it!\nNadia: Every episode. That's why I chose this hostel.\nDanny: Wow. So, what brings you to São Paulo?\nNadia: I'm a travel writer from Toronto. I'm writing a book about solo travel in South America.\nDanny: Isn't that a lot of work?\nNadia: It is, but who wouldn't want this job? Which places do people usually miss here?\nDanny: The markets. Everybody goes to the museums, but nobody goes to the markets early in the morning.\nBruno: Morning! Have you two met?\nDanny: We just did. Nadia, this is Bruno, my roommate. Bruno, Nadia.\nBruno: Nice to meet you. Mrs. Lima, isn't there any coffee left?\nMrs. Lima: Who drank it all? Don't look at me!\nNadia: Oh, is that the time? I should be going. I'm meeting my editor online at ten.\nDanny: OK, I won't keep you. Good luck with the book!\nNarrator: Scene two. On Monday, at the City Steps office.\nCarla: Danny, I'd like you to meet Mr. Duarte, the manager of the Avenue Plaza Hotel. Mr. Duarte, this is Danny, one of our best guides.\nMr. Duarte: It's a pleasure, Danny. I've been looking forward to meeting you. Our guests love your tours.\nDanny: That's very kind of you. Haven't we spoken on the phone before?\nMr. Duarte: We have, yes. Last month, about a group from Chicago.\nDanny: Of course! So, which tour do your guests ask for most?\nMr. Duarte: The food tour, without a doubt. Who designs the routes?\nDanny: I design the day tours, and Rafa designs the night tours.\nCarla: Shall we discuss the details in the meeting room?\nMr. Duarte: I'm afraid I must be on my way. I have another meeting at three. Could we meet again next week?\nCarla: Of course. I won't keep you, then. Please give my regards to your team.\nMr. Duarte: I'll do that. It was a pleasure, Danny.",
+   "01.2 Repeat: negative and subject questions": "Narrator: Haven't we met before?\nNarrator: Isn't there any coffee left?\nNarrator: Didn't you make a podcast?\nNarrator: Who told you about me?\nNarrator: Who did you tell?\nNarrator: Isn't that a lot of work?"
+  }
+ },
+ "images": {
+  "b2-unit-01": {
+   "A": "business people shaking hands meeting",
+   "B": "young woman backpacker with backpack city",
+   "C": "woman writing notebook laptop cafe"
+  }
+ }
+}

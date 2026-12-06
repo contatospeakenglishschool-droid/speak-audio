@@ -47,8 +47,11 @@ def watch_out(rows, title="WATCH OUT: WORD CHOICE"):
             f"<tr><th>Don't say</th><th>Say</th><th>Why?</th></tr>{tr}</table></div>")
 
 
-def writing_task(sub, task, start, checks, cando):
+def writing_task(sub, task, start, checks, cando, words="100–150", letter="C"):
     ck = " &nbsp;".join(f"☐ {c}" for c in checks)
-    return (f"""{sub("C", f"Writing (100–150 words, in your notebook). {task}", "")}
+    return (f"""{sub(letter, f"Writing ({words} words, in your notebook). {task}", "")}
 <p class="small" style="margin:.3mm 0"><b>Start like this:</b> <i>{start}</i> &nbsp;{ck}</p>
 <p class="small" style="margin:.3mm 0"><b>Can do:</b> {cando} ☐ Easy! ☐ Sometimes ☐ Not yet</p>""")
+
+
+FORMAT_BOX_B2 = """<div class="box"><h4>B2 FORMAT</h4>Same lean format as B1: <b>5 pages for the class</b> and <b>1 page for home</b>. At B2 the student does more of the work: longer texts, inference questions, debate and problem-solving in the speaking, and a 150–200-word writing task in a B2 genre (email, essay, article, review, report). Check the homework in 3–5 minutes at the start of the next class.</div>"""

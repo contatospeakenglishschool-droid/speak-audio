@@ -2609,3 +2609,24 @@ def three_part_phrasal(b):
     ["questions: the preposition often goes at the end", "<i>What did he <b>come up with</b>? · Who do you <b>get along with</b>?</i>"]], "8.0pt")}
 {_dont([("I'm looking forward to see you.", "I'm looking forward to <b>seeing</b> you."), ("We ran out the milk.", "We ran out <b>of</b> milk."), ("I can't put up this heat.", "I can't put up <b>with</b> this heat."), ("She came an idea up with.", "She <b>came up with</b> an idea.")])}""",
     28, """<p>Review two-part phrasal verbs first (A2 Unit 46: <i>take off, put out, come in</i>). Then show that three-part verbs never separate. Brazilian learners often drop the last preposition (<i>run out the milk, put up this</i>) and use the base form after <i>look forward to</i>. Drill: ask quick questions with each verb (<i>What do you often run out of? · Who do you get along with at work?</i>); the student answers with the full verb.</p>""")
+
+
+def negative_subject_questions(b):
+    """B2 Unit 01: negative questions (surprise, checking, suggestions; yes/no answers) and subject vs object questions."""
+    b.page(f"""{b.sec("+", "Grammar reference: negative questions · subject and object questions", "")}
+<div class="box" style="margin-top:0"><h4>TWO KINDS OF QUESTIONS FOR REAL CONVERSATION</h4><b>Negative questions</b> (<i>Haven't we met before?</i>) show what we expect or how we feel. In <b>subject questions</b> (<i>Who told you?</i>) the question word is the subject, so there is no <i>do / does / did</i>.<br>
+<span class="small"><i>Didn't you make a podcast about Paulista Avenue? · Who drank all the coffee?</i></span></div>
+{_h("1. NEGATIVE QUESTIONS")}
+{_tbl(["use", "example", "intonation"], [
+    ["checking something you think is true", "<i>Haven't we met before?</i> (I think we have.)", "falling ↘"],
+    ["surprise or annoyance", "<i>Isn't there any coffee left?</i> (I expected some!)", "rising ↗"],
+    ["polite suggestions and offers", "<i>Why don't we meet next week? · Wouldn't you like to sit down?</i>", "falling ↘"],
+    ["opinions (you want agreement)", "<i>Isn't that a lot of work? · Don't you think it's late?</i>", "falling ↘"]], "8.0pt")}
+<p class="small" style="margin:.6mm 0"><b>Answers:</b> answer the facts, not the question. <i>“Didn't you make a podcast?” “<b>Yes</b> (I did).”</i> = I made it. <i>“<b>No</b>, I didn't.”</i> = I didn't make it. Formal: <i>Have we not met before?</i></p>
+{_h("2. SUBJECT AND OBJECT QUESTIONS")}
+{_tbl(["type", "example", "answer"], [
+    ["<b>subject</b> question (no auxiliary)", "<i><b>Who told</b> you about me?</i>", "<i>Mrs. Lima told me.</i>"],
+    ["<b>object</b> question (do / does / did)", "<i><b>Who did</b> you <b>tell</b>?</i>", "<i>I told Bruno.</i>"],
+    ["with which / what / how many", "<i><b>Which tour sells</b> best? · <b>Which tour do</b> guests <b>ask</b> for?</i>", "<i>The food tour.</i>"]], "8.0pt")}
+{_dont([("Who did tell you about me?", "Who <b>told</b> you about me?"), ("What did happen?", "What <b>happened</b>?"), ("“Isn't she Canadian?” “No, she is.”", "“<b>Yes</b>, she is.”"), ("Who you met at the party?", "Who <b>did you meet</b> at the party?")])}""",
+    28, """<p>Brazilian learners answer negative questions as in Portuguese (<i>“Didn't you go?” “No, I went.”</i>), which confuses listeners: drill <i>Yes, I did / No, I didn't</i> with true facts. For subject questions, ask: <i>Is the question word the person who does the action?</i> If yes, no <i>did</i>. Drill: read a short story about the hostel and ask both types (<i>Who called Danny? / Who did Danny call?</i>).</p>""")
