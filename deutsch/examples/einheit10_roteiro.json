@@ -1,0 +1,18 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {"10.2": 2500, "10.3": 2800},
+ "units": {
+  "de-a1-einheit-10": {
+   "10.1 Dialog": "Narrator: Dialog eins. Im Büro.\nLena: Rafael, hast du am Samstag Zeit?\nRafael: Am Samstag? Ja. Warum?\nLena: Gehen wir ins Kino?\nRafael: Gern! Um wie viel Uhr?\nLena: Um acht Uhr.\nNarrator: Dialog zwei. Am Telefon.\nJonas: Hallo, Rafael! Hast du am Freitag Zeit? Wir spielen Fußball im Park.\nRafael: Am Freitag arbeite ich bis sechs Uhr. Um sieben?\nJonas: Ja, um sieben ist super.\nNarrator: Dialog drei. Im Café.\nAylin: Rafael, am Sonntag ist eine Party bei mir. Kommst du?\nRafael: Am Sonntag? Leider nicht. Am Sonntag habe ich keine Zeit. Ich fahre nach Berlin.\nAylin: Schade! Na dann, bis Montag!",
+   "10.2 Wiederhole Orte": "Narrator: das Kino\nNarrator: das Konzert\nNarrator: das Museum\nNarrator: der Park\nNarrator: die Party\nNarrator: das Restaurant\nNarrator: das Schwimmbad\nNarrator: das Theater",
+   "10.3 Wiederhole Tage und Zeiten": "Narrator: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag\nNarrator: Wie spät ist es? Es ist acht Uhr.\nNarrator: Um wie viel Uhr?\nNarrator: Um sieben Uhr.\nNarrator: Hast du am Samstag Zeit?\nNarrator: Ja, gern!\nNarrator: Leider nicht. Am Samstag habe ich keine Zeit.\nNarrator: Am Montag arbeite ich."
+  }
+ }
+}
