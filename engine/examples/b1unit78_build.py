@@ -87,7 +87,7 @@ def build(teacher):
 <li>Ask the student to find the winter words in scene 1: <i>blizzard, snowed in, bitterly cold, wind chill, a blanket of snow, shovel snow, stay indoors, fireplace, hot chocolate</i>. Then the contrast words: <i>whereas, unlike, compared with, while</i>.</li></ol>""")
 
     # Page 3
-    lean.grammar_in_class(b, grammar_ref.contrast_linkers)
+    lean.grammar_in_class(b, grammar_ref.contrast_whereas_unlike)
 
     # Page 4 - Practice
     pc = [("Chicago is freezing,", ["whereas", "unlike"], "whereas", "São Paulo is hot."), ("", ["Unlike", "Whereas"], "Unlike", "Danny, Rita loves winter."),

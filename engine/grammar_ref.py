@@ -2567,7 +2567,7 @@ def need_not_necessary(b):
     28, """<p>Brazilian learners drop <i>to</i> after <i>need</i> and use <i>mustn't</i> for "not necessary". Contrast clearly: <i>You mustn't smoke here</i> (not allowed) vs <i>You don't need to bring towels</i> (not necessary). For <i>didn't need to</i>, ask: <i>Did she do it or not?</i> The rest of the sentence gives the answer. Drill: give a travel situation (<i>a trip to the beach in January · a business trip to Chicago in winter</i>); the student says what you need to and don't need to pack.</p>""")
 
 
-def contrast_linkers(b):
+def contrast_whereas_unlike(b):
     """B1 Unit 78: contrast with whereas / while (two clauses), unlike + noun, compared with / to + noun."""
     b.page(f"""{b.sec("+", "Grammar reference: whereas · while · unlike · compared with", "")}
 <div class="box" style="margin-top:0"><h4>TWO THINGS, TWO DIFFERENT FACTS</h4>We use these words to show a <b>contrast</b> between two people, places or things. <b>Whereas</b> and <b>while</b> join two full sentences (subject + verb). <b>Unlike</b> and <b>compared with</b> are followed by a <b>noun or pronoun</b>.<br>
