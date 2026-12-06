@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 21 "Lo Stivale" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 21", audio_json=os.path.join(HERE, "audio_it-b2-unita-21.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-21", "21.1 Lo Stivale", "21.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="21", title="Lo Stivale", subtitle="Il viaggio d'estate · <b>articoli e preposizioni con i nomi geografici</b>",
+    cover=[("SAI FARE", "raccontare un itinerario di viaggio"),
+           ("LINGUA", "in Sicilia · a Capri · negli Stati Uniti · alla Spezia"),
+           ("PRONUNCIA", "le preposizioni articolate: <i>nel, nella, negli</i>")],
+    t1="il viaggio d'estate",
+    start=["Guarda la foto. Dove va questa ragazza, secondo te?", "Che cosa conosci dell'Italia? Quali regioni vorresti vedere?",
+           "Preferisci un viaggio con un itinerario preciso o all'avventura?"],
+    kw=[("l'Italia, per la sua forma", "lo Stivale"), ("una mappa di carta", "la cartina"),
+        ("andare verso sud, verso il basso", "scendere"), ("Toscana, Sicilia, Lazio sono…", "le regioni"),
+        ("il percorso di un viaggio", "l'itinerario"), ("una foto di carta che si spedisce dalle vacanze", "la cartolina")],
+    use_words=["Se dovessi scendere lungo lo Stivale, quale itinerario faresti?", "Mandi ancora cartoline dalle vacanze? A chi?"],
+    n1=["A: <i>la cartina</i> = o mapa (de papel) · <i>scendere</i> = descer, ir para o sul · <i>lo Stivale</i> = a Bota (a Itália).", "Ripresa: Camila (A2–B1); Luca, il fratello di Marco, a Firenze; la festa sulla terrazza (Ripasso 2)."],
+    aims=["Lo Stivale: Júlia prepara il viaggio · Parliamone", "articoli con i nomi geografici · in / a / da / di",
+          "L'itinerario · ripeti (21.2) · le preposizioni articolate", "La cartolina di Júlia · scrittura (150–200 parole)"],
+    story="Lunedì 31 luglio 2028, allo studio: domani lo studio chiude per tutto agosto. Júlia racconta a Marco il suo piano: prima in montagna, in Trentino, con Davide e Camila; poi a Bologna per Ferragosto; dal 16 agosto in viaggio da sola verso il Sud (Firenze, Roma, Napoli, Capri, Sicilia). Marco le corregge le preposizioni (<i>in Sicilia, in Puglia, nel Lazio, nelle Marche</i>). Lui va da Luca a Firenze e poi al mare, alla Spezia. Il sogno di Júlia: Sardegna, Elba ed Eolie.",
+    prob="O português usa <i>em</i> + artigo quase sempre (<i>na Itália, no Brasil, em Roma</i>). O aluno erra: 1) <s>a Sicilia</s> → <b>in Sicilia</b> (região, ilha grande); 2) <s>in Capri</s> → <b>a Capri</b> (ilha pequena, cidade); 3) <s>nella Italia</s> → <b>in Italia</b>, mas <s>in Stati Uniti</s> → <b>negli Stati Uniti</b>; 4) <s>vengo di Brasile</s> → <b>vengo dal Brasile</b> / <b>sono di</b> Belo Horizonte.",
+    real="L'Italia ha <b>20 regioni</b>, cinque a statuto speciale (Sicilia, Sardegna, Valle d'Aosta, Trentino-Alto Adige, Friuli-Venezia Giulia). La chiamano <b>lo Stivale</b> per la sua forma. In agosto molti uffici e studi chiudono per le ferie, soprattutto intorno a <b>Ferragosto</b> (15 agosto).",
+    tr=("Lo Stivale", "Ripeti: dove vai?"),
+    gist=("Júlia e Marco guardano una cartina. Ascolta. Di che cosa parlano?",
+          ["delle vacanze di agosto e delle preposizioni con i luoghi", "di un nuovo progetto in Sicilia", "di un viaggio di lavoro a Firenze"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Lo studio chiude per tutto agosto.", "V"), ("Júlia va in montagna da sola.", "F"),
+             ("Per Ferragosto Júlia è a Bologna.", "V"), ("Davide dice che in Puglia il mare è bellissimo.", "V"),
+             ("Marco va in vacanza in Sicilia.", "F"), ("La Spezia è una città con l'articolo.", "V")]),
+    talk2=["Quali errori fa Júlia? Come la corregge Marco?", "L'itinerario di Júlia ti piace? Che cosa cambieresti?",
+           "Nel tuo paese ci sono città con l'articolo nel nome?"],
+    n2=["B: 2 con Davide e Camila · 5 va da Luca a Firenze e poi alla Spezia.", "Prima della grammatica: far trovare le preposizioni con i luoghi nella trascrizione."],
+    gref="articoli_geografici_b2",
+    t4="in Sicilia, a Capri",
+    pA=("Completa con la preposizione giusta (semplice o articolata).",
+        [("Quest'estate vado ___ Sardegna.", "in"), ("Mio cugino vive ___ Stati Uniti.", "negli"),
+         ("Abbiamo passato tre giorni ___ Capri.", "a"), ("Júlia torna ___ Trentino il 14 agosto.", "dal"),
+         ("Hai mai visto il mare ___ Marche?", "nelle")]),
+    pAw="18mm",
+    pB=[("Sono ", ["di", "da"], "di", " Belo Horizonte."),
+        ("Domani vado ", ["da", "a"], "da", " mio fratello."),
+        ("Il vino ", ["dell'Italia del Nord", "di Italia del Nord"], "dell'Italia del Nord", " è famoso.")],
+    rule="<b>Stati, regioni, isole grandi, fiumi e monti</b> hanno l'articolo (<i>l'Italia, la Sicilia, il Po</i>); le <b>città</b> no (eccezioni: <i>La Spezia, L'Aquila</i>). Con <b>in</b> + nome femminile singolare l'articolo cade: <i>in Italia, in Puglia</i>; resta con i <b>plurali</b>, molte <b>regioni maschili</b> e con una <b>specificazione</b>: <i>negli Stati Uniti, nel Lazio, nell'Italia del Sud</i>. Città e isole piccole: <b>a</b> (<i>a Roma, a Capri</i>). Provenienza: <b>da</b> + articolo (<i>dal Brasile</i>); origine con <i>essere</i>: <b>di</b> (<i>sono di Bologna</i>).",
+    use=["Dove sei stato in vacanza negli ultimi anni?", "In quale regione italiana vorresti vivere? Perché?",
+         "Da dove vengono i tuoi nonni?", "Quali isole conosci? Si dice «in» o «a»?",
+         "Descrivi il viaggio dei tuoi sogni con almeno cinque luoghi."],
+    n4="A: 2 plurale · 4 da + il · 5 plurale. B: 1 di + città · 3 specificazione.",
+    t5="l'itinerario",
+    fl=(["partire", "passare per", "fermarsi", "tornare"],
+        ["Parto da… · Il primo giorno vado a / in…", "Poi scendo verso… · passo per…",
+         "Mi fermo tre giorni a / in… · dormo a…", "Alla fine torno da… · rientro a…"]),
+    pron=("Nelle preposizioni articolate la doppia <b>l</b> si sente: <i>ne<b>ll</b>a, a<b>ll</b>a, da<b>ll</b>a, ne<b>ll</b>e</i>. Davanti a vocale: <i>nell'Italia, all'Elba, dall'Umbria</i> (una sola parola). Attenzione: <i>negli</i> si dice con <i>gli</i> come in <i>famiglia</i>.",
+          "Ascolta e ripeti: «Vado in Sicilia, poi a Capri.» · «Nel Lazio e nelle Marche.» · «Al mare, alla Spezia.»"),
+    task=("L'itinerario: lo studente prepara un viaggio di due settimane in Italia per l'insegnante (che fa il turista indeciso). Usa la cartina: almeno quattro regioni, due città, un'isola. L'insegnante fa domande e cambia idea.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>E da lì dove vado?</li><li>Quanti giorni mi fermo?</li><li>Si arriva in treno?</li><li>Meglio il mare o la montagna?</li><li>E se piove?</li><li>Dove dormo?</li></ul>",
+          "Parto da Milano, poi scendo in Toscana, mi fermo a Firenze… Correggere <i>a Sicilia, in Capri, nella Italia</i>."),
+    talk5=["Turismo di massa o luoghi poco conosciuti: che cosa preferisci?", "È meglio viaggiare da soli o in compagnia?"],
+    n5=["Con la cartina: indicare le regioni mentre lo studente parla.", "Ripresa B2 18: il turismo e gli affitti brevi."],
+    hA=("La cartolina di Júlia a Marco, da Napoli. Scegli la forma giusta.",
+        "<i>Caro Marco, eccomi {0} Napoli! Sono arrivata ieri {1} Roma con il treno. Domani vado {2} Capri e poi, finalmente, {3} Sicilia. {4} Italia del Sud fa un caldo incredibile, ma è tutto bellissimo. Salutami Luca! Júlia</i>",
+        [(["a", "in"], "a"), (["da", "di"], "da"), (["a", "in"], "a"),
+         (["in", "a"], "in"), (["Nell'", "In"], "Nell'")]),
+    hB=("Correggi le frasi.",
+        [("Sono stata nella Spagna e in Stati Uniti.", "Sono stata in Spagna e negli Stati Uniti."), ("Mia madre è da Belo Horizonte.", "Mia madre è di Belo Horizonte."),
+         ("Abbiamo fatto il bagno in Elba.", "Abbiamo fatto il bagno all'Elba.")]),
+    watch=[("Vado a Sicilia.", "Vado <b>in</b> Sicilia.", "regioni e isole grandi: <i>in</i>."),
+           ("Vivo in Stati Uniti.", "Vivo <b>negli</b> Stati Uniti.", "nome plurale: articolo."),
+           ("Sono da Bologna.", "Sono <b>di</b> Bologna.", "origine con <i>essere</i>: <i>di</i>.")],
+    write=("Scrivi una mail a un amico italiano con l'itinerario del tuo prossimo viaggio (vero o immaginario) in Italia o in un altro paese.",
+           "Caro…, finalmente parto!", ["almeno tre regioni o stati e tre città", "un'isola e un luogo con l'articolo (<i>negli Stati Uniti, nelle Marche, alla Spezia…</i>)",
+                                       "<i>da</i> per la partenza e il ritorno"]),
+    cando="So raccontare un itinerario con gli articoli e le preposizioni giuste per i luoghi.",
+    nH="Prossima unità: <i>Le uova e le mura</i> (B2 22).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 21 - Lo Stivale")
