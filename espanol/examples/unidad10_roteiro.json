@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "10.2": 2500,
+  "10.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-10": {
+   "10.1 Diálogo": "Narradora: Diálogo uno.\nLucía: ¡Buenos días, Pedro! ¡Qué frío!\nPedro: Sí, hace mucho frío. ¿Cuántos grados hay?\nLucía: Estamos a diez grados. ¿Qué tiempo hace en Recife ahora?\nPedro: Hace mucho calor. Estamos a treinta y dos grados.\nNarradora: Diálogo dos.\nPedro: Javier, ¿qué tiempo hace en Oaxaca en enero?\nJavier: Hace sol y hace calor. No llueve mucho.\nPedro: ¿Y en Monterrey?\nJavier: En invierno hace mucho frío. A veces nieva en las montañas.\nNarradora: Diálogo tres.\nSofía: En Madrid, en diciembre, hace mucho frío. Es invierno.\nPedro: ¡En Brasil, en diciembre, es verano!\nSofía: ¡Qué diferente! ¿Y llueve mucho?\nPedro: En Recife, sí. Pero las playas son muy bonitas.",
+   "10.2 Repite palabras": "Narradora: hace frío\nNarradora: nieva\nNarradora: hace viento\nNarradora: está nublado\nNarradora: llueve\nNarradora: hace sol\nNarradora: hace calor\nNarradora: hay tormenta\nNarradora: la primavera, el verano, el otoño, el invierno",
+   "10.3 Repite frases": "Narradora: ¿Qué tiempo hace?\nNarradora: Hace mucho calor.\nNarradora: Estamos a diez grados.\nNarradora: En invierno hace mucho frío.\nNarradora: No llueve mucho.\nNarradora: Las playas son muy bonitas."
+  }
+ },
+ "images": {
+  "es-a1-unidad-10": {
+   "A": "woman cold winter scarf",
+   "B": "snow falling street",
+   "C": "windy umbrella",
+   "D": "cloudy sky city",
+   "E": "rain umbrella street",
+   "F": "sun blue sky",
+   "G": "thermometer heat summer",
+   "H": "thunderstorm lightning"
+  }
+ }
+}
