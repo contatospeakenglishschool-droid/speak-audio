@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 23 "Ce n'è per tutti" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 23", audio_json=os.path.join(HERE, "audio_it-b2-unita-23.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-23", "23.1 Ce n'è per tutti", "23.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="23", title="Ce n'è per tutti", subtitle="Ferragosto in terrazza · <b>ci e ne, tutti i valori</b>",
+    cover=[("SAI FARE", "organizzare una festa e dividere i compiti"),
+           ("LINGUA", "ci penso io · ne ho prese tre · ce n'è · che c'entra?"),
+           ("PRONUNCIA", "le forme legate: <i>ce n'è, c'entra, ce la faccio</i>")],
+    t1="Ferragosto",
+    start=["Guarda la foto. Che cosa si fa su una terrazza così, in estate?", "Che cosa fai di solito nei giorni di festa d'estate?",
+           "Quando inviti amici a casa, cucini tu o ognuno porta qualcosa?"],
+    kw=[("la festa italiana del 15 agosto", "Ferragosto"), ("il contenitore da forno per le lasagne", "la teglia"),
+        ("dare acqua alle piante", "innaffiare"), ("sazio, che ha mangiato molto", "pieno"),
+        ("una porzione, un po' di una torta o di una pizza", "un pezzo"), ("dire una cosa per ridere, non sul serio", "scherzare")],
+    use_words=["Dove hai passato l'ultimo Ferragosto o l'ultima festa d'estate?", "Chi innaffia le tue piante quando sei in viaggio?"],
+    n1=["A: <i>la teglia</i> = a assadeira · <i>innaffiare</i> = regar · <i>pieno</i> = cheio (de comida).", "Ripresa: la terrazza di Júlia (B2 16); la sfoglia della Rossi (Ripasso 2); la montagna (B2 22); il viaggio al Sud (B2 21)."],
+    aims=["Ce n'è per tutti: pranzo di Ferragosto · Parliamone", "ci e ne: luogo, a ciò, di ciò, quantità · ce ne · verbi idiomatici",
+          "La festa · ripeti (23.2) · le forme legate", "Il messaggio di Júlia da Napoli · scrittura (150–200 parole)"],
+    story="Martedì 15 agosto 2028, Ferragosto, pranzo sulla terrazza di Júlia con la Signora Rossi, Davide, Bruno e Chiara. La Rossi ha fatto due teglie di lasagne («ce n'è per tutti»), Davide porta tre bottiglie e, stavolta, il cavatappi. Júlia è tornata dalla montagna giovedì 10 (Camila «non ne vuole più sentir parlare»); domani parte da sola per il Sud. Chiara le dà una lista di pizzerie di Napoli trovate su internet: a Napoli non c'è mai stata. Davide innaffierà le piante. Gelato finale: «a Ferragosto c'entra sempre».",
+    prob="O português não tem <i>ci</i> e <i>ne</i>: o aluno omite o pronome (<s>Quante? Ho tre.</s> → <b>Ne ho tre</b>; <s>A Napoli? Sono stata.</s> → <b>Ci sono stata</b>) ou traduz palavra por palavra (<s>Che pensi di questo?</s> → <b>Che ne pensi?</b>). Erros típicos: concordância do particípio (<s>ne ho preso tre bottiglie</s> → <b>ne ho prese</b>) e <s>ci vuole due ore</s> → <b>ci vogliono</b>.",
+    real="<b>Ferragosto</b> viene dalle <i>Feriae Augusti</i>, le feste volute dall'imperatore Augusto nel 18 a.C.; oggi il 15 agosto è anche la festa dell'Assunzione. È il cuore delle vacanze estive: molti negozi chiudono e le città si svuotano. Tradizione: il pranzo o la gita «fuori porta» con amici e famiglia.",
+    tr=("Ce n'è per tutti", "Ripeti: ci e ne"),
+    gist=("Cinque amici a pranzo sulla terrazza. Ascolta. Che cosa succede alla fine?",
+          ["tutti mangiano il gelato, anche se sono pieni", "Júlia va a dormire", "la Rossi porta altre lasagne"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("La Signora Rossi ha fatto due teglie di lasagne.", "V"), ("Davide ha dimenticato di nuovo il cavatappi.", "F"),
+             ("Júlia è tornata dalla montagna giovedì.", "V"), ("Júlia parte per il Sud con Camila.", "F"),
+             ("Chiara è stata a Napoli l'anno scorso.", "F"), ("Davide innaffierà le piante di Júlia.", "V")]),
+    talk2=["Perché Bruno ride della lista di Chiara?", "La Rossi non andrebbe mai «così lontano» da sola. E tu?",
+           "Come si festeggia la metà di agosto nel tuo paese?"],
+    n2=["B: 2 stavolta il cavatappi c'è · 4 parte da sola · 5 non c'è mai stata.", "Prima della grammatica: sottolineare tutti i <i>ci</i> e i <i>ne</i> della trascrizione e dire che cosa sostituiscono."],
+    gref="ci_ne_b2",
+    t4="ci penso io, ne ho tre",
+    pA=("Rispondi con ci o ne al posto delle parole sottolineate.",
+        [("Sei mai stata <u>a Napoli</u>? No, non ___ sono mai stata.", "ci"), ("Quante teglie hai fatto? ___ ho fatte due.", "Ne"),
+         ("Che cosa pensi <u>di questo progetto</u>? Che cosa ___ pensi?", "ne"), ("Conti <u>su Davide</u>? Sì, ___ conto.", "ci"),
+         ("Quando torni <u>dalla montagna</u>? ___ torno giovedì.", "Ne")]),
+    pAw="16mm",
+    pB=[("Quanto tempo ", ["ci vogliono", "ci vuole"], "ci vuole", " per Napoli? Un'ora?"),
+        ("Le bottiglie? Ne ho ", ["prese", "preso"], "prese", " tre."),
+        ("Basta, non ", ["ce la faccio", "ci faccio"], "ce la faccio", " più!")],
+    rule="<b>Ci</b> sostituisce un luogo (<i>a Napoli ci sono stata</i>) o un'espressione con <b>a / su / con</b> (<i>ci penso io, ci conto, ci sono abituata</i>). <b>Ne</b> sostituisce una <b>quantità</b> (<i>ne ho tre</i>), un'espressione con <b>di</b> (<i>che ne pensi?</i>) o con <b>da</b> + luogo (<i>ne sono tornata</i>). <b>Ci + ne = ce ne</b> (<i>ce n'è per tutti</i>). Con <b>ne</b> partitivo il participio si accorda: <i>ne ho prese tre</i>. Verbi idiomatici: <i>metterci, volerci, farcela, entrarci, starci, andarsene</i>.",
+    use=["Quanti caffè bevi al giorno? E quanti ne hai bevuti oggi?", "In quale città non sei mai stato? Ci andresti?",
+         "Quanto tempo ci metti per andare al lavoro? E quanto ci vuole in macchina?", "Che cosa pensi di Ferragosto? Che ne pensi delle feste d'estate?",
+         "Di che cosa non ne puoi più in questo periodo?"],
+    n4="A: 1 luogo · 2 quantità · 3 di ciò · 4 su · 5 da lì. B: 1 un'ora = singolare · 2 accordo.",
+    t5="la festa",
+    fl=(["offrirsi", "chiedere quantità", "accettare", "rifiutare"],
+        ["Ci penso io! · Lo porto io.", "Quante ne porto? · Ce n'è abbastanza?",
+         "Ci sto! · Ci conto!", "Non ce la faccio · Che c'entra?"]),
+    pron=("Ci e ne si legano alla parola dopo: <i>ce n'è</i> [ce-nè], <i>c'entra</i> [cèn-tra], <i>ce la faccio</i>, <i>me ne vado</i>. Si dicono come una sola parola, senza pausa. Davanti a <i>e</i> e <i>i</i>: <i>c'è, c'era</i>, ma <i>ci ho</i> (non <i>c'ho</i> nello scritto).",
+          "Ascolta e ripeti: «Ce n'è per tutti!» · «Non ce la faccio più.» · «Che c'entra? Me ne vado.»"),
+    task=("La festa: l'insegnante e lo studente organizzano una festa per dieci persone. Decidete chi porta che cosa e quanto, chi pensa alla musica, quanto tempo ci vuole per preparare tutto. Ogni risposta con ci o ne.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>Chi pensa al vino?</li><li>Quante pizze ordiniamo?</li><li>Ce n'è abbastanza?</li><li>Quanto ci metti?</li><li>Ci stai?</li><li>Che ne pensi?</li></ul>",
+          "Ci penso io al vino, ne porto sei bottiglie… Correggere le risposte senza pronome (<i>porto sei</i>)."),
+    talk5=["Le feste tradizionali hanno ancora senso o sono solo un giorno libero?", "In vacanza: le città vuote ti piacciono o ti mettono tristezza?"],
+    n5=["Insistere sull'accordo: <i>ne ho comprate tre</i>.", "Ripresa B2 18: le città e il turismo in agosto."],
+    hA=("Il messaggio di Júlia a Davide, da Napoli. Scegli la forma giusta.",
+        "<i>Ciao Davide! Sono arrivata a Napoli: {0} ho messo meno di quattro ore! Le pizzerie di Chiara? {1} ho provate due, buonissime. Domani vado a Capri, ma {2} restano solo un giorno. Le piante? {3} conto, eh! Che {4} pensi, ti mando una cartolina?</i>",
+        [(["ci", "ne"], "ci"), (["Ne", "Ci"], "Ne"), (["mi ci", "me ne"], "me ne"),
+         (["Ci", "Ne"], "Ci"), (["ne", "ci"], "ne")]),
+    hB=("Rispondi con ci o ne.",
+        [("Quanti fratelli hai?", "Ne ho due. / Non ne ho."), ("Sei mai stato in Sicilia?", "Sì, ci sono stato. / No, non ci sono mai stato."),
+         ("Quanto tempo ci vuole per imparare l'italiano?", "Ci vogliono anni! / Ci vuole pazienza.")]),
+    watch=[("Quante bottiglie? Ho tre.", "<b>Ne</b> ho tre.", "quantità: <i>ne</i>."),
+           ("Che pensi di questo?", "Che <b>ne</b> pensi?", "<i>pensare di</i> → <i>ne</i>."),
+           ("Ci vuole due ore.", "Ci <b>vogliono</b> due ore.", "<i>volerci</i> concorda con il tempo.")],
+    write=("Racconta una festa a cui sei stato (o che hai organizzato) in una mail a un amico: chi c'era, chi ha portato che cosa, com'è finita.",
+           "Caro…, ti devo raccontare la festa di sabato!", ["almeno tre <i>ne</i> con quantità (<i>ne ho portate…</i>) con l'accordo giusto",
+                                                              "almeno tre <i>ci</i> (<i>ci sono stato, ci penso io…</i>)", "due verbi idiomatici (<i>volerci, farcela, andarsene…</i>)"]),
+    cando="So organizzare una festa e parlare di quantità e luoghi con ci e ne.",
+    nH="Prossima unità: <i>Tranne che…</i> (B2 24).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 23 - Ce n'e per tutti")
