@@ -2219,3 +2219,36 @@ def plurali_irregolari_b2(b):
 {_tbl(["tipo", "esempi", "plurale"], cp, "7pt", ["52mm", "62mm", None])}
 {_dont([("Ho mangiato due ovi.", "Ho mangiato due <b>uova</b>."), ("Mi fanno male i ginocchi.", "Mi fanno male <b>le ginocchia</b>."), ("I capostazioni", "I <b>capistazione</b>"), ("Le fote delle vacanze", "Le <b>foto</b> delle vacanze")])}""",
     28, """<p>Em português <i>ovos, dedos, braços, joelhos</i> são masculinos plurais regulares, então o aluno faz <s>gli uovi, i diti</s>. Ensinar como vocabulário, em pares: <i>l'uovo / le uova</i>, e lembrar que o adjetivo fica feminino (<i>le uova fresche, le dita gelate</i>). <i>Le mura / i muri</i> e <i>le fondamenta</i> interessam a Júlia, que é arquiteta. Nos compostos com verbo o português também é invariável (<i>o saca-rolhas, os saca-rolhas</i>), o que ajuda; <i>capo-</i> é a parte nova.</p>""")
+
+
+def ci_ne_b2(b):
+    """B2 Indipendenza 23: ci e ne, tutti i valori; ce n'è / ce ne; verbi idiomatici con ci e ne."""
+    ci = [("luogo (a / in / da lì)", "<i>A Napoli <b>ci</b> sono stata.</i>", "in quel posto"),
+          ("a ciò (pensare a, credere a, abituarsi a)", "<i><b>Ci</b> penso io. · Non <b>ci</b> credo. · <b>Ci</b> sono abituata.</i>", "a questa cosa"),
+          ("su ciò / su qualcuno (contare su)", "<i>Mi aiuti? <b>Ci</b> conto!</i>", "su di te"),
+          ("con ciò / con qualcuno", "<i>Con questo coltello non <b>ci</b> tagli niente. · <b>Ci</b> parlo io, con lui.</i>", "con questo, con lui")]
+    ne = [("quantità (partitivo)", "<i>Quante lasagne? <b>Ne</b> ho fatte due teglie.</i>", "di queste cose"),
+          ("di ciò (parlare di, pensare di)", "<i>Che <b>ne</b> pensi? · Non <b>ne</b> parliamo più.</i>", "di questa cosa"),
+          ("da lì / da ciò (luogo di partenza)", "<i>Dalla montagna? <b>Ne</b> sono tornata il dieci.</i>", "da quel posto"),
+          ("con <i>andarsene, uscirne</i>", "<i><b>Me ne</b> vado. · Come <b>ne</b> usciamo?</i>", "da qui, da questa situazione")]
+    idi = [("metterci", "impiegare tempo (soggetto: persona)", "<i>Ci metto quattro ore.</i>"),
+           ("volerci", "essere necessario (soggetto: tempo, cosa)", "<i>Ci vogliono quattro ore.</i>"),
+           ("farcela", "riuscire", "<i>Non ce la faccio più!</i>"),
+           ("entrarci", "avere a che fare", "<i>Che c'entra il gelato?</i>"),
+           ("starci", "essere d'accordo", "<i>Una pizza stasera? Ci sto!</i>"),
+           ("andarsene", "andare via", "<i>Ce ne andiamo alle sei.</i>"),
+           ("non poterne più", "essere stanco, stufo", "<i>Non ne posso più del caldo.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: ci e ne", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4><b>Ci</b> e <b>ne</b> sono piccoli pronomi che sostituiscono un luogo o un'espressione con una preposizione, così non ripetiamo le parole. In genere <b>ci</b> sostituisce <b>a / in / su / con</b> + qualcosa, <b>ne</b> sostituisce <b>di / da</b> + qualcosa e le <b>quantità</b>.</div>
+<div class="two"><div>{_h("1. CI")}
+{_tbl(["valore", "esempio", "= "], ci, "7pt", ["26mm", None, "17mm"])}</div>
+<div>{_h("2. NE")}
+{_tbl(["valore", "esempio", "= "], ne, "7pt", ["26mm", None, "17mm"])}</div></div>
+<div class="two"><div>{_h("3. CI + NE = CE NE")}
+<p class="small" style="margin:.5mm 0"><i><b>Ce n'è</b> per tutti</i> (= c'è abbastanza di questa cosa) · <i><b>Ce ne</b> sono tre</i> · <i><b>Ce ne</b> andiamo</i>. Davanti a <b>ne</b>: <i>mi, ti, ci, vi, si → me, te, ce, ve, se</i>.</p>
+{_h("4. NE E IL PARTICIPIO")}
+<p class="small" style="margin:.5mm 0">Con <b>ne</b> partitivo il participio si accorda con la cosa: <i>Le bottiglie? <b>Ne</b> ho pres<b>e</b> tre. · Di gelato <b>ne</b> ho mangiat<b>o</b> tanto.</i></p></div>
+<div>{_h("5. VERBI CON CI E NE")}
+{_tbl(["verbo", "significato", "esempio"], idi, "6.8pt", ["17mm", None, "30mm"])}</div></div>
+{_dont([("Quante bottiglie? Ho tre.", "<b>Ne</b> ho tre."), ("A Napoli? Sono stata due volte.", "<b>Ci</b> sono stata due volte."), ("Che pensi di questo?", "Che <b>ne</b> pensi?"), ("Ci vuole quattro ore.", "Ci <b>vogliono</b> quattro ore.")])}""",
+    28, """<p>O português não tem <i>ci</i> e <i>ne</i>: o aluno simplesmente omite (<s>Ho tre</s>, <s>Sono stata</s>) ou repete o nome. Em italiano a frase sem o pronome soa incompleta. Ensinar como blocos fixos: <i>ce n'è / ce ne sono</i> (tem), <i>ci penso io</i> (deixa comigo), <i>che ne pensi?</i> (o que você acha?), <i>non ce la faccio</i> (não aguento), <i>ci vogliono</i> (leva, precisa — concorda com o tempo: <i>ci vuole un'ora, ci vogliono due ore</i>). Lembrar a concordância do particípio com <i>ne</i>: <i>ne ho prese tre</i>.</p>""")

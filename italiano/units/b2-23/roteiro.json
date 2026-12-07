@@ -1,0 +1,26 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Chiara": "it-IT-Chirp3-HD-Achernar"
+ },
+ "pauses": {"23.2": 3000},
+ "images": {
+  "it-b2-unita-23": {
+   "A": "rooftop terrace lunch table summer",
+   "B": "lasagna baking dish",
+   "C": "red wine bottles table outdoor",
+   "D": "gelato cups ice cream"
+  }
+ },
+ "units": {
+  "it-b2-unita-23": {
+   "23.1 Ce n'è per tutti": "Narrator: Martedì 15 agosto, Ferragosto. Pranzo sulla terrazza di Júlia con la Signora Rossi, Davide, Bruno e Chiara.\nSignora Rossi: Júlia, cara, ho portato le lasagne. Non preoccuparti: ce n'è per tutti!\nJúlia: Grazie, Signora! Ma quante ne ha fatte?\nSignora Rossi: Due teglie. A Ferragosto non si mangia poco, non ci pensare nemmeno!\nDavide: Io ho portato il vino. Ne ho prese tre bottiglie... e stavolta il cavatappi c'è!\nChiara: Allora, Júlia, la montagna? Com'è andata?\nJúlia: Benissimo! Ne sono tornata giovedì, con le gambe distrutte. Camila non ne vuole più sentir parlare.\nBruno: E il viaggio al Sud? Quando parti?\nJúlia: Domani mattina. Fino a Napoli in treno ci vogliono meno di quattro ore.\nSignora Rossi: Da sola? Io non ci andrei mai, così lontano.\nJúlia: Ci sono abituata, Signora: in Italia ci sono arrivata da sola!\nChiara: Ti do una lista di pizzerie di Napoli. Ne conosco almeno cinque.\nBruno: Chiara, ma tu a Napoli non ci sei mai stata!\nChiara: Appunto: le ho cercate su internet. Ne ho salvate cinque.\nDavide: E le tue piante, chi le innaffia? Ci penso io?\nJúlia: Ci conto, Davide!\nBruno: Signora, queste lasagne... non ce la faccio più. Però ne prendo un altro pezzo.\nSignora Rossi: Bravo! Tanto ce n'è ancora. E dopo c'è il gelato.\nChiara: Il gelato? Ma che c'entra, siamo pieni!\nSignora Rossi: Il gelato a Ferragosto c'entra sempre.\nJúlia: Basta, io me ne vado a dormire... No, scherzo: ne voglio un po' anch'io!",
+   "23.2 Ripeti": "Narrator: Ce n'è per tutti!\nNarrator: Ne ho prese tre bottiglie.\nNarrator: A Napoli non ci sono mai stata.\nNarrator: Ci penso io. Ci conto!\nNarrator: Non ce la faccio più.\nNarrator: Che c'entra? Me ne vado."
+  }
+ }
+}
