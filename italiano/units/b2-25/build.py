@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 25 "Senza alcun dubbio" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 25", audio_json=os.path.join(HERE, "audio_it-b2-unita-25.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-25", "25.1 Il colloquio", "25.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="25", title="Senza alcun dubbio", subtitle="Il colloquio per la reception · <b>alcuno, qualunque, tale, altrettanto</b>",
+    cover=[("SAI FARE", "fare e sostenere un colloquio di lavoro"),
+           ("LINGUA", "senza alcun dubbio · qualunque sia · un tale · altrettanto"),
+           ("PRONUNCIA", "l'accento di <i>qualunque, qualsiasi, altrettanto</i>")],
+    t1="La reception",
+    start=["Guarda la foto. Che tipo di albergo è? Ti piacerebbe dormirci?", "Che qualità deve avere chi lavora alla reception di un albergo?",
+           "Hai mai fatto un colloquio di lavoro? Com'è andato?"],
+    kw=[("l'incontro con chi cerca personale", "il colloquio"), ("la persona che cerca il lavoro", "il candidato"),
+        ("il periodo di lavoro di un giorno (mattina, sera, notte)", "il turno"), ("la grande sala all'ingresso di un albergo", "la hall"),
+        ("che stanca molto", "faticoso"), ("il capo di un settore", "il responsabile")],
+    use_words=["Quale lavoro ti sembra il più faticoso? Perché?", "Preferiresti il turno di mattina o di notte?"],
+    n1=["A: <i>il colloquio</i> = a entrevista · <i>il turno</i> = o turno · <i>faticoso</i> = cansativo.", "Ripresa: il colloquio di Davide (B2 03); il contratto del bar sulla terrazza (B2 24)."],
+    aims=["Il colloquio: la candidata per la reception · Parliamone", "alcuno, qualunque / qualsiasi (+ cong.), tale, altrettanto",
+          "Il colloquio · ripeti (25.2) · l'accento degli indefiniti", "La lettera di Galli alla candidata · scrittura (150–200 parole)"],
+    story="Giovedì 7 settembre 2028, nella hall dell'albergo (apre a fine mese). Galli fa i colloqui per la reception e chiede a Júlia, che controlla il bancone disegnato da lei, di restare. Ha visto sette candidati: «alcuni bravissimi»; ieri «un tale» voleva lavorare da casa. La candidata (senza nome): inglese e francese senza alcun problema, spagnolo quasi altrettanto bene, portoghese solo capito; tre estati in un albergo a Rimini; qualsiasi turno tranne la domenica mattina (canta in un coro). Júlia: «Senza alcun dubbio, la migliore». Risposta entro lunedì.",
+    prob="Em português \"algum\" depois de negação vira \"nenhum\" (<i>sem dúvida alguma</i>); o aluno escreve <s>senza alcuni dubbi</s> → <b>senza alcun dubbio</b>, <s>non ho alcuni problemi</s> → <b>non ho alcun problema</b>. <i>Qualunque</i> é invariável: <s>qualunque cose</s> → <b>qualunque cosa</b>; com verbo pede congiuntivo: <s>qualunque è</s> → <b>qualunque sia</b>. Resposta a \"Buon lavoro!\": <b>Altrettanto!</b>, não <s>Ugualmente!</s>",
+    real="In Italia il <b>periodo di prova</b> di un nuovo contratto di lavoro non può superare i <b>sei mesi</b>. La Riviera romagnola (Rimini, Riccione, Cesenatico) è famosa per il <b>lavoro stagionale</b> negli alberghi d'estate. Alla reception di un albergo l'inglese è quasi sempre richiesto, spesso con una seconda lingua.",
+    tr=("Il colloquio", "Ripeti: alcuno, qualunque, tale, altrettanto"),
+    gist=("Galli e Júlia fanno un colloquio per la reception. Ascolta. Che cosa pensano della candidata?",
+          ["che è la migliore dei sette", "che non parla abbastanza lingue", "che non vuole lavorare il weekend"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Galli ha già visto sette candidati.", "V"), ("Ieri un candidato voleva lavorare da casa.", "V"),
+             ("La candidata parla bene il portoghese.", "F"), ("Ha lavorato tre estati in un albergo a Rimini.", "V"),
+             ("Può lavorare in qualsiasi turno, senza eccezioni.", "F"), ("Galli le dà la risposta subito.", "F")]),
+    talk2=["Quale risposta della candidata ti è piaciuta di più?", "Perché Galli chiede a Júlia di restare?",
+           "Tu che cosa avresti chiesto alla candidata?"],
+    n2=["B: 3 lo capisce, non ha esperienza · 5 tranne la domenica mattina · 6 entro lunedì.", "Prima della grammatica: sottolineare gli indefiniti nella trascrizione."],
+    gref="indefiniti_b2",
+    t4="senza alcun dubbio",
+    pA=("Completa con alcun, alcuna, alcuni, qualunque, tale o altrettanto.",
+        [("Non c'è ___ motivo per preoccuparsi.", "alcun"), ("___ clienti arrivano già alle sei.", "Alcuni"),
+         ("Puoi chiamarmi a ___ ora.", "qualunque"), ("Il caos era ___ che nessuno sentiva niente.", "tale"),
+         ("Lui è bravo, ma lei è ___ brava.", "altrettanto")]),
+    pAw="22mm",
+    pB=[("Qualunque cosa ", ["succeda", "succede"], "succeda", ", chiamami."),
+        ("Non ho ", ["alcuna", "alcune"], "alcuna", " intenzione di cambiare lavoro."),
+        ("Buon weekend! – ", ["Altrettanto!", "Ugualmente!"], "Altrettanto!", "")],
+    rule="<b>Alcuni / alcune</b> + plurale = qualche; <b>non… alcun / alcuna</b> e <b>senza alcun</b> = nessuno, solo al singolare. <b>Qualunque / qualsiasi</b>: invariabili, nome al singolare; con il verbo vogliono il <b>congiuntivo</b> (<i>qualunque sia il problema</i>). <b>Tale</b>: <i>un tale</i> (una persona), <i>tale… che</i> (così… che), <i>in tal caso</i>, <i>tale e quale</i>. <b>Altrettanto</b> = nello stesso modo / la stessa quantità; <i>Altrettanto!</i> risponde a un augurio.",
+    use=["C'è qualcosa che non faresti per alcun motivo?", "Che cosa faresti in qualunque città del mondo, appena arrivato?",
+         "Conosci qualcuno che è tale e quale a un suo genitore?", "Che lavoro faresti, qualunque fosse lo stipendio?",
+         "Che cosa rispondi a «Buon fine settimana!»?"],
+    n4="A: 1 alcun (negativo) · 2 Alcuni (plurale) · 3 qualunque · 4 tale… che · 5 altrettanto. B: 1 congiuntivo · 2 singolare · 3 Altrettanto.",
+    t5="il colloquio",
+    fl=(["candidarsi", "rassicurare", "condizioni", "chiudere"],
+        ["Ho alcuni anni di esperienza in… · Parlo… altrettanto bene", "Non ho alcun problema con… · Qualunque cosa serva…",
+         "Posso fare qualsiasi turno, tranne… · In tal caso…", "Grazie per avermi ricevuto · Altrettanto!"]),
+    pron=("<i>Qualunque</i> [qua-LÙN-que] e <i>qualsiasi</i> [qual-SÌ-a-si] hanno l'accento sulla seconda sillaba; <i>altrettanto</i> [al-tret-TÀN-to] con due doppie: tt e tt. In <i>alcun dubbio</i> le due parole si legano: [al-cun-DÙB-bio].",
+          "Ascolta e ripeti: «Qualunque sia il problema, prima ascolto.» · «Buona giornata! – Altrettanto!»"),
+    task=("Il colloquio: lo studente sceglie un lavoro che gli piacerebbe (cameriere, guida turistica, insegnante, receptionist…). L'insegnante è il datore di lavoro e fa il colloquio; poi si scambiano i ruoli.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>esperienza</li><li>lingue</li><li>turni e disponibilità</li><li>un cliente difficile</li><li>punti deboli</li><li>domande per l'azienda</li></ul>",
+          "Non ho alcun problema con i turni di notte… · Qualunque sia il cliente, resto calmo. Correggere alcuni al singolare negativo e l'indicativo dopo qualunque."),
+    talk5=["Un colloquio di lavoro dice davvero com'è una persona?", "Meglio un candidato con tanta esperienza o uno con tanta voglia?"],
+    n5=["Far usare almeno una volta ognuno dei quattro indefiniti.", "Ripresa B2 03: il colloquio di Davide con l'ingegnera Rinaldi."],
+    hA=("La lettera del dottor Galli alla candidata. Scegli la forma giusta.",
+        "<i>Gentile Signora, sono lieto di comunicarle che, senza {0} dubbio, il posto alla reception è suo. Tra i sette candidati, {1} erano molto preparati, ma lei ci ha colpito per la calma. {2} sia il turno che preferisce, la aspettiamo lunedì alle nove per firmare il contratto. Il lavoro sarà faticoso, ma l'albergo è nuovo e il gruppo {3} entusiasta. Le auguro buon lavoro; lei mi risponderà «{4}!». Cordiali saluti, dott. Galli</i>",
+        [(["alcun", "alcuni"], "alcun"), (["alcuni", "alcuno"], "alcuni"), (["Qualunque", "Tale"], "Qualunque"),
+         (["altrettanto", "qualsiasi"], "altrettanto"), (["Altrettanto", "Ugualmente"], "Altrettanto")]),
+    hB=("Correggi l'errore.",
+        [("Non ho alcuni dubbi.", "Non ho alcun dubbio."), ("Qualunque è la tua decisione, ti aiuto.", "Qualunque sia la tua decisione, ti aiuto."),
+         ("Puoi scegliere qualunque cose.", "Puoi scegliere qualunque cosa.")]),
+    watch=[("Senza alcuni problemi.", "Senza <b>alcun problema</b>.", "negativo: singolare."),
+           ("Qualunque è il problema…", "Qualunque <b>sia</b> il problema…", "<i>qualunque</i> + congiuntivo."),
+           ("Buon lavoro! – Ugualmente!", "Buon lavoro! – <b>Altrettanto!</b>", "risposta a un augurio.")],
+    write=("Hai fatto un colloquio per un lavoro che desideri. Scrivi una mail di ringraziamento all'azienda: ricorda la tua esperienza, le tue lingue e la tua disponibilità.",
+           "Gentile dottoressa…, la ringrazio per il colloquio di ieri.", ["almeno due <i>alcun / alcuni</i> (<i>senza alcun problema, alcuni anni</i>)",
+                                                              "un <i>qualunque / qualsiasi</i> + congiuntivo", "<i>tale</i> e <i>altrettanto</i> almeno una volta"]),
+    cando="So fare e sostenere un colloquio di lavoro con alcuno, qualunque, tale e altrettanto.",
+    nH="Prossima unità: <i>L'inaugurazione</i> (B2 26).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 25 - Senza alcun dubbio")

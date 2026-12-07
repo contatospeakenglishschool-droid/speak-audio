@@ -1,0 +1,24 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Galli": "it-IT-Chirp3-HD-Rasalgethi",
+  "Candidata": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {"25.2": 3000},
+ "images": {
+  "it-b2-unita-25": {
+   "A": "hotel lobby reception desk",
+   "B": "job interview woman office",
+   "C": "hotel reception bell",
+   "D": "hotel receptionist welcoming guest"
+  }
+ },
+ "units": {
+  "it-b2-unita-25": {
+   "25.1 Il colloquio": "Narrator: Giovedì 7 settembre. Nella hall dell'albergo, il dottor Galli fa i colloqui per la reception. Júlia controlla il bancone che ha disegnato.\nGalli: Architetta, resti un momento, la prego. Lei conosce gli stranieri meglio di me.\nJúlia: Volentieri, dottore. Quanti candidati ha visto?\nGalli: Sette. Alcuni bravissimi, altri... lasciamo perdere. Ieri un tale mi ha chiesto se poteva lavorare da casa. Alla reception!\nNarrator: Entra la candidata.\nCandidata: Buongiorno. Grazie per avermi ricevuta.\nGalli: Prego, si accomodi. Lingue?\nCandidata: Inglese e francese, senza alcun problema. Lo spagnolo lo parlo quasi altrettanto bene.\nGalli: E il portoghese? Arrivano molti brasiliani.\nCandidata: Non ho alcuna esperienza, però lo capisco abbastanza.\nJúlia: Proviamo una situazione. Un cliente brasiliano vuole fare colazione alle undici. Che cosa gli dice?\nCandidata: Che la colazione finisce alle dieci e mezza, ma che al bar della terrazza può prendere qualunque cosa, a qualunque ora.\nGalli: Bene. E se un cliente si lamenta di tutto?\nCandidata: Qualunque sia il problema, prima ascolto, poi cerco una soluzione.\nGalli: E se si lamenta della musica sulla terrazza, di notte?\nCandidata: In tal caso, chiedo scusa e chiamo il responsabile. Non prometto mai cose che non posso mantenere.\nGalli: Esperienza in albergo?\nCandidata: Tre estati a Rimini. Il lavoro era tale che non avevo il tempo di respirare.\nGalli: Qui sarà altrettanto faticoso, almeno all'inizio. Apriamo a fine mese.\nCandidata: Non ho alcuna paura del lavoro. Posso fare qualsiasi turno, tranne la domenica mattina: canto in un coro.\nGalli: Un coro! Allora la voce non le manca. Le faremo sapere entro lunedì.\nCandidata: Grazie mille. Buona giornata!\nGalli: Altrettanto!\nNarrator: La candidata esce.\nGalli: Architetta, che ne dice?\nJúlia: Senza alcun dubbio, la migliore dei sette.\nGalli: Lo penso anch'io. E almeno non mi ha chiesto di lavorare da casa!",
+   "25.2 Ripeti": "Narrator: Alcuni candidati erano bravissimi.\nNarrator: Non ho alcuna esperienza.\nNarrator: Qualunque sia il problema, prima ascolto.\nNarrator: In tal caso, chiamo il responsabile.\nNarrator: Buona giornata! Altrettanto!\nNarrator: Senza alcun dubbio, la migliore."
+  }
+ }
+}
