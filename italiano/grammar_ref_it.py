@@ -2280,3 +2280,35 @@ def eccettuative_limitative_b2(b):
 <p class="small" style="margin:.8mm 0"><b>Registro:</b> <i>salvo, eccetto, fuorché, qualora</i> sono formali (contratti, mail); <i>tranne</i> e <i>a parte</i> vanno bene in ogni situazione.</p>
 {_dont([("Salvo che c'è uno sciopero.", "Salvo che ci <b>sia</b> uno sciopero."), ("Per quanto io apprezzo…", "Per quanto io <b>apprezzi</b>…"), ("Riguardo il pagamento…", "Riguardo <b>al</b> pagamento… / <b>Per quanto riguarda</b> il pagamento…"), ("Tutto, meno il montaggio.", "Tutto, <b>tranne</b> il montaggio.")])}""",
     28, """<p>Português → italiano: "tudo menos" = <i>tutto tranne</i>; "a não ser que" = <i>salvo che / tranne che + congiuntivo</i>; "no que diz respeito a" = <i>per quanto riguarda</i>; "por mais que" = <i>per quanto + congiuntivo</i>. Erro típico: indicativo depois de <i>salvo che</i> e de <i>per quanto</i> concessivo. Mas <i>per quanto ne so</i> (= que eu saiba) leva indicativo.</p>""")
+
+
+def indefiniti_b2(b):
+    """B2 Indipendenza 25: alcuno (non… alcun, senza alcun), qualunque / qualsiasi (+ cong.), tale (un tale, tale… che, in tal caso, tale e quale), altrettanto."""
+    alc = [("alcuni / alcune + plurale", "= qualche, un certo numero", "<i><b>Alcuni</b> candidati erano bravissimi.</i>"),
+           ("non… alcun / alcuno / alcuna", "= nessuno (solo singolare)", "<i>Non ho <b>alcuna</b> esperienza.</i>"),
+           ("senza alcun / alcuna", "= senza nessun", "<i><b>Senza alcun</b> dubbio, la migliore.</i>")]
+    qua = [("qualunque / qualsiasi + nome singolare", "<i>a <b>qualunque</b> ora · <b>qualsiasi</b> turno</i>"),
+           ("nome + qualunque / qualsiasi", "<i>un albergo <b>qualunque</b></i> (= normale, senza importanza)"),
+           ("qualunque + <b>congiuntivo</b>", "<i><b>Qualunque</b> sia il problema, prima ascolto.</i>"),
+           ("chiunque, ovunque, comunque + cong.", "<i><b>Chiunque</b> arrivi, va accolto con un sorriso.</i>")]
+    tal = [("un tale", "una persona che non conosco", "<i>Ieri <b>un tale</b> mi ha chiesto…</i>"),
+           ("tale… che", "così grande che", "<i>Il lavoro era <b>tale che</b> non respiravo.</i>"),
+           ("in tal caso / in tali casi", "in questa situazione", "<i><b>In tal caso</b>, chiamo il responsabile.</i>"),
+           ("tale e quale", "identico", "<i>È <b>tale e quale</b> a sua sorella.</i>")]
+    alt = [("avverbio (invariabile)", "nello stesso modo, nella stessa misura", "<i>Lo spagnolo lo parlo <b>altrettanto</b> bene.</i>"),
+           ("aggettivo (concorda)", "la stessa quantità", "<i>Venti camere e <b>altrettanti</b> bagni.</i>"),
+           ("risposta a un augurio", "anche a te / a Lei", "<i>Buona giornata! – <b>Altrettanto!</b></i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: alcuno, qualunque, tale, altrettanto", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Sono <b>indefiniti</b>: parlano di persone, cose e quantità senza precisarle. Al livello B2 servono per essere più precisi e più formali: <i>senza alcun dubbio</i> è più forte di <i>senza dubbio</i>, <i>qualunque sia il problema</i> è più elegante di <i>se c'è un problema</i>.</div>
+<div class="two"><div>{_h("1. ALCUNO")}
+{_tbl(["forma", "significato", "esempio"], alc, "6.8pt", ["24mm", "19mm", None])}
+<p class="small" style="margin:.5mm 0">Al singolare si comporta come l'articolo: <i>alcun dubbio, alcuno sbaglio, alcuna paura, alcun'idea</i>.</p></div>
+<div>{_h("2. QUALUNQUE, QUALSIASI")}
+{_tbl(["forma", "esempio"], qua, "6.8pt", ["30mm", None])}
+<p class="small" style="margin:.5mm 0">Sono invariabili e vogliono il nome al <b>singolare</b>: <i>qualunque cosa</i>, mai <s>qualunque cose</s>.</p></div></div>
+{_h("3. TALE")}
+{_tbl(["forma", "significato", "esempio"], tal, "7pt", ["40mm", "45mm", None])}
+{_h("4. ALTRETTANTO")}
+{_tbl(["uso", "significato", "esempio"], alt, "7pt", ["40mm", "45mm", None])}
+{_dont([("Non ho alcuni problemi.", "Non ho <b>alcun problema</b>."), ("Qualunque cose.", "Qualunque <b>cosa</b>."), ("Qualunque è il problema…", "Qualunque <b>sia</b> il problema…"), ("Buon lavoro! – Ugualmente!", "Buon lavoro! – <b>Altrettanto!</b>")])}""",
+    28, """<p>Em português "algum" negativo = "nenhum" (<i>sem dúvida alguma</i>); em italiano <i>non… alcun / senza alcun</i>, sempre no singular. <i>Alcuni</i> no plural = "alguns". <i>Qualunque / qualsiasi</i> = "qualquer", invariáveis e com substantivo no singular; seguidos de verbo pedem congiuntivo (<i>qualunque sia</i> = seja qual for). "Igualmente!" como resposta a um desejo é <i>Altrettanto!</i>, nunca <s>Ugualmente!</s>. <i>Un tale</i> = "um sujeito, um tal".</p>""")
