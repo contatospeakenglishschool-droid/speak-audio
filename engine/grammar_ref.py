@@ -2650,3 +2650,22 @@ def relative_prepositions_whose(b):
     ["<b>whom</b> = object (formal)", "<i>Lucía, <b>whom</b> I met in Lima</i> · everyday English: <i>Lucía, <b>who</b> I met in Lima</i>"]], "8.0pt")}
 {_dont([("the people on who we rely", "the people on <b>whom</b> we rely"), ("the app about that I told you", "the app <b>about which</b> I told you / the app I told you <b>about</b>"), ("a woman who her kitchen is never empty", "a woman <b>whose</b> kitchen is never empty"), ("the friends with whom we grew up with", "the friends with whom we grew up (one preposition only)")])}""",
     28, """<p>In Portuguese the preposition always comes first, so Brazilian learners produce formal sentences in conversation or forget the preposition at the end (<i>the friends we grew up</i>). Practice both: informal for speaking, formal for the writing homework. <i>Whose</i> is often replaced by <i>who + his / her</i>: drill with people in the story (<i>Danny is the guide whose podcast…</i>).</p>""")
+
+
+def perfect_aspect(b):
+    """B2 Unit 03: the perfect aspect across tenses (present, past, future perfect; simple and continuous): looking back from a point in time."""
+    b.page(f"""{b.sec("+", "Grammar reference: the perfect aspect across tenses", "")}
+<div class="box" style="margin-top:0"><h4>ONE IDEA, THREE POINTS IN TIME</h4>Every perfect form (<b>have / had / will have + past participle</b>) looks <b>back</b> from a point in time: now, a moment in the past, or a moment in the future. The action happened (or started) <b>before</b> that point and is connected to it.<br>
+<span class="small"><i>Cash <b>has become</b> a thing of the past. (before now) · He <b>had</b> already <b>had</b> his first shock. (before the plane landed) · He <b>will have spent</b> ten days here. (before he flies home)</i></span></div>
+{_h("1. SIMPLE AND CONTINUOUS")}
+{_tbl(["point in time", "perfect simple (result, how many)", "perfect continuous (duration, activity)"], [
+    ["<b>now</b>", "<i>He <b>has lived</b> by the lake for 25 years.</i> · <i>I've <b>written</b> three posts.</i>", "<i>He<b>'s been staying</b> at the hostel since Monday.</i>"],
+    ["<b>a past moment</b>", "<i>By 2 p.m. he <b>had learned</b> to make a video call.</i>", "<i>He <b>had been working</b> in an office for 20 years when he left.</i>"],
+    ["<b>a future moment</b>", "<i>By Friday he <b>will have seen</b> the whole city.</i>", "<i>Next month I<b>'ll have been living</b> here for a year.</i>"]], "7.9pt")}
+{_h("2. TIME WORDS")}
+{_tbl(["form", "typical time words"], [
+    ["present perfect", "<i>for · since · already · yet · just · ever · never · so far · this week</i>"],
+    ["past perfect", "<i>by the time · when · before · after · already · until then</i>"],
+    ["future perfect", "<i>by · by the time · by the end of · in (two years' time)</i>"]], "8.0pt")}
+{_dont([("He lives by the lake for 25 years.", "He <b>has lived</b> by the lake for 25 years."), ("When the plane landed, he already had his first shock.", "When the plane landed, he <b>had</b> already <b>had</b> his first shock."), ("By next week, he will spend ten days here.", "By next week, he <b>will have spent</b> ten days here."), ("I've been writing three posts.", "I've <b>written</b> three posts. (a number = simple)")])}""",
+    28, """<p>Brazilian learners often use the present simple for duration up to now (<i>I live here for two years</i>), because Portuguese does it this way. Draw a timeline with three points (past moment, now, future moment) and an arrow looking back from each one. The future perfect is rare in conversation: focus on recognizing it and using it with <i>by</i>.</p>""")

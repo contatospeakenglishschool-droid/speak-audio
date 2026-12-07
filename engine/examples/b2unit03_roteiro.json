@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Nadia": "en-US-Chirp3-HD-Zephyr",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-03": {
+   "03.1 A hermit in the big city": "Danny: A hermit in the big city. Gap Year Diaries, by Danny.\nDanny: Last year I wrote about Tomás, the man who has lived alone by a lake in Patagonia for twenty-five years. This week he did something I never thought he would do: he came to São Paulo. He had slipped on the ice in the winter, and the doctor in the nearest town had told him to take precautions and get a full check-up at a big hospital. So I invited him to stay at the hostel.\nDanny: By the time his plane landed, Tomás had already had his first shock. “Everybody on the plane was looking at a little screen,” he told me. “Nobody was talking. When I moved to the lake, people read newspapers on planes.”\nDanny: For a man whose last city was Buenos Aires twenty-five years ago, São Paulo was too much. He stared at the cars, the buildings and especially the shops. “There are so many things in the supermarket that it makes my head spin,” he said. He tried to pay for a coffee with cash, and the young man at the counter looked at him as if he had come from another planet. In some places, cash has become a thing of the past.\nDanny: Some things, of course, haven't changed. People still complain about the traffic, the prices and the weather. “In my old office, we were moaning about exactly the same things,” he laughed. “The phones are new. The moaning isn't.”\nDanny: Mrs. Lima went to great lengths to make him feel at home: she cooked fish every night and turned off the TV in the kitchen. Bruno tried to teach him to use a smartphone. After an hour, Tomás had learned to make a video call, and he had decided that he didn't want a phone at all.\nDanny: The check-up went well: the doctor said he was in excellent health. When he flies home next week, he will have spent ten days in the city, and I think the city will have changed him a little too. Yesterday I caught him taking a selfie with Pipoca.\nNadia: What a remarkable story! Do you think he'd let me interview him for my book?\nBruno: For the record, he has made exactly one video call since my lesson. To me. From the next room.\nMrs. Lima: He has promised to come back next year. I have already started planning the menu.",
+   "03.2 Repeat: weak have and had": "Narrator: He had already had his first shock.\nNarrator: Cash has become a thing of the past.\nNarrator: Some things haven't changed.\nNarrator: He'd decided he didn't want a phone.\nNarrator: He will have spent ten days in the city.\nNarrator: He's been staying at the hostel."
+  }
+ },
+ "images": {
+  "b2-unit-03": {
+   "A": "old film camera next to smartphone",
+   "B": "wooden cabin by lake mountains",
+   "C": "doctor stethoscope check up"
+  }
+ }
+}
