@@ -2252,3 +2252,31 @@ def ci_ne_b2(b):
 {_tbl(["verbo", "significato", "esempio"], idi, "6.8pt", ["17mm", None, "30mm"])}</div></div>
 {_dont([("Quante bottiglie? Ho tre.", "<b>Ne</b> ho tre."), ("A Napoli? Sono stata due volte.", "<b>Ci</b> sono stata due volte."), ("Che pensi di questo?", "Che <b>ne</b> pensi?"), ("Ci vuole quattro ore.", "Ci <b>vogliono</b> quattro ore.")])}""",
     28, """<p>O português não tem <i>ci</i> e <i>ne</i>: o aluno simplesmente omite (<s>Ho tre</s>, <s>Sono stata</s>) ou repete o nome. Em italiano a frase sem o pronome soa incompleta. Ensinar como blocos fixos: <i>ce n'è / ce ne sono</i> (tem), <i>ci penso io</i> (deixa comigo), <i>che ne pensi?</i> (o que você acha?), <i>non ce la faccio</i> (não aguento), <i>ci vogliono</i> (leva, precisa — concorda com o tempo: <i>ci vuole un'ora, ci vogliono due ore</i>). Lembrar a concordância do particípio com <i>ne</i>: <i>ne ho prese tre</i>.</p>""")
+
+
+def eccettuative_limitative_b2(b):
+    """B2 Indipendenza 24: frasi eccettuative (tranne, salvo, eccetto + nome / che + congiuntivo), limitative (per quanto riguarda, per quanto ne so), concessive con per quanto + congiuntivo, a patto che."""
+    ecc = [("tranne / eccetto / salvo + nome", "<i>Il prezzo comprende tutto, <b>tranne</b> il montaggio.</i>"),
+           ("tranne che / eccetto che + complemento", "<i>Tutte in legno chiaro, <b>tranne che</b> alla reception.</i>"),
+           ("tranne che + infinito", "<i>Faccio tutto, <b>tranne che</b> firmare senza leggere.</i>"),
+           ("salvo che / tranne che + congiuntivo<br>(= a meno che)", "<i>Consegniamo il 15, <b>salvo che</b> ci <b>sia</b> uno sciopero.</i>"),
+           ("a parte + nome (più colloquiale)", "<i><b>A parte</b> il caldo, tutto perfetto.</i>")]
+    lim = [("per quanto riguarda + nome", "<i><b>Per quanto riguarda</b> il pagamento…</i>"),
+           ("quanto a + nome", "<i><b>Quanto alle</b> sedie, sono pronte.</i>"),
+           ("per quanto ne so + indicativo", "<i><b>Per quanto ne so</b>, il trasporto è incluso.</i>"),
+           ("per quanto mi risulta + indicativo", "<i><b>Per quanto mi risulta</b>, si parlava solo del trasporto.</i>")]
+    cmp = [("per quanto + <b>congiuntivo</b>", "= anche se, benché", "<i>Per quanto io <b>apprezzi</b> i vostri tavoli, non pago di più.</i>"),
+           ("per quanto ne so + <b>indicativo</b>", "= secondo le mie informazioni", "<i>Per quanto ne <b>so</b>, il montaggio è a parte.</i>"),
+           ("a patto che / purché + <b>congiuntivo</b>", "= solo se, a condizione che", "<i>Il montaggio è gratuito, a patto che <b>firmiate</b> oggi.</i>"),
+           ("salvo diverso accordo", "formula fissa dei contratti", "<i>Il resto alla consegna, salvo diverso accordo.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: tranne che, salvo che, per quanto", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Le frasi <b>eccettuative</b> indicano un'eccezione (<i>tutto, tranne il montaggio</i>); le frasi <b>limitative</b> dicono entro quali limiti vale quello che diciamo (<i>per quanto ne so</i>). Sono il linguaggio dei <b>contratti</b>, delle riunioni e delle trattative: servono per essere precisi e per non promettere troppo.</div>
+{_h("1. L'ECCEZIONE: TRANNE, SALVO, ECCETTO")}
+{_tbl(["forma", "esempio"], ecc, "7.2pt", ["62mm", None])}
+{_h("2. IL LIMITE: PER QUANTO RIGUARDA, PER QUANTO NE SO")}
+{_tbl(["forma", "esempio"], lim, "7.2pt", ["62mm", None])}
+{_h("3. ATTENZIONE: INDICATIVO O CONGIUNTIVO?")}
+{_tbl(["forma", "significato", "esempio"], cmp, "7pt", ["46mm", "40mm", None])}
+<p class="small" style="margin:.8mm 0"><b>Registro:</b> <i>salvo, eccetto, fuorché, qualora</i> sono formali (contratti, mail); <i>tranne</i> e <i>a parte</i> vanno bene in ogni situazione.</p>
+{_dont([("Salvo che c'è uno sciopero.", "Salvo che ci <b>sia</b> uno sciopero."), ("Per quanto io apprezzo…", "Per quanto io <b>apprezzi</b>…"), ("Riguardo il pagamento…", "Riguardo <b>al</b> pagamento… / <b>Per quanto riguarda</b> il pagamento…"), ("Tutto, meno il montaggio.", "Tutto, <b>tranne</b> il montaggio.")])}""",
+    28, """<p>Em português dizemos "tudo menos", "salvo se", "a não ser que", "no que diz respeito a", "por mais que". Em italiano: <i>tutto tranne</i>; <i>salvo che / tranne che + congiuntivo</i> (= a não ser que); <i>per quanto riguarda</i> (= no que diz respeito a); <i>per quanto + congiuntivo</i> (= por mais que). O erro típico é o indicativo depois de <i>salvo che</i> e <i>per quanto</i> concessivo. Contraste importante: <i>per quanto ne so</i> (= que eu saiba) leva indicativo. <i>Riguardo</i> pede <i>a</i>: <i>riguardo al contratto</i>.</p>""")

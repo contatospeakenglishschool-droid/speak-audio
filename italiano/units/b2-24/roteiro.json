@@ -1,0 +1,25 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Galli": "it-IT-Chirp3-HD-Rasalgethi",
+  "Fornitrice": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {"24.2": 3000},
+ "images": {
+  "it-b2-unita-24": {
+   "A": "business contract signing table",
+   "B": "outdoor terrace chairs tables cafe empty",
+   "C": "white patio umbrella",
+   "D": "handshake business meeting"
+  }
+ },
+ "units": {
+  "it-b2-unita-24": {
+   "24.1 Il contratto": "Narrator: Lunedì 4 settembre. L'albergo del dottor Galli, sulla terrazza ancora vuota. Júlia, Marco, Galli e la rappresentante di un'azienda di arredi per esterni.\nGalli: Architetta, bentornata! Allora, il Sud?\nJúlia: Bellissimo, dottore. Tutto perfetto, tranne il caldo: in Sicilia quaranta gradi!\nMarco: Bene, cominciamo. Signora, abbiamo letto il contratto per tavoli, sedie e ombrelloni.\nFornitrice: Benissimo. Ci sono domande?\nGalli: Una sola: la consegna. Noi apriamo a fine mese.\nFornitrice: Consegniamo entro venerdì 15, salvo cause di forza maggiore. È scritto all'articolo 4.\nGalli: Forza maggiore? Cioè?\nFornitrice: Uno sciopero dei trasporti, un'alluvione... Salvo che ci sia un problema del genere, il 15 è tutto qui.\nMarco: Per quanto riguarda il montaggio, invece? Nel preventivo non c'è.\nFornitrice: Il prezzo comprende tutto, tranne il montaggio. Quello si paga a parte.\nJúlia: Mi scusi, ma a luglio ci avevate detto: tutto incluso.\nFornitrice: Per quanto mi risulta, si parlava solo del trasporto.\nGalli: Signora, per quanto io apprezzi i vostri tavoli, non pago un euro in più.\nFornitrice: Capisco. Facciamo così: il montaggio è gratuito, a patto che firmiate oggi.\nMarco: E le sedie? Le avevamo chieste in legno chiaro, come la pergola.\nFornitrice: Tutte in legno chiaro, tranne che al bar: lì sono in metallo, come nel vostro disegno.\nJúlia: Giusto, quelle le ho disegnate io.\nGalli: Quanto al pagamento?\nFornitrice: Trenta per cento alla firma, il resto alla consegna, salvo diverso accordo. E per ogni giorno di ritardo, una penale di cento euro.\nGalli: Dopo la storia delle finestre, questa mi piace. Dove firmo?\nMarco: Un momento, dottore: per quanto abbia fretta, legga prima l'articolo 9.\nGalli: Che cosa dice?\nMarco: Che i colori possono essere leggermente diversi dal campione.\nGalli: Accetto tutto, tranne che gli ombrelloni arrivino gialli. Li voglio bianchi!\nFornitrice: D'accordo, lo scrivo a mano: ombrelloni bianchi, senza eccezioni.\nJúlia: Per quanto ne so, dottore, è il primo contratto che legge fino in fondo.",
+   "24.2 Ripeti": "Narrator: Tutto perfetto, tranne il caldo.\nNarrator: Consegniamo il 15, salvo che ci sia uno sciopero.\nNarrator: Per quanto riguarda il montaggio, invece?\nNarrator: Per quanto io apprezzi i vostri tavoli, non pago di più.\nNarrator: Il montaggio è gratuito, a patto che firmiate oggi.\nNarrator: Per quanto ne so, è tutto incluso."
+  }
+ }
+}
