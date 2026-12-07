@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Jonas": "en-US-Chirp3-HD-Charon",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-04": {
+   "04.1 Slow Paulista: the Amazon special": "Danny: Hi everyone, and welcome to a very special episode of Slow Paulista. Today I'm not walking down Paulista Avenue. I'm lying in a hammock on a river boat in the Amazon. It's six in the morning, and the forest is already louder than the city. With me is Jonas, the guide on this boat. Good morning!\nJonas: Good morning! And welcome to my office.\nDanny: Your office is a rainforest. I'm a little jealous. How long have you been working on the river?\nJonas: I started when I was nineteen. In May, I'll have been guiding visitors for twenty years.\nDanny: Twenty years! So what was that noise at five o'clock this morning? It sounded like a monster.\nJonas: Howler monkeys. They howl like a wolf, only much louder. They're telling the other groups: this part of the forest is ours.\nDanny: Well, they woke up the whole boat. And yesterday we saw a group of macaws. They don't really sing, do they? They squawk.\nJonas: Exactly. Beautiful colors, terrible voices. But look at the beak. It's strong enough to crack a nut.\nDanny: I also saw vultures on the riverbank. What were they doing?\nJonas: Scavenging. They feed on dead animals. People think they're ugly, but they keep the river clean.\nDanny: And the cows we passed on the farms, grazing by the water... is that a problem for the forest?\nJonas: It can be. In some places, the forest becomes grass for cattle. When animals lose their habitat, they have nowhere to go. That's why protected areas are so important.\nDanny: Have you ever seen a jaguar?\nJonas: Twice in twenty years. Once on a sandy beach in the dry season. It was watching some birds, completely still, ready to pounce. Then it saw our boat and disappeared.\nDanny: I would have had butterflies in my stomach.\nJonas: I did! And I'm no spring chicken.\nDanny: OK, last question. What's the best moment of the day for you?\nJonas: The evening. When the pink dolphins come close to the boat. The passengers always go quiet.\nDanny: That's my favorite moment too. So, listeners: by Sunday, we'll have been sailing for ten days, and I still haven't seen a jaguar. But I'll have been sleeping in a hammock for ten nights, and I may never use a bed again. Thank you so much!\nJonas: My pleasure.",
+   "04.2 Repeat: future perfect continuous": "Narrator: By May, I'll have been guiding for twenty years.\nNarrator: By Sunday, we'll have been sailing for ten days.\nNarrator: She'll have been waiting for hours.\nNarrator: They won't have been sleeping well.\nNarrator: How long will you have been living here?\nNarrator: I'll have been working all day."
+  }
+ },
+ "images": {
+  "b2-unit-04": {
+   "A": "scarlet macaw parrot portrait",
+   "B": "wooden river boat amazon river",
+   "C": "jaguar portrait"
+  }
+ }
+}

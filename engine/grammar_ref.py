@@ -2669,3 +2669,23 @@ def perfect_aspect(b):
     ["future perfect", "<i>by · by the time · by the end of · in (two years' time)</i>"]], "8.0pt")}
 {_dont([("He lives by the lake for 25 years.", "He <b>has lived</b> by the lake for 25 years."), ("When the plane landed, he already had his first shock.", "When the plane landed, he <b>had</b> already <b>had</b> his first shock."), ("By next week, he will spend ten days here.", "By next week, he <b>will have spent</b> ten days here."), ("I've been writing three posts.", "I've <b>written</b> three posts. (a number = simple)")])}""",
     28, """<p>Brazilian learners often use the present simple for duration up to now (<i>I live here for two years</i>), because Portuguese does it this way. Draw a timeline with three points (past moment, now, future moment) and an arrow looking back from each one. The future perfect is rare in conversation: focus on recognizing it and using it with <i>by</i>.</p>""")
+
+
+def future_perfect_continuous(b):
+    """B2 Unit 04: future perfect continuous (will have been + -ing) for duration up to a future point; contrast with future perfect simple; questions and negatives."""
+    b.page(f"""{b.sec("+", "Grammar reference: the future perfect continuous", "")}
+<div class="box" style="margin-top:0"><h4>HOW LONG, UP TO A POINT IN THE FUTURE</h4>Use the <b>future perfect continuous</b> (<b>will have been + -ing</b>) to say <b>how long</b> an activity will have continued when we reach a future moment. The activity may continue after that moment.<br>
+<span class="small"><i>In May, I<b>'ll have been guiding</b> visitors for twenty years.</i> · <i>By Sunday, we<b>'ll have been sailing</b> for ten days.</i></span></div>
+{_h("1. FORM")}
+{_tbl(["", "form", "example"], [
+    ["affirmative", "subject + <b>will have been</b> + verb-ing", "<i>She<b>'ll have been working</b> here for a year by June.</i>"],
+    ["negative", "subject + <b>won't have been</b> + verb-ing", "<i>They <b>won't have been waiting</b> long.</i>"],
+    ["question", "(How long) + <b>will</b> + subject + <b>have been</b> + verb-ing?", "<i>How long <b>will</b> you <b>have been living</b> here by December?</i>"]], "8.0pt")}
+{_h("2. CONTINUOUS OR SIMPLE?")}
+{_tbl(["future perfect continuous: duration, activity", "future perfect simple: result, number, completion"], [
+    ["<i>By 10 p.m., we<b>'ll have been watching</b> the dolphins for an hour.</i>", "<i>By the end of the trip, I<b>'ll have taken</b> 2,000 photos.</i>"],
+    ["<i>I<b>'ll have been sleeping</b> in a hammock for ten nights.</i>", "<i>By Sunday, Danny <b>will have seen</b> a lot of new animals.</i>"],
+    ["with <i>for</i> + a period: <i>for ten days, for twenty years</i>", "with numbers and <i>already</i>: <i>three books, already finished</i>"]], "7.9pt")}
+<p class="small" style="margin:.8mm 0">State verbs (<i>know, be, have</i> = own, <i>believe</i>) use the simple form: <i>By May, I<b>'ll have known</b> him for ten years</i> (not <i>will have been knowing</i>). Also useful to explain a future state: <i>I'll be exhausted. I<b>'ll have been driving</b> all day.</i></p>
+{_dont([("By May I'll be working here for twenty years.", "By May I<b>'ll have been working</b> here for twenty years."), ("By June we will have been knowing each other for a year.", "By June we <b>will have known</b> each other for a year."), ("By Friday, I'll have been reading three books.", "By Friday, I<b>'ll have read</b> three books. (a number)"), ("How long you will have been studying?", "How long <b>will you have been</b> studying?")])}""",
+    28, """<p>Brazilian learners tend to use <i>I'll be working here for twenty years</i> (a translation of the Portuguese future + gerund) or avoid the form completely. Draw a timeline: a line starting in the past and an arrow ending at a future point with <i>by…</i>. Pronunciation: in speech, <i>will have been</i> becomes <i>'ll've been</i> (/ləv bɪn/). Practice it with track 04.2.</p>""")
