@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 24 "Tranne che…" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 24", audio_json=os.path.join(HERE, "audio_it-b2-unita-24.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-24", "24.1 Il contratto", "24.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="24", title="Tranne che…", subtitle="Il contratto con il fornitore · <b>frasi eccettuative e limitative</b>",
+    cover=[("SAI FARE", "trattare le condizioni di un contratto"),
+           ("LINGUA", "tranne · salvo che + cong. · per quanto riguarda · per quanto + cong."),
+           ("PRONUNCIA", "l'intonazione della condizione: <i>sì, a patto che…</i>")],
+    t1="Il contratto",
+    start=["Guarda la foto. Che cosa stanno facendo queste persone?", "Hai mai firmato un contratto senza leggerlo tutto?",
+           "Che cosa controlli prima di firmare: il prezzo, le date, le clausole?"],
+    kw=[("chi vende merci o servizi a un'azienda", "il fornitore"), ("il calcolo del prezzo prima di un lavoro", "il preventivo"),
+        ("mettere insieme i pezzi di un mobile", "il montaggio"), ("la somma da pagare se non si rispetta il contratto", "la penale"),
+        ("un evento che nessuno può controllare", "la forza maggiore"), ("un piccolo esempio di un materiale o di un colore", "il campione")],
+    use_words=["Hai mai chiesto un preventivo? Per che cosa?", "Preferisci comprare mobili già montati o fare il montaggio da solo?"],
+    n1=["A: <i>il fornitore</i> = o fornecedor · <i>il preventivo</i> = o orçamento · <i>la penale</i> = a multa contratual.", "Ripresa: le finestre sbagliate (B2 13); la pergola di Júlia (B2 01); il viaggio al Sud (B2 21)."],
+    aims=["Il contratto: tavoli, sedie e ombrelloni per la terrazza · Parliamone", "tranne, salvo che + cong., per quanto riguarda, per quanto + cong., a patto che",
+          "La trattativa · ripeti (24.2) · l'intonazione della condizione", "La mail al fornitore · scrittura (150–200 parole)"],
+    story="Lunedì 4 settembre 2028, sulla terrazza ancora vuota dell'albergo di Galli (apre a fine settembre). Júlia è tornata dal Sud («tutto perfetto, tranne il caldo»). Con Marco e Galli incontra la rappresentante (senza nome) di un'azienda di arredi per esterni: consegna entro venerdì 15, salvo forza maggiore; il montaggio non era incluso, ma diventa gratuito a patto che firmino oggi; sedie in legno chiaro tranne al bar (metallo, disegno di Júlia); 30% alla firma, penale di 100 € al giorno (Galli ricorda le finestre). Marco gli fa leggere l'articolo 9: Galli vuole ombrelloni bianchi, scritto a mano.",
+    prob="O português usa \"tudo menos\", \"a não ser que\", \"no que diz respeito a\", \"por mais que\". O aluno traduz: <s>tutto meno il montaggio</s> → <b>tutto tranne il montaggio</b>; põe indicativo onde o italiano pede congiuntivo: <s>salvo che c'è</s> → <b>salvo che ci sia</b>, <s>per quanto io apprezzo</s> → <b>per quanto io apprezzi</b>. Atenção ao contraste: <i>per quanto ne so</i> (= que eu saiba) leva indicativo. <s>Riguardo il contratto</s> → <b>riguardo al contratto</b>.",
+    real="In Italia nei contratti tra aziende le <b>penali</b> per il ritardo sono comuni (articolo 1382 del Codice civile: la clausola penale). La <b>forza maggiore</b> libera chi non può rispettare il contratto per eventi imprevedibili. Il <b>preventivo</b> firmato dal cliente diventa un contratto.",
+    tr=("Il contratto", "Ripeti: tranne, salvo, per quanto"),
+    gist=("Júlia, Marco e Galli incontrano una fornitrice sulla terrazza dell'albergo. Ascolta. Come finisce?",
+          ["Galli firma, ma vuole gli ombrelloni bianchi scritto nel contratto", "Galli non firma perché il montaggio costa troppo", "la fornitrice porta un altro contratto"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Nel Sud a Júlia è piaciuto tutto, tranne il caldo.", "V"), ("La consegna è prevista per la fine del mese.", "F"),
+             ("All'inizio il montaggio non è compreso nel prezzo.", "V"), ("Tutte le sedie sono in legno chiaro.", "F"),
+             ("Per ogni giorno di ritardo c'è una penale.", "V"), ("Galli firma senza leggere l'articolo 9.", "F")]),
+    talk2=["Perché a Galli piace tanto la penale?", "Chi è stato più bravo nella trattativa: Galli, Marco o la fornitrice?",
+           "Hai mai avuto problemi con una consegna in ritardo?"],
+    n2=["B: 2 entro venerdì 15 · 4 tranne al bar (metallo) · 6 Marco gliela fa leggere.", "Prima della grammatica: sottolineare le eccezioni e i limiti nella trascrizione."],
+    gref="eccettuative_limitative_b2",
+    t4="tranne il montaggio",
+    pA=("Completa con tranne, salvo che, per quanto riguarda, per quanto o a patto che.",
+        [("Il prezzo comprende tutto, ___ il trasporto.", "tranne"), ("Consegniamo lunedì, ___ ci sia uno sciopero.", "salvo che"),
+         ("___ il pagamento, il 30% alla firma.", "Per quanto riguarda"), ("___ sia caro, questo divano è bellissimo.", "Per quanto"),
+         ("Lo sconto è possibile, ___ paghiate subito.", "a patto che")]),
+    pAw="34mm",
+    pB=[("Per quanto ne ", ["so", "sappia"], "so", ", la consegna è gratuita."),
+        ("Arriviamo alle dieci, salvo che non ", ["ci sia", "c'è"], "ci sia", " traffico."),
+        ("Per quanto ", ["si impegni", "si impegna"], "si impegni", ", non finirà in tempo.")],
+    rule="<b>Eccezione:</b> <i>tranne / eccetto / salvo / a parte</i> + nome (<i>tutto tranne il montaggio</i>); <i>tranne che / salvo che</i> + <b>congiuntivo</b> = a meno che (<i>salvo che ci sia uno sciopero</i>). <b>Limite:</b> <i>per quanto riguarda / quanto a</i> + nome; <i>per quanto ne so, per quanto mi risulta</i> + <b>indicativo</b>. <b>Concessione:</b> <i>per quanto</i> + <b>congiuntivo</b> = anche se (<i>per quanto io apprezzi…</i>). <b>Condizione:</b> <i>a patto che, purché</i> + congiuntivo.",
+    use=["Che cosa ti piace della tua città, tranne il traffico?", "Per quanto riguarda il lavoro, com'è stata la tua settimana?",
+         "Per quanto ne sai, che cosa succede se una consegna arriva in ritardo?", "Per quanto tu sia stanco, che cosa fai sempre la sera?",
+         "A quali condizioni presteresti la tua macchina? Sì, a patto che…"],
+    n4="A: 1 tranne · 2 salvo che + cong. · 3 limite · 4 concessione + cong. · 5 condizione. B: 1 limite → indicativo · 2 e 3 congiuntivo (il <i>non</i> dopo <i>salvo che</i> è facoltativo).",
+    t5="la trattativa",
+    fl=(["eccezione", "limite", "condizione", "obiezione"],
+        ["Tutto incluso, tranne… · Salvo che…", "Per quanto riguarda… · Per quanto ne so…",
+         "Va bene, a patto che… · Purché…", "Per quanto apprezzi…, non… · Mi scusi, ma…"]),
+    pron=("Nelle condizioni la voce sale su <i>a patto che</i> e scende sulla fine: «Va bene, ↗ a patto che firmiate oggi ↘». Nelle eccezioni piccola pausa prima di <i>tranne</i>: «Tutto perfetto | tranne il caldo».",
+          "Ascolta e ripeti: «Tutto perfetto, tranne il caldo.» · «Il montaggio è gratuito, a patto che firmiate oggi.»"),
+    task=("La trattativa: lo studente è il cliente, l'insegnante il fornitore. Avete un contratto per 20 sedie per un ristorante. Discutete consegna, montaggio, pagamento, colore e penale. Ognuno ottiene qualcosa, ma solo a certe condizioni.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>consegna: entro il 10?</li><li>montaggio incluso?</li><li>pagamento: 30% o 50%?</li><li>colore come il campione?</li><li>penale per il ritardo?</li><li>sconto se…?</li></ul>",
+          "Va bene il 10, salvo che ci sia uno sciopero… · Lo sconto sì, a patto che paghiate subito. Correggere l'indicativo dopo salvo che e per quanto concessivo."),
+    talk5=["Nella vita quotidiana leggi i contratti (telefono, banca, affitto) fino in fondo?", "È più importante il prezzo o le condizioni? Perché?"],
+    n5=["Insistere su <i>per quanto + congiuntivo</i> contro <i>per quanto ne so + indicativo</i>.", "Ripresa B2 11: il mutuo e il linguaggio della banca (qualora, ammesso che)."],
+    hA=("La mail di Marco alla fornitrice, dopo la consegna. Scegli la forma giusta.",
+        "<i>Gentile Signora, la ringrazio per la consegna di venerdì. Tutto è arrivato in perfetto stato, {0} due sedie del bar, che hanno una gamba rovinata. {1} gli ombrelloni, sono bianchi come il campione: il dottor Galli è felice. {2} sia un piccolo problema, le chiediamo di sostituire le sedie entro mercoledì, {3} ci siano difficoltà. Le paghiamo il resto, {4} le sedie arrivino in tempo. Cordiali saluti, Marco</i>",
+        [(["tranne", "per quanto"], "tranne"), (["Quanto a", "Salvo"], "Quanto a"), (["Per quanto", "Tranne"], "Per quanto"),
+         (["salvo che", "a patto che"], "salvo che"), (["a patto che", "tranne che"], "a patto che")]),
+    hB=("Correggi l'errore.",
+        [("Ti aspetto, salvo che c'è sciopero.", "Ti aspetto, salvo che ci sia sciopero."), ("Per quanto lui lavora molto, guadagna poco.", "Per quanto lui lavori molto, guadagna poco."),
+         ("Riguardo il prezzo, ne parliamo domani.", "Riguardo al prezzo / Per quanto riguarda il prezzo, ne parliamo domani.")]),
+    watch=[("Tutto meno il montaggio.", "Tutto <b>tranne</b> il montaggio.", "eccezione: <i>tranne</i>."),
+           ("Salvo che c'è uno sciopero.", "Salvo che ci <b>sia</b> uno sciopero.", "<i>salvo che</i> + congiuntivo."),
+           ("Per quanto ne sappia…", "Per quanto ne <b>so</b>…", "limite: indicativo.")],
+    write=("Scrivi una mail formale a un fornitore (mobili, computer, cibo per un evento): accetti il preventivo, ma con alcune eccezioni e condizioni.",
+           "Gentile…, abbiamo letto con attenzione il vostro preventivo.", ["almeno due eccezioni (<i>tranne, salvo che + congiuntivo</i>)",
+                                                              "almeno due limiti (<i>per quanto riguarda, quanto a, per quanto ne so</i>)", "una concessione e una condizione (<i>per quanto + cong., a patto che</i>)"]),
+    cando="So trattare le condizioni di un contratto con eccezioni, limiti e condizioni.",
+    nH="Prossima unità: <i>Senza alcun dubbio</i> (B2 25).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 24 - Tranne che")
