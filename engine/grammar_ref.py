@@ -2689,3 +2689,24 @@ def future_perfect_continuous(b):
 <p class="small" style="margin:.8mm 0">State verbs (<i>know, be, have</i> = own, <i>believe</i>) use the simple form: <i>By May, I<b>'ll have known</b> him for ten years</i> (not <i>will have been knowing</i>). Also useful to explain a future state: <i>I'll be exhausted. I<b>'ll have been driving</b> all day.</i></p>
 {_dont([("By May I'll be working here for twenty years.", "By May I<b>'ll have been working</b> here for twenty years."), ("By June we will have been knowing each other for a year.", "By June we <b>will have known</b> each other for a year."), ("By Friday, I'll have been reading three books.", "By Friday, I<b>'ll have read</b> three books. (a number)"), ("How long you will have been studying?", "How long <b>will you have been</b> studying?")])}""",
     28, """<p>Brazilian learners tend to use <i>I'll be working here for twenty years</i> (a translation of the Portuguese future + gerund) or avoid the form completely. Draw a timeline: a line starting in the past and an arrow ending at a future point with <i>by…</i>. Pronunciation: in speech, <i>will have been</i> becomes <i>'ll've been</i> (/ləv bɪn/). Practice it with track 04.2.</p>""")
+
+
+def passive_infinitive_gerund(b):
+    """B2 Unit 05: passive infinitives (to be done), passive gerunds (being done) and perfect passive infinitives (to have been done)."""
+    b.page(f"""{b.sec("+", "Grammar reference: passive infinitives and gerunds", "")}
+<div class="box" style="margin-top:0"><h4>WHEN THE SUBJECT RECEIVES THE ACTION</h4>After verbs, adjectives and prepositions that take an infinitive or an <i>-ing</i> form, we can use a <b>passive</b> form when the subject doesn't do the action but receives it.<br>
+<span class="small"><i>Nobody likes <b>being rushed</b>. (someone rushes us) · The steps deserve <b>to be photographed</b>. (we photograph them) · The town seems <b>to have been frozen</b> in time.</i></span></div>
+{_h("1. FORMS")}
+{_tbl(["", "active", "passive", "example"], [
+    ["infinitive", "to show", "<b>to be</b> shown", "<i>Our guests want <b>to be picked up</b> at the hotel.</i>"],
+    ["gerund (-ing)", "showing", "<b>being</b> shown", "<i>I remember <b>being shown</b> the old town.</i>"],
+    ["perfect infinitive", "to have shown", "<b>to have been</b> shown", "<i>The road seems <b>to have been repaired</b>.</i>"],
+    ["after modals", "can plan", "can <b>be</b> planned", "<i>The best moments can't <b>be planned</b>.</i>"]], "7.9pt")}
+{_h("2. WHERE THEY ARE COMMON")}
+{_tbl(["after…", "examples"], [
+    ["verbs + infinitive: <i>want, expect, hope, need, deserve, seem, be meant</i>", "<i>She expects <b>to be invited</b>. · It's meant <b>to be explored</b> on foot.</i>"],
+    ["verbs + -ing: <i>like, enjoy, hate, mind, remember, avoid, can't stand</i>", "<i>I can't stand <b>being told</b> what to do. · He avoided <b>being seen</b>.</i>"],
+    ["prepositions: <i>without, after, before, of, about</i>", "<i>He left without <b>being noticed</b>. · She's afraid of <b>being bitten</b>.</i>"],
+    ["adjectives: <i>happy, glad, sorry, lucky</i> + infinitive", "<i>We were lucky <b>to be given</b> a room with a view.</i>"]], "7.9pt")}
+{_dont([("I don't like to be rushing.", "I don't like <b>being rushed</b>."), ("The steps deserve to photograph.", "The steps deserve <b>to be photographed</b>."), ("It seems to be built a long time ago.", "It seems <b>to have been built</b> a long time ago."), ("I hate be interrupted.", "I hate <b>being</b> (or <b>to be</b>) interrupted.")])}""",
+    28, """<p>Ask: <i>Who does the action?</i> If the subject doesn't, use the passive form. Brazilian learners often produce the active form with a passive meaning (<i>The car needs to clean</i>). Note that <i>need</i> + -ing also has a passive meaning in informal English (<i>The car needs cleaning</i>). Perfect passive infinitives are common in travel writing and news (<i>is said to have been built</i>).</p>""")
