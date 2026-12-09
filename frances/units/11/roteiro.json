@@ -1,0 +1,30 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {"11.2": 2500, "11.3": 3000},
+ "units": {
+  "fr-a1-unite-11": {
+   "11.1 Dialogue": "Narratrice: Dialogue un. Vendredi, au bureau.\nThomas: Camila, qu'est-ce que tu vas faire ce week-end ?\nCamila: Samedi, je vais jouer au tennis au club. Et dimanche, je vais visiter le musée des Confluences.\nThomas: Super ! Moi, ce week-end, je vais dormir ! Et ce soir, je vais regarder un film.\nNarratrice: Dialogue deux. Samedi, au café de Nadia.\nNadia: Salut, Camila ! Ça va ?\nCamila: Oui ! Je viens de jouer au tennis avec Sophie.\nNadia: Super ! Cet après-midi, je vais faire les courses. Tu viens ?\nCamila: Non, merci. Je vais cuisiner pour Madame Lefèvre.\nNarratrice: Dialogue trois. Dimanche soir, dans l'immeuble.\nHugo: Camila, tu viens de visiter le musée ?\nCamila: Oui, je viens de visiter le musée des Confluences. C'est super !\nHugo: Et cette semaine, tu vas travailler beaucoup ?\nCamila: Oui ! Mais cet été, je vais aller à Recife.\nHugo: Super !",
+   "11.2 Les activités": "Narratrice: cuisiner\nNarratrice: danser\nNarratrice: dormir\nNarratrice: faire les courses\nNarratrice: jouer au tennis\nNarratrice: lire\nNarratrice: regarder un film\nNarratrice: visiter un musée",
+   "11.3 Les phrases": "Narratrice: Qu'est-ce que tu vas faire ce week-end ?\nNarratrice: Je vais jouer au tennis.\nNarratrice: Je vais dormir !\nNarratrice: Je viens de visiter le musée.\nNarratrice: ce soir... ce week-end\nNarratrice: cet après-midi... cet été\nNarratrice: cette semaine... ces vacances"
+  }
+ },
+ "images": {
+  "fr-a1-unite-11": {
+   "A": "woman reading book sofa",
+   "B": "man sleeping bed",
+   "C": "watching tv couch movie",
+   "D": "cooking kitchen vegetables pan",
+   "E": "supermarket shopping cart woman",
+   "F": "art gallery visitor painting",
+   "G": "couple dancing",
+   "H": "playing tennis court woman"
+  }
+ }
+}
