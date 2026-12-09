@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Kellner": "de-DE-Chirp3-HD-Charon",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {"11.2": 2500, "11.3": 3000},
+ "units": {
+  "de-a1-einheit-11": {
+   "11.1 Dialog": "Narrator: Dialog eins. Im Café, am Morgen.\nAylin: Guten Morgen, Rafael! Was möchtest du?\nRafael: Ich möchte einen Kaffee und ein Brot, bitte.\nAylin: Mit Käse?\nRafael: Ja, gern. Ich mag Käse.\nNarrator: Dialog zwei. In der Kantine.\nLena: Was isst du, Rafael?\nRafael: Ich esse Fisch und Salat. Ich mag Fisch. Und du?\nLena: Ich esse eine Suppe. Ich mag keinen Fisch.\nNarrator: Dialog drei. Im Restaurant.\nKellner: Guten Abend! Was möchten Sie?\nJonas: Ich möchte eine Pizza und einen Apfelsaft, bitte.\nRafael: Und ich möchte die Tomatensuppe und ein Wasser.\nKellner: Gern.",
+   "11.2 Wiederhole Essen": "Narrator: der Apfel\nNarrator: das Brot\nNarrator: das Ei\nNarrator: der Fisch\nNarrator: der Kaffee\nNarrator: der Käse\nNarrator: der Salat\nNarrator: die Suppe",
+   "11.3 Wiederhole Sätze": "Narrator: Ich mag Käse.\nNarrator: Ich mag keinen Fisch.\nNarrator: Magst du Salat?\nNarrator: Ich möchte einen Kaffee, bitte.\nNarrator: Was möchten Sie?\nNarrator: Was isst du?\nNarrator: der Apfel, der Saft, der Apfelsaft"
+  }
+ }
+}
