@@ -2343,3 +2343,30 @@ def passivo_b2(b):
 {_tbl(["forma", "significato", "esempio"], aus, "7pt", ["42mm", "38mm", None])}
 {_dont([("È venuto costruito nel 2028.", "<b>È stato</b> costruito nel 2028."), ("La terrazza è stata disegnato da Júlia.", "La terrazza è stata disegnat<b>a</b> da Júlia."), ("Il progetto fu fatto per Marco.", "Il progetto fu fatto <b>da</b> Marco."), ("L'articolo deve essere corretto da noi.", "L'articolo <b>va corretto</b>.")])}""",
     28, """<p>Em português usamos "foi construído" (ser) e muito a voz passiva com "se" (<i>vendem-se casas</i>). Em italiano há também <i>venire</i>, só nos tempos simples (<s>è venuto costruito</s> é errado). O agente vem com <i>da</i>, não <s>per</s> (português "por"). <i>Andare</i> + particípio = obrigação (<i>va corretto</i> = deve ser corrigido), exceto com <i>perso, distrutto, sprecato</i>. <i>Rimanere</i> + particípio = estado ou emoção (<i>sono rimasta colpita</i>).</p>""")
+
+
+def primo_unico_b2(b):
+    """B2 Indipendenza 27: il primo / l'ultimo / l'unico / il solo a + infinito; superlativo relativo + che + congiuntivo; contrasto a + infinito / che + congiuntivo."""
+    inf = [("il primo / la prima a + infinito", "<i>Bruno è <b>il primo</b> della famiglia <b>a laurearsi</b> in Italia.</i>"),
+           ("l'ultimo / l'ultima a + infinito", "<i>Sono <b>l'ultimo a consegnare</b> la tesi.</i>"),
+           ("l'unico / il solo a + infinito", "<i>Sei <b>l'unico a non sapere</b> della festa.</i>"),
+           ("plurale: i primi / le uniche a", "<i>Siamo stati <b>i primi a svegliarci</b>.</i>"),
+           ("+ infinito passato (azione prima)", "<i>È stata <b>la prima ad aver finito</b> l'esame.</i>")]
+    cong = [("l'unico / il solo + che + cong.", "<i>È <b>l'unica tesi che</b> io <b>abbia letto</b> due volte.</i>"),
+            ("il primo / l'ultimo + che + cong.", "<i>È <b>il primo</b> studente <b>che</b> mi <b>porti</b> lettere così.</i>"),
+            ("il più / il meno… + che + cong.", "<i>È <b>il giorno più bello che</b> io <b>abbia</b> mai <b>vissuto</b>.</i>"),
+            ("nessuno / niente + che + cong.", "<i>Non c'è <b>nessuno che</b> lo <b>conosca</b> meglio.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: il primo a…, l'unico che…", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Con <b>il primo, l'ultimo, l'unico, il solo</b> e con i superlativi diciamo che qualcuno o qualcosa è speciale, fuori dal gruppo. Ci sono due costruzioni: <b>a + infinito</b> quando parliamo di chi fa l'azione, <b>che + congiuntivo</b> nella frase relativa, soprattutto nello scritto e nel registro formale.</div>
+{_h("1. IL PRIMO / L'UNICO + A + INFINITO")}
+{_tbl(["forma", "esempio"], inf, "7.2pt", ["58mm", None])}
+<p class="small" style="margin:.8mm 0">L'aggettivo concorda con la persona (<i>la prima, gli unici</i>) e il pronome riflessivo con il soggetto: <i>sono il primo a <b>laurearmi</b>, sei il primo a <b>laurearti</b>, è il primo a <b>laurearsi</b></i>.</p>
+{_h("2. SUPERLATIVO + CHE + CONGIUNTIVO")}
+{_tbl(["forma", "esempio"], cong, "7.2pt", ["58mm", None])}
+<p class="small" style="margin:.8mm 0">Nel parlato informale si sente anche l'indicativo (<i>l'unica tesi che ho letto</i>), ma in una mail, in un discorso o all'esame scegli il <b>congiuntivo</b>.</p>
+<div class="two"><div>{_h("3. A + INFINITO O CHE + CONGIUNTIVO?")}
+<p class="small" style="margin:.5mm 0"><i>È <b>l'unico a</b> leggere le lettere.</i> (lui legge)<br><i>È <b>l'unica tesi che</b> io abbia letto.</i> (io leggo la tesi: il soggetto cambia)</p></div>
+<div>{_h("4. ESPRESSIONI FREQUENTI")}
+<p class="small" style="margin:.5mm 0"><i>essere l'ultimo a saperlo · il primo arrivato · il primo della classe · il primo della famiglia · non è il solo</i></p></div></div>
+{_dont([("Sono il primo di laurearmi.", "Sono il primo <b>a</b> laurearmi."), ("Sei il primo a laurearsi.", "Sei il primo a laurear<b>ti</b>."), ("Lei è il primo a finire.", "Lei è <b>la prima</b> a finire."), ("L'unico libro che ho letto due volte… (in un tema)", "L'unico libro che io <b>abbia letto</b>…")])}""",
+    28, """<p>Em português dizemos "o primeiro a se formar" e "a única tese que eu li": a primeira estrutura é igual, a segunda em italiano formal pede congiuntivo (<i>che io abbia letto</i>). Erros típicos: preposição <s>di</s> em vez de <i>a</i>; o pronome reflexivo que não acompanha o sujeito (<s>sei il primo a laurearsi</s> → <i>a laurearti</i>); esquecer o feminino (<i>la prima, l'unica</i>). Antes de vogal <i>a</i> pode virar <i>ad</i>: <i>la prima ad arrivare</i>.</p>""")
