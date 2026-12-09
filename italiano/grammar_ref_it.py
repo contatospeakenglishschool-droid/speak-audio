@@ -2312,3 +2312,34 @@ def indefiniti_b2(b):
 {_tbl(["uso", "significato", "esempio"], alt, "7pt", ["40mm", "45mm", None])}
 {_dont([("Non ho alcuni problemi.", "Non ho <b>alcun problema</b>."), ("Qualunque cose.", "Qualunque <b>cosa</b>."), ("Qualunque è il problema…", "Qualunque <b>sia</b> il problema…"), ("Buon lavoro! – Ugualmente!", "Buon lavoro! – <b>Altrettanto!</b>")])}""",
     28, """<p>Em português "algum" negativo = "nenhum" (<i>sem dúvida alguma</i>); em italiano <i>non… alcun / senza alcun</i>, sempre no singular. <i>Alcuni</i> no plural = "alguns". <i>Qualunque / qualsiasi</i> = "qualquer", invariáveis e com substantivo no singular; seguidos de verbo pedem congiuntivo (<i>qualunque sia</i> = seja qual for). "Igualmente!" como resposta a um desejo é <i>Altrettanto!</i>, nunca <s>Ugualmente!</s>.</p>""")
+
+
+def passivo_b2(b):
+    """B2 Indipendenza 26: il passivo in tutti i tempi (essere / venire), andare + participio, rimanere + participio, passivo con i modali e all'infinito, si passivante."""
+    tempi = [("presente", "<i>è aperto</i>", "<i><b>viene</b> aperto</i>"),
+             ("imperfetto", "<i>era servito</i>", "<i><b>veniva</b> servito</i>"),
+             ("futuro", "<i>sarà ricordata</i>", "<i><b>verrà</b> ricordata</i>"),
+             ("condizionale", "<i>sarebbe costruita</i>", "<i><b>verrebbe</b> costruita</i>"),
+             ("passato prossimo", "<i>è stato restaurato</i>", "—"),
+             ("trapassato", "<i>era stato scritto</i>", "—"),
+             ("passato remoto", "<i>fu inaugurato</i>", "<i><b>venne</b> inaugurato</i>"),
+             ("congiuntivo", "<i>sia / fosse finito</i>", "<i><b>venga / venisse</b> finito</i>")]
+    aus = [("andare + participio", "= deve essere (obbligo)", "<i>Quell'articolo <b>va corretto</b>. · Le prenotazioni <b>vanno fatte</b> prima.</i>"),
+           ("andare + perso / distrutto…", "= perdita, senza obbligo", "<i>Le chiavi <b>sono andate perse</b>.</i>"),
+           ("rimanere + participio", "= stato, emozione, risultato", "<i><b>Sono rimasta</b> senza parole. · <b>È rimasto</b> chiuso per anni.</i>"),
+           ("modale + essere + participio", "passivo con i modali", "<i>La terrazza <b>deve essere finita</b> entro sabato.</i>"),
+           ("infinito passato passivo", "essere stato + participio", "<i>Sono felice di <b>essere stata scelta</b>.</i>"),
+           ("si passivante", "soggetto generico", "<i>Qui <b>si servono</b> colazioni fino alle dieci e mezza.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: il passivo in tutti i tempi", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Nel <b>passivo</b> il soggetto è la cosa che subisce l'azione: <i>Lo studio ha progettato l'albergo</i> → <i>L'albergo <b>è stato progettato</b> dallo studio</i>. Chi fa l'azione si introduce con <b>da</b>, ma spesso non si dice. È tipico di discorsi ufficiali, giornali, regolamenti e cerimonie.</div>
+<div class="two"><div>{_h("1. ESSERE O VENIRE + PARTICIPIO")}
+{_tbl(["tempo", "essere", "venire"], tempi, "6.9pt", ["24mm", None, None])}
+<p class="small" style="margin:.5mm 0"><b>Venire</b> solo nei tempi <b>semplici</b> e sottolinea l'azione: <i>il caffè <b>viene servito</b> fino a mezzanotte</i>. Il participio concorda sempre con il soggetto.</p></div>
+<div>{_h("2. ESSERE O VENIRE?")}
+<p class="small" style="margin:.5mm 0"><i>La porta <b>è chiusa</b></i> = uno stato (adesso è chiusa).<br><i>La porta <b>viene chiusa</b> alle undici</i> = un'azione (qualcuno la chiude).<br>Con <b>venire</b> non c'è ambiguità tra stato e azione.</p>
+{_h("3. CON DA, SENZA DA")}
+<p class="small" style="margin:.5mm 0"><i>La pergola è stata disegnata <b>dall'</b>architetta.</i> (chi è importante)<br><i>I lavori sono stati finiti ieri sera.</i> (chi non è importante)</p></div></div>
+{_h("4. ANDARE, RIMANERE E ALTRE FORME")}
+{_tbl(["forma", "significato", "esempio"], aus, "7pt", ["42mm", "38mm", None])}
+{_dont([("È venuto costruito nel 2028.", "<b>È stato</b> costruito nel 2028."), ("La terrazza è stata disegnato da Júlia.", "La terrazza è stata disegnat<b>a</b> da Júlia."), ("Il progetto fu fatto per Marco.", "Il progetto fu fatto <b>da</b> Marco."), ("L'articolo deve essere corretto da noi.", "L'articolo <b>va corretto</b>.")])}""",
+    28, """<p>Em português usamos "foi construído" (ser) e muito a voz passiva com "se" (<i>vendem-se casas</i>). Em italiano há também <i>venire</i>, só nos tempos simples (<s>è venuto costruito</s> é errado). O agente vem com <i>da</i>, não <s>per</s> (português "por"). <i>Andare</i> + particípio = obrigação (<i>va corretto</i> = deve ser corrigido), exceto com <i>perso, distrutto, sprecato</i>. <i>Rimanere</i> + particípio = estado ou emoção (<i>sono rimasta colpita</i>).</p>""")
