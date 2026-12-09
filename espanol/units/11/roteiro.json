@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Vendedora": "es-US-Chirp3-HD-Leda",
+  "Vendedor": "es-US-Studio-B",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "11.2": 2500,
+  "11.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-11": {
+   "11.1 Diálogo": "Narradora: Diálogo uno.\nVendedora: ¡Buenas tardes! ¿Qué busca?\nPedro: Busco una chamarra. ¡Hace mucho frío!\nVendedora: ¿De qué color?\nPedro: Negra o azul.\nVendedora: La chamarra azul es muy bonita.\nPedro: Sí, es muy bonita. ¿Cuánto cuesta?\nVendedora: Cuesta ochocientos cincuenta pesos.\nPedro: Muy bien. ¿Puedo pagar con tarjeta?\nVendedora: Sí, claro.\nNarradora: Diálogo dos.\nLucía: Buenos días. ¿Cuánto cuestan los zapatos negros?\nVendedor: Cuestan quinientos pesos.\nLucía: ¿Y la bolsa roja?\nVendedor: La bolsa cuesta trescientos veinte pesos.\nLucía: ¿Tiene una bolsa negra?\nVendedor: Sí, aquí está. Cuesta lo mismo.\nLucía: Muy bien. La bolsa negra, por favor.\nNarradora: Diálogo tres.\nLucía: ¡Pedro! ¡Qué bonita tu chamarra!\nPedro: Gracias. Es azul, mi color favorito. ¿Y tú? ¿Tienes una bolsa nueva?\nLucía: Sí, es negra. Cuesta trescientos veinte pesos.\nPedro: ¡Qué bonita! ¿Y los zapatos?\nLucía: No. Son muy caros. Cuestan quinientos pesos.",
+   "11.2 Repite palabras": "Narradora: la falda\nNarradora: los zapatos\nNarradora: la camisa\nNarradora: la playera\nNarradora: la bolsa\nNarradora: el vestido\nNarradora: la chamarra\nNarradora: los pantalones\nNarradora: rojo, azul, negro, blanco, verde, amarillo",
+   "11.3 Repite frases": "Narradora: ¿Cuánto cuesta la camisa?\nNarradora: ¿Cuánto cuestan los zapatos?\nNarradora: Cuesta ochocientos cincuenta pesos.\nNarradora: ¿De qué color es?\nNarradora: ¿Tiene una bolsa negra?\nNarradora: Son muy caros."
+  }
+ },
+ "images": {
+  "es-a1-unidad-11": {
+   "A": "skirt woman fashion",
+   "B": "shoes pair leather",
+   "C": "shirt button white",
+   "D": "t-shirt plain",
+   "E": "handbag leather",
+   "F": "dress woman red",
+   "G": "jacket winter",
+   "H": "jeans trousers"
+  }
+ }
+}
