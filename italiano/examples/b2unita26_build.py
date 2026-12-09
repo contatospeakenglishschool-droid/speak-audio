@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 26 "L'inaugurazione" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 26", audio_json=os.path.join(HERE, "audio_it-b2-unita-26.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-26", "26.1 L'inaugurazione", "26.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="26", title="L'inaugurazione", subtitle="L'albergo apre · <b>il passivo in tutti i tempi</b>",
+    cover=[("SAI FARE", "presentare un progetto finito in modo ufficiale"),
+           ("LINGUA", "è stato restaurato · viene aperto · va corretto · sono rimasta"),
+           ("PRONUNCIA", "il ritmo del discorso ufficiale: pause e accenti")],
+    t1="L'inaugurazione",
+    start=["Guarda la foto. Che tipo di evento si sta preparando qui?", "Sei mai stato all'inaugurazione di un locale, un negozio, una mostra?",
+           "Che cosa non può mancare a una festa di apertura?"],
+    kw=[("aprire ufficialmente un luogo nuovo, con una festa", "inaugurare"), ("rimettere in buono stato un edificio antico", "restaurare"),
+        ("le persone che hanno ricevuto un invito", "gli invitati"), ("alzare i bicchieri e fare un augurio", "il brindisi"),
+        ("le strutture di metallo intorno a un edificio in lavori", "i ponteggi"), ("le regole scritte di un luogo", "il regolamento")],
+    use_words=["Per che cosa hai fatto l'ultimo brindisi?", "C'è un edificio della tua città che andrebbe restaurato?"],
+    n1=["A: <i>inaugurare</i> = inaugurar · <i>i ponteggi</i> = os andaimes · <i>il brindisi</i> = o brinde.", "Ripresa: l'inizio del cantiere (B2 01); l'articolo sulla piscina (B2 04); le finestre (B2 13); il contratto (B2 24)."],
+    aims=["L'inaugurazione: il discorso di Galli e il giornalista · Parliamone", "il passivo: essere / venire in tutti i tempi, andare e rimanere + participio",
+          "La presentazione ufficiale · ripeti (26.2) · il ritmo del discorso", "Il comunicato stampa · scrittura (150–200 parole)"],
+    story="Sabato 30 settembre 2028, ore 18, inaugurazione dell'albergo di Galli sulla terrazza. Discorso: palazzo restaurato in meno di otto mesi, lavori finiti «ieri sera», progetto curato da Marco e Júlia, pergola disegnata da Júlia, finestre rifatte due volte. La Signora Rossi è invitata («sono rimasta senza parole»). Tavoli consegnati il 15, ombrelloni bianchi. Un giornalista della Cronaca di Bologna (voce generica) chiede della piscina: «Nessuna piscina verrà mai costruita». Ottobre quasi pieno; caffè fino a mezzanotte, musica spenta alle 23. Brindisi: «la terrazza più bella di Bologna».",
+    prob="O português tem a passiva com \"ser\", mas não com <i>venire</i>; quando o aluno descobre <i>venire</i>, usa nos tempos compostos: <s>è venuto costruito</s> → <b>è stato costruito</b>. O agente é com <i>da</i>, não <s>per</s> (português \"por\"). Esquecem a concordância: <s>la terrazza è stata disegnato</s> → <b>disegnata</b>. <i>Andare</i> + particípio = obrigação (<i>va corretto</i>), não futuro.",
+    real="Il <b>taglio del nastro</b> è il gesto classico di ogni inaugurazione in Italia, spesso con il sindaco o un assessore. Le <b>stelle</b> degli alberghi italiani sono assegnate secondo le leggi delle <b>Regioni</b>, non da un'unica classificazione nazionale. Nei centri storici i lavori su edifici vincolati devono essere autorizzati dalla <b>Soprintendenza</b>.",
+    tr=("L'inaugurazione", "Ripeti: il passivo"),
+    gist=("Sulla terrazza dell'albergo c'è l'inaugurazione. Ascolta. Che cosa vuole sapere il giornalista?",
+          ["se ci sarà una piscina e se le camere sono prenotate", "quanto è costato l'albergo", "chi ha disegnato le finestre"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Il palazzo è stato restaurato in meno di otto mesi.", "V"), ("La pergola è stata disegnata da Marco.", "F"),
+             ("Le finestre sono state rifatte due volte.", "V"), ("Sul tetto verrà costruita una piscina.", "F"),
+             ("Per ottobre l'albergo è quasi pieno.", "V"), ("La musica viene spenta a mezzanotte.", "F")]),
+    talk2=["Perché Galli dice che quell'articolo «andrebbe corretto»?", "La Signora Rossi è preoccupata per i vicini. Ha ragione?",
+           "Che cosa avresti detto tu nel discorso, al posto di Galli?"],
+    n2=["B: 2 da Júlia · 4 nessuna piscina · 6 alle undici; fino a mezzanotte il caffè.", "Prima della grammatica: sottolineare i passivi nella trascrizione e dire chi fa l'azione."],
+    gref="passivo_b2",
+    t4="è stato restaurato",
+    pA=("Trasforma al passivo.",
+        [("Gli operai hanno finito i lavori. → I lavori ___ dagli operai.", "sono stati finiti"), ("Júlia disegnerà il giardino. → Il giardino ___ da Júlia.", "sarà / verrà disegnato"),
+         ("Il bar serve la colazione fino alle dieci. → La colazione ___ fino alle dieci.", "viene / è servita"), ("Dobbiamo correggere l'articolo. → L'articolo ___.", "va corretto"),
+         ("Avevano scritto che c'era una piscina. → ___ che c'era una piscina.", "Era stato scritto")]),
+    pAw="38mm",
+    pB=[("Il palazzo ", ["è stato", "è venuto"], "è stato", " restaurato nel 2028."),
+        ("La terrazza è stata disegnata ", ["da", "per"], "da", " Júlia."),
+        ("Quando l'ho vista, ", ["sono rimasta", "sono andata"], "sono rimasta", " senza parole.")],
+    rule="<b>Passivo</b> = <i>essere</i> + participio (concorda con il soggetto), in tutti i tempi: <i>è stato restaurato, era stato scritto, sarà ricordata</i>. <b>Venire</b> al posto di <i>essere</i> solo nei tempi <b>semplici</b>: <i>viene aperto, verrà costruita</i>. Chi fa l'azione: <b>da</b>. <b>Andare</b> + participio = deve essere (<i>va corretto</i>). <b>Rimanere</b> + participio = stato, emozione (<i>sono rimasta senza parole</i>).",
+    use=["Da chi è stata costruita la tua casa, più o meno quando?", "Che cosa viene festeggiato di più nella tua famiglia?",
+         "Quale regola, secondo te, andrebbe cambiata nella tua città?", "Quando sei rimasto colpito da un luogo nuovo?",
+         "Quale invenzione verrà ricordata tra cento anni?"],
+    n4="A: 1 passato prossimo · 2 futuro con essere o venire · 3 presente · 4 andare = dovere · 5 trapassato. B: 1 tempo composto: solo essere · 2 agente con da · 3 rimanere + stato.",
+    t5="la presentazione",
+    fl=(["aprire", "raccontare il progetto", "regole e doveri", "chiudere"],
+        ["Signore e signori, benvenuti · Siamo felici di…", "è stato progettato da… · i lavori sono stati finiti…",
+         "va prenotato… · viene servito… · deve essere…", "Un brindisi a… · verrà ricordato come…"]),
+    pron=("Nel discorso ufficiale si parla più lentamente, con pause brevi tra i gruppi di parole e l'accento forte sul participio: «Questo palazzo | è stato restaurato | in meno di otto mesi». La voce scende alla fine di ogni frase.",
+          "Ascolta e ripeti: «I lavori sono stati finiti | ieri sera.» · «L'albergo | viene aperto oggi.»"),
+    task=("La presentazione: lo studente presenta in 2–3 minuti un luogo nuovo che inaugura (un ristorante, una scuola, un parco, un negozio). L'insegnante è un giornalista curioso e fa domande. Usate il passivo.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>quando è stato aperto?</li><li>da chi è stato progettato?</li><li>che cosa viene offerto?</li><li>che cosa va prenotato?</li><li>che cosa è stato difficile?</li><li>come verrà ricordato?</li></ul>",
+          "Il ristorante è stato aperto oggi… Il menù viene cambiato ogni settimana. Correggere venire nei tempi composti e l'accordo del participio."),
+    talk5=["Le inaugurazioni sono utili o solo una festa per i giornali?", "Meglio restaurare un edificio antico o costruirne uno nuovo?"],
+    n5=["Far usare essere e venire nella stessa presentazione.", "Ripresa B2 04: le voci sulla piscina; B2 14: il linguaggio formale."],
+    hA=("Il comunicato stampa dell'albergo. Scegli la forma giusta.",
+        "<i>Sabato 30 settembre {0} inaugurato a Bologna un nuovo albergo nel centro storico. Il palazzo è stato restaurato in otto mesi e la terrazza {1} da una giovane architetta brasiliana. Il bar sulla terrazza è aperto a tutti: il caffè {2} servito fino a mezzanotte. Le camere {3} prenotate con anticipo. La proprietà vuole ringraziare gli operai, che {4} al lavoro fino all'ultimo giorno.</i>",
+        [(["è stato", "è venuto"], "è stato"), (["è stata disegnata", "ha disegnato"], "è stata disegnata"), (["viene", "va"], "viene"),
+         (["vanno", "sono andate"], "vanno"), (["sono rimasti", "sono stati rimasti"], "sono rimasti")]),
+    hB=("Correggi l'errore.",
+        [("Il ponte è venuto costruito nel 1900.", "Il ponte è stato costruito nel 1900."), ("La lettera è stata scritta per mia madre.", "La lettera è stata scritta da mia madre."),
+         ("Le finestre sono state rifatto.", "Le finestre sono state rifatte.")]),
+    watch=[("È venuto aperto ieri.", "<b>È stato</b> aperto ieri.", "venire: solo tempi semplici."),
+           ("Disegnata per Júlia.", "Disegnata <b>da</b> Júlia.", "agente: <i>da</i>."),
+           ("La terrazza è stata finito.", "La terrazza è stata finit<b>a</b>.", "accordo con il soggetto.")],
+    write=("Scrivi un articolo per il giornale della tua città: l'inaugurazione di un luogo nuovo (vero o inventato). Racconta che cosa è stato fatto, da chi, che cosa viene offerto e che cosa va saputo.",
+           "Ieri è stato inaugurato…", ["almeno tre passivi con <i>essere</i> in tempi diversi",
+                                                              "almeno due passivi con <i>venire</i> nei tempi semplici", "una frase con <i>andare</i> e una con <i>rimanere</i> + participio"]),
+    cando="So presentare un progetto finito in modo ufficiale con il passivo.",
+    nH="Prossima unità: <i>Il primo a laurearsi</i> (B2 27).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 26 - L'inaugurazione")

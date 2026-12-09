@@ -1,0 +1,26 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Galli": "it-IT-Chirp3-HD-Rasalgethi",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Giornalista": "it-IT-Chirp3-HD-Charon"
+ },
+ "pauses": {"26.2": 3000},
+ "images": {
+  "it-b2-unita-26": {
+   "A": "rooftop terrace evening lights party",
+   "B": "red ribbon scissors",
+   "C": "champagne glasses toast celebration",
+   "D": "hotel room bed elegant"
+  }
+ },
+ "units": {
+  "it-b2-unita-26": {
+   "26.1 L'inaugurazione": "Narrator: Sabato 30 settembre, ore diciotto. Sulla terrazza dell'albergo del dottor Galli, l'inaugurazione. Ci sono Júlia, Marco, la Signora Rossi e molti invitati.\nGalli: Signore e signori, benvenuti! Questo palazzo è stato restaurato in meno di otto mesi. I lavori sono stati cominciati a febbraio e sono stati finiti... ieri sera!\nNarrator: Gli invitati ridono.\nGalli: Il progetto è stato curato da due architetti bravissimi, Marco e Júlia. E questa pergola è stata disegnata proprio da lei, dall'architetta. Le finestre sono state rifatte due volte, ma l'albergo viene aperto oggi, come era stato promesso. Grazie a tutti!\nNarrator: Dopo il discorso.\nSignora Rossi: Júlia cara, sono rimasta senza parole. Questa terrazza è stata disegnata da te?\nJúlia: Sì, Signora. Ma è stata costruita da trenta operai, non da me!\nMarco: E i tavoli sono stati consegnati il 15, come da contratto. Gli ombrelloni sono bianchi, il dottore è salvo.\nGiornalista: Buonasera, sono della Cronaca di Bologna. Dottor Galli, a marzo nel nostro giornale era stato scritto che sul tetto sarebbe stata costruita una piscina...\nGalli: Quell'articolo andrebbe corretto! Nessuna piscina verrà mai costruita qui.\nGiornalista: E le camere? Ne sono state prenotate molte?\nGalli: Per ottobre siamo quasi pieni. Le camere vanno prenotate con anticipo: scriva anche questo!\nGiornalista: Il bar della terrazza è aperto anche a chi non dorme qui?\nGalli: Certo. Il caffè viene servito fino a mezzanotte.\nSignora Rossi: Fino a mezzanotte? Allora i vicini rimarranno svegli tutta la notte...\nGalli: Signora, la musica viene spenta alle undici. È scritto nel regolamento.\nJúlia: Marco, otto mesi fa qui c'erano solo i ponteggi. Non ci posso credere.\nMarco: E invece è tutto vero. Un progetto così va festeggiato!\nGalli: Architetti, un brindisi! Alla terrazza, che verrà ricordata come la più bella di Bologna!\nSignora Rossi: E all'architetta, che deve essere invitata anche alla prossima festa!",
+   "26.2 Ripeti": "Narrator: I lavori sono stati finiti ieri sera.\nNarrator: Questa pergola è stata disegnata dall'architetta.\nNarrator: L'albergo viene aperto oggi.\nNarrator: Quell'articolo andrebbe corretto.\nNarrator: Le camere vanno prenotate con anticipo.\nNarrator: Sono rimasta senza parole."
+  }
+ }
+}
