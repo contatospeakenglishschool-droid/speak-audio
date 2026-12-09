@@ -1,0 +1,27 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Chiara": "it-IT-Chirp3-HD-Achernar",
+  "Professoressa": "it-IT-Chirp3-HD-Vindemiatrix",
+  "Lúcia": "it-IT-Chirp3-HD-Sulafat",
+  "Roberto": "it-IT-Chirp3-HD-Algenib"
+ },
+ "pauses": {"27.2": 3000},
+ "images": {
+  "it-b2-unita-27": {
+   "A": "laurel wreath",
+   "B": "university building portico",
+   "C": "sugared almonds red",
+   "D": "video call smartphone family"
+  }
+ },
+ "units": {
+  "it-b2-unita-27": {
+   "27.1 Dottore!": "Narrator: Giovedì 19 ottobre, ore undici. In via Zamboni, davanti al Dipartimento di Storia. Bruno è appena stato proclamato dottore.\nChiara: Dottore! Dottore! Ecco la corona d'alloro!\nBruno: Ragazzi, non ci credo. Centootto su centodieci!\nJúlia: Bravissimo! Sei il primo della famiglia a laurearti in Italia.\nBruno: Tu ti sei laureata in Brasile, quindi... sì, sono il primo. E anche l'ultimo a consegnare la tesi: un giorno prima della scadenza!\nProfessoressa: Complimenti, dottore. Sa una cosa? È l'unica tesi che io abbia letto due volte, e per piacere.\nBruno: Grazie, professoressa. Senza di lei non ce l'avrei fatta.\nProfessoressa: È stato il primo dei miei studenti a leggere quelle lettere con gli occhi di un brasiliano. Ci pensi, per la magistrale.\nChiara: Ed è l'unico che sia arrivato alla discussione senza dormire da due giorni!\nNarrator: Squilla il telefono di Júlia. È una videochiamata da Belo Horizonte.\nLúcia: Bruno! Figlio mio! Bravo, dottore!\nRoberto: Siamo stati i primi a svegliarci: qui sono le sei di mattina!\nLúcia: Sei l'unico che ci faccia piangere alle sei di mattina!\nBruno: Mamma, ma anche Júlia si è laureata!\nRoberto: Júlia è stata la prima ad andare via di casa. Tu il primo a studiare in un'altra lingua. Siamo fieri di tutti e due.\nJúlia: Papà, non farmi piangere davanti all'università!\nChiara: E adesso, dottore? Che cosa farai?\nBruno: La magistrale, credo. Sono l'unico del mio corso che non abbia ancora deciso.\nChiara: Allora decidi stasera, alla festa. Sei l'unico a non sapere che l'abbiamo organizzata!\nBruno: Una festa? E dove?\nJúlia: Sulla terrazza più bella di Bologna... la mia!",
+   "27.2 Ripeti": "Narrator: Sei il primo della famiglia a laurearti.\nNarrator: Sono l'ultimo a consegnare la tesi.\nNarrator: È l'unica tesi che io abbia letto due volte.\nNarrator: Siamo stati i primi a svegliarci.\nNarrator: Sono l'unico che non abbia ancora deciso.\nNarrator: Sei l'unico a non sapere della festa."
+  }
+ }
+}

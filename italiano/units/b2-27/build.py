@@ -1,0 +1,85 @@
+# Speak! Indipendenza B2 - Unità 27 "Il primo a laurearsi" - formato ridotto (italiano/lean_b1.py, level="B2")
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from engine_it import *
+import speak_engine as _se
+import lean_b1
+_se.SERIES = "Indipendenza"
+setup(band="B2 · UNITÀ 27", audio_json=os.path.join(HERE, "audio_it-b2-unita-27.json"), img_dir=os.path.join(HERE, "img"), lang="it-IT")
+SCRIPT, S2 = lean_b1.load_script(HERE, "it-b2-unita-27", "27.1 Dottore!", "27.2 Ripeti")
+
+C = dict(
+    level="B2", words="150–200",
+    nn="27", title="Il primo a laurearsi", subtitle="La laurea di Bruno · <b>il primo a + infinito, l'unico che + congiuntivo</b>",
+    cover=[("SAI FARE", "parlare di traguardi e primati personali"),
+           ("LINGUA", "il primo a laurearsi · l'unica tesi che io abbia letto"),
+           ("PRONUNCIA", "le doppie della festa: <i>dottore, alloro, tutti e due</i>")],
+    t1="Il grande giorno",
+    start=["Guarda la foto. Che cosa stanno festeggiando?", "Qual è stato un giorno importante nella tua vita di studente?",
+           "Nella tua famiglia, chi è stato il primo a fare qualcosa di speciale?"],
+    kw=[("la cerimonia in cui si diventa dottore", "la laurea"), ("la corona di foglie che si mette in testa il giorno della laurea", "la corona d'alloro"),
+        ("l'ultimo giorno possibile per consegnare qualcosa", "la scadenza"), ("la presentazione orale della tesi davanti ai professori", "la discussione"),
+        ("la laurea di due anni dopo la triennale", "la magistrale"), ("molto contento e orgoglioso", "fiero")],
+    use_words=["Ti è mai capitato di consegnare qualcosa proprio alla scadenza?", "Di che cosa sei più fiero nella tua vita?"],
+    n1=["A: <i>la laurea</i> = a formatura / o diploma universitário · <i>la scadenza</i> = o prazo · <i>fiero</i> = orgulhoso.", "Ripresa: la tesi di Bruno sulle lettere degli emigranti (B2 15); la terrazza di Júlia (B2 16); i genitori (B1 11, 15)."],
+    aims=["Dottore! La laurea di Bruno · Parliamone", "il primo / l'unico a + infinito; superlativo + che + congiuntivo",
+          "I primati · ripeti (27.2) · le doppie", "Il discorso di Bruno alla festa · scrittura (150–200 parole)"],
+    story="Giovedì 19 ottobre 2028, ore 11, via Zamboni: BRUNO si laurea in Storia con 108/110. Chiara gli mette la corona d'alloro. Júlia: «Sei il primo della famiglia a laurearti in Italia» (lei si è laureata in Brasile). Bruno ha consegnato la tesi un giorno prima della scadenza. La relatrice (senza nome): «l'unica tesi che io abbia letto due volte» e gli consiglia di continuare con la magistrale. Videochiamata dei genitori da Belo Horizonte alle 6 di mattina: Roberto, «fieri di tutti e due». Bruno non ha ancora deciso per la magistrale. Festa a sorpresa la sera sulla terrazza di Júlia.",
+    prob="A estrutura \"o primeiro a + infinitivo\" é igual ao português, mas o aluno troca a preposição (<s>il primo di laurearmi</s> → <b>il primo a</b>) e esquece que o pronome reflexivo acompanha o sujeito: <s>sei il primo a laurearsi</s> → <b>sei il primo a laurearti</b>. Na relativa com superlativo, o italiano formal pede congiuntivo: \"a única tese que eu li\" → <b>l'unica tesi che io abbia letto</b>. Feminino: <b>la prima, l'unica</b>.",
+    real="In Italia anche con la <b>laurea triennale</b> si diventa <b>dottore / dottoressa</b>. Il voto è in <b>centodecimi</b>: il massimo è 110 e lode. Il giorno della laurea si porta la <b>corona d'alloro</b> e si offrono <b>confetti rossi</b>; gli amici spesso preparano un cartellone con foto e scherzi sul neodottore.",
+    tr=("Dottore!", "Ripeti: il primo a…, l'unico che…"),
+    gist=("Davanti all'università, Bruno ha appena finito la discussione. Ascolta. Che cosa scopre alla fine?",
+          ["che stasera c'è una festa per lui", "che ha preso 110 e lode", "che i genitori sono arrivati in Italia"]),
+    detail=("vf", "Ascolta di nuovo. Vero (V) o falso (F)? Correggi le frasi false.",
+            [("Bruno è il primo della famiglia a laurearsi in Italia.", "V"), ("Ha consegnato la tesi una settimana prima della scadenza.", "F"),
+             ("La professoressa ha letto la tesi due volte.", "V"), ("I genitori sono a Bologna per la laurea.", "F"),
+             ("In Brasile sono le sei di mattina.", "V"), ("Bruno ha già deciso che cosa farà dopo.", "F")]),
+    talk2=["Che cosa vuole dire Roberto con «fieri di tutti e due»?", "Perché per Bruno studiare in Italia è stato più difficile?",
+           "Com'è stato il tuo ultimo grande traguardo? Chi c'era?"],
+    n2=["B: 2 un giorno prima · 4 videochiamata da Belo Horizonte · 6 non ha ancora deciso.", "Prima della grammatica: sottolineare tutti i primo / ultimo / unico e guardare che cosa viene dopo."],
+    gref="primo_unico_b2",
+    t4="il primo a laurearsi",
+    pA=("Completa con a + infinito o con che + congiuntivo. Usa il verbo tra parentesi.",
+        [("Sei stata la prima ___ (arrivare) stamattina.", "ad arrivare"), ("È l'unico film che io ___ (vedere) tre volte.", "abbia visto"),
+         ("Siamo gli unici ___ (non avere) la macchina.", "a non avere"), ("È la città più bella che io ___ (visitare).", "abbia visitato"),
+         ("Sei il primo ___ (laurearsi) nella tua famiglia?", "a laurearti")]),
+    pAw="28mm",
+    pB=[("Lei è stata l'unica ", ["a capire", "di capire"], "a capire", " il problema."),
+        ("È il libro più difficile che io ", ["abbia mai letto", "ho mai letto"], "abbia mai letto", " (in un tema)."),
+        ("Sono il primo ", ["a svegliarmi", "a svegliarsi"], "a svegliarmi", " la mattina.")],
+    rule="<b>Il primo / l'ultimo / l'unico / il solo + a + infinito</b> quando parliamo di chi fa l'azione (<i>Bruno è il primo a laurearsi</i>); l'aggettivo concorda (<i>la prima, gli unici</i>) e il pronome riflessivo segue il soggetto (<i>sei il primo a laurearti</i>). <b>Superlativo + che + congiuntivo</b> nella frase relativa: <i>l'unica tesi che io abbia letto, il giorno più bello che io abbia vissuto</i>. Nel parlato informale si sente l'indicativo.",
+    use=["Nella tua famiglia chi è stato il primo a viaggiare all'estero?", "Qual è il posto più bello che tu abbia mai visto?",
+         "Al lavoro o a scuola, sei di solito il primo ad arrivare o l'ultimo?", "Qual è l'unica cosa che non mangeresti mai?",
+         "Sei mai stato l'ultimo a sapere una notizia importante?"],
+    n4="A: 1 ad + vocale · 2 relativa · 3 negazione prima dell'infinito · 4 superlativo · 5 tu → laurearti. B: 1 a · 2 congiuntivo · 3 io → svegliarmi.",
+    t5="i primati",
+    fl=(["un traguardo", "un primato", "un confronto", "complimentarsi"],
+        ["Sono stato il primo a… · Finalmente ce l'ho fatta", "È la cosa più difficile che io abbia mai fatto",
+         "Ero l'unico che… · Nessuno che conosca…", "Complimenti, dottore! · Siamo fieri di te"]),
+    pron=("Le doppie si tengono più a lungo: <i>do<b>tt</b>ore, a<b>ll</b>oro, tu<b>tt</b>i e due, a<b>bb</b>ia le<b>tt</b>o</i>. Attenzione a <i>la prima ad arrivare</i>: la <i>d</i> di <i>ad</i> si lega alla vocale dopo, [la-pri-ma-da-rri-và-re].",
+          "Ascolta e ripeti: «Sei il primo della famiglia a laurearti.» · «È l'unica tesi che io abbia letto due volte.»"),
+    task=("I primati: lo studente racconta tre «primi» o «unici» della sua vita o della sua famiglia (il primo viaggio, l'unica volta che…, la cosa più coraggiosa che abbia fatto). L'insegnante fa domande e poi racconta i suoi.",
+          "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>il primo della famiglia a…</li><li>l'unica volta che…</li><li>il posto più bello che…</li><li>l'ultimo a sapere…</li><li>il giorno più felice che…</li><li>nessuno che…</li></ul>",
+          "Sono stato il primo della mia famiglia a vivere da solo… Correggere di → a e l'indicativo nelle relative con superlativo."),
+    talk5=["La laurea è ancora importante per trovare lavoro?", "Studiare in una lingua straniera: vantaggio o svantaggio?"],
+    n5=["Lo studente deve usare almeno due volte a + infinito e due volte che + congiuntivo.", "Ripresa B2 05: i comparativi (più di quanto pensassi)."],
+    hA=("Il brindisi di Bruno alla festa sulla terrazza. Scegli la forma giusta.",
+        "<i>Amici, grazie! Non pensavo di essere il primo della famiglia {0} in Italia... Chiara è stata l'unica {1} che ce l'avrei fatta. Júlia, questa è la terrazza più bella che io {2} visto. Professoressa, lei è la persona più paziente che io {3} conosciuto. E Tommaso: sei l'unico {4} cucinare la pasta per trenta persone. Alla salute!</i>",
+        [(["a laurearmi", "di laurearmi"], "a laurearmi"), (["a credere", "che crede"], "a credere"), (["abbia mai", "ho mai"], "abbia mai"),
+         (["abbia", "ha"], "abbia"), (["a saper", "di saper"], "a saper")]),
+    hB=("Correggi l'errore.",
+        [("Lei è il primo ad arrivare.", "Lei è la prima ad arrivare."), ("Sei l'unico di capirmi.", "Sei l'unico a capirmi."),
+         ("Siamo i primi a sposarsi in famiglia.", "Siamo i primi a sposarci in famiglia.")]),
+    watch=[("Il primo di laurearmi.", "Il primo <b>a</b> laurearmi.", "<i>il primo a</i> + infinito."),
+           ("Sei il primo a laurearsi.", "Sei il primo a laurear<b>ti</b>.", "pronome = soggetto."),
+           ("L'unica tesi che ho letto (in un tema).", "L'unica tesi che io <b>abbia letto</b>.", "superlativo + congiuntivo.")],
+    write=("Scrivi il discorso per la festa di un traguardo (una laurea, un nuovo lavoro, una casa, un matrimonio): ringrazia le persone e racconta perché quel giorno è speciale.",
+           "Cari amici, grazie a tutti di essere qui…", ["almeno tre <i>il primo / l'ultimo / l'unico a</i> + infinito",
+                                                              "almeno due superlativi + <i>che</i> + congiuntivo", "un ringraziamento con <i>senza di te / di voi non ce l'avrei fatta</i>"]),
+    cando="So parlare di traguardi e primati personali con il primo a… e l'unico che…",
+    nH="Prossima unità: <i>Sia che resti, sia che parta</i> (B2 28).",
+)
+
+if __name__ == "__main__":
+    render(lean_b1.make_build(C, SCRIPT, S2), sys.argv[1] if len(sys.argv) > 1 else "B2 Indipendenza 27 - Il primo a laurearsi")
