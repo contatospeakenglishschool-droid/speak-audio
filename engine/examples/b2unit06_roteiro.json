@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Nadia": "en-US-Chirp3-HD-Zephyr",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-06": {
+   "06.1 Slow Paulista: Nadia and the natural world": "Danny: Welcome back to Slow Paulista. My guest today is Nadia Ross, a travel writer from Toronto who has been staying at our hostel since January. Last week she tested my new road trip from Rio to São Paulo. Nadia, welcome!\nNadia: Thanks! It's nice to be on the other side of the microphone for a change.\nDanny: So the whole trip took five days. What did you enjoy most?\nNadia: Honestly, every single day had a highlight. But the best moment was a waterfall in the hills near Paraty. There were very few tourists, just a few local families having a picnic, and the water was freezing.\nDanny: Freezing? In Brazil?\nNadia: Well, freezing for Brazil. Remember, I come from a place where the lakes freeze in winter.\nDanny: Fair enough. And Ilhabela?\nNadia: Ilhabela was all hills and forest. I spent the whole morning on a trail through the jungle. I saw plenty of butterflies but very little of the sea, because the trees were so thick. And then suddenly the trail opened onto a little beach with nobody on it.\nDanny: That's the dream. Now, people often ask me about extreme weather. You must have a few stories from Canada.\nNadia: A few, yes. In Toronto we get a big snowstorm almost every winter. One year, the whole street was buried in snow for two days. Each neighbor helped the next one to dig out their car. I've never had so many conversations with my neighbors.\nDanny: It's the same in Chicago. My uncle spends hours shoveling snow every winter.\nNadia: Here, the problem I heard about most was the opposite: heavy summer rain. A woman in Paraty told me that one year the river came all the way into her shop. She lost all of her stock in a single night.\nDanny: Mrs. Lima always says there's little we can do about the weather, but quite a lot we can do about the planet.\nNadia: She's right. Every visitor can make a difference. Take your trash home, stay on the trail, don't feed the animals. Little things.\nDanny: Last question. How does being in nature make you feel?\nNadia: Small, in a good way. In the city I have a hundred things in my head. On that beach I had only one: is the water cold? It was.\nDanny: Would you recommend the trip?\nNadia: Absolutely. It's a whole chapter in my book now. But give people a little more time in Ilhabela. There are plenty of trails I didn't have time for. And now a question for you. Are you really going back to Chicago in May?\nDanny: I have a few weeks to decide. Ask me again in the next episode!\nNadia: I will.",
+   "06.2 Repeat: quantifiers": "Narrator: There were very few tourists.\nNarrator: There were a few local families.\nNarrator: I saw plenty of butterflies.\nNarrator: Every visitor can make a difference.\nNarrator: The whole street was buried in snow.\nNarrator: There's little we can do about the weather."
+  }
+ },
+ "images": {
+  "b2-unit-06": {
+   "A": "green mountain valley river landscape",
+   "B": "tropical waterfall in rainforest",
+   "C": "flooded street after heavy rain"
+  }
+ }
+}

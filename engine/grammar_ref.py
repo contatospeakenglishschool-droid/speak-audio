@@ -2710,3 +2710,25 @@ def passive_infinitive_gerund(b):
     ["adjectives: <i>happy, glad, sorry, lucky</i> + infinitive", "<i>We were lucky <b>to be given</b> a room with a view.</i>"]], "7.9pt")}
 {_dont([("I don't like to be rushing.", "I don't like <b>being rushed</b>."), ("The steps deserve to photograph.", "The steps deserve <b>to be photographed</b>."), ("It seems to be built a long time ago.", "It seems <b>to have been built</b> a long time ago."), ("I hate be interrupted.", "I hate <b>being</b> (or <b>to be</b>) interrupted.")])}""",
     28, """<p>Ask: <i>Who does the action?</i> If the subject doesn't, use the passive form. Brazilian learners often produce the active form with a passive meaning (<i>The car needs to clean</i>). Note that <i>need</i> + -ing also has a passive meaning in informal English (<i>The car needs cleaning</i>). Perfect passive infinitives are common in travel writing and news (<i>is said to have been built</i>).</p>""")
+
+
+def advanced_quantifiers(b):
+    """B2 Unit 06: few / a few, little / a little (negative vs positive meaning), quite a few, very little; each / every; whole / all; plenty of."""
+    b.page(f"""{b.sec("+", "Grammar reference: advanced quantifiers", "")}
+<div class="box" style="margin-top:0"><h4>NOT ENOUGH OR SOME? THE SMALL WORD A CHANGES THE MESSAGE</h4><b>few</b> and <b>little</b> (without <i>a</i>) are <b>negative</b>: not many, not much, less than we expected. <b>a few</b> and <b>a little</b> are <b>positive</b>: some, enough.<br>
+<span class="small"><i>There were <b>very few</b> tourists.</i> (good, it was quiet) · <i>There were <b>a few</b> local families.</i> (some) · <i>There's <b>little</b> we can do about the weather.</i> (almost nothing)</span></div>
+{_h("1. FEW, A FEW, LITTLE, A LITTLE")}
+{_tbl(["", "countable (trails, tourists)", "uncountable (time, rain)"], [
+    ["negative: not many / not much", "<b>(very) few</b>: <i>Very few people swim there.</i>", "<b>(very) little</b>: <i>I saw very little of the sea.</i>"],
+    ["positive: some", "<b>a few</b>: <i>I have a few weeks to decide.</i>", "<b>a little</b>: <i>Give people a little more time.</i>"],
+    ["a large number or amount", "<b>quite a few</b> = a lot: <i>quite a few trails</i>", "<b>quite a lot of</b>: <i>quite a lot of rain</i>"],
+    ["more than enough", "<b>plenty of</b> + plural: <i>plenty of butterflies</i>", "<b>plenty of</b> + uncountable: <i>plenty of water</i>"]], "7.9pt")}
+{_h("2. EACH / EVERY · WHOLE / ALL")}
+{_tbl(["", "use", "example"], [
+    ["<b>every</b> + singular noun", "all the members of a group, seen together; <i>every single</i> = emphatic", "<i><b>Every</b> visitor can make a difference.</i>"],
+    ["<b>each</b> + singular noun", "the members one by one (often two or a small group); also <i>each of the</i> + plural", "<i><b>Each</b> neighbor helped the next one.</i>"],
+    ["<b>the whole</b> + singular noun", "complete, every part of one thing", "<i><b>the whole</b> morning · <b>the whole</b> street</i>"],
+    ["<b>all (of) the</b> + plural / uncountable", "100% of a group or an amount", "<i>She lost <b>all of her</b> stock.</i>"]], "7.9pt")}
+<p class="small" style="margin:.8mm 0">With time words: <i>all day = the whole day</i>, <i>all morning = the whole morning</i> (no <i>the</i> after <i>all</i>). <i>Every</i> and <i>each</i> take a singular verb: <i>Every trail <b>is</b> different.</i> Use <i>each</i>, not <i>every</i>, for two things: <i>She had a bag in <b>each</b> hand.</i></p>
+{_dont([("There were a little people at the beach.", "There were <b>a few</b> people at the beach. (countable)"), ("I have few money, so I can't go.", "I have <b>little</b> money / <b>very little</b> money."), ("Every tourists take photos here.", "<b>Every tourist takes</b> photos here."), ("I walked the all day.", "I walked <b>all day</b> / <b>the whole day</b>."), ("There are plenty trails.", "There are <b>plenty of</b> trails.")])}""",
+    28, """<p>Brazilian learners often use <i>a little</i> for everything, because Portuguese uses one word for both ideas; check the countable/uncountable difference first, then the negative/positive meaning. Quick test: <i>Few people came</i> (disappointing) vs <i>A few people came</i> (some). Model the stress with track 06.2: <i>VERy FEW</i>, <i>a FEW</i>. Note <i>the all day</i> and <i>all the day</i>: both are typical mistakes.</p>""")
