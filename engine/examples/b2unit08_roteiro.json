@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Rita": "en-US-Chirp3-HD-Aoede",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-08": {
+   "08.1 A call to Chicago": "Rita: Danny! Finally! I've been trying to call you all week.\nDanny: Sorry, Mom. It's been crazy here. I wish I had called you on Sunday.\nRita: Well, you're calling now. How are you, honey? You look tired.\nDanny: I'm fine. Actually, I'm more than fine, and that's why I'm calling. I have some news, and I have mixed feelings about telling you.\nRita: Oh no. That sounds serious.\nDanny: It's good news. Well, I think it's good news. City Steps has offered me a job as a senior guide. Full time, until December.\nRita: Until December? But you said May. You promised you'd be home in May.\nDanny: I know. I wish I hadn't promised. When I said May, I didn't know how much I would love it here.\nRita: So you're not coming home.\nDanny: Not in May. I'll come home at the end of the year. Mom, I'm really sorry. I know you've been counting the days.\nRita: I have. I've already cleaned your room twice. Honey, I won't lie to you. Part of me is heartbroken. I wish you weren't so far away. But deep down, I'm proud of you. A senior guide!\nDanny: Really? I was terrified you'd be furious.\nRita: Furious? No. Frustrated, maybe. I just wish you would call more often. Once a week, not once a month.\nDanny: Deal. Every Sunday, I promise. And this time I'll keep my promise.\nRita: And I wish your uncle would stop asking me when you're coming home. Now I'll have to tell him December.\nDanny: Tell him I'll shovel his snow next winter.\nRita: He'll be thrilled. So tell me the truth. Are you content there?\nDanny: I am. I have good friends, a job I love, and Mrs. Lima feeds me like a king. If only you could meet them all.\nRita: Well, maybe one day I'll come and see this famous hostel.\nDanny: I'd be over the moon.\nRita: OK. Sunday, then. And Danny? Wear a jacket when it's cold.\nDanny: Mom, it's really hot here.\nRita: Then wear sunscreen!",
+   "08.2 Repeat: wishes and regrets": "Narrator: I wish I had called you on Sunday.\nNarrator: I wish I hadn't promised.\nNarrator: I wish you weren't so far away.\nNarrator: I wish you would call more often.\nNarrator: If only you could meet them all.\nNarrator: I have mixed feelings about it."
+  }
+ },
+ "images": {
+  "b2-unit-08": {
+   "A": "woman smiling on video call with laptop",
+   "B": "young man talking on phone at window",
+   "C": "full moon in night sky"
+  }
+ }
+}

@@ -2753,3 +2753,24 @@ def compound_adjectives_affixes(b):
 <p class="small" style="margin:.8mm 0">Stress: in compound adjectives the main stress usually falls on the <b>second</b> part: <i>warm-<b>HEART</b>ed, absent-<b>MIND</b>ed</i> (track 07.2). Spelling: <i>lazy → laziness</i> (y → i), <i>generous → generosity</i>, <i>curious → curiosity</i>.</p>
 {_dont([("She is very warm-heart.", "She is very <b>warm-hearted</b>."), ("He's so unpatient.", "He's so <b>impatient</b>."), ("I have a lot of confident.", "I have a lot of <b>confidence</b>. (noun)"), ("She's a very self-confidence person.", "She's a very <b>self-confident</b> person."), ("a two-weeks course", "a <b>two-week</b> course")])}""",
     28, """<p>Brazilian learners often drop the <i>-ed</i> (<i>warm-heart, narrow-mind</i>) and mix up the negative prefixes (<i>unpatient, inresponsible</i>); point out the spelling rules for <i>im-, ir-, il-</i>. False friends to check: <i>sensible</i> (= reasonable, not <i>sensitive</i>) and <i>pretentious</i> (= trying to seem more important). Ask the student to find the compound adjectives and the words with prefixes and suffixes in the blog.</p>""")
+
+
+def wish_past_regrets(b):
+    """B2 Unit 08: wish / if only + past perfect for regrets about the past; wish + would for complaints and annoying habits; contrast with wish + past simple and could (present)."""
+    b.page(f"""{b.sec("+", "Grammar reference: wish and if only (regrets and complaints)", "")}
+<div class="box" style="margin-top:0"><h4>ONE STEP BACK IN TIME</h4>After <b>wish</b> and <b>if only</b>, the verb goes one step back. For the <b>present</b> we use the past simple; for a <b>regret about the past</b> we use the <b>past perfect</b>. <b>If only</b> is stronger and more emotional than <i>I wish</i>.<br>
+<span class="small"><i>I wish I <b>had called</b> you on Sunday.</i> (I didn't call) · <i>I wish I <b>hadn't promised</b>.</i> (I promised) · <i>I wish you <b>weren't</b> so far away.</i> (you are far away now)</span></div>
+{_h("1. PRESENT, PAST OR SOMEONE ELSE'S BEHAVIOR?")}
+{_tbl(["meaning", "form", "example"], [
+    ["a present situation", "wish / if only + <b>past simple</b> (<i>were</i> for all persons)", "<i>I wish you <b>weren't</b> so far away.</i>"],
+    ["a present ability", "wish / if only + <b>could</b> + verb", "<i>If only you <b>could</b> meet them all.</i>"],
+    ["a regret about the past", "wish / if only + <b>past perfect</b>", "<i>I wish I <b>had called</b>. · If only I <b>hadn't said</b> that.</i>"],
+    ["a complaint: you want someone or something to change", "wish + person/thing + <b>would</b> + verb", "<i>I wish you <b>would call</b> more often. · I wish it <b>would</b> stop raining.</i>"]], "7.9pt")}
+{_h("2. WOULD OR PAST SIMPLE?")}
+{_tbl(["wish + would: behavior that annoys us (we want change)", "wish + past simple: a state or a fact"], [
+    ["<i>I wish your uncle <b>would stop</b> asking me.</i>", "<i>I wish my uncle <b>lived</b> closer.</i>"],
+    ["<i>I wish you <b>wouldn't</b> leave your shoes there.</i>", "<i>I wish I <b>had</b> more free time.</i>"],
+    ["not about yourself: <i>I wish I would…</i> is wrong", "use <i>could</i> for yourself: <i>I wish I <b>could</b> stay longer.</i>"]], "7.9pt")}
+<p class="small" style="margin:.8mm 0">Spoken forms: <i>I wish I'd called</i> = I wish I <b>had</b> called. Other ways to express regret: <i>I regret not calling you.</i> · <i>I should have called you.</i></p>
+{_dont([("I wish I didn't promise.", "I wish I <b>hadn't promised</b>. (past regret)"), ("I wish I would have more time.", "I wish I <b>had</b> more time."), ("If only I would have listened!", "If only I <b>had listened</b>!"), ("I wish you call me more.", "I wish you <b>would call</b> me more."), ("I wish I would be taller.", "I wish I <b>were</b> taller.")])}""",
+    28, """<p>Brazilian learners often use the present (<i>I wish you call</i>) or <i>would have</i> after <i>wish</i>, because the Portuguese structures are different. Draw a timeline: present wish (one step back = past), past regret (one step back = past perfect). Contrast with the B1 page on present wishes. Pronunciation: <i>I wish I'd</i> /aɪd/ is hard to hear; practice it with track 08.2.</p>""")
