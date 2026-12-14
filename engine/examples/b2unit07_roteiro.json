@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Nadia": "en-US-Chirp3-HD-Zephyr",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-07": {
+   "07.1 The quiet guest and the life of the party": "Danny: The quiet guest and the life of the party. Gap Year Diaries, by Danny.\nDanny: April is a busy month at the hostel, and this week two new guests arrived on the same day. Within an hour, everybody knew Tiago. He's a salesman from Recife, here for a three-week course, and he is the most outgoing person I have ever met. By dinnertime he had learned the names of all twenty guests, told Mrs. Lima three jokes and invited half the kitchen to a samba bar. Easygoing, enthusiastic, completely fearless: a born extrovert.\nDanny: The other new guest, Ingrid, is a software tester from Oslo. On her first evening she sat in a corner of the living room with a book and a cup of tea. Bruno decided she was unfriendly. “She's a bit cold, isn't she?” he whispered. I wasn't so sure. When Tiago asked her if she wanted to come to the bar, she smiled and said, “Thank you, but I've already spent all my social energy for today.” It was the wittiest answer I had heard all week.\nDanny: Psychologists often talk about introverts and extroverts. Extroverts get their energy from other people: crowds, noise, being the center of attention. Introverts recharge on their own, think before they speak and usually reveal less about themselves. Most of us are a mix, and we behave differently in different situations.\nDanny: By Thursday, the hostel had seen another side of both of them. Tiago, the life of the party, admitted to me that he gets terribly nervous before every presentation on his course and rehearses in front of the bathroom mirror. And Ingrid, the “cold” guest, turned out to be the most warm-hearted person in the building. When Mrs. Lima hurt her back, Ingrid quietly washed all the dishes before anyone noticed. No announcement, no selfie.\nDanny: And me? I always thought I was an extrovert. I lead tours, I talk into a microphone every week, and I chat with strangers on the street. But after a long day, my favorite place is my hammock (yes, I brought one back from the Amazon) with the door closed. Maybe I'm an introvert who has learned to be outgoing at work. Nadia says that's called being an ambivert. Bruno says it's called being tired.\nDanny: One thing this week has taught me: first impressions are often wrong. The quiet ones aren't always shy, and the loud ones aren't always self-confident. Next time I meet someone new, I'll try not to be so quick to judge.\nNadia: Ambivert, definitely. You were very chatty on the podcast and very quiet at breakfast this morning.\nBruno: For the record, I apologized to Ingrid. She said it was the most interesting thing anyone had said to her all week. I think that was a joke.\nMrs. Lima: Two good guests. One washes the dishes, the other one tells me jokes while I cook. I need both.",
+   "07.2 Repeat: compound adjectives": "Narrator: She's very warm-hearted.\nNarrator: He's a bit big-headed.\nNarrator: My boss is level-headed.\nNarrator: I'm terribly absent-minded.\nNarrator: Don't be so narrow-minded.\nNarrator: You need to be thick-skinned."
+  }
+ },
+ "images": {
+  "b2-unit-07": {
+   "A": "group of adult friends laughing at dinner party",
+   "B": "woman reading book in armchair with cup of tea",
+   "C": "hammock on wooden porch"
+  }
+ }
+}

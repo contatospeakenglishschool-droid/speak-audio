@@ -2732,3 +2732,24 @@ def advanced_quantifiers(b):
 <p class="small" style="margin:.8mm 0">With time words: <i>all day = the whole day</i>, <i>all morning = the whole morning</i> (no <i>the</i> after <i>all</i>). <i>Every</i> and <i>each</i> take a singular verb: <i>Every trail <b>is</b> different.</i> Use <i>each</i>, not <i>every</i>, for two things: <i>She had a bag in <b>each</b> hand.</i></p>
 {_dont([("There were a little people at the beach.", "There were <b>a few</b> people at the beach. (countable)"), ("I have few money, so I can't go.", "I have <b>little</b> money / <b>very little</b> money."), ("Every tourists take photos here.", "<b>Every tourist takes</b> photos here."), ("I walked the all day.", "I walked <b>all day</b> / <b>the whole day</b>."), ("There are plenty trails.", "There are <b>plenty of</b> trails.")])}""",
     28, """<p>Brazilian learners often use <i>a little</i> for everything, because Portuguese uses one word for both ideas; check the countable/uncountable difference first, then the negative/positive meaning. Quick test: <i>Few people came</i> (disappointing) vs <i>A few people came</i> (some). Model the stress with track 06.2: <i>VERy FEW</i>, <i>a FEW</i>. Note <i>the all day</i> and <i>all the day</i>: both are typical mistakes.</p>""")
+
+
+def compound_adjectives_affixes(b):
+    """B2 Unit 07: compound adjectives for personality (adjective + noun-ed, self-, -going) and word building with negative prefixes (un-, in-, im-, ir-, il-, dis-) and suffixes (-ful, -less, -ive, -ous, -able; nouns in -ness, -ity, -ence)."""
+    b.page(f"""{b.sec("+", "Grammar reference: compound adjectives and word building", "")}
+<div class="box" style="margin-top:0"><h4>BUILD YOUR OWN WORDS</h4>English makes new adjectives by joining two words (<b>compound adjectives</b>, usually with a hyphen) and by adding <b>prefixes</b> (at the start) and <b>suffixes</b> (at the end).<br>
+<span class="small"><i>the most <b>warm-hearted</b> person · <b>easygoing</b>, enthusiastic, completely <b>fear<u>less</u></b> · Bruno decided she was <b><u>un</u>friendly</b>.</i></span></div>
+{_h("1. COMPOUND ADJECTIVES")}
+{_tbl(["pattern", "examples", "note"], [
+    ["adjective + noun<b>-ed</b>", "<i>absent-minded, big-headed, level-headed, narrow-minded, thick-skinned, warm-hearted, hot-tempered</i>", "the second part looks like a past participle: <i>head → headed</i>"],
+    ["<b>self-</b> + adjective", "<i>self-confident, self-conscious, self-centered</i>", "about your attitude to yourself"],
+    ["number + noun", "<i>two-faced, a three-week course</i>", "no plural <i>-s</i>: <i>a three-week<b>s</b> course</i> is wrong"],
+    ["adverb or adjective + <b>-ing</b>", "<i>outgoing, easygoing, good-looking, hardworking</i>", "some are written as one word"]], "7.8pt")}
+{_h("2. PREFIXES AND SUFFIXES")}
+{_tbl(["", "form", "examples"], [
+    ["negative prefixes", "<b>un-</b> · <b>dis-</b> · <b>in-</b> · <b>im-</b> (before p, m) · <b>ir-</b> (before r) · <b>il-</b> (before l)", "<i>unfriendly, dishonest, insensitive, impatient, immature, irresponsible, illogical</i>"],
+    ["adjective suffixes", "<b>-ful</b> (with) / <b>-less</b> (without) · <b>-ive</b> · <b>-ous</b> · <b>-able</b>", "<i>thoughtful, careless, fearless · creative · ambitious, generous · reliable</i>"],
+    ["noun suffixes", "<b>-ness</b> · <b>-ity</b> · <b>-ence / -ance</b>", "<i>kindness, laziness · generosity, curiosity · confidence, patience, tolerance</i>"]], "7.8pt")}
+<p class="small" style="margin:.8mm 0">Stress: in compound adjectives the main stress usually falls on the <b>second</b> part: <i>warm-<b>HEART</b>ed, absent-<b>MIND</b>ed</i> (track 07.2). Spelling: <i>lazy → laziness</i> (y → i), <i>generous → generosity</i>, <i>curious → curiosity</i>.</p>
+{_dont([("She is very warm-heart.", "She is very <b>warm-hearted</b>."), ("He's so unpatient.", "He's so <b>impatient</b>."), ("I have a lot of confident.", "I have a lot of <b>confidence</b>. (noun)"), ("She's a very self-confidence person.", "She's a very <b>self-confident</b> person."), ("a two-weeks course", "a <b>two-week</b> course")])}""",
+    28, """<p>Brazilian learners often drop the <i>-ed</i> (<i>warm-heart, narrow-mind</i>) and mix up the negative prefixes (<i>unpatient, inresponsible</i>); point out the spelling rules for <i>im-, ir-, il-</i>. False friends to check: <i>sensible</i> (= reasonable, not <i>sensitive</i>) and <i>pretentious</i> (= trying to seem more important). Ask the student to find the compound adjectives and the words with prefixes and suffixes in the blog.</p>""")
