@@ -42,7 +42,7 @@ def build(teacher):
     b.page(f"""{sec(1, "Échauffement : une journée", "8 min")}
 {sub("A", "Écoutez et répétez. Écrivez.", "5 min", "12.2")}
 <div class="bank">{" &nbsp;·&nbsp; ".join(sorted((p[1] for p in PHOTOS), key=bank_key))}</div>
-{photo_grid(T, PHOTOS)}
+{photo_grid(T, PHOTOS).replace(">prendre le petit-déjeuner<", '><span style="font-size:6.3pt;white-space:nowrap">prendre le petit-déjeuner</span><')}
 {sub("B", "Et vous ? Écrivez une activité.", "3 min")}
 <table class="ck"><tr>{me}</tr></table>""",
     30, """<ol><li>A : piste 12.2. Montrez chaque photo ; l'élève répète et écrit l'activité. <i>se</i> = « se » (se levantar, se deitar). Révision de l'unité 11 : <i>Qu'est-ce que vous venez de faire ?</i></li>
@@ -123,7 +123,7 @@ def build(teacher):
 <li>4A : piste 12.2. 4B : piste 12.3. Dites des heures au hasard : l'élève montre l'horloge à la page 3.</li></ol>""")
 
     # Page 5
-    hr = [(7, 0, "sept heures"), (10, 30, "dix heures et demie"), (3, 15, "trois heures et quart"), (5, 45, "six heures moins le quart")]
+    hr = [(7, 0, "sept heures"), (10, 30, "dix heures et demie"), (2, 15, "deux heures et quart"), (5, 45, "six heures moins le quart")]
     th = "".join(f'<td style="width:25%;text-align:center">{clock(h, m, 24)}<br><span class="small">Il est</span><br>{A(w, "min-width:36mm")}</td>' for h, m, w in hr)
     pr = [("Je", "me", "réveille à six heures."), ("Tu", "te", "douches le matin."), ("Elle", "se", "couche à minuit."), ("Vous", "vous", "levez à quelle heure ?"),
           ("Il", "se", "lève à midi !"), ("Je ne", "me", "couche pas à neuf heures.")]
@@ -149,7 +149,7 @@ def build(teacher):
     b.page(f"""{sec(6, "Parler", "12 min")}
 {sub("A", "La journée de Camila. Regardez et racontez.", "4 min")}
 <table><tr>{td}</tr></table>
-<p>{A("Camila se lève à sept heures. Elle prend le petit-déjeuner à sept heures et demie. Elle travaille à neuf heures. Elle dîne à huit heures. Elle se couche à onze heures.", "min-width:160mm")}</p>
+{"<p>"+A("Camila se lève à sept heures. Elle prend le petit-déjeuner à sept heures et demie. Elle travaille à neuf heures. Elle dîne à huit heures. Elle se couche à onze heures.", "min-width:160mm")+"</p>" if T else ""}
 {sub("B", "Votre journée. Écrivez les heures. Puis répondez à l'enseignant et posez les questions.", "8 min")}
 <table class="ck">{ag}</table>
 <div class="msg"><b>A :</b> Vous vous levez à quelle heure ?<br><b>B :</b> Je me lève à six heures et demie. Et vous ?<br><b>A :</b> Moi, je me lève à sept heures.</div>""",
