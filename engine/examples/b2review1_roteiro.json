@@ -1,0 +1,34 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Nadia": "en-US-Chirp3-HD-Zephyr",
+  "Rita": "en-US-Chirp3-HD-Aoede",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "pauses": {
+  "R1.2": 6000
+ },
+ "units": {
+  "b2-review-1": {
+   "R1.1 The photo wall": "Narrator: Sunday afternoon at the hostel. Mrs. Lima has cleared a big wall in the kitchen.\nMrs. Lima: Right. Each of you is going to choose one photo for my wall. Only one!\nBruno: Only one? Haven't you seen how many I've got?\nMrs. Lima: I have. That's why I said one. Danny, you go first.\nDanny: Having lost most of my film on the photo walk, I don't have many to choose from. But I love this one. It's the river where we slept in our hammocks.\nNadia: Didn't you take that on your phone?\nDanny: I did. Don't tell Seu Antônio.\nMrs. Lima: Very peaceful. What about you, Nadia?\nNadia: This is the flower seller, the woman I told you about. She's such a warm-hearted person.\nBruno: It's a bit out of focus.\nNadia: It's meant to be looked at with a little imagination.\nMrs. Lima: And you, Bruno?\nBruno: The whole hostel on the steps. By December I'll have been trying to get this picture for a whole year, and this is the only picture with everyone in it.\nDanny: Not everyone. There are very few photos with Mrs. Lima, because she's always the one holding the camera.\nMrs. Lima: Somebody has to. I wish you boys would learn.\nDanny: Then give me the camera. Stand there, next to the wall.\nMrs. Lima: Now? I'm in my apron! If only I had done my hair.\nNadia: You look wonderful. A candid shot is always the best.\nBruno: Three, two, one. Oh. Pipoca jumped in front.\nDanny: Perfect. That's the one for the wall.\nMrs. Lima: A dog's tail and half my face. Well, it's the people I live with whose pictures matter. Put it up.",
+   "R1.2 Dictation: linking and weak forms": "Narrator: Number one. Haven't we met before?\nNarrator: Number two. The friends we grew up with are still important.\nNarrator: Number three. I've been living here since January.\nNarrator: Number four. By June I'll have been working for a year.\nNarrator: Number five. I wish I had called you on Sunday.\nNarrator: Number six. Having finished the photos, we had dinner.",
+   "R1.3 Dialogues": "Narrator: Dialogue one.\nRita: Honey, didn't you say you were going to send me a photo?\nDanny: I did, Mom. I wish I had sent it yesterday. I'm sorry.\nRita: And who took this one? It's beautiful.\nDanny: Nadia did. She's the friend with whom I went on the photo walk.\nRita: By Christmas, you'll have been living there for almost two years. I can't believe it.\nNarrator: Dialogue two.\nNadia: Bruno, have you finished the article?\nBruno: Not yet. I've been writing it since this morning.\nNadia: There are only a few hours left.\nBruno: I know. Having seen the deadline, I panicked. It needs to be checked, too.\nNadia: Don't worry. You're a very hard-working person when you want to be."
+  }
+ },
+ "images": {
+  "b2-review-1": {
+   "A": "toucan bird",
+   "B": "business handshake",
+   "C": "waterfall nature",
+   "D": "woman video call laptop",
+   "E": "skyscraper modern city",
+   "F": "hammock beach",
+   "G": "cobblestone street colonial town",
+   "H": "group of friends laughing cafe",
+   "I": "photo wall pictures hanging"
+  }
+ }
+}
