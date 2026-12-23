@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Vendedora": "es-US-Chirp3-HD-Leda",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "12.2": 2500,
+  "12.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-12": {
+   "12.1 Diálogo": "Narradora: Diálogo uno.\nVendedora: Buenas tardes. ¿Qué busca?\nPedro: Busco una mochila.\nVendedora: ¿Cuál prefiere? ¿Esta negra o esa verde?\nPedro: Prefiero esa verde. ¿Cuánto cuesta?\nVendedora: Cuesta cuatrocientos pesos.\nPedro: Muy bien. Esa verde, por favor.\nNarradora: Diálogo dos.\nLucía: Pedro, el sábado es la fiesta de mi hermano Javier.\nPedro: ¡Qué bien! Tengo que comprar un regalo. ¿Qué prefiere Javier? ¿Un reloj o una gorra?\nLucía: Prefiere las gorras.\nPedro: Mira. ¿Cuál prefieres? ¿Esta o esa?\nLucía: Prefiero esa, la azul.\nNarradora: Diálogo tres.\nSofía: Pedro, ¿qué camisa prefieres para la fiesta?\nPedro: Prefiero esta, la blanca.\nSofía: Muy bien. La fiesta es en el jardín. Tienes que llevar un jersey.\nPedro: ¿Un jersey?\nSofía: Un suéter. ¡En España decimos jersey!\nPedro: ¿Y tengo que llevar paraguas?\nSofía: No, no llueve.",
+   "12.2 Repite palabras": "Narradora: el reloj\nNarradora: la gorra\nNarradora: el paraguas\nNarradora: la bufanda\nNarradora: el suéter\nNarradora: la mochila\nNarradora: la cartera\nNarradora: los lentes de sol\nNarradora: este, esta, ese, esa",
+   "12.3 Repite frases": "Narradora: ¿Cuál prefieres?\nNarradora: Prefiero esta.\nNarradora: ¿Qué color prefiere?\nNarradora: Prefiero esa mochila.\nNarradora: Tengo que comprar un regalo.\nNarradora: Tienes que llevar un suéter."
+  }
+ },
+ "images": {
+  "es-a1-unidad-12": {
+   "A": "wristwatch",
+   "B": "baseball cap isolated",
+   "C": "umbrella",
+   "D": "wool scarf",
+   "E": "sweater knitted",
+   "F": "backpack",
+   "G": "leather wallet",
+   "H": "sunglasses"
+  }
+ }
+}
