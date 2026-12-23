@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "12.2": 2500,
+  "12.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-12": {
+   "12.1 Dialogue": "Narratrice: Dialogue un. Lundi, au bureau.\nThomas: Camila, à quelle heure tu te lèves ?\nCamila: Je me lève à sept heures. Je me douche et je prends le petit-déjeuner à sept heures et demie.\nThomas: Sept heures ! Moi, je me lève à huit heures et quart.\nNarratrice: Dialogue deux. Mercredi, au café de Nadia.\nCamila: Nadia, tu te lèves à quelle heure ?\nNadia: Je me lève à cinq heures ! Le café ouvre à sept heures.\nCamila: Cinq heures ! Et tu te couches à quelle heure ?\nNadia: Je me couche à dix heures.\nNarratrice: Dialogue trois. Vendredi soir, dans l'immeuble.\nCamila: Hugo, il est quelle heure ?\nHugo: Il est onze heures moins le quart.\nCamila: Bonne nuit, Hugo. Je vais me coucher.\nHugo: Déjà ? Moi, le vendredi, je me couche à une heure !",
+   "12.2 Les activités": "Narratrice: aller au travail\nNarratrice: dîner\nNarratrice: prendre le petit-déjeuner\nNarratrice: se coucher\nNarratrice: se doucher\nNarratrice: se lever\nNarratrice: se réveiller\nNarratrice: travailler",
+   "12.3 Les phrases": "Narratrice: Il est quelle heure ?\nNarratrice: Il est huit heures.\nNarratrice: Il est huit heures et quart.\nNarratrice: Il est huit heures et demie.\nNarratrice: Il est neuf heures moins le quart.\nNarratrice: À quelle heure tu te lèves ?\nNarratrice: Je me lève à sept heures."
+  }
+ },
+ "images": {
+  "fr-a1-unite-12": {
+   "A": "woman getting out of bed morning stretching",
+   "B": "woman eating breakfast coffee croissant",
+   "C": "alarm clock waking up bed",
+   "D": "commuter walking to work city",
+   "E": "woman sleeping in bed night lamp",
+   "F": "woman working office computer",
+   "G": "couple eating dinner at home",
+   "H": "shower head water bathroom"
+  }
+ }
+}
