@@ -1,0 +1,23 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Carla": "en-US-Studio-O",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-11": {
+   "11.1 A briefing with Carla": "Carla: Come in, Danny. Sit down. You're about to have the busiest month of your life.\nDanny: Good morning to you too, Carla. Is that a warning?\nCarla: It's your welcome as senior guide. There's coffee. You'll need it.\nDanny: I'm ready. Well, I think I'm ready.\nCarla: First thing. The new night tour is due to start on the twentieth of June. That's less than three weeks away.\nDanny: The street art one? I thought it was due to start in August.\nCarla: It was. A hotel chain is on the verge of signing a contract with us, and they want it in June.\nDanny: Wow. So no pressure.\nCarla: Second thing. Tourist numbers are set to rise in July, because of the winter holidays. We're taking on two new guides, and you're going to train them.\nDanny: Me? I was learning the ropes myself a year ago.\nCarla: Exactly. You remember how it feels.\nDanny: When do they start?\nCarla: Monday at nine. Lucas and Fernanda. Lucas is about to finish his tourism degree, and Fernanda is about to leave a job in a bank.\nDanny: A bank? She must really hate banks.\nCarla: She hates sitting down. Now, your hours. On tour days you'll do the evening shift. On office days you'll plan the routes.\nDanny: Is there much overtime?\nCarla: In July? Plenty. But it's paid, and your raise is due to arrive with your next salary.\nDanny: That's the best news of the morning. Bruno and I are about to start looking for an apartment.\nCarla: Good for you. One more thing. I'm on the verge of losing my voice, so you're leading the staff meeting on Friday.\nDanny: Friday? This Friday?\nCarla: It's about to start raining, too. Take an umbrella, senior guide.",
+   "11.2 Repeat: about to, due to, set to": "Narrator: You're about to have a busy month.\nNarrator: The tour is due to start in June.\nNarrator: Numbers are set to rise in July.\nNarrator: They're on the verge of signing.\nNarrator: I was about to call you.\nNarrator: My raise is due to arrive soon."
+  }
+ },
+ "images": {
+  "b2-unit-11": {
+   "A": "team meeting office smiling",
+   "B": "manager and employee talking with coffee",
+   "C": "man working late night office lamp",
+   "D": "people working open office",
+   "E": "woman working from home laptop kitchen"
+  }
+ }
+}

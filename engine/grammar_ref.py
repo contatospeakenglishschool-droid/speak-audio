@@ -2794,3 +2794,23 @@ def perfect_participle_clauses(b):
 <p class="small" style="margin:.8mm 0">Simple <b>-ing</b> is for actions at the same time or one right after the other: <i><b>Opening</b> the door, she saw him.</i> Use <b>having</b> + pp when the first action is clearly complete or took some time. Put a comma after the clause when it comes first.</p>
 {_dont([("Having took the photo, I left.", "Having <b>taken</b> the photo, I left."), ("After to have finished, we went home.", "<b>Having finished</b>, we went home."), ("Having not seen it, I can't say.", "<b>Not having seen</b> it, I can't say."), ("Having finished the walk, the camera was broken.", "Having finished the walk, <b>I found</b> the camera was broken."), ("Been told the price, she left.", "<b>Having been</b> told the price, she left.")])}""",
     28, """<p>In Portuguese, <i>Tendo terminado…</i> sounds very formal, so students avoid the structure; show that in English it is normal in articles, reports and formal emails. Ask the student to turn <i>After I had… / Because I had…</i> sentences into participle clauses, then check that both parts have the same subject. Pronunciation: <i>having been</i> /ˈhævɪŋ bɪn/; practice with track 09.2.</p>""")
+
+
+def advanced_future_forms(b):
+    """B2 Unit 11: be about to, be due to, be set to, be on the verge of; was about to."""
+    b.page(f"""{b.sec("+", "Grammar reference: about to, due to, set to, on the verge of", "")}
+<div class="box" style="margin-top:0"><h4>MORE THAN WILL AND GOING TO</h4>These forms say <b>how soon</b> or <b>how sure</b> a future event is.<br>
+<span class="small"><i>You're <b>about to have</b> a busy month. · The tour is <b>due to start</b> in June. · Numbers are <b>set to rise</b>.</i></span></div>
+{_h("1. FORM AND MEANING")}
+{_tbl(["form", "meaning", "example"], [
+    ["be <b>about to</b> + verb", "in a very short time", "<i>It's <b>about to rain</b>.</i>"],
+    ["be <b>due to</b> + verb", "planned or expected at a certain time", "<i>The plane is <b>due to land</b> at six.</i>"],
+    ["be <b>set to</b> + verb", "very likely; ready to happen (common in the news)", "<i>Prices are <b>set to go up</b>.</i>"],
+    ["be <b>on the verge of</b> + -ing / noun", "very close to a big change", "<i>They're <b>on the verge of signing</b>. · on the verge of tears</i>"]], "7.9pt")}
+{_h("2. THE PAST")}
+{_tbl(["was / were + form", "what it tells us"], [
+    ["<i>I <b>was about to call</b> you.</i>", "I hadn't called yet when something happened."],
+    ["<i>The tour <b>was due to start</b> in August.</i>", "That was the plan, but it changed."]], "7.9pt")}
+<p class="small" style="margin:.8mm 0">With <i>about to</i> we don't usually give a time (<s>about to leave next week</s>). <b>Not about to</b> can mean <i>not willing to</i>: <i>I'm not about to resign!</i></p>
+{_dont([("I'm about to leaving.", "I'm about to <b>leave</b>."), ("She's on the verge of to cry.", "She's on the verge of <b>crying</b>."), ("The meeting is due start at two.", "The meeting is due <b>to</b> start at two."), ("I'm about to travel next year.", "I'm <b>going to</b> travel next year."), ("Sales set to grow.", "Sales <b>are</b> set to grow.")])}""",
+    28, """<p>Portuguese <i>estar prestes a</i> covers most of these, so students use one form for everything. Ask: seconds away, on the timetable, or very likely? Note that <i>due to</i> also means <i>because of</i> (<i>late due to traffic</i>). Practice the weak <i>to</i> with track 11.2.</p>""")
