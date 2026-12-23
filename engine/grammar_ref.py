@@ -2774,3 +2774,23 @@ def wish_past_regrets(b):
 <p class="small" style="margin:.8mm 0">Spoken forms: <i>I wish I'd called</i> = I wish I <b>had</b> called. Other ways to express regret: <i>I regret not calling you.</i> · <i>I should have called you.</i></p>
 {_dont([("I wish I didn't promise.", "I wish I <b>hadn't promised</b>. (past regret)"), ("I wish I would have more time.", "I wish I <b>had</b> more time."), ("If only I would have listened!", "If only I <b>had listened</b>!"), ("I wish you call me more.", "I wish you <b>would call</b> me more."), ("I wish I would be taller.", "I wish I <b>were</b> taller.")])}""",
     28, """<p>Brazilian learners often use the present (<i>I wish you call</i>) or <i>would have</i> after <i>wish</i>, because the Portuguese structures are different. Draw a timeline: present wish (one step back = past), past regret (one step back = past perfect). Contrast with the B1 page on present wishes. Pronunciation: <i>I wish I'd</i> /aɪd/ is hard to hear; practice it with track 08.2.</p>""")
+
+
+def perfect_participle_clauses(b):
+    """B2 Unit 09: perfect participle clauses (Having + past participle), passive (Having been + pp), negative (Not having + pp); same subject; contrast with simple -ing clauses."""
+    b.page(f"""{b.sec("+", "Grammar reference: perfect participle clauses", "")}
+<div class="box" style="margin-top:0"><h4>HAVING + PAST PARTICIPLE</h4>We use it to say that one action was <b>finished before</b> another, often with the idea of <b>cause</b> (<i>because</i>). It is more common in writing and careful speech.<br>
+<span class="small"><i><b>Having returned</b> from the Amazon, he was confident.</i> = After he had returned… · <i><b>Having spent</b> forty years in newspapers, he knows a good picture.</i> = Because he has spent…</span></div>
+{_h("1. THE FORMS")}
+{_tbl(["form", "structure", "example"], [
+    ["active", "<b>having</b> + past participle", "<i><b>Having asked</b> her name, I took the picture.</i>"],
+    ["passive", "<b>having been</b> + past participle", "<i><b>Having been told</b> to wait, we waited.</i>"],
+    ["negative", "<b>not having</b> + past participle", "<i><b>Not having read</b> the instructions, he opened the camera.</i>"],
+    ["with <i>after</i>", "after + <b>having</b> + pp = after + <b>-ing</b>", "<i>After <b>having seen</b> / After <b>seeing</b> the photos, she laughed.</i>"]], "7.9pt")}
+{_h("2. ONE SUBJECT FOR BOTH PARTS")}
+{_tbl(["correct", "wrong (dangling participle)"], [
+    ["<i>Having taken the photo, <b>I</b> checked the light.</i> (I took it, I checked)", "<i>Having taken the photo, <b>the light</b> was checked.</i>"],
+    ["<i>Having been edited, <b>the picture</b> looked better.</i>", "<i>Having edited the picture, <b>it</b> looked better.</i>"]], "7.9pt")}
+<p class="small" style="margin:.8mm 0">Simple <b>-ing</b> is for actions at the same time or one right after the other: <i><b>Opening</b> the door, she saw him.</i> Use <b>having</b> + pp when the first action is clearly complete or took some time. Put a comma after the clause when it comes first.</p>
+{_dont([("Having took the photo, I left.", "Having <b>taken</b> the photo, I left."), ("After to have finished, we went home.", "<b>Having finished</b>, we went home."), ("Having not seen it, I can't say.", "<b>Not having seen</b> it, I can't say."), ("Having finished the walk, the camera was broken.", "Having finished the walk, <b>I found</b> the camera was broken."), ("Been told the price, she left.", "<b>Having been</b> told the price, she left.")])}""",
+    28, """<p>In Portuguese, <i>Tendo terminado…</i> sounds very formal, so students avoid the structure; show that in English it is normal in articles, reports and formal emails. Ask the student to turn <i>After I had… / Because I had…</i> sentences into participle clauses, then check that both parts have the same subject. Pronunciation: <i>having been</i> /ˈhævɪŋ bɪn/; practice with track 09.2.</p>""")
