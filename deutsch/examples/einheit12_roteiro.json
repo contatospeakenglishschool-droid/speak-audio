@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Katrin": "de-DE-Chirp3-HD-Callirrhoe",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "12.2": 2500,
+  "12.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-12": {
+   "12.1 Dialog": "Narrator: Dialog eins. Am Telefon, am Samstag.\nLena: Guten Morgen, Rafael! Wo bist du?\nRafael: Ich bin im Bus. Ich steige am Hauptbahnhof aus. Und du?\nLena: Ich nehme die U-Bahn.\nNarrator: Dialog zwei. Am Hauptbahnhof.\nRafael: Lena! Da ist der Zug nach Berlin.\nLena: Gut. Wir steigen ein.\nRafael: Steigen wir um?\nLena: Nein, wir steigen nicht um.\nNarrator: Dialog drei. Im Zug.\nKatrin: Guten Tag! Die Fahrkarten, bitte!\nLena: Katrin! Hallo! Rafael, das ist meine Schwester.\nRafael: Hallo, Katrin! Wann kommt der Zug in Berlin an?\nKatrin: Um elf Uhr. Nehmen Sie ein Taxi, Herr Costa?\nRafael: Nein, ich fahre mit der U-Bahn.",
+   "12.2 Wiederhole Verkehrsmittel": "Narrator: das Auto\nNarrator: der Bus\nNarrator: das Fahrrad\nNarrator: das Flugzeug\nNarrator: das Schiff\nNarrator: das Taxi\nNarrator: die U-Bahn\nNarrator: der Zug",
+   "12.3 Wiederhole Sätze": "Narrator: Ich nehme den Bus.\nNarrator: Nimmst du die U-Bahn?\nNarrator: Ich fahre mit dem Zug.\nNarrator: Ich steige am Hauptbahnhof ein.\nNarrator: Wo steigen Sie um?\nNarrator: Ich steige hier aus.\nNarrator: Wann kommt der Zug an?"
+  }
+ },
+ "images": {
+  "de-a1-einheit-12": {
+   "A": "high speed train germany station",
+   "B": "bicycle isolated city street",
+   "C": "ferry ship hamburg elbe",
+   "D": "car side view street",
+   "E": "subway train station germany",
+   "F": "passenger airplane sky",
+   "G": "city bus germany",
+   "H": "taxi germany"
+  }
+ }
+}
