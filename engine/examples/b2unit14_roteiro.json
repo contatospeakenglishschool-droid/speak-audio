@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-14": {
+   "14.1 We'll do it tomorrow": "Bruno: Danny, what are you doing?\nDanny: I'm cleaning my sneakers.\nBruno: At eleven o'clock on a Sunday night? Weren't we supposed to look for apartments this weekend?\nDanny: We were. You said you were going to call the agency.\nBruno: I'd like to say I called them. But I seem to have forgotten.\nDanny: You seem to have forgotten for three weeks.\nBruno: And you? You claim to have made a list.\nDanny: I did make a list. It's a very nice list. It has colors.\nBruno: How many apartments are on it?\nDanny: It's more of a list of things I need before I can start the list.\nMrs. Lima: I knew it. You two have been talking about that apartment since May.\nBruno: We don't want to leave you, Mrs. Lima. That's the real reason.\nMrs. Lima: Don't pretend to have thought about me. You just hate making phone calls.\nDanny: He does. He admits to having hidden from the pizza man.\nBruno: I deny having hidden. I was behind the door for other reasons.\nDanny: Honestly, I regret not having started earlier. Carla says the good places near the office go in one day.\nMrs. Lima: My cousin Neide has an apartment to rent, two streets from here. Two bedrooms. She'd like to have found someone by the end of the month.\nBruno: Two streets? So we could still have lunch here?\nMrs. Lima: You could pay for lunch here.\nDanny: That sounds perfect. Let's call her tomorrow.\nMrs. Lima: Tomorrow?\nBruno: You're right. Danny, call her now.\nDanny: Me? Why me?\nBruno: Because I've still got to finish your sneakers.",
+   "14.2 Repeat: perfect infinitive and gerund": "Narrator: I seem to have forgotten.\nNarrator: You claim to have made a list.\nNarrator: He admits to having hidden.\nNarrator: I deny having said that.\nNarrator: I regret not having started earlier.\nNarrator: She'd like to have found someone."
+  }
+ },
+ "images": {
+  "b2-unit-14": {
+   "A": "alarm clock desk work postpone",
+   "B": "young men sitting sofa talking",
+   "C": "sticky notes to do list",
+   "D": "student stressed late night studying",
+   "E": "woman planning calendar notebook"
+  }
+ }
+}

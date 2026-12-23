@@ -2860,3 +2860,24 @@ def intensifiers_softeners(b):
     ["<b>not very / not entirely</b> + positive word", "<i>I'm <b>not entirely</b> happy.</i>"]], "7.9pt")}
 {_dont([("I was very exhausted.", "I was <b>absolutely</b> exhausted."), ("It was a quite long day.", "It was <b>quite a</b> long day."), ("She's strongly asleep.", "She's <b>fast</b> asleep."), ("I'm absolutely tired.", "I'm <b>very</b> tired."), ("I'm a bit of tired.", "I'm <b>a bit</b> tired.")])}""",
     28, """<p><i>Quite</i> is usually moderate in British English and can be stronger in American English; stress changes the meaning (<i>quite GOOD</i> vs <i>QUITE good</i>). Brazilians tend to be direct in English or to use <i>very</i> for everything: practise softening a complaint.</p>""")
+
+
+def perfect_infinitive_gerund(b):
+    """B2 Unit 14: perfect infinitive (to have done) and perfect gerund (having done)."""
+    b.page(f"""{b.sec("+", "Grammar reference: perfect infinitive and perfect gerund", "")}
+<div class="box" style="margin-top:0"><h4>LOOKING BACK</h4>Both forms show that an action happened <b>before</b> the main verb.<br>
+<span class="small"><i>I seem <b>to have forgotten</b>. · He admits to <b>having hidden</b>.</i></span></div>
+{_h("1. PERFECT INFINITIVE: TO HAVE + PAST PARTICIPLE")}
+{_tbl(["after", "example"], [
+    ["<b>seem, appear</b>", "<i>You seem <b>to have lost</b> it.</i>"],
+    ["<b>claim, pretend</b>", "<i>He claims <b>to have read</b> it.</i>"],
+    ["<b>would like</b> (by a future time, or an unreal past)", "<i>I'd like <b>to have finished</b> by Friday.</i>"],
+    ["adjectives: <b>happy, sorry, lucky</b>", "<i>I'm sorry <b>not to have told</b> you.</i>"]], "7.9pt")}
+{_h("2. PERFECT GERUND: HAVING + PAST PARTICIPLE")}
+{_tbl(["after", "example"], [
+    ["<b>deny, admit (to), regret, remember</b>", "<i>I deny <b>having said</b> that.</i>"],
+    ["prepositions: <b>after, for, of, about</b>", "<i>He apologized for <b>having arrived</b> late.</i>"],
+    ["negative: <b>not having</b>", "<i>I regret <b>not having started</b> earlier.</i>"]], "7.9pt")}
+<p class="small" style="margin:.8mm 0">With <i>deny, admit, regret, remember</i> the simple <b>-ing</b> form often means the same: <i>He denied saying it.</i> But <i>I regret <b>to say</b></i> is about now (formal bad news).</p>
+{_dont([("I seem to forgot.", "I seem <b>to have forgotten</b>."), ("She denied to have done it.", "She denied <b>having done</b> it."), ("I regret to have not called.", "I regret <b>not having called</b>."), ("He claims having seen it.", "He claims <b>to have seen</b> it.")])}""",
+    28, """<p>Ask which verb takes which form; make a two-column list with the student. In speech <i>to have</i> sounds like /təv/, which leads to the spelling mistake <i>to of</i>. Practice with track 14.2.</p>""")
