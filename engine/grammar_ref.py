@@ -2837,3 +2837,26 @@ def ellipsis_echo_questions(b):
     ["<i>I've never seen snow.</i>", "<i><b>Haven't you?</b></i> (negative stays negative)"]], "7.9pt")}
 {_dont([("“I don't smoke.” “So do I.”", "“<b>Neither</b> do I.”"), ("I'd love.", "I'd love <b>to</b>."), ("I think yes.", "I think <b>so</b>."), ("“I was late.” “Did you?”", "“<b>Were</b> you?”")])}""",
     28, """<p>Brazilians often answer <i>Me too</i> to negatives and repeat the main verb in echo questions. Drill quickly: you say a sentence, the student reacts. A rising voice shows interest; a flat, falling voice can sound bored.</p>""")
+
+
+def intensifiers_softeners(b):
+    """B2 Unit 13: intensifiers and softeners (quite, rather, fairly, pretty, a bit, slightly; absolutely; wide awake, fast asleep)."""
+    b.page(f"""{b.sec("+", "Grammar reference: intensifiers and softeners", "")}
+<div class="box" style="margin-top:0"><h4>TURN THE VOLUME UP OR DOWN</h4>Softeners make us sound polite and less direct; intensifiers add force.<br>
+<span class="small"><i>My body is <b>rather</b> confused. · I'm <b>wide</b> awake. · I woke up <b>absolutely</b> exhausted.</i></span></div>
+{_h("1. FROM SOFT TO STRONG")}
+{_tbl(["strength", "words", "example"], [
+    ["a little", "<b>a bit, slightly, somewhat</b>", "<i>I'm <b>a bit</b> tired. · Things are <b>somewhat</b> better.</i>"],
+    ["medium", "<b>fairly, quite, pretty, rather</b>", "<i>He gets up <b>fairly</b> cheerfully. · It's <b>pretty</b> hard.</i>"],
+    ["strong", "<b>very, really, extremely</b>", "<i>It was <b>extremely</b> difficult.</i>"],
+    ["total (extreme adjectives)", "<b>absolutely, completely, totally</b>", "<i>I'm <b>completely</b> useless.</i>"]], "7.9pt")}
+{_h("2. WATCH THE DETAILS")}
+{_tbl(["point", "example"], [
+    ["<b>quite a / an</b>, <b>rather a</b> + adjective + noun", "<i>That was <b>quite a</b> relief. · <b>quite a</b> long day</i>"],
+    ["<b>quite</b> + extreme or absolute word = completely", "<i>You're <b>quite</b> right. · <b>quite</b> impossible</i>"],
+    ["<b>rather</b> often shows surprise or criticism", "<i>It's <b>rather</b> late, isn't it?</i>"],
+    ["<b>a bit</b> is used with negative ideas", "<i>a bit noisy</i> (not <i>a bit nice</i>)"],
+    ["fixed partners", "<i><b>wide</b> awake · <b>fast / sound</b> asleep</i>"],
+    ["<b>not very / not entirely</b> + positive word", "<i>I'm <b>not entirely</b> happy.</i>"]], "7.9pt")}
+{_dont([("I was very exhausted.", "I was <b>absolutely</b> exhausted."), ("It was a quite long day.", "It was <b>quite a</b> long day."), ("She's strongly asleep.", "She's <b>fast</b> asleep."), ("I'm absolutely tired.", "I'm <b>very</b> tired."), ("I'm a bit of tired.", "I'm <b>a bit</b> tired.")])}""",
+    28, """<p><i>Quite</i> is usually moderate in British English and can be stronger in American English; stress changes the meaning (<i>quite GOOD</i> vs <i>QUITE good</i>). Brazilians tend to be direct in English or to use <i>very</i> for everything: practise softening a complaint.</p>""")
