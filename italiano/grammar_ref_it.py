@@ -2370,3 +2370,29 @@ def primo_unico_b2(b):
 <p class="small" style="margin:.5mm 0"><i>essere l'ultimo a saperlo · il primo arrivato · il primo della classe · il primo della famiglia · non è il solo</i></p></div></div>
 {_dont([("Sono il primo di laurearmi.", "Sono il primo <b>a</b> laurearmi."), ("Sei il primo a laurearsi.", "Sei il primo a laurear<b>ti</b>."), ("Lei è il primo a finire.", "Lei è <b>la prima</b> a finire."), ("L'unico libro che ho letto due volte… (in un tema)", "L'unico libro che io <b>abbia letto</b>…")])}""",
     28, """<p>Em português dizemos "o primeiro a se formar" e "a única tese que eu li": a primeira estrutura é igual, a segunda em italiano formal pede congiuntivo (<i>che io abbia letto</i>). Erros típicos: preposição <s>di</s> em vez de <i>a</i>; o pronome reflexivo que não acompanha o sujeito (<s>sei il primo a laurearsi</s> → <i>a laurearti</i>); esquecer o feminino (<i>la prima, l'unica</i>). Antes de vogal <i>a</i> pode virar <i>ad</i>: <i>la prima ad arrivare</i>.</p>""")
+
+
+def correlative_b2(b):
+    """B2 Indipendenza 28: correlative e disgiuntive (sia… sia, sia che… sia che + cong., non solo… ma anche, né… né, o… o)."""
+    corr = [("sia… sia / sia… che", "due elementi, tutti e due veri", "<i>Mi mancano <b>sia</b> i genitori <b>sia</b> gli amici.</i>"),
+            ("non solo… ma anche", "il secondo aggiunge e rinforza", "<i>È <b>non solo</b> un lavoro, <b>ma anche</b> un onore.</i>"),
+            ("né… né", "due no", "<i>Non ho <b>né</b> una casa <b>né</b> uno stipendio là.</i>"),
+            ("o… o / o… oppure", "solo una delle due", "<i><b>O</b> resto <b>o</b> parto: non posso fare tutto.</i>"),
+            ("da una parte… dall'altra", "vantaggi e svantaggi", "<i><b>Da una parte</b> ho Chiara, <b>dall'altra</b> la famiglia.</i>")]
+    cong = [("sia che… sia che + cong.", "<i><b>Sia che</b> tu <b>resti</b>, <b>sia che</b> tu <b>parta</b>, ti vogliamo bene.</i>"),
+            ("che… o + cong.", "<i><b>Che</b> ti <b>piaccia</b> <b>o</b> no, devi decidere.</i>"),
+            ("che… o che + cong.", "<i><b>Che</b> <b>piova</b> <b>o che</b> ci <b>sia</b> il sole, vado a piedi.</i>"),
+            ("sia… o no", "<i><b>Sia che</b> lui <b>accetti</b> <b>o no</b>, la borsa va avanti.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: sia… sia, né… né, non solo… ma anche", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Le <b>correlative</b> sono parole in coppia che collegano due elementi: li sommano (<i>sia… sia, non solo… ma anche</i>), li negano (<i>né… né</i>) o ci fanno scegliere (<i>o… o</i>). Con <b>sia che… sia che</b> diciamo che il risultato non cambia: in questo caso ci vuole il <b>congiuntivo</b>.</div>
+{_h("1. COLLEGARE DUE ELEMENTI")}
+{_tbl(["coppia", "significato", "esempio"], corr, "7.2pt", ["40mm", "42mm", None])}
+{_h("2. SIA CHE… SIA CHE + CONGIUNTIVO")}
+{_tbl(["forma", "esempio"], cong, "7.2pt", ["52mm", None])}
+<p class="small" style="margin:.8mm 0">Congiuntivo presente: <i>resti, parta, accetti, sia, abbia, vada, faccia</i>. Al passato: <i>sia che tu <b>abbia deciso</b>, sia che no…</i> Con <i>io, tu, lui</i> è bene dire il pronome.</p>
+<div class="two"><div>{_h("3. NÉ… NÉ E IL VERBO")}
+<p class="small" style="margin:.5mm 0">Dopo il verbo serve <b>non</b>: <i><b>Non</b> voglio né restare né partire.</i><br>Prima del verbo, niente <i>non</i>: <i><b>Né</b> Chiara <b>né</b> Júlia <b>possono</b> decidere.</i></p></div>
+<div>{_h("4. ATTENZIONE ALL'ACCORDO")}
+<p class="small" style="margin:.5mm 0"><i>Sia Bruno sia Chiara <b>studiano</b>.</i> (plurale)<br><i>Non solo Bruno, ma anche Chiara <b>studia</b>.</i> (concorda con l'ultimo)</p></div></div>
+{_dont([("Sia che resti o sia che parti (tu), va bene.", "<b>Sia che</b> tu resti, <b>sia che</b> tu parta, va bene."), ("Voglio né restare né partire.", "<b>Non</b> voglio né restare né partire."), ("Non solo studio, mas anche lavoro.", "Non solo studio, <b>ma</b> anche lavoro."), ("Seja che piova, seja che no.", "<b>Sia</b> che piova, <b>sia</b> che no.")])}""",
+    28, """<p>Em português dizemos "quer você fique, quer vá embora": em italiano é <i>sia che tu resti, sia che tu parta</i>, com congiuntivo. "Tanto… quanto" = <i>sia… sia</i>. Erros típicos: esquecer o <i>non</i> quando <i>né… né</i> vem depois do verbo; misturar <i>ma</i> e <i>mas</i>; o congiuntivo dos verbos em -are termina em <b>-i</b> (<i>resti</i>) e o dos verbos em -ere/-ire em <b>-a</b> (<i>parta</i>).</p>""")

@@ -1,7 +1,7 @@
 # Speak! Progresso B1 (italiano) - FORMATO RIDOTTO (approvato 2026-11-19): 5 pagine in classe + 1 a casa.
 # Modello: engine/examples/b1unit24_build.py (inglese). Ogni unità passa un dizionario C con i contenuti.
 # Pagine: 1 Riscaldamento 7' · 2 Ascolto 12' · 3 Riferimento grammaticale (in classe) 8' · 4 Pratica 10' · 5 Parlare 18' · H Compiti (a casa).
-import json, os
+import json, os, re
 from engine_it import *
 import grammar_ref_it
 
@@ -45,7 +45,7 @@ def make_build(C, SCRIPT, S2):
         cover = cover_html(T, f"LIVELLO {lv} · UNITÀ {nn}", C["title"], C["subtitle"], C["cover"])
         kw = C["kw"]
         kwl = [f'<li value="{i+1}">{d} {A(w, "min-width:22mm")}</li>' for i, (d, w) in enumerate(kw)]
-        bank = " · ".join(sorted((w for _, w in kw), key=lambda w: w.lower().lstrip("l'").replace("un ", "").replace("una ", "").replace("il ", "").replace("la ", "")))
+        bank = " · ".join(sorted((w for _, w in kw), key=lambda w: re.sub(r"^(l'|il |lo |la |i |gli |le |un |uno |una |un')", "", w.lower())))
         b.page(f"""{sec(1, "Riscaldamento: " + C["t1"], "7 min")}
 <div style="display:flex;gap:3mm;align-items:flex-start">{img('A', 52, 34)}<div style="flex:1">
 {talk(C["start"], "PER COMINCIARE")}</div></div>

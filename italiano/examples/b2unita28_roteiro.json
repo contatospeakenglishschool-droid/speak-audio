@@ -1,0 +1,26 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Chiara": "it-IT-Chirp3-HD-Achernar"
+ },
+ "pauses": {
+  "28.2": 3000
+ },
+ "images": {
+  "it-b2-unita-28": {
+   "A": "suitcase airport window",
+   "B": "old handwritten letters archive",
+   "C": "bologna towers rooftops",
+   "D": "fork in the road path"
+  }
+ },
+ "units": {
+  "it-b2-unita-28": {
+   "28.1 Restare o partire?": "Narrator: Sabato 28 ottobre, sera. Sulla terrazza di Júlia. Bruno ha appena ricevuto un'e-mail dal Brasile.\nBruno: Ragazze, leggete qui. L'Arquivo Público Mineiro cerca un ricercatore per un anno. Un progetto sugli immigrati italiani a Belo Horizonte.\nJúlia: Ma è il tuo argomento! Complimenti.\nChiara: Aspetta. E la magistrale?\nBruno: Appunto. O resto a Bologna o torno a casa. Devo rispondere entro il quindici novembre.\nJúlia: Vediamo. Che cosa ti dà il lavoro?\nBruno: Non solo uno stipendio, ma anche esperienza. E rivedrei sia i miei genitori sia i miei amici.\nChiara: E qui che cosa lasceresti?\nBruno: Tante cose. La magistrale, l'archivio di Modena... e te.\nChiara: Meno male che ci sono anch'io nella lista.\nJúlia: E se rimani? Hai la borsa di studio?\nBruno: Non ancora. Per ora non ho né la borsa né un contratto. Ho solo il consiglio della professoressa.\nChiara: Che io sappia, i risultati della borsa escono a dicembre. Dopo la tua scadenza.\nBruno: Ecco il problema. Sia che accetti, sia che rifiuti, rischio qualcosa.\nJúlia: Senti, io otto anni fa non sapevo niente. Né la lingua, né la città.\nBruno: E non hai mai pensato di tornare?\nJúlia: Mille volte. Ma che tu resti o che tu parta, a Belo Horizonte o qui, non perdi nessuno.\nChiara: Parla per te. Da una parte sono felice per lui, dall'altra un anno è lungo.\nBruno: Potresti venire in estate.\nChiara: Con gli esami di Medicina? Vedremo.\nJúlia: Domani chiama la professoressa. Chiedile se la magistrale si può rimandare.\nBruno: Buona idea. E scrivo all'archivio: forse bastano sei mesi.\nChiara: Allora, sia che resti, sia che parta, stasera la pizza la paghi tu.",
+   "28.2 Ripeti": "Narrator: O resto a Bologna o torno a casa.\nNarrator: È non solo un lavoro, ma anche un'esperienza.\nNarrator: Mi mancano sia i genitori sia gli amici.\nNarrator: Non ho né la borsa né un contratto.\nNarrator: Sia che accetti, sia che rifiuti, rischio qualcosa.\nNarrator: Che tu resti o che tu parta, ti vogliamo bene."
+  }
+ }
+}
