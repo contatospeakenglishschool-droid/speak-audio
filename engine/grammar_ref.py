@@ -2814,3 +2814,26 @@ def advanced_future_forms(b):
 <p class="small" style="margin:.8mm 0">With <i>about to</i> we don't usually give a time (<s>about to leave next week</s>). <b>Not about to</b> can mean <i>not willing to</i>: <i>I'm not about to resign!</i></p>
 {_dont([("I'm about to leaving.", "I'm about to <b>leave</b>."), ("She's on the verge of to cry.", "She's on the verge of <b>crying</b>."), ("The meeting is due start at two.", "The meeting is due <b>to</b> start at two."), ("I'm about to travel next year.", "I'm <b>going to</b> travel next year."), ("Sales set to grow.", "Sales <b>are</b> set to grow.")])}""",
     28, """<p>Portuguese <i>estar prestes a</i> covers most of these, so students use one form for everything. Ask: seconds away, on the timetable, or very likely? Note that <i>due to</i> also means <i>because of</i> (<i>late due to traffic</i>). Practice the weak <i>to</i> with track 11.2.</p>""")
+
+
+def ellipsis_echo_questions(b):
+    """B2 Unit 12: ellipsis and substitution in short responses (So do I, Neither do I, I'd love to, I hope so/not) and echo questions."""
+    b.page(f"""{b.sec("+", "Grammar reference: short responses and echo questions", "")}
+<div class="box" style="margin-top:0"><h4>DON'T REPEAT EVERYTHING</h4>In conversation we leave words out or replace them. The <b>auxiliary</b> (do, be, have, can, will…) does the work.<br>
+<span class="small"><i>“I love this city.” “So <b>do</b> I.” · “Would you like to come?” “I'd love <b>to</b>.”</i></span></div>
+{_h("1. AGREEING: SO AND NEITHER")}
+{_tbl(["statement", "agree", "disagree"], [
+    ["positive: <i>I've been to Rio.</i>", "<b>So</b> have I.", "<i>Oh, I haven't.</i>"],
+    ["negative: <i>I can't dance.</i>", "<b>Neither / Nor</b> can I.", "<i>Really? I can.</i>"]], "7.9pt")}
+{_h("2. LEAVING OUT AND REPLACING")}
+{_tbl(["use", "example"], [
+    ["<b>to</b> instead of the verb phrase", "<i>I'd love <b>to</b>. · I meant <b>to</b>. · I don't want <b>to</b>.</i>"],
+    ["<b>so / not</b> after hope, think, expect, be afraid", "<i>I think <b>so</b>. · I hope <b>not</b>. · I'm afraid <b>so</b>.</i>"],
+    ["auxiliary only", "<i>“Have you finished?” “I <b>have</b>.”</i>"]], "7.9pt")}
+{_h("3. ECHO QUESTIONS: SHOWING INTEREST OR SURPRISE")}
+{_tbl(["you hear", "you say"], [
+    ["<i>I'm from Canada.</i>", "<i><b>Are you?</b></i> (same auxiliary, same tense)"],
+    ["<i>She lives on a boat.</i>", "<i><b>Does she?</b></i>"],
+    ["<i>I've never seen snow.</i>", "<i><b>Haven't you?</b></i> (negative stays negative)"]], "7.9pt")}
+{_dont([("“I don't smoke.” “So do I.”", "“<b>Neither</b> do I.”"), ("I'd love.", "I'd love <b>to</b>."), ("I think yes.", "I think <b>so</b>."), ("“I was late.” “Did you?”", "“<b>Were</b> you?”")])}""",
+    28, """<p>Brazilians often answer <i>Me too</i> to negatives and repeat the main verb in echo questions. Drill quickly: you say a sentence, the student reacts. A rising voice shows interest; a flat, falling voice can sound bored.</p>""")

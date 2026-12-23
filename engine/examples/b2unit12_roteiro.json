@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-12": {
+   "12.1 The chatting lesson": "Fernanda: Danny, can I be honest with you? I can do the history. I've learned all the dates. It's the chatting I can't do.\nDanny: Can't you? You're chatting to me now.\nFernanda: That's different. With tourists, there's a silence, and I panic.\nDanny: OK. Let's practice. I'm a tourist. I've just arrived, it's nine in the morning, and we're waiting for the others. Lovely day, isn't it?\nFernanda: Yes.\nDanny: And?\nFernanda: Yes, it is?\nDanny: Better. But don't stop there. Add something, or ask something back. Watch. I'm from Canada.\nFernanda: Are you? Which part?\nDanny: Vancouver. I've never been anywhere so warm in June.\nFernanda: Haven't you? But it's our winter!\nDanny: Is it? It doesn't feel like it.\nFernanda: Wait until tonight.\nDanny: See? That was perfect. You showed interest, and you gave me something to answer.\nFernanda: I did, didn't I?\nMrs. Lima: Are you two working or gossiping?\nDanny: Working. Fernanda's learning small talk.\nMrs. Lima: Is she? I could teach her. I never stop.\nFernanda: Neither does my mother. I think that's why I'm quiet.\nMrs. Lima: Would you like some cheese bread?\nFernanda: I'd love to. I mean, I'd love some.\nDanny: Food. Always a safe topic. So are the weather, travel and music.\nFernanda: And what should I avoid?\nDanny: Money, politics, and how much someone weighs.\nMrs. Lima: I hope nobody asks that.\nFernanda: I hope not! What if I run out of things to say?\nDanny: Then ask a question. People love talking about themselves.\nMrs. Lima: Do they? I hadn't noticed.\nDanny: So do I, actually. Come on. Your group's due at ten.",
+   "12.2 Repeat: short responses and echo questions": "Narrator: I'm from Canada. Are you?\nNarrator: I've never been here. Haven't you?\nNarrator: I love this city. So do I.\nNarrator: I don't like queues. Neither do I.\nNarrator: Would you like to join us? I'd love to.\nNarrator: Is it going to rain? I hope not."
+  }
+ },
+ "images": {
+  "b2-unit-12": {
+   "A": "people chatting coffee break",
+   "B": "two friends talking on rooftop",
+   "C": "cheese bread basket",
+   "D": "people in elevator",
+   "E": "party guests talking drinks"
+  }
+ }
+}
