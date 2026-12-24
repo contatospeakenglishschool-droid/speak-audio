@@ -1,0 +1,24 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Marco": "it-IT-Chirp3-HD-Orus"
+ },
+ "pauses": {
+  "32.2": 3000
+ },
+ "images": {
+  "it-b2-unita-32": {
+   "A": "two colleagues talking coffee laptop",
+   "B": "bologna porticoes street",
+   "C": "writing email laptop evening lamp",
+   "D": "business handshake partners"
+  }
+ },
+ "units": {
+  "it-b2-unita-32": {
+   "32.1 E se aprissimo uno studio?": "Narrator: E se aprissimo uno studio insieme? Un'e-mail di Marco a Júlia, lunedì venti novembre.\nMarco: Cara Júlia,\nMarco: ti avevo chiesto una settimana per fare bene i conti. Eccomi. Te lo scrivo perché a voce, lo so, mi confonderei.\nMarco: E se aprissimo uno studio insieme? Io e te, soci al cinquanta per cento. Tu hai le idee e sai ascoltare i clienti; io conosco i cantieri, le imprese e gli uffici del Comune. Da soli ce la caveremmo, ma insieme potremmo fare molto di più.\nMarco: Ho già visto un locale in via del Pratello: due stanze, tanta luce e un affitto ragionevole. Che ne diresti di andare a vederlo sabato mattina?\nMarco: Per cominciare, ognuno dovrebbe mettere diecimila euro. Se per te fossero troppi, potremmo dividere la somma in due rate. Si potrebbe partire a marzo, dopo aver chiuso i lavori che abbiamo adesso. Naturalmente ne parleremmo prima con il capo: non voglio fare niente di nascosto.\nMarco: Quanto al nome, avrei pensato a Studio Ponte. Ma se ne avessi uno migliore, sarei felice di cambiarlo.\nMarco: Non ti chiedo di rispondermi subito. Ti andrebbe di parlarne domenica a pranzo? Porta pure tutti i tuoi dubbi. E se invece preferissi di no, resteremmo amici come prima.\nMarco: Un abbraccio,\nMarco: Marco",
+   "32.2 Ripeti": "Narrator: E se aprissimo uno studio insieme?\nNarrator: Che ne diresti di andare a vederlo?\nNarrator: Si potrebbe partire a marzo.\nNarrator: Ti andrebbe di parlarne domenica?\nNarrator: L'idea mi piace, ma avrei un dubbio.\nNarrator: E se invece cominciassimo più tardi?"
+  }
+ }
+}

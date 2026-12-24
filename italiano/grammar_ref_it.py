@@ -2450,3 +2450,30 @@ def pronominali_b2(b):
 <p class="small" style="margin:.8mm 0">Il participio concorda con <b>la</b> (femminile singolare), anche se chi parla è un uomo: <i>Marco ce l'ha fatt<b>a</b></i>. Senza pronome riflessivo si usa <b>avere</b> (<i>l'ha fatta franca</i>).</p>
 {_dont([("Ce l'ho fatto!", "Ce l'ho fatt<b>a</b>!"), ("Si ha preso comoda.", "<b>Se l'è presa</b> comoda."), ("Me cavo bene.", "<b>Me la</b> cavo bene."), ("Non te la prendi!", "Non <b>te la prendere</b>!")])}""",
     31, """<p>Traduções úteis: <i>farcela</i> = conseguir, dar conta; <i>cavarsela</i> = se virar; <i>prendersela</i> = ficar chateado; <i>farla franca</i> = sair impune; <i>saperla lunga</i> = ser vivido, esperto. O erro mais comum é esquecer o <b>-a</b> no particípio e um dos pronomes.</p>""")
+
+
+def proposte_b2(b):
+    """B2 Indipendenza 32: proporre e controproporre (e se + congiuntivo imperfetto, che ne diresti di, condizionale di cortesia)."""
+    prop = [("E se + cong. imperfetto?", "idea da valutare", "<i><b>E se aprissimo</b> uno studio?</i>"),
+            ("Che ne diresti di + inf.?", "chiedere un parere", "<i><b>Che ne diresti di</b> vederlo sabato?</i>"),
+            ("Ti andrebbe di + inf.?", "invitare", "<i><b>Ti andrebbe di</b> parlarne a pranzo?</i>"),
+            ("Si potrebbe + inf.", "proposta prudente", "<i><b>Si potrebbe</b> partire a marzo.</i>"),
+            ("Perché non + presente?", "suggerimento diretto", "<i><b>Perché non</b> chiediamo a un esperto?</i>"),
+            ("Io proporrei di + inf.", "controproposta formale", "<i><b>Io proporrei di</b> aspettare.</i>")]
+    cong = [("io / tu", "apr<b>issi</b> · parl<b>assi</b> · prend<b>essi</b>", "fossi · stessi · dessi"),
+            ("lui / lei", "apr<b>isse</b> · parl<b>asse</b> · prend<b>esse</b>", "fosse · stesse · desse"),
+            ("noi", "apr<b>issimo</b> · parl<b>assimo</b>", "fossimo · stessimo · dessimo"),
+            ("voi / loro", "apr<b>iste</b> / apr<b>issero</b>", "foste / fossero · faceste / facessero")]
+    cort = [("Voglio un'altra soluzione.", "<b>Vorrei</b> un'altra soluzione."), ("Ho un dubbio.", "<b>Avrei</b> un dubbio."),
+            ("Devi pensarci.", "<b>Dovresti</b> pensarci."), ("È meglio aspettare.", "<b>Sarebbe</b> meglio aspettare.")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: proporre e controproporre", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Per proporre senza imporre l'italiano usa il <b>congiuntivo imperfetto</b> dopo <i>e se</i> e il <b>condizionale</b>. L'idea diventa un'ipotesi: l'altro può accettare, rifiutare o rilanciare.</div>
+{_h("1. LE FORMULE PER PROPORRE")}
+{_tbl(["formula", "uso", "esempio"], prop, "7.2pt", ["46mm", "38mm", None])}
+{_h("2. IL CONGIUNTIVO IMPERFETTO")}
+{_tbl(["persona", "regolari", "irregolari"], cong, "7.2pt", ["26mm", "66mm", None])}
+{_h("3. IL CONDIZIONALE DI CORTESIA")}
+{_tbl(["diretto", "gentile"], cort, "7.2pt", ["70mm", None])}
+<p class="small" style="margin:.8mm 0">Periodo ipotetico: <i><b>Se</b> per te <b>fossero</b> troppi, <b>potremmo</b> pagare a rate.</i> Mai il condizionale subito dopo <i>se</i>.</p>
+{_dont([("E se apriremmo un bar?", "E se <b>aprissimo</b> un bar?"), ("Che ne diresti andare?", "Che ne diresti <b>di</b> andare?"), ("Se avresti tempo…", "Se <b>avessi</b> tempo…"), ("E se noi abrissimo?", "E se <b>aprissimo</b>?")])}""",
+    32, """<p>Em português: "E se a gente abrisse…?" = <i>E se aprissimo…?</i>; "Que tal…?" = <i>Che ne diresti di…?</i>; "Topa…?" = <i>Ti va / Ti andrebbe di…?</i> O erro mais comum é pôr o condicional depois de <i>se</i>.</p>""")
