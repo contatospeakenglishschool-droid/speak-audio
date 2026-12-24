@@ -1,0 +1,25 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Paco": "es-US-Chirp3-HD-Puck",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "15.2": 2500,
+  "15.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-15": {
+   "15.1 Diálogo": "Narradora: Diálogo uno.\nSofía: Pedro, ¿qué te gusta hacer los fines de semana?\nPedro: Me gusta cocinar y me encanta bailar.\nSofía: ¡A mí también me encanta bailar!\nPedro: ¿Te gusta correr?\nSofía: No, no me gusta.\nPedro: A mí tampoco.\nNarradora: Diálogo dos.\nLucía: Pedro, ¿te gustan las películas mexicanas?\nPedro: Sí, me gustan mucho. ¿Y a ti?\nLucía: A mí no. Me gustan las series.\nJavier: A mí sí me gustan las películas.\nNarradora: Diálogo tres.\nPaco: ¿Le gusta el café, Pedro?\nPedro: ¡Me encanta! Y me gustan mucho sus tacos.\nPaco: Muchas gracias. ¿Y el fútbol?\nPedro: Soy brasileño: ¡me encanta el fútbol!\nPaco: ¡A mí también!",
+   "15.2 Repite palabras": "Narradora: correr\nNarradora: bailar\nNarradora: viajar\nNarradora: el fútbol\nNarradora: cocinar\nNarradora: nadar\nNarradora: el cine\nNarradora: leer\nNarradora: la música, el café, los tacos, las series",
+   "15.3 Repite frases": "Narradora: ¿Qué te gusta hacer?\nNarradora: Me gusta cocinar.\nNarradora: Me encanta bailar.\nNarradora: Me gustan las series.\nNarradora: A mí también.\nNarradora: A mí tampoco."
+  }
+ },
+ "images": {
+  "es-a1-unidad-15": {}
+ }
+}
