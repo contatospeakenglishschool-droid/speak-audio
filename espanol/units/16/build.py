@@ -113,7 +113,7 @@ def build(teacher):
 <table class="ck"><tr>{wt}</tr></table>
 {sub("C", "Contesta con una frase.", "3 min")}
 <div class="wline">¿A qué hora te levantas? {R("Me levanto a las siete.")}</div><div class="wline">¿Qué hora es ahora? {R("Son las nueve y media.")}</div>""",
-    24, """<ol><li>3A: Explicar primero con la propia rutina: <i>Me levanto a las siete.</i> Después, los relojes. <i>y cuarto</i> = 15 min; <i>y media</i> = 30 min.</li>
+    32, """<ol><li>3A: Explicar primero con la propia rutina: <i>Me levanto a las siete.</i> Después, los relojes. <i>y cuarto</i> = 15 min; <i>y media</i> = 30 min.</li>
 <li>3B: El alumno elige y lee la frase completa.</li>
 <li>3C: Respuestas libres.</li></ol>""")
 
