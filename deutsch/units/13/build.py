@@ -50,7 +50,7 @@ def build(teacher):
 <tr><td>3 Grammatik</td><td>10 Min.</td><td>Perfekt mit <i>haben</i> · <i>von … bis, ab</i></td><td>3–4</td></tr>
 <tr><td>4 Aussprache-Labor</td><td>5 Min.</td><td>Partizipien und Sätze · Akzent</td><td>4</td></tr>
 <tr><td>5 Üben</td><td>8 Min.</td><td>Partizipien, ordnen, von/bis/ab</td><td>5</td></tr>
-<tr><td>6 Sprechen</td><td>12 Min.</td><td>Rafaels Samstag und mein Tag</td><td>6</td></tr>
+<tr><td>6 Sprechen</td><td>12 Min.</td><td>Der Samstag von Jonas und mein Tag</td><td>6</td></tr>
 <tr><td>7 Abschluss</td><td>2 Min.</td><td>Selbstevaluation und Hausaufgaben</td><td>7</td></tr></table>
 <div class="box"><h4>SO FUNKTIONIERT DIESES HANDBUCH</h4>Jede Seite entspricht der Seite im Kursbuch mit derselben Nummer. Deine Notizen stehen im <b>gelben Kasten</b>.
 <span class="red">Die Lösungen in Rot</span> stehen nicht im Kursbuch. Die Etiketten <span class="time">5 Min.</span> zeigen die Zeit für jede Aktivität. Die Hörtexte stehen auf der letzten Seite.</div>
@@ -137,9 +137,9 @@ def build(teacher):
     # Seite 6
     dr = "".join(f"<tr><td style='width:34mm'>{t}</td><td>{a}</td></tr>" for t, a in DAY)
     b.page(f"""{sec(6, "Sprechen", "12 Min.")}
-{sub("A", "Rafaels Samstag. Lies den Kalender.", "2 Min.")}
+{sub("A", "Jonas und sein Samstag. Lies den Kalender.", "2 Min.")}
 <table style="margin:0"><tr><th colspan="2">Samstag</th></tr>{dr}</table>
-{sub("B", "Du bist Rafael. Antworte der Lehrkraft.", "6 Min.")}
+{sub("B", "Du bist Jonas. Antworte der Lehrkraft.", "6 Min.")}
 <div class="two"><div class="msg"><b>A:</b> Was hast du am Samstag gemacht?<br><b>B:</b> Ich habe gefrühstückt.<br><b>A:</b> Und dann?<br><b>B:</b> Dann habe ich Deutsch gelernt.</div>
 <div class="msg"><b>A:</b> Wann hast du gekocht?<br><b>B:</b> Von zwölf bis eins.<br><b>A:</b> Hast du gearbeitet?<br><b>B:</b> Nein, ich habe nicht gearbeitet.</div></div>
 {sub("C", "Und du? Antworte der Lehrkraft.", "4 Min.")}
