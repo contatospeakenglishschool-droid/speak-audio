@@ -2396,3 +2396,30 @@ def correlative_b2(b):
 <p class="small" style="margin:.5mm 0"><i>Sia Bruno sia Chiara <b>studiano</b>.</i> (plurale)<br><i>Non solo Bruno, ma anche Chiara <b>studia</b>.</i> (concorda con l'ultimo)</p></div></div>
 {_dont([("Sia che resti o sia che parti (tu), va bene.", "<b>Sia che</b> tu resti, <b>sia che</b> tu parta, va bene."), ("Voglio né restare né partire.", "<b>Non</b> voglio né restare né partire."), ("Non solo studio, mas anche lavoro.", "Non solo studio, <b>ma</b> anche lavoro."), ("Seja che piova, seja che no.", "<b>Sia</b> che piova, <b>sia</b> che no.")])}""",
     28, """<p>Em português dizemos "quer você fique, quer vá embora": em italiano é <i>sia che tu resti, sia che tu parta</i>, com congiuntivo. "Tanto… quanto" = <i>sia… sia</i>. Erros típicos: esquecer o <i>non</i> quando <i>né… né</i> vem depois do verbo; misturar <i>ma</i> e <i>mas</i>; o congiuntivo dos verbos em -are termina em <b>-i</b> (<i>resti</i>) e o dos verbos em -ere/-ire em <b>-a</b> (<i>parta</i>).</p>""")
+
+
+def riassumere_b2(b):
+    """B2 Indipendenza 29: riassumere (nominalizzazione, verbi per riferire, connettivi del riassunto)."""
+    nom = [("aprire → l'apertura", "<i><b>L'apertura</b> dell'hotel risale a settembre.</i>"),
+           ("chiudere → la chiusura", "<i><b>La chiusura</b> della musica è alle 23.</i>"),
+           ("restaurare → il restauro", "<i><b>Il restauro</b> è durato meno di otto mesi.</i>"),
+           ("arrivare → l'arrivo · aumentare → l'aumento", "<i><b>L'aumento</b> dei turisti si vede già.</i>"),
+           ("decidere → la decisione · proteggere → la protezione", "<i><b>La decisione</b> è stata del proprietario.</i>"),
+           ("bello → la bellezza · disponibile → la disponibilità", "<i>Si loda <b>la disponibilità</b> del personale.</i>")]
+    rif = [("presentare il tema", "L'articolo parla di… / tratta di… / descrive…"),
+           ("riferire un'opinione", "Secondo l'autore… · Il giornalista sostiene che… · Il proprietario spiega che…"),
+           ("ordinare", "Innanzitutto… · Inoltre… · In particolare…"),
+           ("contrastare", "Tuttavia… · D'altra parte…"),
+           ("chiudere", "Infine… · In sintesi… · Insomma… (parlato)")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: riassumere un testo", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Un <b>riassunto</b> dice con parole tue le idee principali di un testo: è <b>più breve</b>, in <b>terza persona</b>, di solito al <b>presente</b>, senza citazioni tra virgolette e senza la tua opinione.</div>
+{_h("1. LA NOMINALIZZAZIONE: DAL VERBO AL NOME")}
+{_tbl(["parola → nome", "esempio"], nom, "7.2pt", ["68mm", None])}
+{_h("2. LE ESPRESSIONI DEL RIASSUNTO")}
+{_tbl(["per…", "si dice"], rif, "7.2pt", ["38mm", None])}
+<div class="two"><div>{_h("3. DAL DISCORSO DIRETTO AL RIASSUNTO")}
+<p class="small" style="margin:.5mm 0"><i>«Apriamo il bar a tutti», dice il proprietario.</i><br>→ <i>Il proprietario spiega che il bar <b>è</b> aperto a tutti.</i></p></div>
+<div>{_h("4. CHIEDERE E ORDINARE")}
+<p class="small" style="margin:.5mm 0"><i>«Venite a settembre!» → Il proprietario invita <b>a venire</b>.</i><br><i>«C'è una piscina?» → Il giornalista chiede <b>se</b> ci sia / c'è una piscina.</i></p></div></div>
+{_dont([("L'articolo parla sobre l'hotel.", "L'articolo parla <b>dell'</b>hotel."), ("Segundo il giornalista…", "<b>Secondo</b> il giornalista…"), ("Secondo l'autore che il bar è bello.", "Secondo l'autore, il bar è bello."), ("La apertura.", "<b>L'</b>apertura.")])}""",
+    28, """<p>Resumir em italiano: verbo → substantivo (<i>aprire → l'apertura</i>), 3ª pessoa, presente, sem opinião pessoal. Erros típicos: <s>parla sobre</s> → <i>parla di</i>; <i>secondo</i> já introduz a opinião, sem <i>che</i>; <i>il restauro</i> (e não "a restauração"; <i>la ristorazione</i> é o setor de restaurantes).</p>""")

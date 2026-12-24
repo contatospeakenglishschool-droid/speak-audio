@@ -1,0 +1,23 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {
+  "29.2": 3000
+ },
+ "images": {
+  "it-b2-unita-29": {
+   "A": "newspaper and coffee on table",
+   "B": "restaurant terrace wooden tables umbrellas italy",
+   "C": "writing notes notebook pen",
+   "D": "hotel reception lobby"
+  }
+ },
+ "units": {
+  "it-b2-unita-29": {
+   "29.1 Un palazzo che torna a vivere": "Narrator: La Cronaca di Bologna, martedì 31 ottobre. Un palazzo che torna a vivere.\nNarrator: A un mese dall'apertura, il nuovo hotel nel centro storico è già quasi sempre pieno. Il palazzo, chiuso da anni, è stato restaurato in meno di otto mesi: i lavori sono cominciati a febbraio e sono finiti alla fine di settembre.\nNarrator: Il proprietario, il dottor Galli, spiega che il progetto è dello studio di Marco e Júlia, l'architetta brasiliana che vive a Bologna dal 2025. La parte più difficile sono state le finestre: le abbiamo rifatte due volte, racconta. Al cantiere hanno lavorato circa trenta persone.\nNarrator: Il vero punto di forza è la terrazza, con una pergola di legno chiaro disegnata proprio da Júlia, i tavoli di legno e gli ombrelloni bianchi. Il bar è aperto anche a chi non dorme in hotel: il caffè si può prendere fino a mezzanotte. La musica, però, si spegne alle undici, per rispetto dei vicini.\nNarrator: Non tutto è come alcuni si aspettavano. Qualcuno aveva parlato di una piscina sul tetto, ma Galli è chiaro: Nessuna piscina verrà mai costruita qui. Il palazzo è antico e va rispettato.\nNarrator: I primi ospiti lodano la disponibilità del personale e la colazione. Secondo una vicina, la signora Rossi, la strada è di nuovo viva. Resta da vedere se il successo continuerà anche d'inverno, quando la terrazza sarà meno frequentata.",
+   "29.2 Ripeti": "Narrator: L'articolo parla di un hotel nel centro storico.\nNarrator: Secondo il proprietario, il restauro è durato meno di otto mesi.\nNarrator: Il punto di forza è la terrazza.\nNarrator: Inoltre, il bar è aperto a tutti.\nNarrator: Tuttavia, la musica si spegne alle undici.\nNarrator: In sintesi, l'apertura è un successo."
+  }
+ }
+}
