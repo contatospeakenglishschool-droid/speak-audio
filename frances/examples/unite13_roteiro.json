@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Homme": "fr-FR-Chirp3-HD-Iapetus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "13.2": 2500,
+  "13.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-13": {
+   "13.1 Dialogue": "Narratrice: Dialogue un. Lundi soir, dans l'immeuble.\nCamila: Hugo, c'est quoi, ça ?\nHugo: C'est le programme du centre culturel. Il y a du yoga, de la natation et une chorale.\nCamila: Super ! Le yoga, c'est quand ?\nHugo: Le mardi, à sept heures. Viens avec moi !\nNarratrice: Dialogue deux. Mercredi, au bureau.\nCamila: Thomas, tu fais du sport ?\nThomas: Oui, je cours souvent, le matin, avant le travail.\nCamila: Et le soir ?\nThomas: Après le travail ? Je vais parfois au cinéma. Je ne fais jamais le ménage !\nNarratrice: Dialogue trois. Mardi soir, au cours de yoga.\nHomme: Bonsoir ! Entrez et prenez un tapis.\nHomme: Fermez les yeux. Respirez.\nHomme: Camila, ne regardez pas Hugo !\nCamila: Pardon !",
+   "13.2 Les activités": "Narratrice: aller au cinéma\nNarratrice: chanter\nNarratrice: courir\nNarratrice: faire du vélo\nNarratrice: faire du yoga\nNarratrice: faire le ménage\nNarratrice: nager\nNarratrice: voir des amis",
+   "13.3 Les phrases": "Narratrice: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche\nNarratrice: toujours... souvent\nNarratrice: parfois... jamais\nNarratrice: Je ne fais jamais de yoga.\nNarratrice: avant le travail... après le travail\nNarratrice: Entrez. Fermez les yeux. Respirez.\nNarratrice: Viens avec moi !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-13": {
+   "A": "woman cleaning house vacuum",
+   "B": "woman running park jogging",
+   "C": "swimmer swimming pool",
+   "D": "cinema audience watching movie",
+   "E": "woman riding bicycle city",
+   "F": "friends laughing cafe table",
+   "G": "woman singing microphone",
+   "H": "woman yoga pose mat"
+  }
+ }
+}
