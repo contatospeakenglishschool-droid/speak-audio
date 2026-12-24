@@ -137,7 +137,7 @@ def build(teacher):
 {sub("C", "Ordena las palabras.", "2 min")}
 {ol}""",
     24, """<ol><li>A: Primero decidir la persona, después singular o plural.</li>
-<li>B: Frase 2: si el alumno es mujer, también puede decir que la hija es ella. Respuesta esperada: <i>hermana</i>.</li>
+<li>B: Después, el alumno inventa una frase igual para el profesor: <i>La hija de mi tía es mi …</i> (<i>prima</i>, palabra nueva).</li>
 <li>C: Recordar los signos <b>¿ ?</b>.</li></ol>""")
 
     # Página 6
