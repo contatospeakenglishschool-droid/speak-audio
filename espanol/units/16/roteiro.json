@@ -1,0 +1,24 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "16.2": 2500,
+  "16.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-16": {
+   "16.1 Diálogo": "Narradora: Diálogo uno.\nLucía: Pedro, ¿a qué hora te levantas?\nPedro: Me levanto a las seis y media. Me ducho y desayuno.\nLucía: ¿Y a qué hora llegas a la oficina?\nPedro: Llego a las ocho y media.\nLucía: ¡Qué temprano!\nNarradora: Diálogo dos.\nSofía: Pedro, ¿qué hora es?\nPedro: Son las diez.\nSofía: ¿A las diez de la noche estudias español?\nPedro: Sí, estudio por la noche. Me acuesto a la una.\nSofía: ¿A la una? ¡Yo me acuesto a las once!\nNarradora: Diálogo tres.\nPedro: Doña Carmen, ¿qué hace usted los domingos?\nDoña Carmen: Los domingos me levanto a las nueve y desayuno con mi familia.\nPedro: ¿Y por la tarde?\nDoña Carmen: Por la tarde descanso. ¿Y usted? ¿Trabaja el sábado?\nPedro: No, el sábado juego fútbol.",
+   "16.2 Repite palabras": "Narradora: despertarse\nNarradora: cenar\nNarradora: volver a casa\nNarradora: dormir\nNarradora: desayunar\nNarradora: trabajar\nNarradora: cepillarse los dientes\nNarradora: ducharse\nNarradora: lunes, martes, miércoles, jueves, viernes, sábado, domingo",
+   "16.3 Repite frases": "Narradora: ¿Qué hora es?\nNarradora: Es la una.\nNarradora: Son las diez y media.\nNarradora: ¿A qué hora te levantas?\nNarradora: Me levanto a las siete.\nNarradora: Los domingos descanso."
+  }
+ },
+ "images": {
+  "es-a1-unidad-16": {}
+ }
+}
