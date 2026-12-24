@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-15": {
+   "15.1 Still waiting": "Danny: Still waiting. Gap Year Diaries, by Danny.\nDanny: I have never been good at waiting. When I was little, I used to open my presents early and then tape them up again. My mother always found out. I'd like to say I've grown up since then, but this month has proved otherwise.\nDanny: It all started when Bruno and I finally called Neide about the two-bedroom flat. She was friendly and cheerful. \u201cThere are some other people interested,\u201d she said, \u201cbut I'll let you know by the thirtieth.\u201d By the thirtieth! That was eighteen days away. I wrote the date on the calendar and stared at it.\nDanny: During the first week, I checked my phone about two hundred times. I checked it while I was eating, while I was brushing my teeth and, I'm afraid, while a group of tourists were asking me about the cathedral. Bruno, meanwhile, didn't look at his phone until lunchtime. He said there was no point in worrying until we had some news. I found that extremely annoying, mainly because he was right.\nDanny: On Saturday I went to get my new tour guide badge. The office opens at nine, so I arrived just in time to get number fifty-eight. I waited for two and a half hours. At first I complained. After a while, though, I started talking to the lady next to me, who had been a guide for thirty years. By the time my number came up, I had three new stories for my tour.\nDanny: She also gave me some advice. \u201cA good guide,\u201d she said, \u201cnever lets people feel they're waiting.\u201d When the bus isn't on time, tell them a story. When the museum is still closed, show them the door and explain who carved it. The wait is the same, but it feels shorter. I've tried it twice this week, and it works surprisingly well.\nDanny: So, have I become a patient person? Not exactly. I still have six days to go, and I'll probably be holding my phone until Neide calls. But I've stopped checking it in the shower. And if the answer is no, at least we'll know in time to look for something else before the end of the month. That's progress, isn't it?\nBruno: It was nearer three hundred times. I counted for a while.\nMrs. Lima: I waited twelve years for my mango tree to give fruit. You can wait eighteen days.\nFernanda: Could you teach me the bus trick? My group waited for forty minutes yesterday, and they weren't happy.",
+   "15.2 Repeat: time words": "Narrator: I'll let you know by Friday.\nNarrator: I'll be here until six.\nNarrator: I waited for two hours.\nNarrator: He called while I was out.\nNarrator: We arrived just in time.\nNarrator: The bus is never on time."
+  }
+ },
+ "images": {
+  "b2-unit-15": {
+   "A": "people waiting in line",
+   "B": "man looking at phone waiting",
+   "C": "hourglass",
+   "D": "passengers waiting airport delay",
+   "E": "man waiting bus stop reading book"
+  }
+ }
+}

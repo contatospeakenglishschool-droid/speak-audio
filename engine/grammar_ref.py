@@ -2881,3 +2881,28 @@ def perfect_infinitive_gerund(b):
 <p class="small" style="margin:.8mm 0">With <i>deny, admit, regret, remember</i> the simple <b>-ing</b> form often means the same: <i>He denied saying it.</i> But <i>I regret <b>to say</b></i> is about now (formal bad news).</p>
 {_dont([("I seem to forgot.", "I seem <b>to have forgotten</b>."), ("She denied to have done it.", "She denied <b>having done</b> it."), ("I regret to have not called.", "I regret <b>not having called</b>."), ("He claims having seen it.", "He claims <b>to have seen</b> it.")])}""",
     28, """<p>Ask which verb takes which form; make a two-column list with the student. In speech <i>to have</i> sounds like /təv/, which leads to the spelling mistake <i>to of</i>. Practice with track 14.2.</p>""")
+
+
+def time_words(b):
+    """B2 Unit 15: by / until, during / for / while, in time / on time."""
+    b.page(f"""{b.sec("+", "Grammar reference: time words", "")}
+<div class="box" style="margin-top:0"><h4>WHEN? HOW LONG?</h4>Choose the word by the question you are answering.<br>
+<span class="small"><i>I'll call you <b>by</b> six. · I'll be here <b>until</b> six.</i></span></div>
+{_h("1. BY AND UNTIL")}
+{_tbl(["word", "meaning", "example"], [
+    ["<b>by</b>", "at or before this time (one action)", "<i>Reply <b>by</b> Friday.</i>"],
+    ["<b>until / till</b>", "continuing up to this time", "<i>I waited <b>until</b> noon.</i>"],
+    ["<b>not … until</b>", "not before", "<i>She didn't call <b>until</b> Monday.</i>"],
+    ["<b>by the time</b>", "+ clause", "<i><b>By the time</b> we arrived, it had closed.</i>"]], "7.9pt")}
+{_h("2. FOR, DURING AND WHILE")}
+{_tbl(["word", "followed by", "example"], [
+    ["<b>for</b> (how long)", "a length of time", "<i>We queued <b>for</b> an hour.</i>"],
+    ["<b>during</b> (when)", "a noun", "<i>He fell asleep <b>during</b> the film.</i>"],
+    ["<b>while</b> (when)", "subject + verb, or -ing", "<i><b>While</b> we waited, we talked.</i>"]], "7.9pt")}
+{_h("3. IN TIME AND ON TIME")}
+{_tbl(["expression", "meaning", "example"], [
+    ["<b>on time</b>", "at the planned time; punctual", "<i>The train left <b>on time</b>.</i>"],
+    ["<b>in time</b> (for / to)", "early enough", "<i>We got there <b>in time</b> to eat.</i>"],
+    ["<b>just in time</b>", "almost too late", "<i>You're <b>just in time</b>.</i>"]], "7.9pt")}
+{_dont([("Send it until Monday.", "Send it <b>by</b> Monday."), ("I waited during two hours.", "I waited <b>for</b> two hours."), ("During I was there, it rained.", "<b>While</b> I was there, it rained."), ("The bus is never in time.", "The bus is never <b>on time</b>.")])}""",
+    28, """<p>Draw a timeline: a single point before a deadline (<i>by</i>) and a line up to a point (<i>until</i>). Ask the student for one true sentence with each word. <i>For</i> is usually weak: /fə/. Practice with track 15.2.</p>""")
