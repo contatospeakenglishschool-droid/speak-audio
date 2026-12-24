@@ -1,0 +1,10 @@
+{
+ "material": "speak-essenziell",
+ "characters": {"Rafael": "de-DE-Chirp3-HD-Iapetus", "Lena": "de-DE-Chirp3-HD-Achernar", "Aylin": "de-DE-Chirp3-HD-Kore", "Mann": "de-DE-Chirp3-HD-Charon", "Narrator": "de-DE-Chirp3-HD-Aoede"},
+ "pauses": {"15.2": 2500, "15.3": 3000},
+ "units": {"de-a1-einheit-15": {
+  "15.1 Dialog": "Narrator: Dialog eins. Am Bahnhof.\nRafael: Entschuldigung, wo ist das Museum?\nMann: Gehen Sie geradeaus und dann links. Das Museum ist neben dem Park.\nRafael: Vielen Dank!\nNarrator: Dialog zwei. Am Telefon.\nLena: Rafael, wo bist du?\nRafael: Ich bin vor dem Museum. Und du?\nLena: Ich bin im Supermarkt, neben der Apotheke.\nRafael: Und wo ist die Kirche?\nLena: Die Kirche ist hinter dem Museum.\nNarrator: Dialog drei. Im Café.\nRafael: Aylin, wo ist die Apotheke?\nAylin: Zwischen der Bank und dem Supermarkt.\nRafael: Und die Bäckerei am Bahnhof?\nAylin: Die ist beim Bahnhof, rechts. Aber mein Brot ist besser!",
+  "15.2 Wiederhole Orte": "Narrator: die Apotheke\nNarrator: die Bäckerei\nNarrator: der Bahnhof\nNarrator: die Bank\nNarrator: die Kirche\nNarrator: das Museum\nNarrator: der Park\nNarrator: der Supermarkt",
+  "15.3 Wiederhole Sätze": "Narrator: Entschuldigung, wo ist das Museum?\nNarrator: Gehen Sie geradeaus.\nNarrator: Dann links. Dann rechts.\nNarrator: Ich bin im Park.\nNarrator: Die Apotheke ist neben der Bank.\nNarrator: Die Kirche ist hinter dem Museum.\nNarrator: Ich bin beim Bahnhof."
+ }}
+}
