@@ -2970,3 +2970,24 @@ def emphatic_do(b):
     ["strong feeling", "<i>I <b>do</b> love this street.</i>"]], "7.9pt")}
 {_dont([("I did saw it.", "I <b>did see</b> it."), ("He does works hard.", "He <b>does work</b> hard."), ("I do can swim.", "I <b>CAN</b> swim."), ("Did come in!", "<b>Do</b> come in!")])}""",
     28, """<p>Make a false statement about the student (<i>You never study</i>) and let them correct it with stress. Practice with track 18.2.</p>""")
+
+
+def advanced_comparisons(b):
+    """B2 Unit 19: advanced comparisons (modifiers, nowhere near, nothing like, the..., the...)."""
+    b.page(f"""{b.sec("+", "Grammar reference: advanced comparisons", "")}
+<div class="box" style="margin-top:0"><h4>HOW BIG IS THE DIFFERENCE?</h4>Add a word before the comparison to show its size.<br>
+<span class="small"><i>It's quieter. → It's <b>considerably</b> quieter.</i></span></div>
+{_h("1. BIG AND SMALL DIFFERENCES")}
+{_tbl(["difference", "words", "example"], [
+    ["big", "<b>far, much, considerably, a great deal</b>", "<i>It's <b>a great deal</b> bigger.</i>"],
+    ["small", "<b>slightly, a little, a bit</b>", "<i>It's <b>slightly</b> colder.</i>"],
+    ["big (not equal)", "<b>nowhere near as … as</b>", "<i>It's <b>nowhere near as</b> big <b>as</b> that.</i>"],
+    ["completely different", "<b>nothing like</b> (+ noun)", "<i>It's <b>nothing like</b> home.</i>"],
+    ["equal", "<b>every bit as … as</b>", "<i><b>Every bit as</b> good <b>as</b> hers.</i>"]], "7.9pt")}
+{_h("2. OTHER PATTERNS")}
+{_tbl(["pattern", "example"], [
+    ["<b>by far</b> + superlative", "<i><b>By far the</b> best.</i>"],
+    ["<b>twice / three times as … as</b>", "<i><b>Twice as</b> big <b>as</b> mine.</i>"],
+    ["<b>the</b> + comparative, <b>the</b> + comparative", "<i><b>The more</b>, <b>the better</b>.</i>"]], "7.9pt")}
+{_dont([("It's more cheaper.", "It's <b>much cheaper</b>."), ("It's very bigger.", "It's <b>much bigger</b>."), ("The more I read, more I learn.", "The more I read, <b>the</b> more I learn."), ("nowhere near as big than", "nowhere near as big <b>as</b>")])}""",
+    28, """<p>Give two things and ask the student to compare them three times, with a bigger or smaller difference each time. Practice with track 19.2.</p>""")

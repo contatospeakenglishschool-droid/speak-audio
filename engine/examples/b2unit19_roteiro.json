@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-19": {
+   "19.1 Nothing like home": "Danny: Nothing like home. Gap Year Diaries, by Danny.\nDanny: We've been in the flat for a month now, so I can give you a fair comparison. The flat is considerably quieter than the hostel. It's also nowhere near as interesting. At the hostel, there was always somebody frying something or arguing about football. Here, the most exciting sound is the fridge.\nDanny: Let's start with the good news. Neide came, as Mrs. Lima said she would, and fixed almost everything. The shower is now a great deal hotter than the one at the hostel. My bedroom is twice as big as my old one, and there's far more storage than I need. I own two pairs of sneakers and eleven empty shelves.\nDanny: Money is another matter. Living on our own is much more expensive than we expected. Electricity alone costs nearly as much as my phone, my metro card and my haircuts put together. Bruno has started turning off lights with the enthusiasm of a new convert. The more bills arrive, the more careful he gets.\nDanny: The food is where the difference is greatest. My cooking is nothing like Mrs. Lima's. I followed her bean recipe exactly, and the result was by far the worst thing I have ever eaten. Bruno said it was slightly better than hunger. He didn't finish it.\nDanny: Is it better, then? I'm not sure that's the right question. The flat feels more like a place where we sleep than a home, at least for now. But every week it becomes a little more ours. There's a plant by the window, a photo on the wall and a very ugly armchair that we found together. It was far cheaper than a new one, and it's much more comfortable than it looks. Last night we both fell asleep before the film had even started.\nDanny: And the hostel? We still go for lunch on Sundays, and on Tuesdays, and quite often on Fridays. Mrs. Lima says we are around rather more than when we lived there. She pretends to complain, but she sounds considerably happier than she did on the day we left. She also buys exactly the same amount of rice as before.\nBruno: The beans weren't slightly better than hunger. I was being much too kind.\nMrs. Lima: The armchair is every bit as ugly as he says. I've seen it.\nFernanda: I've moved into Danny's old room. It's nowhere near as small as he made it sound.",
+   "19.2 Repeat: advanced comparisons": "Narrator: It's nowhere near as interesting.\nNarrator: It's considerably quieter.\nNarrator: It's nothing like hers.\nNarrator: It's twice as big as my old one.\nNarrator: It's by far the worst.\nNarrator: The more I cook, the better I get."
+  }
+ },
+ "images": {
+  "b2-unit-19": {
+   "A": "cozy living room",
+   "C": "old armchair",
+   "D": "busy family kitchen cooking together",
+   "E": "quiet minimalist apartment room"
+  }
+ }
+}
