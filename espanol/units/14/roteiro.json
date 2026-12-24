@@ -1,0 +1,24 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "14.2": 2500,
+  "14.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-14": {
+   "14.1 Diálogo": "Narradora: Diálogo uno.\nLucía: Pedro, mañana llega el señor Ramírez, de Bogotá.\nPedro: ¿Cómo es?\nLucía: Es alto y moreno. Tiene barba y lleva lentes.\nPedro: ¿Es serio?\nLucía: No, es muy simpático.\nNarradora: Diálogo dos.\nDoña Carmen: Pedro, ¿cómo es su hermana?\nPedro: Es baja y tiene el pelo largo y rizado.\nDoña Carmen: ¿Y los ojos?\nPedro: Tiene los ojos verdes. Es muy divertida.\nNarradora: Diálogo tres.\nSofía: Pedro, ¿quién es esa chica?\nPedro: ¿Cuál?\nSofía: La chica rubia. Lleva un vestido rojo.\nPedro: Es Elena, una amiga de Lucía.\nSofía: ¿Y cómo es?\nPedro: Es un poco tímida, pero muy amable.",
+   "14.2 Repite palabras": "Narradora: los lentes\nNarradora: la barba\nNarradora: la sonrisa\nNarradora: el pelo corto\nNarradora: las canas\nNarradora: el pelo rizado\nNarradora: el bigote\nNarradora: el pelo largo\nNarradora: alto, bajo\nNarradora: moreno, rubio\nNarradora: simpático, serio, tímido, divertido, amable",
+   "14.3 Repite frases": "Narradora: ¿Cómo es?\nNarradora: Es alto y moreno.\nNarradora: Tiene barba.\nNarradora: Lleva lentes.\nNarradora: Tiene el pelo largo y rizado.\nNarradora: Es muy simpática."
+  }
+ },
+ "images": {
+  "es-a1-unidad-14": {}
+ }
+}
