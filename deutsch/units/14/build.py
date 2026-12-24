@@ -20,7 +20,7 @@ SCRIPT = [("Erzählerin", "Dialog eins. Im Büro."), ("Lena", "Rafael, bist du i
 S142 = BANK
 S143 = ["Wohin bist du gefahren?", "Ich bin nach Italien gefahren.", "Ich bin nach Brasilien geflogen.", "Bist du im Hotel geblieben?", "Ich bin viel gewandert.", "Ich bin zum Strand gegangen.", "Im Juli, im August, im Sommer."]
 TRIPS = [("Wann?", "im Juli", "im August", "im September"), ("Wohin?", "nach Spanien", "nach Italien", "nach Österreich"),
-         ("Wie?", "mit dem Flugzeug", "mit dem Auto", "mit dem Zug"), ("Wo?", "im Hotel", "im Zelt", "bei Freunden"), ("Was?", "schwimmen: nein · lesen: ja", "zum Strand gehen", "wandern")]
+         ("Wie?", "mit dem Flugzeug", "mit dem Auto", "mit dem Zug"), ("Wo?", "im Hotel", "im Zelt", "bei Freunden"), ("Was?", "ein Buch lesen", "zum Strand gehen", "wandern")]
 
 
 def build(teacher):
