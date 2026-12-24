@@ -1,0 +1,10 @@
+{
+ "material": "speak-essenziell",
+ "characters": {"Rafael": "de-DE-Chirp3-HD-Iapetus", "Lena": "de-DE-Chirp3-HD-Achernar", "Aylin": "de-DE-Chirp3-HD-Kore", "Jonas": "de-DE-Chirp3-HD-Puck", "Narrator": "de-DE-Chirp3-HD-Aoede"},
+ "pauses": {"13.2": 2500, "13.3": 3000},
+ "units": {"de-a1-einheit-13": {
+  "13.1 Dialog": "Narrator: Dialog eins. Am Montag im Büro.\nLena: Rafael, was hast du am Sonntag gemacht?\nRafael: Ich habe lange geschlafen. Dann habe ich gefrühstückt. Und du?\nLena: Ich habe ein Buch gelesen.\nNarrator: Dialog zwei. Im Café.\nAylin: Hast du am Sonntag gekocht?\nRafael: Nein, ich habe nicht gekocht. Ich habe eingekauft.\nAylin: Am Sonntag?\nRafael: Ja, am Bahnhof. Und ich habe mit Mama telefoniert.\nNarrator: Dialog drei. Am Abend.\nJonas: Hallo, Rafael! Was hast du heute gemacht?\nRafael: Ich habe von neun bis fünf gearbeitet. Dann habe ich Deutsch gelernt.\nJonas: Hast du jetzt Zeit?\nRafael: Ja, ab sieben Uhr habe ich Zeit.\nJonas: Super! Ich habe eine Pizza gekauft.",
+  "13.2 Wiederhole Aktivitäten": "Narrator: arbeiten, gearbeitet\nNarrator: einkaufen, eingekauft\nNarrator: frühstücken, gefrühstückt\nNarrator: kochen, gekocht\nNarrator: lernen, gelernt\nNarrator: lesen, gelesen\nNarrator: schlafen, geschlafen\nNarrator: telefonieren, telefoniert",
+  "13.3 Wiederhole Sätze": "Narrator: Was hast du gemacht?\nNarrator: Ich habe gearbeitet.\nNarrator: Ich habe ein Buch gelesen.\nNarrator: Hast du gekocht?\nNarrator: Ich habe nicht gekocht.\nNarrator: Ich habe von neun bis fünf gearbeitet.\nNarrator: Ab sieben Uhr habe ich Zeit."
+ }}
+}
