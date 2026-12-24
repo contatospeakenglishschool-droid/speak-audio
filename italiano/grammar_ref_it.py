@@ -2423,3 +2423,30 @@ def riassumere_b2(b):
 <p class="small" style="margin:.5mm 0"><i>«Venite a settembre!» → Il proprietario invita <b>a venire</b>.</i><br><i>«C'è una piscina?» → Il giornalista chiede <b>se</b> ci sia / c'è una piscina.</i></p></div></div>
 {_dont([("L'articolo parla sobre l'hotel.", "L'articolo parla <b>dell'</b>hotel."), ("Segundo il giornalista…", "<b>Secondo</b> il giornalista…"), ("Secondo l'autore che il bar è bello.", "Secondo l'autore, il bar è bello."), ("La apertura.", "<b>L'</b>apertura.")])}""",
     28, """<p>Resumir em italiano: verbo → substantivo (<i>aprire → l'apertura</i>), 3ª pessoa, presente, sem opinião pessoal. Erros típicos: <s>parla sobre</s> → <i>parla di</i>; <i>secondo</i> já introduz a opinião, sem <i>che</i>; <i>il restauro</i> (e não "a restauração"; <i>la ristorazione</i> é o setor de restaurantes).</p>""")
+
+
+def pronominali_b2(b):
+    """B2 Indipendenza 31: verbi pronominali idiomatici (farcela, mettercela, cavarsela, prendersela, farla franca, saperla lunga...)."""
+    verbi = [("farcela", "riuscire", "<i><b>Ce l'ho fatta</b>! · Non <b>ce la faccio</b> più.</i>"),
+             ("mettercela tutta", "impegnarsi al massimo", "<i>Giulia <b>ce l'ha messa tutta</b>.</i>"),
+             ("cavarsela", "arrangiarsi, riuscire abbastanza bene", "<i>In cucina <b>me la cavo</b>.</i>"),
+             ("prendersela (con)", "offendersi, arrabbiarsi", "<i>Il capo <b>se la prenderà</b> con me.</i>"),
+             ("prendersela comoda", "fare con calma", "<i>Finora <b>me la sono presa comoda</b>.</i>"),
+             ("sentirsela (di)", "avere il coraggio, la voglia", "<i><b>Te la senti</b> di stare da solo?</i>"),
+             ("farla franca", "non essere scoperto o punito", "<i>Pensava di <b>farla franca</b>.</i>"),
+             ("saperla lunga", "avere molta esperienza, essere furbo", "<i>Giulia <b>la sa lunga</b>.</i>"),
+             ("smetterla (di)", "finire di fare una cosa fastidiosa", "<i><b>Smettila</b> di lamentarti!</i>"),
+             ("farne a meno", "vivere senza", "<i><b>Ne farei</b> volentieri <b>a meno</b>.</i>")]
+    forme = [("presente", "<i>ce la faccio, ce la fai, ce la fa…</i>", "<i>me la cavo, te la cavi, se la cava…</i>"),
+             ("passato prossimo", "<i>ce l'<b>ho</b> fatt<b>a</b></i> (avere)", "<i>me la <b>sono</b> cavat<b>a</b></i> (essere)"),
+             ("con modale", "<i>ce la posso fare / posso farcela</i>", "<i>me la devo cavare / devo cavarmela</i>"),
+             ("imperativo", "<i>mettiamocela tutta!</i>", "<i>non te la prendere / non prendertela</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: i verbi pronominali idiomatici", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Sono verbi che si usano sempre con uno o due pronomi (<i>-la, -cela, -sela, -ne</i>). Il pronome non indica una cosa precisa, ma <b>cambia il significato</b> del verbo: <i>fare</i> ≠ <i>farcela</i>. Si usano molto nella lingua parlata.</div>
+{_h("1. I PIÙ COMUNI")}
+{_tbl(["verbo", "significato", "esempio"], verbi, "7.2pt", ["36mm", "54mm", None])}
+{_h("2. LE FORME")}
+{_tbl(["tempo", "farcela", "cavarsela"], forme, "7.2pt", ["32mm", "64mm", None])}
+<p class="small" style="margin:.8mm 0">Il participio concorda con <b>la</b> (femminile singolare), anche se chi parla è un uomo: <i>Marco ce l'ha fatt<b>a</b></i>. Senza pronome riflessivo si usa <b>avere</b> (<i>l'ha fatta franca</i>).</p>
+{_dont([("Ce l'ho fatto!", "Ce l'ho fatt<b>a</b>!"), ("Si ha preso comoda.", "<b>Se l'è presa</b> comoda."), ("Me cavo bene.", "<b>Me la</b> cavo bene."), ("Non te la prendi!", "Non <b>te la prendere</b>!")])}""",
+    31, """<p>Traduções úteis: <i>farcela</i> = conseguir, dar conta; <i>cavarsela</i> = se virar; <i>prendersela</i> = ficar chateado; <i>farla franca</i> = sair impune; <i>saperla lunga</i> = ser vivido, esperto. O erro mais comum é esquecer o <b>-a</b> no particípio e um dos pronomes.</p>""")

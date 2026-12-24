@@ -1,0 +1,26 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Giulia": "it-IT-Chirp3-HD-Leda"
+ },
+ "pauses": {
+  "31.2": 3000
+ },
+ "images": {
+  "it-b2-unita-31": {
+   "A": "architect working drawing desk",
+   "B": "italian bar counter espresso",
+   "C": "empty office room for rent",
+   "D": "climber reaching mountain summit"
+  }
+ },
+ "units": {
+  "it-b2-unita-31": {
+   "31.1 Uno studio tutto mio": "Narrator: Lunedì 13 novembre, pausa pranzo al Bar Giulia. Marco ha chiesto a Júlia di parlare.\nJúlia: Allora, che cos'è questo segreto?\nMarco: Non dirlo in studio: voglio mettermi in proprio. Uno studio mio.\nJúlia: Accidenti! E da quanto ci pensi?\nMarco: Da un anno. Finora me la sono presa comoda, ma dopo l'hotel ho capito che è il momento.\nGiulia: Scusate se mi intrometto. Mettersi in proprio? Io ne so qualcosa.\nMarco: Tu la sai lunga, Giulia. Qualche consiglio?\nGiulia: Quando ho aperto il bar, non avevo né soldi né clienti. Ce l'ho messa tutta e, piano piano, ce l'ho fatta.\nJúlia: E i soldi per cominciare?\nMarco: Ho dei risparmi. Per sei mesi me la cavo anche senza stipendio.\nGiulia: Solo sei mesi? Guarda che i clienti pagano quando vogliono loro.\nMarco: Il dottor Galli mi ha già parlato di un secondo palazzo.\nJúlia: Galli è un cliente dello studio, Marco. Il capo se la prenderà.\nMarco: Se glielo porto via di nascosto, sì. Per questo voglio parlare con il capo prima di tutto.\nGiulia: Bravo. Qualcuno fa le cose di nascosto e pensa di farla franca. Poi in città si viene a sapere tutto.\nJúlia: E te la senti di stare da solo? Tasse, contratti, telefonate...\nMarco: Della burocrazia farei volentieri a meno, te lo confesso.\nGiulia: Trovati un buon commercialista e smettila di voler fare tutto da solo.\nMarco: Infatti da solo non voglio stare.\nJúlia: Perché mi guardi così?\nMarco: Ne parliamo un'altra volta, con calma.\nJúlia: Eh no, adesso me lo dici!\nMarco: Dammi una settimana. Voglio fare bene i conti.\nGiulia: Va bene. Intanto il conto di oggi lo paga il futuro capo.",
+   "31.2 Ripeti": "Narrator: Voglio mettermi in proprio.\nNarrator: Ce l'ho messa tutta.\nNarrator: Alla fine ce l'ho fatta.\nNarrator: Me la sono presa comoda.\nNarrator: Non te la prendere!\nNarrator: Giulia la sa lunga."
+  }
+ }
+}
