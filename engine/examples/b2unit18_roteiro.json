@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-18": {
+   "18.1 Water everywhere": "Danny: Bruno, there's water all over the kitchen floor.\nBruno: I know. I did notice.\nDanny: You noticed, and you're sitting on the sofa?\nBruno: I'm sitting on the sofa because it's the only dry place. The pipe under the sink is leaking.\nDanny: We've only had the keys for eight days. Did you call Neide?\nBruno: I did call her! Twice. She isn't answering.\nDanny: And the shower? You said you'd look at it.\nBruno: I did look at it. It's still cold.\nDanny: Looking at it doesn't count.\nMrs. Lima: Hello? The door was open. Oh, you two do live like this.\nDanny: We don't usually. It's been a difficult morning.\nMrs. Lima: Have you turned off the water?\nBruno: I wanted to, but I don't know where the valve is.\nMrs. Lima: It's behind the washing machine. Neide does tell people. You just don't listen.\nDanny: She did say something about a washing machine.\nBruno: So you did hear it, and you didn't write it down?\nDanny: I was looking at the window at the time. It doesn't close, by the way.\nMrs. Lima: Right. Water off. Bucket here. Now, what else is broken?\nBruno: The fridge makes a noise, one light flickers and the toilet keeps running.\nMrs. Lima: Make a list, with photos, and send it to Neide today. She is a fair person. She will fix it if you ask properly.\nDanny: I do have a list. It has colors.\nMrs. Lima: For once, that is useful. And come for lunch. You can't cook in a lake.\nBruno: See, Danny? I did say we should stay close.",
+   "18.2 Repeat: emphatic do, does, did": "Narrator: I did call her!\nNarrator: You do live like this.\nNarrator: She does tell people.\nNarrator: I did look at it.\nNarrator: We don't usually, but today we do.\nNarrator: You did hear it!"
+  }
+ },
+ "images": {
+  "b2-unit-18": {
+   "A": "plumber fixing sink",
+   "B": "water leak under sink bucket",
+   "C": "toolbox tools",
+   "D": "man repairing washing machine",
+   "E": "messy kitchen dirty dishes"
+  }
+ }
+}

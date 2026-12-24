@@ -2950,3 +2950,23 @@ def relative_adverbs_reduced(b):
 <p class="small" style="margin:.8mm 0">After <b>the</b> + time or reason, <i>when</i> and <i>why</i> are often left out: <i>the day we moved, the reason we stayed.</i></p>
 {_dont([("the city where I live in", "the city <b>where I live</b>"), ("the reason because he left", "the reason <b>why</b> he left"), ("the man is standing there is…", "the man <b>standing</b> there is…"), ("a flat locating downtown", "a flat <b>located</b> downtown")])}""",
     28, """<p>Say a full clause and ask the student to cut it. Point out the choice between <i>-ing</i> (active) and past participle (passive). Practice with track 17.2.</p>""")
+
+
+def emphatic_do(b):
+    """B2 Unit 18: emphatic do / does / did and auxiliary emphasis."""
+    b.page(f"""{b.sec("+", "Grammar reference: emphatic do, does, did", "")}
+<div class="box" style="margin-top:0"><h4>ADDING FORCE</h4>Use <b>do, does, did</b> + base verb in a positive sentence to insist, contradict or show feeling. Stress it.<br>
+<span class="small"><i>You didn't call. → I <b>DID</b> call!</i></span></div>
+{_h("1. FORM")}
+{_tbl(["tense", "form", "example"], [
+    ["present", "<b>do / does</b> + base verb", "<i>She <b>does</b> know.</i>"],
+    ["past", "<b>did</b> + base verb", "<i>I <b>did</b> lock it.</i>"],
+    ["imperative (warm)", "<b>do</b> + base verb", "<i><b>Do</b> come in!</i>"],
+    ["be, have got, modals", "stress the auxiliary itself", "<i>I <b>AM</b> listening. · We <b>HAVE</b> paid.</i>"]], "7.9pt")}
+{_h("2. WHY WE USE IT")}
+{_tbl(["use", "example"], [
+    ["contradict", "<i>\"You don't care.\" \"I <b>do</b> care.\"</i>"],
+    ["contrast", "<i>I can't cook, but I <b>do</b> wash up.</i>"],
+    ["strong feeling", "<i>I <b>do</b> love this street.</i>"]], "7.9pt")}
+{_dont([("I did saw it.", "I <b>did see</b> it."), ("He does works hard.", "He <b>does work</b> hard."), ("I do can swim.", "I <b>CAN</b> swim."), ("Did come in!", "<b>Do</b> come in!")])}""",
+    28, """<p>Make a false statement about the student (<i>You never study</i>) and let them correct it with stress. Practice with track 18.2.</p>""")
