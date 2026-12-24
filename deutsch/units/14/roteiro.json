@@ -1,0 +1,10 @@
+{
+ "material": "speak-essenziell",
+ "characters": {"Rafael": "de-DE-Chirp3-HD-Iapetus", "Lena": "de-DE-Chirp3-HD-Achernar", "Aylin": "de-DE-Chirp3-HD-Kore", "Jonas": "de-DE-Chirp3-HD-Puck", "Narrator": "de-DE-Chirp3-HD-Aoede"},
+ "pauses": {"14.2": 2500, "14.3": 3000},
+ "units": {"de-a1-einheit-14": {
+  "14.1 Dialog": "Narrator: Dialog eins. Im Büro.\nLena: Rafael, bist du im Januar nach Brasilien geflogen?\nRafael: Ja, ich bin nach Curitiba geflogen. In Brasilien ist im Januar Sommer! Und du?\nLena: Ich bin im Juli nach Spanien geflogen.\nNarrator: Dialog zwei. Im Café.\nRafael: Aylin, wohin bist du im August gefahren?\nAylin: Ich bin nach Italien gefahren. Ich bin jeden Tag zum Strand gegangen.\nRafael: Bist du im Hotel geblieben?\nAylin: Nein, ich habe im Zelt geschlafen!\nNarrator: Dialog drei. Im Treppenhaus.\nJonas: Ich bin im September nach Österreich gefahren.\nRafael: Nach Wien?\nJonas: Ja, nach Wien. Und dann in die Berge. Ich bin viel gewandert.\nRafael: Super!",
+  "14.2 Wiederhole Reisewörter": "Narrator: die Berge\nNarrator: der Flughafen\nNarrator: das Hotel\nNarrator: der Koffer\nNarrator: das Meer\nNarrator: der See\nNarrator: der Strand\nNarrator: das Zelt",
+  "14.3 Wiederhole Sätze": "Narrator: Wohin bist du gefahren?\nNarrator: Ich bin nach Italien gefahren.\nNarrator: Ich bin nach Brasilien geflogen.\nNarrator: Bist du im Hotel geblieben?\nNarrator: Ich bin viel gewandert.\nNarrator: Ich bin zum Strand gegangen.\nNarrator: Im Juli, im August, im Sommer."
+ }}
+}
