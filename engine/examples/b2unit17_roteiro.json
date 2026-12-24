@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-17": {
+   "17.1 The house where it started": "Danny: The house where it started. Gap Year Diaries, by Danny.\nDanny: Neide called on the twenty-ninth. We've got the flat! We pick up the keys at the beginning of next month. Bruno celebrated by eating two lunches. I celebrated by asking Mrs. Lima a question I had never thought of asking: how did she get this house?\nDanny: She sat down, which she rarely does before three o'clock. \u201cI was twenty-eight,\u201d she said. \u201cWe were living in one room behind a bakery, where the smell of bread woke us at four.\u201d She and her husband had spent six years saving for a down payment. The reason why they chose this street was simple: it was the only one they could afford.\nDanny: The house standing here today is not the house they bought. The building advertised in the newspaper had a broken roof, no working shower and a family of pigeons living in the kitchen. The man selling it called it \u201cfull of character\u201d. Her husband wanted to run away. Mrs. Lima, holding the advertisement in one hand, made an offer.\nDanny: The bank was the difficult part. In those days there was a system whereby you had to bring two people willing to guarantee your loan. Her sister agreed at once. The second person was the baker, who said yes on the condition that they went on buying his bread. They still buy it.\nDanny: For the first ten years, they rented out three rooms to pay the mortgage. Students arriving late were given soup. Students unable to pay were given soup and a broom. That is how the hostel began, although nobody called it a hostel then. \u201cIt was just the house where there was always somebody in the kitchen,\u201d she said.\nDanny: I asked whether there had been a moment when she wanted to give up. She thought about it. \u201cThe winter when my husband was ill,\u201d she said, and then she got up to check the rice. I didn't ask anything else. We're only moving two streets away, but I suddenly understood why she keeps asking what time we'll come for lunch.\nBruno: It was one and a half lunches. The second plate was small.\nMrs. Lima: You forgot to say that the pigeons came back twice.\nFernanda: Is Danny's room going to be free next month? Asking for a friend who snores very quietly.",
+   "17.2 Repeat: relative adverbs and reduced relatives": "Narrator: That's the room where we lived.\nNarrator: It was the year when we bought it.\nNarrator: That's the reason why we stayed.\nNarrator: The man selling it was smiling.\nNarrator: The house built by my grandfather.\nNarrator: A system whereby you pay monthly."
+  }
+ },
+ "images": {
+  "b2-unit-17": {
+   "A": "house keys hand",
+   "B": "old colorful house facade",
+   "C": "house for sale sign",
+   "D": "young couple painting room renovation",
+   "E": "modern apartment building balconies"
+  }
+ }
+}

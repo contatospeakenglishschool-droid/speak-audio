@@ -2928,3 +2928,25 @@ def inverted_conditionals(b):
     ["<b>otherwise</b>", "if not", "<i>Save now; <b>otherwise</b> you'll borrow.</i>"]], "7.9pt")}
 {_dont([("If had I known, I'd go.", "<b>Had I known</b>, I'd have gone."), ("Hadn't we saved…", "<b>Had we not</b> saved…"), ("Unless you don't ask.", "<b>Unless</b> you ask."), ("Provided you will pay.", "<b>Provided</b> you pay.")])}""",
     28, """<p>Start from a normal <i>if</i> sentence and ask the student to move the auxiliary. Spoken English prefers <i>if</i>; inversion is common in formal emails and notices. Practice with track 16.2.</p>""")
+
+
+def relative_adverbs_reduced(b):
+    """B2 Unit 17: relative adverbs (where, when, why, whereby) and reduced relative clauses."""
+    b.page(f"""{b.sec("+", "Grammar reference: relative adverbs and reduced relatives", "")}
+<div class="box" style="margin-top:0"><h4>SAY MORE IN ONE SENTENCE</h4>A relative clause describes a noun. Sometimes we can make it shorter.<br>
+<span class="small"><i>the man <b>who is selling</b> it → the man <b>selling</b> it</i></span></div>
+{_h("1. RELATIVE ADVERBS")}
+{_tbl(["word", "for", "example"], [
+    ["<b>where</b>", "places", "<i>the room <b>where</b> we slept</i>"],
+    ["<b>when</b>", "times", "<i>the year <b>when</b> we moved</i>"],
+    ["<b>why</b>", "after <b>reason</b>", "<i>the reason <b>why</b> we stayed</i>"],
+    ["<b>whereby</b> (formal)", "a system or agreement: by which", "<i>a plan <b>whereby</b> you pay monthly</i>"]], "7.9pt")}
+{_h("2. REDUCED RELATIVES")}
+{_tbl(["full clause", "reduced", "example"], [
+    ["who / which + active verb", "<b>-ing</b>", "<i>students <b>arriving</b> late</i>"],
+    ["which + be + participle", "<b>past participle</b>", "<i>the house <b>advertised</b> online</i>"],
+    ["who + be + adjective", "<b>adjective</b>", "<i>tenants <b>unable</b> to pay</i>"],
+    ["who + be + place", "<b>preposition</b>", "<i>the woman <b>at</b> the door</i>"]], "7.9pt")}
+<p class="small" style="margin:.8mm 0">After <b>the</b> + time or reason, <i>when</i> and <i>why</i> are often left out: <i>the day we moved, the reason we stayed.</i></p>
+{_dont([("the city where I live in", "the city <b>where I live</b>"), ("the reason because he left", "the reason <b>why</b> he left"), ("the man is standing there is…", "the man <b>standing</b> there is…"), ("a flat locating downtown", "a flat <b>located</b> downtown")])}""",
+    28, """<p>Say a full clause and ask the student to cut it. Point out the choice between <i>-ing</i> (active) and past participle (passive). Practice with track 17.2.</p>""")
