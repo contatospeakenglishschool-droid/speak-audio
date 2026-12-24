@@ -1,0 +1,10 @@
+{
+ "material": "speak-essenziell",
+ "characters": {"Rafael": "de-DE-Chirp3-HD-Iapetus", "Aylin": "de-DE-Chirp3-HD-Kore", "Jonas": "de-DE-Chirp3-HD-Puck", "Herr Schneider": "de-DE-Studio-B", "Narrator": "de-DE-Chirp3-HD-Aoede"},
+ "pauses": {"16.2": 2500, "16.3": 3000},
+ "units": {"de-a1-einheit-16": {
+  "16.1 Dialog": "Narrator: Dialog eins. Im Café.\nAylin: Rafael, ich suche eine Wohnung.\nRafael: Herr Schneider hat eine Wohnung. Seine Wohnung ist hier in Altona.\nAylin: Super!\nNarrator: Dialog zwei. In der Wohnung.\nHerr Schneider: Guten Tag! Hier ist die Küche. Und hier ist das Wohnzimmer.\nAylin: Hat die Wohnung einen Balkon?\nHerr Schneider: Ja. Und das Haus hat einen Garten.\nAylin: Was kostet die Wohnung?\nHerr Schneider: 800 Euro im Monat.\nNarrator: Dialog drei. Im Treppenhaus.\nJonas: Wer ist das?\nRafael: Das ist Aylin. Das ist jetzt ihre Wohnung.\nJonas: Und das Fahrrad?\nRafael: Das ist Aylins Fahrrad.\nJonas: Und der Garten?\nRafael: Das ist sein Garten. Der Garten von Herrn Schneider.",
+  "16.2 Wiederhole Wohnung": "Narrator: das Bad\nNarrator: der Balkon\nNarrator: der Garten\nNarrator: das Haus\nNarrator: die Küche\nNarrator: das Schlafzimmer\nNarrator: die Tür\nNarrator: das Wohnzimmer",
+  "16.3 Wiederhole Sätze": "Narrator: Ich suche eine Wohnung.\nNarrator: Die Wohnung hat einen Balkon.\nNarrator: Was kostet die Wohnung?\nNarrator: Das ist seine Küche.\nNarrator: Das ist ihr Zimmer.\nNarrator: Das ist Aylins Fahrrad."
+ }}
+}
