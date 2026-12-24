@@ -1,0 +1,22 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Chiara": "it-IT-Chirp3-HD-Achernar"
+ },
+ "pauses": {
+  "R3.2": 5500
+ },
+ "units": {
+  "it-b2-ripasso-3": {
+   "R3.1 Conversazione": "Narrator: Sabato 11 novembre, San Martino. In cucina da Júlia c'è profumo di castagne. Ci sono Bruno, Chiara, Davide e la Signora Rossi.\nSignora Rossi: Attenti, scottano! In Toscana le fanno bollite, ma in Emilia si fanno arrosto.\nDavide: Ne ho già mangiate dieci. Sono le migliori che io abbia mai assaggiato.\nChiara: Dieci? Hai le dita nere! Te ne servono due paia, di mani.\nJúlia: Bruno, allora? Hai una faccia strana.\nBruno: Ho una notizia. L'archivio ha risposto ieri. Sei la prima a saperlo, dopo Chiara.\nJúlia: E quindi? Parti o resti?\nBruno: Tutti e due. La mia proposta è stata accettata: sei mesi a Belo Horizonte, da gennaio a giugno.\nDavide: Senza alcun dubbio, la scelta migliore. E la magistrale?\nBruno: La comincio a settembre. Non solo la professoressa è d'accordo, ma vuole anche leggere i documenti che troverò.\nChiara: Io all'inizio non volevo né sentirne parlare né pensarci. Adesso ci sto, a patto che mi chiami ogni sera.\nSignora Rossi: E a Natale? Sia che parta, sia che resti, a Natale si mangia insieme.\nBruno: A Natale sono qui. Qualunque cosa succeda.\nJúlia: Mamma e papà saranno felicissimi. Avrai anche la stanza gratis!\nDavide: E il vino novello? Ne ho portate due bottiglie. E stavolta ho anche il cavatappi.\nChiara: Incredibile. In sintesi: Bruno parte, Davide ha il cavatappi, e io vado in Brasile a luglio.\nJúlia: A luglio? Questa è la vera notizia della serata!",
+   "R3.2 Dettato": "Narrator: Ascolta e scrivi le frasi.\nNarrator: Uno. Quest'estate andiamo in Sicilia e alle isole Eolie.\nNarrator: Due. Dopo la camminata mi fanno male le ginocchia e le braccia.\nNarrator: Tre. Di lasagne ce ne sono per tutti.\nNarrator: Quattro. Va bene tutto, tranne il venerdì sera.\nNarrator: Cinque. È senza alcun dubbio la candidata migliore.\nNarrator: Sei. L'albergo è stato inaugurato alla fine di settembre.\nNarrator: Sette. Sei il primo a saperlo.\nNarrator: Otto. Non ho né il tempo né la voglia di discutere.\nNarrator: Nove. In sintesi, l'apertura è stata un successo.",
+   "R3.3 Dialoghi": "Narrator: Dialogo uno. Allo studio.\nMarco: Júlia, Galli vuole aprire un altro albergo, in Toscana o nelle Marche.\nJúlia: Bello! Qualunque proposta faccia, la ascoltiamo.\nMarco: Il preventivo deve essere firmato entro venerdì.\nJúlia: Allora ne parliamo oggi, senza alcun rinvio.\nNarrator: Dialogo due. Davanti alla stazione.\nChiara: Hai comprato i biglietti?\nBruno: Sì, ne ho comprati due: andata e ritorno.\nChiara: E io sono sempre l'ultima a saperlo!\nBruno: Non voglio né litigare né vederti triste."
+  }
+ }
+}
