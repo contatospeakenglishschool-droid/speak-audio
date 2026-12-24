@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Madame Lefèvre": "fr-FR-Studio-A",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "14.2": 2500,
+  "14.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-14": {
+   "14.1 Dialogue": "Narratrice: Dialogue un. Chez Madame Lefèvre.\nMadame Lefèvre: C'est votre famille, Camila ?\nCamila: Oui ! C'est ma mère, Ana. Elle est professeure.\nMadame Lefèvre: Et là, c'est votre père ?\nCamila: Oui, c'est mon père, Paulo. Il est très sympa. Et voici mes grands-parents.\nNarratrice: Dialogue deux. Au bureau.\nCamila: Thomas, c'est qui ? C'est ton frère ?\nThomas: Oui, c'est mon frère, Julien. Il travaille à la S N C F.\nCamila: Il habite à Lyon ?\nThomas: Non, il habite à Paris avec sa femme.\nNarratrice: Dialogue trois. Dans l'immeuble.\nCamila: Hugo, tu as des frères et sœurs ?\nHugo: J'ai une sœur, Léa. C'est une étudiante. Elle est grande et blonde.\nCamila: Moi, j'ai un frère, Rafael. Il est grand et brun.\nHugo: Et tes parents, ils habitent à Recife ?\nCamila: Oui, avec mon frère.",
+   "14.2 La famille": "Narratrice: le bébé\nNarratrice: le couple\nNarratrice: la famille\nNarratrice: les frères\nNarratrice: la grand-mère\nNarratrice: le grand-père\nNarratrice: les grands-parents\nNarratrice: les sœurs",
+   "14.3 Les phrases": "Narratrice: C'est ma mère. C'est mon père.\nNarratrice: Ce sont mes parents.\nNarratrice: son frère... sa sœur... ses parents\nNarratrice: C'est une étudiante. Elle est grande.\nNarratrice: Il est grand et brun.\nNarratrice: Tu as des frères et sœurs ?"
+  }
+ },
+ "images": {
+  "fr-a1-unite-14": {
+   "A": "grandfather portrait old man glasses",
+   "B": "family parents children portrait",
+   "C": "grandparents elderly couple",
+   "D": "baby face portrait",
+   "E": "two brothers men smiling",
+   "F": "two sisters women hugging",
+   "G": "young couple embracing",
+   "H": "grandmother portrait old woman"
+  }
+ }
+}
