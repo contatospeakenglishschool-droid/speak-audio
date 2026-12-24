@@ -95,8 +95,8 @@ def build(teacher):
     # Seite 3 (explanation first)
     vb = [("der Garten", "sein Garten", "ihr Garten"), ("das Bad", "sein Bad", "ihr Bad"), ("die Küche", "sein<b>e</b> Küche", "ihr<b>e</b> Küche")]
     tv = "".join(f"<tr><td>{n}</td><td>{x}</td><td>{y}</td></tr>" for n, x, y in vb)
-    chk = [("Jonas und", ["sein", "ihr"], "sein", "Fahrrad."), ("Aylin und", ["sein", "ihr"], "ihr", "Café."), ("Rafael: Das ist", ["sein", "seine"], "seine", "Wohnung."),
-           ("Lena: Das ist", ["ihr", "ihre"], "ihr", "Büro."), ("Das ist", ["Aylin's", "Aylins"], "Aylins", "Balkon.")]
+    chk = [("Jonas und", ["sein", "ihr"], "sein", "Fahrrad."), ("Aylin und", ["sein", "ihr"], "ihr", "Café."), ("Jonas hat eine Küche. Das ist", ["sein", "seine"], "seine", "Küche."),
+           ("Lena hat ein Büro. Das ist", ["ihr", "ihre"], "ihr", "Büro."), ("Das ist", ["Aylin's", "Aylins"], "Aylins", "Balkon.")]
     cl = "".join(f'<li>{s} {ch(o, a)} {c}</li>' for s, o, a, c in chk)
     b.page(f"""{sec(3, "Grammatik: sein · ihr · Aylins", "10 Min.")}
 {sub("A", "Lies die Erklärung.", "4 Min.")}
@@ -105,7 +105,7 @@ def build(teacher):
 {sub("B", "Wähle.", "3 Min.")}
 <ol>{cl}</ol>
 {sub("C", "Und du? Denk an einen Freund oder eine Freundin. Schreib.", "3 Min.")}
-<div class="two"><div class="wline">{R("Sein / Ihr")} Name ist</div><div class="wline">{R("Seine / Ihre")} Wohnung ist</div></div>""",
+<div class="two"><div class="wline">Sein / Ihr Name ist</div><div class="wline">Seine / Ihre Wohnung ist</div></div>""",
     32, """<ol><li>A: Mit zwei Gegenständen zeigen: <i>sein Buch, ihr Buch, seine Tasche, ihre Tasche</i>.</li>
 <li>B: Zuerst fragen: <i>Er oder sie?</i> Dann: <i>der, die oder das?</i></li>
 <li>C: In C selbst wählen: <i>Sein</i> oder <i>Ihr</i>.</li></ol>""")
