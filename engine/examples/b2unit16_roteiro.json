@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-16": {
+   "16.1 Can we afford it?": "Danny: Right. If Neide says yes, can we actually afford the flat?\nBruno: Easily. I've got a salary, you've got a salary, and Mrs. Lima gives us lunch.\nMrs. Lima: Should you move out, you'll be paying for that lunch.\nBruno: Ah. That changes the numbers.\nDanny: I've made a budget. Rent, electricity, water, internet, food. Then there's the deposit.\nBruno: What deposit?\nDanny: Three months' rent, in advance.\nBruno: Three months! Had I known that, I wouldn't have bought the new bike.\nDanny: You bought a bike?\nBruno: It was on sale. Were I to sell it, I'd get most of the money back.\nMrs. Lima: Would you get back what you paid?\nBruno: I'd get back what a sensible person would have paid.\nDanny: Supposing the deposit is covered, what about the monthly bills?\nBruno: As long as we don't leave the lights on, we'll be fine.\nDanny: You leave the lights on. You leave the fridge open.\nMrs. Lima: Listen, both of you. Provided you put a little aside every month, you can manage. Otherwise, one broken shower and you're back in my spare room.\nDanny: How much is a little?\nMrs. Lima: Ten percent. My late husband and I always did it. Had we not saved, I could never have opened this hostel.\nDanny: Ten percent, then. Should the bike be sold, it goes straight into the deposit.\nBruno: And if nobody buys it?\nDanny: In that case, you'll be riding it to a second job.",
+   "16.2 Repeat: inverted conditionals": "Narrator: Should you move out, you'll pay for lunch.\nNarrator: Had I known, I wouldn't have bought it.\nNarrator: Were I to sell it, I'd get the money back.\nNarrator: Supposing the deposit is covered, what next?\nNarrator: As long as we save, we'll be fine.\nNarrator: Otherwise, you'll be back here."
+  }
+ },
+ "images": {
+  "b2-unit-16": {
+   "A": "coins money saving jar",
+   "B": "two young men calculator bills table",
+   "C": "piggy bank",
+   "D": "woman shopping bags mall",
+   "E": "man budgeting laptop receipts"
+  }
+ }
+}

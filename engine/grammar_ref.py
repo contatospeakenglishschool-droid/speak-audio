@@ -2906,3 +2906,25 @@ def time_words(b):
     ["<b>just in time</b>", "almost too late", "<i>You're <b>just in time</b>.</i>"]], "7.9pt")}
 {_dont([("Send it until Monday.", "Send it <b>by</b> Monday."), ("I waited during two hours.", "I waited <b>for</b> two hours."), ("During I was there, it rained.", "<b>While</b> I was there, it rained."), ("The bus is never in time.", "The bus is never <b>on time</b>.")])}""",
     28, """<p>Draw a timeline: a single point before a deadline (<i>by</i>) and a line up to a point (<i>until</i>). Ask the student for one true sentence with each word. <i>For</i> is usually weak: /fə/. Practice with track 15.2.</p>""")
+
+
+def inverted_conditionals(b):
+    """B2 Unit 16: inverted conditionals (should, were, had) and alternatives to if."""
+    b.page(f"""{b.sec("+", "Grammar reference: conditions without if", "")}
+<div class="box" style="margin-top:0"><h4>INVERSION</h4>Leave out <b>if</b> and put the auxiliary first. It sounds more formal.<br>
+<span class="small"><i><b>If you should</b> need help → <b>Should you</b> need help…</i></span></div>
+{_h("1. INVERTED CONDITIONALS")}
+{_tbl(["form", "use", "example"], [
+    ["<b>Should</b> + subject + verb", "possible, less likely", "<i><b>Should</b> you move, call us.</i>"],
+    ["<b>Were</b> + subject (+ to)", "imaginary present or future", "<i><b>Were</b> I to sell it, I'd lose money.</i>"],
+    ["<b>Had</b> + subject + past participle", "unreal past", "<i><b>Had</b> I known, I'd have waited.</i>"],
+    ["negative: <b>not</b> after the subject", "no contraction", "<i><b>Had we not</b> saved, we'd be in debt.</i>"]], "7.9pt")}
+{_h("2. ALTERNATIVES TO IF")}
+{_tbl(["word", "meaning", "example"], [
+    ["<b>provided / providing (that)</b>", "only if", "<i>Fine, <b>provided</b> you pay.</i>"],
+    ["<b>as long as</b>", "only if", "<i>Use it <b>as long as</b> you're careful.</i>"],
+    ["<b>unless</b>", "if … not", "<i>Don't buy it <b>unless</b> you need it.</i>"],
+    ["<b>supposing</b>", "imagine that", "<i><b>Supposing</b> you lost your job?</i>"],
+    ["<b>otherwise</b>", "if not", "<i>Save now; <b>otherwise</b> you'll borrow.</i>"]], "7.9pt")}
+{_dont([("If had I known, I'd go.", "<b>Had I known</b>, I'd have gone."), ("Hadn't we saved…", "<b>Had we not</b> saved…"), ("Unless you don't ask.", "<b>Unless</b> you ask."), ("Provided you will pay.", "<b>Provided</b> you pay.")])}""",
+    28, """<p>Start from a normal <i>if</i> sentence and ask the student to move the auxiliary. Spoken English prefers <i>if</i>; inversion is common in formal emails and notices. Practice with track 16.2.</p>""")
