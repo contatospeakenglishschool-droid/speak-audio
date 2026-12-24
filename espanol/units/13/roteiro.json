@@ -1,0 +1,24 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "13.2": 2500,
+  "13.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-13": {
+   "13.1 Diálogo": "Narradora: Diálogo uno.\nLucía: Pedro, mira: ellos son mis padres. Mi papá se llama Antonio y mi mamá se llama Rosa.\nPedro: ¡Qué bien! ¿Y ella? ¿Quién es?\nLucía: Es nuestra abuela. Tiene ochenta años.\nPedro: ¿Ochenta? ¡Qué bien!\nNarradora: Diálogo dos.\nJavier: Pedro, ¿tienes hermanos?\nPedro: Sí, tengo una hermana. Mira su foto. Se llama Ana.\nJavier: ¿Cuántos años tiene tu hermana?\nPedro: Tiene veintiocho años. Vive en Recife con mis padres.\nJavier: ¿Y tú? ¿Estás casado?\nPedro: No, soy soltero.\nNarradora: Diálogo tres.\nPedro: Buenas tardes, doña Carmen. ¿Es su familia?\nDoña Carmen: Sí. Este es mi hijo Raúl y estos son mis nietos.\nPedro: Sus nietos son muy bonitos.\nDoña Carmen: Muchas gracias. Y su familia, ¿dónde vive?\nPedro: Mi familia vive en Brasil.",
+   "13.2 Repite palabras": "Narradora: los esposos\nNarradora: la abuela\nNarradora: el niño\nNarradora: la familia\nNarradora: el bebé\nNarradora: la niña\nNarradora: el abuelo\nNarradora: las gemelas\nNarradora: el padre, la madre\nNarradora: el hermano, la hermana\nNarradora: el hijo, la hija",
+   "13.3 Repite frases": "Narradora: Ellos son mis padres.\nNarradora: Es nuestra abuela.\nNarradora: ¿Tienes hermanos?\nNarradora: Tengo una hermana.\nNarradora: ¿Es su familia?\nNarradora: ¿Cuántos años tiene tu hermana?"
+  }
+ },
+ "images": {
+  "es-a1-unidad-13": {}
+ }
+}
