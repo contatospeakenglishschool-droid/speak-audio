@@ -1,0 +1,20 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Giulia": "it-IT-Chirp3-HD-Leda"
+ },
+ "pauses": {"35.2": 3000},
+ "images": {"it-b2-unita-35": {
+   "A": "open dictionary pages closeup",
+   "B": "italian cafe bar counter espresso",
+   "C": "hand writing notebook coffee",
+   "D": "two friends laughing coffee table"
+ }},
+ "units": {"it-b2-unita-35": {
+   "35.1 Il quaderno di Davide": "Narrator: Sabato 9 dicembre, al Bar Giulia. Davide ha portato un vecchio quaderno.\nDavide: Júlia, ho un regalo per te. Questo è il quaderno dei tuoi errori.\nJúlia: Dei miei errori? Tu pretendi troppo dalla nostra amicizia.\nDavide: Brava! Pretendere, usato bene. Quattro anni fa dicevi: «Pretendo andare a Roma».\nJúlia: È vero. Volevo dire che avevo intenzione di andarci.\nDavide: E una volta hai detto al capo: «Attualmente, non sono d'accordo».\nJúlia: Volevo dire «in realtà». Mi ha guardata in modo strano.\nGiulia: Posso aggiungerne uno? Il primo mese mi hai chiesto di fermare la porta.\nJúlia: Perché entrava freddo!\nGiulia: Appunto. Io cercavo di capire perché la porta camminasse.\nDavide: Poi c'è il mio preferito. La signora Rossi ti offre le lasagne e tu: «Che squisite!»\nJúlia: Ma quello è giusto! Squisito vuol dire buonissimo.\nDavide: Lo so. Però la prima volta facevi una faccia come se volessi dire «strane».\nJúlia: Va bene, ridete pure. Al convegno, però, ho fatto solo un errore.\nDavide: Quale?\nJúlia: Ho detto «prendere una foto» invece di fare una foto.\nGiulia: Capita. Io, in portoghese, non so dire neanche buongiorno.\nDavide: C'è anche una pagina nuova. La settimana scorsa: «Questo divano è molto morbido, mi piace».\nJúlia: E allora? Morbido vuol dire soffice.\nDavide: Giusto. L'ho scritto perché finalmente l'hai detto bene. Le ultime venti pagine sono quasi vuote.\nJúlia: Davvero? Davide, questo è il regalo più bello.\nDavide: Allora paghi tu il caffè.\nJúlia: Pretendi anche il caffè?",
+   "35.2 Ripeti": "Narrator: Ho intenzione di andarci.\nNarrator: In realtà, non sono d'accordo.\nNarrator: Puoi chiudere la porta?\nNarrator: Posso farti una domanda?\nNarrator: Dobbiamo prendere una decisione.\nNarrator: Queste lasagne sono squisite."
+ }}
+}

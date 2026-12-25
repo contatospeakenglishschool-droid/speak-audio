@@ -2530,3 +2530,28 @@ def attenuazione_b2(b):
 <p class="small" style="margin:.8mm 0">Con il pubblico: <b>voi</b> (<i>come potete vedere</i>). Con una sola persona che fa una domanda: <b>Lei</b> (<i>La ringrazio</i>). Per un rimpianto cortese: <i><b>avrei voluto</b> mostrarvi di più</i>.</p>
 {_dont([("Voglio falar… / Vou parlare…", "<b>Vorrei</b> parlare…"), ("Soffermarmi in questo punto", "Soffermarmi <b>su</b> questo punto"), ("La mia palestra di oggi", "La mia <b>relazione</b> di oggi"), ("Grazie per la sua attenzione a voi", "Grazie per <b>l'attenzione</b>")])}""",
     33, """<p>Em português também se atenua com "gostaria", "diria". Cuidado: <i>palestra</i> = academia; a palestra é <i>la relazione, la conferenza, l'intervento</i>. "Parterre/plateia" = <i>il pubblico, la platea</i>.</p>""")
+
+
+def falsi_amici_b2(b):
+    """B2 Indipendenza 35: falsi amici avanzati e collocazioni."""
+    amici = [("attualmente", "adesso, oggi", "in realtà, in effetti"),
+             ("pretendere", "esigere", "avere intenzione di"),
+             ("morbido", "soffice, non duro", "morboso"),
+             ("fermare", "bloccare un movimento", "chiudere"),
+             ("firmare", "scrivere il proprio nome", "chiudere con fermezza"),
+             ("squisito", "buonissimo", "strano"),
+             ("l'officina", "dove si riparano le auto", "il laboratorio artigianale: la bottega"),
+             ("salire", "andare su", "uscire")]
+    coll = [("fare", "<i>una domanda · una foto · colazione · una figuraccia</i>"),
+            ("prendere", "<i>una decisione · un caffè · in giro (qualcuno)</i>"),
+            ("dare", "<i>un esame · una mano · fastidio · del tu</i>"),
+            ("correre", "<i>un rischio · il pericolo</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: falsi amici e collocazioni", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Un <b>falso amico</b> somiglia a una parola portoghese ma vuol dire un'altra cosa. Una <b>collocazione</b> è una coppia di parole che va insieme per abitudine: <i><b>fare</b> una domanda</i>.</div>
+{_h("1. PAROLE CHE INGANNANO")}
+{_tbl(["parola", "in italiano vuol dire", "non vuol dire"], amici, "7.4pt", ["30mm", "58mm", None])}
+{_h("2. VERBI CHE VANNO INSIEME")}
+{_tbl(["verbo", "con che cosa"], coll, "7.4pt", ["30mm", None])}
+<p class="small" style="margin:.8mm 0">Per dire un'intenzione: <i><b>ho intenzione di</b> partire · <b>conto di</b> partire · <b>vorrei</b> partire</i>. Per correggere un'idea: <i><b>in realtà</b>…</i></p>
+{_dont([("Attualmente, non è così.", "<b>In realtà</b>, non è così."), ("Pretendo di studiare.", "<b>Ho intenzione di</b> studiare."), ("Fermo la porta.", "<b>Chiudo</b> la porta."), ("Prendere una foto", "<b>Fare</b> una foto")])}""",
+    33, """<p>Em português: <i>attualmente</i> = atualmente (nunca "na verdade"); <i>pretendere</i> = exigir; <i>morbido</i> = macio; <i>fermare</i> = parar; <i>firmare</i> = assinar; <i>squisito</i> = delicioso; <i>officina</i> = oficina mecânica; <i>salire</i> = subir.</p>""")
