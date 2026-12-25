@@ -46,7 +46,7 @@ def build(teacher):
 <tr><td>5 Wortschatz</td><td>7 Min.</td><td>19–26</td><td>5</td></tr>
 <tr><td>6 Aussprache und Alltagsdeutsch</td><td>8 Min.</td><td>19–26</td><td>6</td></tr>
 <tr><td>7 Reflexion und Hausaufgaben</td><td>5 Min.</td><td>19–26</td><td>7</td></tr></table>
-<div class="box"><h4>SO ARBEITEST DU</h4>Das ist die letzte Wiederholung von A1: Nicht alles neu erklären. Die Kästen „Kurz erinnert“ zeigen die Regel noch einmal; dann arbeitet der Lernende allein und du korrigierst die häufigen Fehler. <span class="red">Die Lösungen in Rot</span> stehen nicht im Kursbuch.</div>
+<div class="box"><h4>SO ARBEITEST DU</h4>Das ist die Wiederholung zu Block 3: Nicht alles neu erklären. Die Kästen „Kurz erinnert“ zeigen die Regel noch einmal; dann arbeitet der Lernende allein und du korrigierst die häufigen Fehler. <span class="red">Die Lösungen in Rot</span> stehen nicht im Kursbuch.</div>
 <div class="box sand"><h4>DIE GESCHICHTE BIS JETZT</h4>Lena macht ein neues Interview mit Rafael: Termine (Einheit 19), Pläne (20), der Arztbesuch (21), die Kindheit (22), Regeln zu Hause (23), Kleidung (24), das Wetter (25) und Rafaels Geburtstag (26).</div>
 <div class="box"><h4>DIE 5 FEHLER ZUM KONTROLLIEREN</h4>1. <i>Ich will fahren in die Berge</i> → <b>Ich will in die Berge fahren</b>. 2. <i>Ich war lange Haare</i> → <b>Ich hatte lange Haare</b>. 3. <i>mehr schön wie</i> → <b>schöner als</b>. 4. <i>denn es ist kalt</i>: nach <b>denn</b> bleibt das Verb auf Platz 2. 5. <i>in drei Mai</i> → <b>am dritten Mai</b>.</div>
 <div class="box"><h4>AUDIO</h4>Track W3.1 Interview (langsam und natürlich) · Track W3.2 Diktat · Track W3.3 Zwei Dialoge</div>""")
@@ -131,7 +131,7 @@ def build(teacher):
 {sub("C", "Hausaufgaben", "1 Min.")}
 <p><b>Eine E-Mail an Rafael.</b> Schreib 8 Sätze: Wann hast du Geburtstag? Wie ist das Wetter bei dir? Wie warst du als Kind? Was willst du in diesem Jahr machen? Was würdest du gern machen?</p>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>A: Bei „Noch nicht“ die Seiten der Einheit zeigen und eine kurze Übung als Extra-Hausaufgabe geben. Beispiel für die Hausaufgabe: <i>Lieber Rafael, mein Geburtstag ist am ersten Mai. Hier ist es warm. Ich will nach Deutschland fliegen.</i> Glückwunsch: A1 ist fertig!</p>""")
+    22, """<p>A: Bei „Noch nicht“ die Seiten der Einheit zeigen und eine kurze Übung als Extra-Hausaufgabe geben. Beispiel für die Hausaufgabe: <i>Lieber Rafael, mein Geburtstag ist am ersten Mai. Hier ist es warm. Ich will nach Deutschland fliegen.</i> Danach beginnt Block 4 mit Einheit 28.</p>""")
 
     b.extra("Hörtexte", f"""
 {sub("W3.1", "Das Interview (langsam und natürlich)")}

@@ -1,0 +1,33 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Frau Krüger": "de-DE-Chirp3-HD-Leda",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "28.2": 2500,
+  "28.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-28": {
+   "28.1 Dialog": "Narrator: Dialog eins. In der Firma.\nFrau Krüger: Guten Tag, Krüger.\nRafael: Guten Tag, hier ist Rafael Costa. Kann ich bitte Lena sprechen?\nFrau Krüger: Tut mir leid, Lena ist nicht da. Möchten Sie eine Nachricht hinterlassen?\nRafael: Nein, danke. Ich rufe später wieder an.\nNarrator: Dialog zwei. Die Mailbox.\nJonas: Hallo, hier ist Jonas. Ich bin nicht da. Bitte sprich nach dem Ton.\nRafael: Hallo Jonas, hier ist Rafael. Wir treffen uns um sieben Uhr, nicht um sechs. Ruf mich bitte zurück!\nNarrator: Dialog drei. Am Telefon.\nLena: Hallo Rafael, hier ist Lena.\nRafael: Hallo Lena! Kannst du am Freitag ins Kino gehen?\nLena: Am Freitag kann ich nicht. Geht es am Samstag?\nRafael: Ja, Samstag ist gut. Tschüs!",
+   "28.2 Wörter": "Narrator: das Handy.\nNarrator: der Kalender.\nNarrator: der Kopfhörer.\nNarrator: das Ladekabel.\nNarrator: der Laptop.\nNarrator: das Telefon.\nNarrator: die Telefonzelle.\nNarrator: der Zettel.",
+   "28.3 Sätze": "Narrator: Hier ist Rafael.\nNarrator: Kann ich bitte Lena sprechen?\nNarrator: Tut mir leid, sie ist nicht da.\nNarrator: Ich rufe später wieder an.\nNarrator: Ruf mich bitte zurück!\nNarrator: Wie ist deine Telefonnummer?\nNarrator: Null vier null, drei acht, sieben zwei.\nNarrator: Auf Wiederhören!"
+  }
+ },
+ "images": {
+  "de-a1-einheit-28": {
+   "A": "telephone booth street",
+   "B": "usb charging cable",
+   "C": "wall calendar",
+   "D": "smartphone in hand",
+   "E": "headphones",
+   "F": "sticky note on desk",
+   "G": "vintage desk telephone",
+   "H": "laptop on desk"
+  }
+ }
+}

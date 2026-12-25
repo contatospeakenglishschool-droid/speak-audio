@@ -155,7 +155,7 @@ def build(teacher):
 <div class="wline"></div><div class="wline"></div><div class="wline"></div>
 <p style="margin-top:2mm"><b>2. Drei Wünsche.</b> Schreib mit <i>Ich würde gern …</i></p>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>Nächste Stunde: Wiederholung 3 (Einheiten 19–26), das Ende von A1.</p>""")
+    22, """<p>Nächste Stunde: Wiederholung 3 (Einheiten 19–26).</p>""")
 
     b.extra("Hörtexte", f"""
 {sub("26.1", "Der Geburtstag (langsam und natürlich)")}
