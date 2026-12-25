@@ -1,0 +1,20 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Léa": "fr-FR-Chirp3-HD-Zephyr",
+  "Vendeuse": "fr-FR-Chirp3-HD-Erinome",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "R2.2": 3800
+ },
+ "units": {
+  "fr-a1-revision-2": {
+   "R2.1 Interview": "Narratrice: C'est le printemps. Hugo continue son projet pour l'université. Il pose des questions à Camila.\nHugo: Camila, à quelle heure tu te lèves ?\nCamila: Je me lève à sept heures.\nHugo: Et le samedi, qu'est-ce que tu fais ?\nCamila: Je joue souvent au tennis. Après, je fais les courses.\nHugo: Chez toi, qui fait la vaisselle ?\nCamila: Moi ! J'habite seule. La vaisselle, je la fais le soir.\nHugo: C'est comment, ton appartement ?\nCamila: C'est petit, mais très joli. Il y a un grand canapé dans le salon.\nHugo: Ta famille est au Brésil ?\nCamila: Oui. Ma mère s'appelle Ana et mon frère s'appelle Rafael.\nHugo: Qu'est-ce que tu as fait hier ?\nCamila: J'ai travaillé et j'ai acheté une jupe rouge.\nHugo: Et cet été, qu'est-ce que tu vas faire ?\nCamila: Je vais visiter ma famille à Recife !\nHugo: Merci, Camila !\nCamila: De rien ! Bon courage pour ton projet !",
+   "R2.2 Dictée": "Narratrice: Écoutez et écrivez les heures et les prix.\nNarratrice: Un. Il est sept heures et quart.\nNarratrice: Deux. Le yoga, c'est le mardi à dix-neuf heures.\nNarratrice: Trois. Nadia se lève à cinq heures.\nNarratrice: Quatre. Il est huit heures et demie.\nNarratrice: Cinq. La robe coûte trente euros.\nNarratrice: Six. Les chaussures coûtent cinquante euros.\nNarratrice: Sept. Il est midi moins le quart.\nNarratrice: Huit. Il est interdit de faire du bruit après vingt-deux heures.",
+   "R2.3 Dialogues": "Narratrice: Dialogue un.\nVendeuse: Bonjour ! Vous cherchez quelque chose ?\nCamila: Je cherche une robe noire.\nVendeuse: Et des chaussures ?\nCamila: Oui, des chaussures blanches.\nVendeuse: Voilà. La robe et les chaussures.\nCamila: C'est joli ! Je les prends.\nNarratrice: Dialogue deux.\nLéa: Camila, tu viens au cinéma ce soir ?\nCamila: Non, je vais me coucher.\nLéa: Tu as mangé ?\nCamila: Oui, j'ai mangé à la maison.\nLéa: Et ton frère, il va bien ?\nCamila: Très bien ! Il habite à côté du musée."
+  }
+ }
+}
