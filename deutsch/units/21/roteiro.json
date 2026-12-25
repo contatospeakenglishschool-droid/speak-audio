@@ -1,0 +1,35 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Herr Schneider": "de-DE-Studio-B",
+  "Narrator": "de-DE-Chirp3-HD-Aoede",
+  "Doktor Braun": "de-DE-Chirp3-HD-Charon"
+ },
+ "pauses": {
+  "21.2": 2500,
+  "21.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-21": {
+   "21.1 Dialog": "Narrator: Dialog eins. Im Büro.\nLena: Rafael, wie geht's?\nRafael: Nicht gut. Mein Kopf tut weh.\nLena: Du sollst zum Arzt gehen.\nRafael: Ja, vielleicht.\nNarrator: Dialog zwei. Beim Arzt.\nDoktor Braun: Guten Tag, Herr Costa. Was tut Ihnen weh?\nRafael: Mein Hals tut weh. Und mein Kopf.\nDoktor Braun: Bleiben Sie zwei Tage zu Hause. Trinken Sie viel Tee.\nRafael: Soll ich Tabletten nehmen?\nDoktor Braun: Nein. Schlafen Sie doch viel!\nNarrator: Dialog drei. Am Telefon.\nAylin: Rafael, was sagt der Arzt?\nRafael: Ich soll im Bett bleiben und Tee trinken.\nAylin: Ich bringe dir eine Suppe.\nRafael: Oh, das ist nett. Danke!",
+   "21.2 Wörter": "Narrator: das Auge.\nNarrator: der Bauch.\nNarrator: der Fuß.\nNarrator: der Hals.\nNarrator: die Hand.\nNarrator: der Kopf.\nNarrator: das Ohr.\nNarrator: der Rücken.",
+   "21.3 Sätze": "Narrator: Was tut Ihnen weh?\nNarrator: Mein Kopf tut weh.\nNarrator: Die Füße tun weh.\nNarrator: Bleiben Sie zu Hause!\nNarrator: Trinken Sie viel Tee!\nNarrator: Schlafen Sie doch!\nNarrator: Ich soll im Bett bleiben.\nNarrator: Gute Besserung!"
+  }
+ },
+ "images": {
+  "de-a1-einheit-21": {
+   "A": "open hand palm",
+   "B": "human ear close up",
+   "C": "back pain man",
+   "D": "human eye close up",
+   "E": "bare feet",
+   "F": "headache woman",
+   "G": "sore throat man",
+   "H": "stomach ache"
+  }
+ }
+}
