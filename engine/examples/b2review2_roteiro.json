@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Rita": "en-US-Chirp3-HD-Aoede",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "pauses": {
+  "R2.2": 6000
+ },
+ "units": {
+  "b2-review-2": {
+   "R2.1 The first dinner": "Narrator: Saturday evening. Danny and Bruno are giving their first dinner in the new flat.\nDanny: Bruno, they're due to arrive at eight. The rice is about to burn.\nBruno: It isn't about to burn. It has already burnt.\nDanny: It has what?\nBruno: Burnt. Slightly. I seem to have forgotten it.\nMrs. Lima: Good evening! I've brought a pot of beans.\nDanny: You didn't have to. We did cook.\nMrs. Lima: I know you did. I can smell it from the stairs.\nFernanda: Hello! This is for your window. Sorry, I'm rather early.\nBruno: You're just in time. Should you need a chair, we have two.\nFernanda: Only two? There are four of us.\nBruno: I did mean to buy more. I regret not having done it.\nMrs. Lima: Had I known, I'd have brought mine.\nDanny: Don't worry. The armchair standing by the window is free.\nMrs. Lima: That armchair is every bit as ugly as you said.\nFernanda: I think it's absolutely wonderful. And the flat is nowhere near as small as I imagined.\nDanny: Carla said she might come until ten.\nMrs. Lima: Until ten? So do we eat now or wait?\nFernanda: We eat now. I'm absolutely starving.\nBruno: So am I. Before we start, a toast. To the place where we pay the bills.\nDanny: And to the kitchen where the beans are still the best. Not ours. Hers.\nMrs. Lima: Flatterer. Now, why has the light gone out?\nBruno: I did change that bulb!\nMrs. Lima: It isn't the bulb. It's the fuse box. It's behind the door. Neide does tell people.",
+   "R2.2 Dictation: linking and weak forms": "Narrator: Number one. Haven't you finished it yet?\nNarrator: Number two. I'm due to start at nine.\nNarrator: Number three. So do I, but I'd rather not.\nNarrator: Number four. You seem to have forgotten.\nNarrator: Number five. Had we known, we'd have come.\nNarrator: Number six. It's nowhere near as good as hers.",
+   "R2.3 Dialogues": "Narrator: Dialogue one.\nRita: Danny, you seem to have forgotten my birthday.\nDanny: I did send a present, Mom! It should arrive by Friday.\nRita: And is your new bedroom bigger than the old one?\nDanny: It's twice as big. Come and see it.\nRita: I'd love to.\nNarrator: Dialogue two.\nFernanda: The tour is about to start.\nBruno: Already? I regret not having had lunch.\nFernanda: Did you rest during the break?\nBruno: I was fast asleep. While I was sleeping, someone took my hat.\nFernanda: The man standing by the door has it."
+  }
+ }
+}
