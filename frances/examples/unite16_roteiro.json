@@ -1,0 +1,32 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Madame Lefèvre": "fr-FR-Studio-A",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "16.2": 2500,
+  "16.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-16": {
+   "16.1 Dialogue": "Narratrice: Dialogue un. Samedi, chez Camila.\nCamila: Bienvenue chez moi, Hugo ! Voici le salon et la cuisine.\nHugo: C'est très joli ! Et ta chambre ?\nCamila: La chambre est à côté de la salle de bains.\nHugo: Il y a un balcon ?\nCamila: Non, mais il y a une grande fenêtre.\nNarratrice: Dialogue deux. Dans le salon.\nCamila: Hugo, où sont mes clés ?\nHugo: Sur la table ?\nCamila: Non, elles ne sont pas sur la table.\nHugo: Dans ton sac ?\nCamila: Non... Ah ! Elles sont sous le canapé !\nNarratrice: Dialogue trois. Dans l'immeuble.\nMadame Lefèvre: Bonjour, Camila. Vous êtes bien dans votre appartement ?\nCamila: Oui, j'y suis très bien !\nMadame Lefèvre: Parfait. Vous allez à la boulangerie ?\nCamila: Oui, j'y vais. À bientôt, madame !",
+   "16.2 La maison": "Narratrice: le canapé\nNarratrice: la chaise\nNarratrice: la chambre\nNarratrice: la cuisine\nNarratrice: le lit\nNarratrice: la salle de bains\nNarratrice: le salon\nNarratrice: la table",
+   "16.3 Les phrases": "Narratrice: sur la table\nNarratrice: sous la table\nNarratrice: dans le sac\nNarratrice: à côté du lit\nNarratrice: Où sont mes clés ?\nNarratrice: Il y a un balcon ?\nNarratrice: Oui, j'y vais.\nNarratrice: J'y suis très bien."
+  }
+ },
+ "images": {
+  "fr-a1-unite-16": {
+   "A": "modern bathroom interior",
+   "B": "bedroom interior apartment",
+   "C": "living room interior apartment",
+   "D": "sofa",
+   "E": "kitchen interior apartment",
+   "F": "wooden dining table",
+   "G": "wooden chair",
+   "H": "single bed"
+  }
+ }
+}
