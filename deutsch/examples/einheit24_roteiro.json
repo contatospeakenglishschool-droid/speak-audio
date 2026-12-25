@@ -1,0 +1,35 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Herr Schneider": "de-DE-Studio-B",
+  "Narrator": "de-DE-Chirp3-HD-Aoede",
+  "Verkäufer": "de-DE-Chirp3-HD-Charon"
+ },
+ "pauses": {
+  "24.2": 2500,
+  "24.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-24": {
+   "24.1 Dialog": "Narrator: Dialog eins. Im Geschäft.\nLena: Die Jacke hier ist schöner als die da.\nRafael: Ja, aber sie ist auch teurer.\nVerkäufer: Diese Jacke ist genauso warm wie die da.\nRafael: Und billiger?\nVerkäufer: Ja, sie ist billiger.\nNarrator: Dialog zwei. An der Kasse.\nVerkäufer: Welche Jacke gefällt Ihnen besser?\nRafael: Die hier gefällt mir am besten.\nVerkäufer: Sie ist auch am wärmsten.\nRafael: Gut, dann nehme ich sie.\nNarrator: Dialog drei. Im Café.\nAylin: Oh, deine Jacke ist toll!\nRafael: Danke. In Curitiba trage ich lieber T-Shirts.\nAylin: Und was trägst du am liebsten?\nRafael: Am liebsten Jeans und Pullover.",
+   "24.2 Wörter": "Narrator: das Hemd.\nNarrator: die Hose.\nNarrator: die Jacke.\nNarrator: das Kleid.\nNarrator: die Mütze.\nNarrator: der Pullover.\nNarrator: die Schuhe.\nNarrator: das T-Shirt.",
+   "24.3 Sätze": "Narrator: Die Jacke ist teurer.\nNarrator: Das Hemd ist billiger als die Hose.\nNarrator: Er ist genauso warm wie der Pullover.\nNarrator: Das gefällt mir besser.\nNarrator: Ich trage lieber T-Shirts.\nNarrator: Was trägst du am liebsten?\nNarrator: Die ist am schönsten.\nNarrator: Ich nehme sie."
+  }
+ },
+ "images": {
+  "de-a1-einheit-24": {
+   "A": "jacket on hanger",
+   "B": "pair of shoes",
+   "C": "dress on hanger",
+   "D": "mens shirt folded",
+   "E": "wool beanie hat",
+   "F": "jeans trousers",
+   "G": "white t-shirt",
+   "H": "knitted sweater"
+  }
+ }
+}
