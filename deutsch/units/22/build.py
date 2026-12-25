@@ -19,7 +19,7 @@ SCRIPT = [("Erzählerin", "Dialog eins. Im Café."), ("Aylin", "Rafael, wer ist 
 S222 = BANK
 S223 = ["Früher war ich dünn.", "Ich hatte lange Haare.", "Wie war das früher?", "Heute habe ich ein Handy.", "Ich habe ihn besucht.", "Er hat viel erzählt.", "Ich habe Kuchen bekommen.", "Er ist unpünktlich."]
 PLAN = [("Rafael", "Er hatte lange Haare.", "Er hat kurze Haare."), ("Rafael", "Er war in Curitiba.", "Er ist in Hamburg."), ("Rafael", "Er war oft unpünktlich.", "Er ist pünktlich."),
-        ("Herr Schneider", "Er hatte ein Fahrrad.", "Er hat ein Auto."), ("Herr Schneider", "Er hatte einen Bart.", "Er hat keinen Bart.")]
+        ("Hamburg", "Die Wohnungen waren billig.", "Die Wohnungen sind teuer."), ("Herr Schneider", "Er hatte einen Bart.", "Er hat keinen Bart.")]
 
 
 def build(teacher):
