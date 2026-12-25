@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "20.2": 2500,
+  "20.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-20": {
+   "20.1 Dialogue": "Narratrice: Dialogue un. En septembre, au café de Nadia.\nNadia: Camila ! Tu es allée à Recife ?\nCamila: Oui ! Je suis partie le deux août.\nNadia: Il faisait beau ?\nCamila: Il faisait très chaud !\nNarratrice: Dialogue deux. Dans l'immeuble.\nCamila: Hugo, tu es resté à Lyon ?\nHugo: Non, je suis allé au camping, à la montagne.\nCamila: Et il faisait beau ?\nHugo: Non ! Il faisait froid.\nNarratrice: Dialogue trois. Au bureau.\nThomas: Nadia est arrivée ?\nCamila: Oui, elle est arrivée hier soir, en train.\nThomas: Et toi, tu es arrivée quand ?\nCamila: Lundi. Et maintenant, il pleut à Lyon !",
+   "20.2 La météo": "Narratrice: l'aéroport\nNarratrice: l'avion\nNarratrice: la neige\nNarratrice: le nuage\nNarratrice: la pluie\nNarratrice: le soleil\nNarratrice: le train\nNarratrice: le vent",
+   "20.3 Les phrases": "Narratrice: Il fait beau.\nNarratrice: Il faisait chaud.\nNarratrice: Il pleut.\nNarratrice: Je suis allé à la montagne.\nNarratrice: Elle est allée à Recife.\nNarratrice: Tu es parti quand ?\nNarratrice: Je suis arrivée lundi.\nNarratrice: Vous êtes resté à Lyon ?"
+  }
+ },
+ "images": {
+  "fr-a1-unite-20": {
+   "A": "sun blue sky",
+   "B": "snow landscape winter",
+   "C": "high speed train station",
+   "D": "airport terminal",
+   "E": "white cloud sky",
+   "F": "wind blowing trees",
+   "G": "airplane flying",
+   "H": "rain street umbrella"
+  }
+ }
+}
