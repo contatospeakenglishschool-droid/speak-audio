@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "26.2": 2500,
+  "26.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-26": {
+   "26.1 Diálogo": "Narradora: Diálogo uno.\nSofía: Pedro, ¿qué vas a hacer el viernes?\nPedro: No tengo planes.\nSofía: Voy a hacer una fiesta en mi casa. ¿Quieres venir?\nPedro: ¡Claro! ¿A qué hora?\nSofía: A las ocho.\nNarradora: Diálogo dos.\nLucía: Pedro, el sábado vamos a ir a un concierto. ¿Por qué no vienes?\nPedro: Lo siento, no puedo. Voy a cenar con Paco.\nLucía: ¡Qué pena! Otro día, entonces.\nNarradora: Diálogo tres.\nJavier: El domingo vamos a ir a Teotihuacán. ¿Te apuntas?\nPedro: ¡Sí! Todavía no he ido. ¿Dónde quedamos?\nJavier: En el metro, a las nueve.\nPedro: Perfecto. Nos vemos allí.",
+   "26.2 Repite palabras": "Narradora: el cine\nNarradora: el concierto\nNarradora: la exposición\nNarradora: la fiesta\nNarradora: el mercado\nNarradora: el partido\nNarradora: el picnic\nNarradora: el teatro",
+   "26.3 Repite frases": "Narradora: ¿Qué vas a hacer el sábado?\nNarradora: ¿Quieres venir?\nNarradora: ¿Por qué no vienes?\nNarradora: Lo siento, no puedo.\nNarradora: ¿Dónde quedamos?\nNarradora: Nos vemos allí."
+  }
+ },
+ "images": {
+  "es-a1-unidad-26": {
+   "A": "party friends home balloons",
+   "B": "picnic park adults",
+   "C": "cinema theater seats screen",
+   "D": "soccer match stadium",
+   "E": "art exhibition gallery visitors",
+   "F": "theater stage red curtain",
+   "G": "mexico market stalls",
+   "H": "concert crowd stage lights"
+  }
+ }
+}
