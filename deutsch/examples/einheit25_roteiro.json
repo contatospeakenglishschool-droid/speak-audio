@@ -1,0 +1,34 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Herr Schneider": "de-DE-Studio-B",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "25.2": 2500,
+  "25.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-25": {
+   "25.1 Dialog": "Narrator: Dialog eins. Im Büro.\nLena: Rafael, wie ist das Wetter in Curitiba?\nRafael: Jetzt ist es warm und sonnig.\nLena: Und hier?\nRafael: Hier ist es kalt, und es regnet.\nNarrator: Dialog zwei. Im Treppenhaus.\nHerr Schneider: Herr Costa, nehmen Sie einen Schirm, denn es regnet.\nRafael: Danke! Und wie wird das Wetter am Samstag?\nHerr Schneider: Am Samstag schneit es. Minus zwei Grad.\nRafael: Schnee! Toll!\nNarrator: Dialog drei. Am Telefon.\nJonas: Rafael, gehen wir am Sonntag in den Park?\nRafael: Nein, denn es ist zu windig.\nJonas: Dann kochen wir zu Hause.\nRafael: Gute Idee!",
+   "25.2 Wörter": "Narrator: das Gewitter.\nNarrator: der Nebel.\nNarrator: der Regen.\nNarrator: der Regenschirm.\nNarrator: der Schnee.\nNarrator: die Sonne.\nNarrator: der Wind.\nNarrator: die Wolke.",
+   "25.3 Sätze": "Narrator: Wie ist das Wetter?\nNarrator: Es ist sonnig.\nNarrator: Es ist windig und wolkig.\nNarrator: Es regnet.\nNarrator: Es schneit.\nNarrator: Es sind zwanzig Grad.\nNarrator: Ich bleibe zu Hause, denn es ist kalt.\nNarrator: Der Himmel ist wolkenlos."
+  }
+ },
+ "images": {
+  "de-a1-einheit-25": {
+   "A": "rain drops street",
+   "B": "sun blue sky",
+   "C": "windy day tree wind",
+   "D": "white cloud sky",
+   "E": "lightning storm",
+   "F": "person with umbrella rain",
+   "G": "snow winter street",
+   "H": "fog forest"
+  }
+ }
+}
