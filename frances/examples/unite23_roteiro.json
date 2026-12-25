@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "23.2": 2500,
+  "23.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-23": {
+   "23.1 Dialogue": "Narratrice: Dialogue un. Au bureau.\nThomas: Camila, tu travailles ici depuis un an. Beau travail !\nCamila: Déjà un an ! Merci, Thomas.\nThomas: Tu aimes ton travail ?\nCamila: Oui, il est très intéressant.\nNarratrice: Dialogue deux. Au café de Nadia.\nNadia: Camila, et au Brésil, qu'est-ce que tu as fait ?\nCamila: J'ai étudié le design pendant quatre ans, à Recife.\nNadia: Et après ?\nCamila: Après, j'ai travaillé pendant cinq ans.\nNarratrice: Dialogue trois. Dans l'immeuble.\nHugo: Demain, j'ai un entretien. Je suis trop stressé !\nCamila: Tu as de l'expérience ?\nHugo: Un peu. J'ai fait un stage il y a six mois.\nCamila: C'est assez pour commencer. Bon courage !",
+   "23.2 Le travail": "Narratrice: l'agenda\nNarratrice: le bureau\nNarratrice: le cahier\nNarratrice: l'entretien\nNarratrice: l'ordinateur\nNarratrice: la réunion\nNarratrice: le téléphone\nNarratrice: l'université",
+   "23.3 Les phrases": "Narratrice: depuis un an\nNarratrice: pendant quatre ans\nNarratrice: il y a six mois\nNarratrice: Je travaille ici depuis un an.\nNarratrice: J'ai étudié pendant quatre ans.\nNarratrice: C'est très intéressant.\nNarratrice: Je suis trop stressé.\nNarratrice: Beau travail !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-23": {
+   "A": "business meeting table",
+   "B": "open notebook pen",
+   "C": "smartphone on table",
+   "D": "planner agenda calendar book",
+   "E": "job interview",
+   "F": "university building students",
+   "G": "office desk workspace",
+   "H": "laptop computer"
+  }
+ }
+}
