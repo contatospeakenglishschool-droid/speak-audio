@@ -2555,3 +2555,25 @@ def falsi_amici_b2(b):
 <p class="small" style="margin:.8mm 0">Per dire un'intenzione: <i><b>ho intenzione di</b> partire · <b>conto di</b> partire · <b>vorrei</b> partire</i>. Per correggere un'idea: <i><b>in realtà</b>…</i></p>
 {_dont([("Attualmente, non è così.", "<b>In realtà</b>, non è così."), ("Pretendo di studiare.", "<b>Ho intenzione di</b> studiare."), ("Fermo la porta.", "<b>Chiudo</b> la porta."), ("Prendere una foto", "<b>Fare</b> una foto")])}""",
     33, """<p>Em português: <i>attualmente</i> = atualmente (nunca "na verdade"); <i>pretendere</i> = exigir; <i>morbido</i> = macio; <i>fermare</i> = parar; <i>firmare</i> = assinar; <i>squisito</i> = delicioso; <i>officina</i> = oficina mecânica; <i>salire</i> = subir.</p>""")
+
+
+def discorso_indiretto_b2(b):
+    """B2 Indipendenza 36: discorso indiretto completo (tempi, deittici, imperativo, domande)."""
+    tempi = [("presente", "imperfetto", "<i>«Sto bene» → disse che <b>stava</b> bene.</i>"),
+             ("passato prossimo", "trapassato prossimo", "<i>«Ho cucinato» → che <b>aveva cucinato</b>.</i>"),
+             ("futuro", "condizionale passato", "<i>«Verrò» → che <b>sarebbe venuta</b>.</i>"),
+             ("condizionale presente", "condizionale passato", "<i>«Vorrei foto» → che <b>avrebbe voluto</b> foto.</i>"),
+             ("imperativo", "di + infinito", "<i>«Copriti!» → <b>di coprirmi</b>.</i>"),
+             ("domanda", "se / che cosa + congiuntivo", "<i>«Mangi?» → se <b>mangiassi</b>.</i>")]
+    deit = [("oggi", "quel giorno"), ("ieri", "il giorno prima"), ("domani", "il giorno dopo"),
+            ("la prossima settimana", "la settimana dopo"), ("qui / qua", "lì / là"), ("questo", "quello"),
+            ("venire (da chi parla)", "andare")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: il discorso indiretto", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Si <b>riferiscono</b> le parole di un altro. Se il verbo che introduce è al passato (<i>ha detto, scriveva, chiese</i>), cambiano <b>tempi, persone, tempo e luogo</b>. Se è al presente (<i>dice che…</i>), i tempi restano.</div>
+{_h("1. TEMPI E MODI (verbo introduttivo al passato)")}
+{_tbl(["diretto", "indiretto", "esempio"], tempi, "7.3pt", ["38mm", "44mm", None])}
+{_h("2. TEMPO, LUOGO, DIMOSTRATIVI")}
+{_tbl(["diretto", "indiretto"], deit, "7.3pt", ["58mm", None])}
+<p class="small" style="margin:.8mm 0">L'imperfetto e il trapassato <b>non cambiano</b>. Cambiano anche persone e possessivi: <i>«il <b>tuo</b> letto» → il <b>mio</b> letto</i>.</p>
+{_dont([("Ha detto che verrà (un anno fa).", "Ha detto che <b>sarebbe venuta</b>."), ("Mi ha chiesto di che mangio.", "Mi ha chiesto <b>se mangiassi</b>."), ("Ha detto per coprirmi.", "Ha detto <b>di</b> coprirmi."), ("Ha parlato che…", "Ha <b>detto</b> che…")])}""",
+    33, """<p>Em português o mecanismo é parecido, com duas armadilhas: futuro no passado = <i>condizionale <b>passato</b></i> (disse que viria = <i>sarebbe venuta</i>), e "falou que" = <i>ha <b>detto</b> che</i>. Com o verbo no presente, nada muda.</p>""")

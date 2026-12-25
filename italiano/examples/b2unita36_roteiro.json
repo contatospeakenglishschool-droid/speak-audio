@@ -1,0 +1,15 @@
+{
+ "material": "speak-essenziale",
+ "characters": {"Narrator": "it-IT-Chirp3-HD-Kore"},
+ "pauses": {"36.2": 3000},
+ "images": {"it-b2-unita-36": {
+   "A": "handwritten letter envelope table",
+   "B": "woman reading letter at home",
+   "C": "christmas table dinner candles",
+   "D": "woman talking on phone smiling"
+ }},
+ "units": {"it-b2-unita-36": {
+   "36.1 La lettera di Lúcia": "Narrator: Cara Júlia, lo so, potrei telefonarti, ma certe cose preferisco scriverle. Qui fa un caldo terribile e ieri ha piovuto tutto il pomeriggio. Tuo padre sta bene: questa settimana ha ridipinto la camera di Bruno, perché tuo fratello arriverà a gennaio e resterà sei mesi. Dice che lo fa per lui, ma secondo me è felice come un bambino. Io ho già comprato tutto per la cena di Natale. La zia mi ha chiesto se hai ancora i capelli lunghi e se in Italia mangi abbastanza. Le ho risposto di aspettare e di guardare con i suoi occhi. Domani andrò al mercato a prendere la frutta che ti piace. Vorrei vedere le foto della terrazza: portale con te, o mandamele prima di partire. Tuo padre vorrebbe sapere come va il progetto del nuovo studio. È un po' preoccupato, ma non dirgli che te l'ho detto. E non portare troppi regali: porta un panettone, quello basta. Copriti bene in aeroporto e chiamami quando arrivi. Ti aspettiamo. Un abbraccio forte, mamma.",
+   "36.2 Ripeti": "Narrator: Ha scritto che lì faceva un caldo terribile.\nNarrator: Ha detto che il giorno dopo sarebbe andata al mercato.\nNarrator: Mi ha chiesto di portare un panettone.\nNarrator: La zia voleva sapere se mangiassi abbastanza.\nNarrator: Mi ha detto di chiamarla.\nNarrator: Pensava che papà fosse preoccupato."
+ }}
+}
