@@ -3063,3 +3063,24 @@ def headlines_be_to(b):
 <p class="small" style="margin:.4mm 0"><b>ban</b> = forbid · <b>back</b> = support · <b>bid</b> = attempt · <b>axe</b> = cut · <b>row</b> = argument · <b>vow</b> = promise</p>
 {_dont([("The mayor is to visits.", "The mayor is to <b>visit</b>."), ("The result is to announce.", "The result is to <b>be announced</b>."), ("I am to the gym later. (my own plan)", "I<b>'m going to</b> the gym later.")])}""",
     28, """<p><i>Be to</i> is formal: news and instructions, not everyday plans. Write a headline on the spot and ask the student to say the full sentence. Practice with track 23.2.</p>""")
+
+
+def unreal_past(b):
+    """B2 Unit 24: unreal past - as if / as though, suppose, what if."""
+    b.page(f"""{b.sec("+", "Grammar reference: as if, suppose, what if", "")}
+<div class="box" style="margin-top:0"><h4>PAST FORM, NOT PAST TIME</h4>To imagine something that is <b>not true</b> or not likely, we move the verb one step back.<br>
+<span class="small"><i>He talks as if he <b>knew</b> everything.</i> (now, but he doesn't)</span></div>
+{_h("1. AS IF / AS THOUGH")}
+{_tbl(["meaning", "form", "example"], [
+    ["probably true", "present", "<i>It looks <b>as if</b> it<b>'s</b> going to rain.</i>"],
+    ["not true now", "past simple / <b>were</b>", "<i>She acts <b>as though</b> she <b>were</b> the mayor.</i>"],
+    ["not true before", "past perfect", "<i>He looked <b>as if</b> he <b>had seen</b> a ghost.</i>"]], "7.9pt")}
+{_h("2. SUPPOSE, SUPPOSING, WHAT IF")}
+{_tbl(["time", "form", "example"], [
+    ["possible future", "present or past", "<i><b>What if</b> she <b>finds</b> out?</i>"],
+    ["imaginary now / future", "past simple", "<i><b>Suppose</b> you <b>found</b> a wallet. <b>Would</b> you keep it?</i>"],
+    ["imaginary past", "past perfect", "<i><b>Supposing</b> he <b>had lied</b>, what would you have done?</i>"]], "7.9pt")}
+{_h("3. ALSO")}
+<p class="small" style="margin:.4mm 0"><i>It's time we <b>left</b>.</i> · <i>I'd rather you <b>didn't</b> tell anyone.</i></p>
+{_dont([("He talks like if he knew.", "He talks <b>as if</b> he knew."), ("Suppose you would win.", "Suppose you <b>won</b>."), ("I'd rather you don't say.", "I'd rather you <b>didn't</b> say."), ("It's time we go.", "It's time we <b>went</b>.")])}""",
+    28, """<p>Compare <i>What if she finds out?</i> (possible) with <i>What if she found out?</i> (less likely). Start a dilemma and ask the student to answer with <i>would</i>. Practice with track 24.2.</p>""")

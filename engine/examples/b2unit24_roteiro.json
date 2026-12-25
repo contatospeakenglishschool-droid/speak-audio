@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Mr. Nogueira": "en-US-Chirp3-HD-Charon",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-24": {
+   "24.1 The message that nobody wrote": "Danny: The message that nobody wrote. Gap Year Diaries, by Danny.\nDanny: Two days before the election, my phone started buzzing as if the building were on fire. A message was going around the neighborhood. It said that Mrs. Lima was secretly planning to double the monthly fee after the vote. It had no name on it, only the words, A friend who knows.\nDanny: I read it and felt as though someone had thrown cold water at me. It wasn't true. I had been at her kitchen table when she wrote her program. But people don't check. By lunchtime the baker was looking at us as if we had robbed him, and a woman I had never seen told Bruno that she had always had her doubts.\nDanny: Suppose you received a message like that. What would you do? My first idea was to write an even better rumor about Mr. Nogueira. Mrs. Lima looked at me over her glasses. What if he had nothing to do with it? she asked. And what if you won by lying? Would you be able to look at those people afterwards?\nDanny: So we did something less exciting. We traced the message. It took a whole afternoon and eleven very patient neighbors. It had started with a real sentence. At the debate, Mrs. Lima had said that fixing the sidewalks might cost double what people expected. Someone repeated it to a cousin, the cousin left out the sidewalks, and somewhere along the way might became will.\nDanny: She didn't call anyone a liar. She printed her program on one sheet of paper and knocked on every door on the street. Mr. Nogueira, to my surprise, walked with her for the last hour and told people that he had never heard her mention the fee.\nDanny: On Saturday she won by three votes. She has asked him to stay on as treasurer. She says it's time we stopped whispering and started fixing sidewalks. I'd rather she didn't ask me to carry the stones, but I suspect it's too late.\nMr. Nogueira: I still want the cameras. I just don't want to win like that.\nBruno: For the record, I never told a single lie. Except about liking the beans.\nMrs. Lima: Three votes. Danny talks as if it had been a landslide.",
+   "24.2 Repeat: as if, suppose, what if": "Narrator: He talks as if he knew everything.\nNarrator: It looks as though it's going to rain.\nNarrator: Suppose you found out. What would you do?\nNarrator: What if he had nothing to do with it?\nNarrator: It's time we stopped whispering.\nNarrator: I'd rather you didn't tell anyone."
+  }
+ },
+ "images": {
+  "b2-unit-24": {
+   "A": "woman whispering secret to friend",
+   "B": "worried man looking at smartphone",
+   "C": "theater mask",
+   "D": "neighbors talking at front door",
+   "E": "handshake two men"
+  }
+ }
+}
