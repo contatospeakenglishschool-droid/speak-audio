@@ -31,7 +31,7 @@ def build(teacher):
 <div class="bank">{" &nbsp;·&nbsp; ".join(BANK)}</div>
 {photo_grid(T, PHOTOS)}
 <p class="small" style="margin-top:2mm"><b>Ejemplo:</b> hace calor → <i>En mi ciudad hace calor en enero.</i></p>""",
-    22, """<p>Las fotos A–H vienen de las unidades 10–17, en orden (por eso no están mezcladas). Aceptar cualquier frase correcta: <i>Hoy hace calor. Mi chamarra es negra. Llevo una mochila. Mi familia es grande. Mi papá tiene barba. Me gusta cocinar. Me ducho por la mañana. Voy al gimnasio dos veces por semana.</i> Corregir los artículos, <i>gusta / gustan</i> y el pronombre reflexivo.</p>""", cover=cover)
+    22, """<p>Las fotos A–H vienen de las unidades 10–17, en orden (por eso no están mezcladas). Aceptar cualquier frase correcta: <i>Hoy hace calor. Me gusta cocinar.</i> Corregir los artículos, <i>gusta / gustan</i> y el pronombre reflexivo.</p>""", cover=cover)
 
     b.extra("Panorama del repaso · 55 min", """
 <table><tr><th>Fase</th><th>Tiempo</th><th>Unidades</th><th>Página</th></tr>
@@ -96,7 +96,7 @@ def build(teacher):
     rt = [("Yo", "me levanto", "temprano.", "levantarse"), ("Pedro", "se acuesta", "a la una.", "acostarse"), ("Yo", "voy", "al gimnasio.", "ir"), ("Yo", "hago", "la comida.", "hacer"),
           ("Yo", "salgo", "con amigos.", "salir"), ("¿Tú", "puedes", "venir?", "poder"), ("Yo", "juego", "fútbol.", "jugar"), ("Lucía", "prefiere", "el yoga.", "preferir")]
     rtl = [f'<li value="{i+1}">{a} {A(v, "min-width:20mm")} {c} <span class="small">({n})</span></li>' for i, (a, v, c, n) in enumerate(rt)]
-    mk = [("Me gusta los tacos.", "Me gustan los tacos."), ("Levanto a las siete.", "Me levanto a las siete."), ("Siempre yo no salgo.", "Nunca salgo."), ("Tengo de trabajar.", "Tengo que trabajar.")]
+    mk = [("Me gusta los tacos.", "Me gustan los tacos."), ("Levanto a las siete.", "Me levanto a las siete."), ("Los viernes salo.", "Los viernes salgo."), ("Tengo de trabajar.", "Tengo que trabajar.")]
     mkl = "".join(f"<li>{a} {R('→ ' + c)}</li>" for a, c in mk)
     b.page(f"""{sec(4, "Gramática: unidades 14–17", "9 min")}
 <div class="two"><div>{sub("A", "Unidad 15. Completa.", "2 min")}<ol>{gsl}</ol></div>
@@ -106,7 +106,7 @@ def build(teacher):
 {sub("D", "Unidades 12–17. Corrige los errores.", "2 min")}
 <ol>{mkl}</ol>""",
     22, """<ol><li>A: <i>gusta</i> + singular o infinitivo; <i>gustan</i> + plural. B: <i>es</i> + adjetivo, <i>tiene</i> + partes del cuerpo, <i>lleva</i> + lentes o ropa.</li>
-<li>C: revisar <i>voy, hago, salgo</i> y los cambios <i>o → ue</i> (<i>puedes, se acuesta</i>), <i>u → ue</i> (<i>juego</i>), <i>e → ie</i> (<i>prefiere</i>). D: en la frase 3, <i>nunca</i> sustituye a <i>siempre … no</i>.</li></ol>""")
+<li>C: revisar <i>voy, hago, salgo</i> y los cambios <i>o → ue</i> (<i>puedes, se acuesta</i>), <i>u → ue</i> (<i>juego</i>), <i>e → ie</i> (<i>prefiere</i>).</li></ol>""")
 
     # Página 5: vocabulario
     we = [("Estamos a 35 grados.", "Hace calor."), ("Necesito un paraguas.", "Llueve."), ("La montaña está blanca.", "Nieva."), ("El cielo está gris.", "Está nublado.")]
