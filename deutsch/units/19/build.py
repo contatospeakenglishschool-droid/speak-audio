@@ -121,7 +121,7 @@ def build(teacher):
     gs = [("Ich habe vor", "dem", " Mittagessen Zeit."), ("Lena geht nach", "der", " Arbeit zum Sport."), ("Herr Schneider kommt in", "einer", " Stunde."),
           ("Jonas fährt für", "einen", " Tag nach Wien."), ("Nach", "dem", " Zahnarzt esse ich nicht."), ("Die Prüfung ist in zwei", "Tagen", ".")]
     gl5 = [f'<li value="{i+1}">{a} {A(x, "min-width:18mm")}{c}</li>' for i, (a, x, c) in enumerate(gs)]
-    od = [("habe / Zeit / ich / nach der Arbeit", "Ich habe nach der Arbeit Zeit."), ("in einer Stunde / komme / ich", "Ich komme in einer Stunde. / In einer Stunde komme ich."), ("du / wie lange / Zeit / hast / ?", "Wie lange hast du Zeit?")]
+    od = [("habe / Zeit / ich / nach der Arbeit", "Ich habe nach der Arbeit Zeit. / Nach der Arbeit habe ich Zeit."), ("in einer Stunde / komme / ich", "Ich komme in einer Stunde. / In einer Stunde komme ich."), ("du / wie lange / Zeit / hast / ?", "Wie lange hast du Zeit?")]
     ol5 = "".join(f'<li>{s}<div class="wline">{R(a)}</div></li>' for s, a in od)
     cp = [("In einer Stunde.", "Wann?"), ("Für zwei Tage.", "Wie lange?"), ("Nach dem Sport.", "Wann?"), ("Für ein Jahr.", "Wie lange?")]
     cpl = "".join(f'<li>{a} → {ch(["Wann?", "Wie lange?"], x)}</li>' for a, x in cp)
