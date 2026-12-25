@@ -2627,3 +2627,25 @@ def connettivi_discorso_b2(b):
 <p class="small" style="margin:.8mm 0"><b>Il quale / la quale</b> è più formale di <i>che</i> e si usa con le preposizioni: <i>i colleghi <b>senza i quali</b>…, la persona <b>alla quale</b> devo tutto</i>. <b>Ci auguriamo che</b> + congiuntivo.</p>
 {_dont([("Primeiramente…", "<b>Innanzitutto</b>…"), ("Enfim, è stato difficile ma…", "È stato difficile; <b>tuttavia</b>…"), ("Vi convido a fare un brinde.", "Vi <b>invito a brindare</b>."), ("I colleghi senza che…", "I colleghi <b>senza i quali</b>…")])}""",
     33, """<p>Em português: "primeiramente" = <i>innanzitutto</i>; "no entanto" = <i>tuttavia</i>; "de fato" = <i>infatti</i> (não é "in fatto"). <i>Infine</i> fecha uma lista; "enfim" como "bom, resumindo" = <i>insomma</i>.</p>""")
+
+
+def raccontare_argomentare_b2(b):
+    """B2 Indipendenza 39: riepilogo, raccontare e argomentare."""
+    racc = [("fatto concluso", "passato prossimo", "<i>Nel 2025 <b>sono arrivata</b> a Bologna.</i>"),
+            ("situazione, abitudine", "imperfetto", "<i>Non <b>conoscevo</b> nessuno.</i>"),
+            ("prima di un altro passato", "trapassato prossimo", "<i>Non <b>avevo</b> mai <b>vissuto</b> all'estero.</i>"),
+            ("futuro nel passato", "condizionale passato", "<i>Pensavo che <b>sarei rimasta</b> un anno.</i>")]
+    arg = [("tesi", "<i><b>A mio parere</b>… · <b>Sono convinta che</b> + congiuntivo</i>"),
+           ("motivo", "<i><b>Infatti</b>… · <b>dato che</b>… · <b>per questo</b></i>"),
+           ("obiezione", "<i><b>È vero che</b>…, <b>però</b>… · <b>Per quanto</b> + congiuntivo</i>"),
+           ("ipotesi", "<i><b>Se</b> me ne <b>andassi</b>, mi <b>mancherebbe</b> tutto.</i>"),
+           ("conclusione", "<i><b>Tutto sommato</b>… · <b>Ecco perché</b>…</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: raccontare e argomentare", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Un testo <b>narrativo</b> racconta che cosa è successo; un testo <b>argomentativo</b> difende un'idea. Una buona lettera fa <b>tutte e due</b> le cose: prima racconta, poi spiega una scelta.</div>
+{_h("1. PER RACCONTARE: I TEMPI DEL PASSATO")}
+{_tbl(["per…", "tempo", "esempio"], racc, "7.3pt", ["42mm", "38mm", None])}
+{_h("2. PER ARGOMENTARE: LE MOSSE")}
+{_tbl(["mossa", "si dice"], arg, "7.3pt", ["30mm", None])}
+<p class="small" style="margin:.8mm 0"><b>Se</b> + congiuntivo imperfetto → condizionale presente; <b>se</b> + congiuntivo trapassato → condizionale passato: <i>se non <b>fossi venuta</b>, non <b>avrei conosciuto</b> Marco</i>.</p>
+{_dont([("Se me andaria, sentirei falta.", "Se me ne <b>andassi</b>, ne <b>sentirei</b> la mancanza."), ("Sono convinta che ha ragione.", "Sono convinta che <b>abbia</b> ragione."), ("Pensavo che resterei.", "Pensavo che <b>sarei rimasta</b>."), ("Faz quatro anos que sono qui.", "<b>Sono</b> qui <b>da</b> quattro anni.")])}""",
+    33, """<p>Em português: "faz quatro anos que moro" = <i>abito qui <b>da</b> quattro anni</i>; "sinto falta de Bologna" = <i>mi manca Bologna</i>. No período hipotético, nunca condicional depois de <i>se</i>.</p>""")

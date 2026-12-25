@@ -1,0 +1,15 @@
+{
+ "material": "speak-essenziale",
+ "characters": {"Narrator": "it-IT-Chirp3-HD-Kore"},
+ "pauses": {"39.2": 3000},
+ "images": {"it-b2-unita-39": {
+   "A": "diary notebook pen christmas lights",
+   "B": "bologna italy rooftops",
+   "C": "writing letter desk lamp",
+   "D": "suitcase window home winter"
+ }},
+ "units": {"it-b2-unita-39": {
+   "39.1 Cari mamma e papà": "Narrator: Bologna, dicembre 2029. Cari mamma e papà, ieri ho ritrovato il diario del mio primo Natale qui. Quattro anni fa scrivevo che non capivo quasi niente e che la sera telefonavo a voi per non sentirmi sola. Ero arrivata con due valigie e pensavo che sarei rimasta un anno. Poi sono successe tante cose: la stanza dalla signora Rossi, il lavoro, il palazzo di Galli, la casa con la terrazza, lo Studio Ponte. Ho deciso di restare. Non per un altro anno: per sempre, o almeno senza una data. So che cosa state pensando, e avete ragione: la distanza pesa. È vero che qui guadagno bene, però non è per i soldi. A mio parere una casa non è il posto dove si nasce, ma quello in cui si ha qualcuno che ti aspetta e qualcosa da costruire. Qui ho Marco e lo studio, la signora Rossi e gli amici. Se me ne andassi, mi mancherebbe tutto questo. Per quanto Bologna mi piaccia, il Brasile resta mio: voi, il caldo, la frutta, il modo di abbracciarsi. Se non mi aveste lasciata partire, non sarei diventata la persona che sono. Ecco perché vi chiedo una cosa: venite a maggio. Voglio che vediate la terrazza. Vi abbraccio forte, Júlia.",
+   "39.2 Ripeti": "Narrator: Ho deciso di restare.\nNarrator: Pensavo che sarei rimasta un anno.\nNarrator: Se me ne andassi, mi mancherebbe tutto.\nNarrator: Per quanto Bologna mi piaccia, il Brasile resta mio.\nNarrator: Tutto sommato, è stata la scelta giusta.\nNarrator: Voglio che vediate la terrazza."
+ }}
+}
