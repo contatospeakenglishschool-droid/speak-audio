@@ -1,0 +1,20 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Galli": "it-IT-Chirp3-HD-Rasalgethi"
+ },
+ "pauses": {"38.2": 3000},
+ "images": {"it-b2-unita-38": {
+   "A": "champagne glasses toast celebration",
+   "B": "architect studio desk blueprints",
+   "C": "handwriting notes pen paper",
+   "D": "people networking reception drinks"
+ }},
+ "units": {"it-b2-unita-38": {
+   "38.1 Due parole": "Narrator: Sabato 7 aprile 2029, in via del Pratello. Si inaugura lo Studio Ponte.\nMarco: Júlia, sono tutti qui. Tocca a te.\nJúlia: A me? Avevi detto che avresti parlato tu.\nMarco: Io i cantieri, tu le parole. Due parole, su.\nJúlia: Va bene. Cari amici, gentili ospiti, buonasera a tutti. Innanzitutto, grazie di essere qui.\nJúlia: Quando sono arrivata a Bologna sapevo dire poco più di buongiorno. Non immaginavo che un giorno avrei aperto uno studio in questa città.\nJúlia: Desidero ringraziare il signor Galli, il quale ci ha affidato il suo palazzo e, ora, ce ne affida un altro. Inoltre ringrazio la signora Rossi, senza la quale non avrei mai imparato a fare la sfoglia.\nJúlia: È stato un inverno difficile, tra documenti, muri e idraulici; tuttavia, eccoci qui. Infine, grazie a Marco, il quale odia la burocrazia e ha compilato ventidue moduli.\nMarco: Ventitré.\nJúlia: Lo abbiamo chiamato Studio Ponte: un ponte, infatti, unisce due rive. Le mie sono l'Italia e il Brasile. Ci auguriamo che sia l'inizio di un lungo lavoro. Vi invito a brindare!\nGalli: Bravissima. Un discorso breve: è il complimento più grande che io possa fare.\nMarco: Visto? Non eri nemmeno emozionata.\nJúlia: Marco, mi tremano ancora le mani.",
+   "38.2 Ripeti": "Narrator: Innanzitutto, grazie di essere qui.\nNarrator: Desidero ringraziare tutti voi.\nNarrator: È stato difficile; tuttavia, eccoci qui.\nNarrator: Ci auguriamo che sia l'inizio di un lungo lavoro.\nNarrator: Infine, grazie a Marco.\nNarrator: Vi invito a brindare."
+ }}
+}

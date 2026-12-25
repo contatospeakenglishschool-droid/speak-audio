@@ -2604,3 +2604,26 @@ def esortativo_b2(b):
 <p class="small" style="margin:.8mm 0">Con il congiuntivo i pronomi vanno <b>prima</b> del verbo (<i>si accomodi</i>); con l'imperativo di <i>tu / noi / voi</i> vanno <b>dopo</b> (<i>accomodati</i>).</p>
 {_dont([("Che entra pure!", "Che <b>entri</b> pure!"), ("Accomodi-se!", "<b>Si accomodi</b>!"), ("Che è un anno felice!", "<b>Che sia</b> un anno felice!"), ("Chi fa, aspetta.", "<b>Chi la fa l'aspetti</b>.")])}""",
     33, """<p>Em português: <i>que entre!</i>, <i>que seja feliz!</i>, funciona igual. "Aqui se faz, aqui se paga" = <i>chi la fa l'aspetti</i>. "Cavalo dado não se olha os dentes" = <i>a caval donato non si guarda in bocca</i>.</p>""")
+
+
+def connettivi_discorso_b2(b):
+    """B2 Indipendenza 38: scrivere e pronunciare un breve discorso formale; connettivi testuali."""
+    conn = [("aprire", "innanzitutto, prima di tutto", "<i><b>Innanzitutto</b>, grazie di essere qui.</i>"),
+            ("aggiungere", "inoltre, in secondo luogo", "<i><b>Inoltre</b>, vorrei ringraziare le famiglie.</i>"),
+            ("opporre", "tuttavia, eppure", "<i>È stato difficile; <b>tuttavia</b>, ce l'abbiamo fatta.</i>"),
+            ("spiegare", "infatti, cioè", "<i>Il nome non è casuale: <b>infatti</b> un ponte unisce.</i>"),
+            ("concludere", "infine, insomma, per questo", "<i><b>Infine</b>, alziamo i bicchieri.</i>")]
+    parti = [("1. il saluto", "<i>Cari amici, gentili ospiti, buonasera a tutti.</i>"),
+             ("2. l'occasione", "<i>Siamo qui per festeggiare…</i>"),
+             ("3. i ringraziamenti", "<i>Desidero ringraziare… senza i quali…</i>"),
+             ("4. il futuro", "<i>Ci auguriamo che questo sia l'inizio di…</i>"),
+             ("5. il brindisi", "<i>Vi invito a brindare a…</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: i connettivi del discorso", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Un <b>connettivo</b> collega le frasi e guida chi ascolta: dice se arriva un'aggiunta, un contrasto, una spiegazione o la fine.</div>
+{_h("1. I CONNETTIVI")}
+{_tbl(["per…", "connettivi", "esempio"], conn, "7.3pt", ["24mm", "52mm", None])}
+{_h("2. LE PARTI DI UN BREVE DISCORSO")}
+{_tbl(["parte", "si dice"], parti, "7.3pt", ["40mm", None])}
+<p class="small" style="margin:.8mm 0"><b>Il quale / la quale</b> è più formale di <i>che</i> e si usa con le preposizioni: <i>i colleghi <b>senza i quali</b>…, la persona <b>alla quale</b> devo tutto</i>. <b>Ci auguriamo che</b> + congiuntivo.</p>
+{_dont([("Primeiramente…", "<b>Innanzitutto</b>…"), ("Enfim, è stato difficile ma…", "È stato difficile; <b>tuttavia</b>…"), ("Vi convido a fare un brinde.", "Vi <b>invito a brindare</b>."), ("I colleghi senza che…", "I colleghi <b>senza i quali</b>…")])}""",
+    33, """<p>Em português: "primeiramente" = <i>innanzitutto</i>; "no entanto" = <i>tuttavia</i>; "de fato" = <i>infatti</i> (não é "in fatto"). <i>Infine</i> fecha uma lista; "enfim" como "bom, resumindo" = <i>insomma</i>.</p>""")
