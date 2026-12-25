@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Davide": "it-IT-Chirp3-HD-Puck"
+ },
+ "pauses": {"44.2": 3200},
+ "images": {"it-b1-unita-44": {
+   "A": "friends dinner table home",
+   "B": "grocery shopping supermarket vegetables",
+   "C": "lasagna baking dish",
+   "D": "cheese bread balls brazilian"
+ }},
+ "units": {"it-b1-unita-44": {
+   "44.1 La cena del rientro": "Narrator: Sabato 22 gennaio, a casa di Júlia. Stasera c'è la cena del rientro.\nDavide: Eccomi, con le borse vuote. Quanti siamo stasera?\nJúlia: Siamo in otto. Forse in nove, se viene anche la cugina di Pietro, ma non credo.\nDavide: E che cosa prepari?\nJúlia: Pão de queijo per cominciare, poi le lasagne e, per finire, i brigadeiro.\nDavide: Ottimo. Facciamo la lista. Quante uova ci sono in frigo?\nJúlia: Ce ne sono solo due. Ne servono almeno sei.\nDavide: E il latte?\nJúlia: Ne ho mezzo litro. Ne compriamo un altro, per la besciamella.\nDavide: Il formaggio per il pão de queijo?\nJúlia: Quello del Brasile me l'hanno sequestrato in dogana, lo sai. Ne prendo tre etti di parmigiano.\nDavide: Tre etti? Secondo me ce ne vogliono quattro. Pietro mangia per tre.\nJúlia: Hai ragione. E il vino? Ne abbiamo?\nDavide: Ne porta due bottiglie Giulia, però arriva alle nove, quando chiude il bar.\nJúlia: Allora ne compriamo ancora una. La signora Rossi porta la sua ciambella.\nDavide: E io che cosa porto?\nJúlia: Tu porti le sedie. Ne ho solo cinque.\nDavide: Tre sedie per le scale! E quando arrivano gli altri?\nJúlia: Alle otto. Quindi dobbiamo sbrigarci.\nDavide: Va bene, andiamo. Però il primo brigadeiro lo assaggio io.\nJúlia: Affare fatto, ma solo uno.",
+   "44.2 Ripeti": "Narrator: Quante uova ci sono?\nNarrator: Ce ne sono solo due.\nNarrator: Ne prendo tre etti.\nNarrator: Ce ne vogliono quattro.\nNarrator: Ne compriamo ancora una.\nNarrator: Mezzo litro di latte e un etto di burro."
+ }}
+}
