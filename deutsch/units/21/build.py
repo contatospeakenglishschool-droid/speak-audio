@@ -143,10 +143,10 @@ def build(teacher):
 <div class="two"><div class="msg"><b>Arzt:</b> Was tut Ihnen weh?<br><b>Patient:</b> Mein Bauch tut weh.<br><b>Arzt:</b> Essen Sie eine Suppe und trinken Sie Tee.<br><b>Patient:</b> Danke!</div>
 <div class="msg"><b>A:</b> Was sagt der Arzt?<br><b>B:</b> Ich soll im Bett bleiben.<br><b>A:</b> Gute Besserung!<br><b>B:</b> Danke, das ist nett.</div></div>
 {sub("C", "Und du? Antworte der Lehrkraft.", "3 Min.")}
-<ol style="line-height:1.8"><li>Gehst du oft zum Arzt?</li><li>Was trinkst du, wenn du krank bist?</li><li>Was soll ein Freund bei Kopfschmerzen machen?</li></ol>""",
+<ol style="line-height:1.8"><li>Gehst du oft zum Arzt?</li><li>Dein Hals tut weh. Was trinkst du?</li><li>Dein Kopf tut weh. Was machst du?</li></ol>""",
     28, """<ol><li>A: Spalte „Rat“ beim zweiten Mal zudecken.</li>
 <li>B: Dann Rollen tauschen und ein anderes Problem wählen.</li>
-<li>C: <i>wenn du krank bist</i> und <i>Kopfschmerzen</i> (= der Kopf tut weh) nur erklären, nicht üben.</li></ol>""")
+<li>C: Kurze Antworten sind okay: <i>Tee. · Ich schlafe.</i></li></ol>""")
 
     # Seite 7
     pc = [("Einheit 19", "Ich kann sagen, wann und wie lange."), ("Einheit 20", "Ich kann sagen, was ich machen will."),
