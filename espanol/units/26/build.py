@@ -161,7 +161,7 @@ def build(teacher):
 <p><b>1. Completa.</b> &nbsp; Yo {A("voy", "min-width:14mm")} a viajar. · ¿Tú vas {A("a", "min-width:12mm")} venir? · ¿Dónde {A("quedamos", "min-width:22mm")}?</p>
 <p style="margin-top:2mm"><b>2. Escribe un mensaje para invitar a un amigo: el plan, el día, la hora y el lugar.</b></p>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>Próxima clase: <b>Repaso 3</b> (Unidades 19 a 26), el último del nivel A1.</p>""")
+    22, """<p>Próxima clase: <b>Repaso 3</b> (Unidades 19 a 26).</p>""")
 
     b.extra("Transcripciones", f"""
 {sub("26.1", "Planes (lento y natural)")}

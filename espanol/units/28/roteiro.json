@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux"
+ },
+ "pauses": {
+  "28.2": 2500,
+  "28.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-28": {
+   "28.1 Diálogo": "Narradora: Diálogo uno.\nSofía: Pedro, ¿cómo es tu departamento?\nPedro: Es pequeño, pero muy bonito. Hay una sala, una cocina, un baño y una recámara.\nSofía: ¿Hay balcón?\nPedro: No, no hay balcón.\nNarradora: Diálogo dos.\nLucía: ¿Qué hay en la sala?\nPedro: Hay un sofá, una mesa y dos sillas.\nLucía: ¿Y la tele?\nPedro: La tele está sobre una mesa pequeña, al lado del sofá.\nNarradora: Diálogo tres.\nPedro: Doña Carmen, ¿sabe usted dónde están mis llaves?\nDoña Carmen: ¿No están en la mesa?\nPedro: No, en la mesa hay un periódico.\nDoña Carmen: ¡Ay, Pedro! Las llaves están debajo del periódico.",
+   "28.2 Repite palabras": "Narradora: la cama.\nNarradora: el sofá.\nNarradora: la mesa.\nNarradora: la silla.\nNarradora: el refrigerador.\nNarradora: la estufa.\nNarradora: el clóset.\nNarradora: la lámpara.",
+   "28.3 Repite frases": "Narradora: Hay una cama en la recámara.\nNarradora: No hay balcón.\nNarradora: La tele está sobre la mesa.\nNarradora: Las llaves están debajo del periódico.\nNarradora: La lámpara está al lado de la cama.\nNarradora: ¿Dónde están mis llaves?"
+  }
+ },
+ "images": {
+  "es-a1-unidad-28": {
+   "A": "sofa living room",
+   "B": "table lamp",
+   "C": "refrigerator kitchen",
+   "D": "bed bedroom",
+   "E": "kitchen stove",
+   "F": "single wooden chair",
+   "G": "wardrobe closet clothes",
+   "H": "wooden dining table"
+  }
+ }
+}

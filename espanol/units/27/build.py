@@ -1,4 +1,4 @@
-# Speak! Esencial A1 - Repaso 3 (Unidades 19-26, cierre del A1), todo en español latinoamericano - built with the shared engine + Spanish layer
+# Speak! Esencial A1 - Repaso 3 (Unidades 19-26), todo en español latinoamericano - built with the shared engine + Spanish layer
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", ".."))
@@ -23,7 +23,7 @@ def build(teacher):
 
     # Página 1: portada + memoria de fotos
     cover = cover_html(T, "NIVEL A1 · REPASO 3", "Repaso 3", "Unidades 19–26 · la comida · la ciudad · las experiencias · los planes",
-                       [("PUEDES", "comprobar qué aprendiste en las unidades 19–26 y cerrar el nivel A1"),
+                       [("PUEDES", "comprobar qué aprendiste en las unidades 19–26 y decidir qué repasar"),
                         ("LENGUA", "lo / la · hay, algún, ningún · siga, gire · sé / puedo · he + participio · voy a"),
                         ("PRONUNCIACIÓN", "datos y direcciones · en el restaurante y entre amigos")])
     b.page(f"""{sec(1, "Calentamiento: memoria de fotos", "5 min")}
@@ -41,7 +41,7 @@ def build(teacher):
 <tr><td>4 Gramática: saber / poder, experiencias, planes</td><td>9 min</td><td>23–26</td><td>4</td></tr>
 <tr><td>5 Vocabulario</td><td>8 min</td><td>19–26</td><td>5</td></tr>
 <tr><td>6 Pronunciación y español social</td><td>9 min</td><td>19–26</td><td>6</td></tr>
-<tr><td>7 Reflexión final del A1 y tarea</td><td>5 min</td><td>1–26</td><td>7</td></tr></table>
+<tr><td>7 Reflexión y tarea</td><td>5 min</td><td>19–26</td><td>7</td></tr></table>
 <div class="box"><h4>CÓMO FUNCIONA ESTA GUÍA</h4>Cada página corresponde a la página del Libro del alumno con el mismo número. Tus notas están en el <b>recuadro amarillo</b>.
 <span class="red">Las respuestas en rojo</span> no aparecen en el Libro del alumno. Es un repaso: no volver a explicar todo. El alumno trabaja solo; el profesor corrige los errores que se repiten.</div>
 <div class="box sand"><h4>LA HISTORIA HASTA AHORA</h4>Pedro ya sabe pedir en un restaurante (unidades 19–20), conoce su colonia y sabe llegar a los sitios (21–22), sabe manejar y cocinar (23), ha comido chapulines (24), habla de su carácter (25) y tiene planes con sus amigos (26). Antes de las vacaciones, Sofía lo entrevista para su blog.</div>
@@ -145,16 +145,15 @@ def build(teacher):
           ("22", "Puedo preguntar y explicar cómo llegar."), ("23", "Puedo decir qué sé hacer y qué puedo hacer."), ("24", "Puedo hablar de experiencias."),
           ("25", "Puedo describir mi carácter."), ("26", "Puedo hacer planes e invitar.")]
     cdr = "".join(f"<tr><td><b>Unidad {u}</b></td><td>{s}</td><td>☐</td><td>☐</td><td>☐</td></tr>" for u, s in cd)
-    b.page(f"""{sec(7, "Reflexión final y tarea", "5 min")}
+    b.page(f"""{sec(7, "Reflexión y tarea", "5 min")}
 {sub("A", "¿Cómo vas? Marca una casilla en cada línea.", "2 min")}
 <table class="ck"><tr><th style="width:17mm"></th><th>En español …</th><th style="width:18mm">¡Fácil!</th><th style="width:18mm">A veces</th><th style="width:18mm">Todavía no</th></tr>{cdr}</table>
-<div class="box sand"><h4>¡FELICIDADES!</h4>Has terminado el nivel <b>A1 Esencial</b>. El siguiente paso es <b>A2 Puente</b>.</div>
-{sub("B", "Mi objetivo para el A2. Escribe una frase con «Voy a…».", "1 min")}
-<div class="wline"></div>
+{sub("B", "Mis objetivos. ¿Qué quieres repasar? Escribe dos cosas.", "1 min")}
+<div class="wline"></div><div class="wline"></div>
 {sub("C", "Tarea", "2 min")}
 <p><b>Mi año en español.</b> Escribe a Sofía (70–90 palabras): cómo es tu colonia · qué sabes hacer · una cosa que has hecho y una que no · qué vas a hacer en las vacaciones.</p>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>Celebrar el final del A1: preguntar al alumno qué puede hacer ahora que antes no podía. Mirar las líneas «Todavía no» y preparar actividades cortas de repaso antes de empezar el A2 Puente. Corregir la tarea con atención.</p>""")
+    22, """<p>Mirar las líneas «Todavía no» y preparar actividades cortas de repaso. Después viene el Bloque 4 (Unidad 28). Corregir la tarea con atención.</p>""")
 
     b.extra("Transcripciones", f"""
 {sub("R3.1", "La entrevista (lenta y natural)")}
