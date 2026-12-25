@@ -2529,4 +2529,4 @@ def attenuazione_b2(b):
 {_tbl(["tra amici", "al convegno"], reg, "7.2pt", ["58mm", None])}
 <p class="small" style="margin:.8mm 0">Con il pubblico: <b>voi</b> (<i>come potete vedere</i>). Con una sola persona che fa una domanda: <b>Lei</b> (<i>La ringrazio</i>). Per un rimpianto cortese: <i><b>avrei voluto</b> mostrarvi di più</i>.</p>
 {_dont([("Voglio falar… / Vou parlare…", "<b>Vorrei</b> parlare…"), ("Soffermarmi in questo punto", "Soffermarmi <b>su</b> questo punto"), ("La mia palestra di oggi", "La mia <b>relazione</b> di oggi"), ("Grazie per la sua attenzione a voi", "Grazie per <b>l'attenzione</b>")])}""",
-    33, \"\"\"<p>Em português também se atenua com "gostaria", "diria". Cuidado: <i>palestra</i> = academia; a palestra é <i>la relazione, la conferenza, l'intervento</i>. "Parterre/plateia" = <i>il pubblico, la platea</i>.</p>\"\"\")
+    33, """<p>Em português também se atenua com "gostaria", "diria". Cuidado: <i>palestra</i> = academia; a palestra é <i>la relazione, la conferenza, l'intervento</i>. "Parterre/plateia" = <i>il pubblico, la platea</i>.</p>""")
