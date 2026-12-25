@@ -3129,3 +3129,24 @@ def adjective_noun_patterns(b):
 <p class="small" style="margin:.4mm 0"><i><b>interested in</b> watching · <b>tired of</b> hearing · <b>keen on</b> trying · the <b>idea of</b> paying</i></p>
 {_dont([("It's worth to watch.", "It's worth <b>watching</b>."), ("It's worth it watching.", "It's <b>worth watching</b>."), ("There's no point to argue.", "There's no point <b>in arguing</b>."), ("I had the chance of to go.", "I had the chance <b>to go</b>.")])}""",
     28, """<p>Name a show, a film or an app and ask the student to react with <i>worth</i>, <i>no point</i> and <i>likely</i>. Practice with track 26.2.</p>""")
+
+
+def plot_present_tenses(b):
+    """B2 Unit 27: present tenses for plots and reviews (historic present)."""
+    b.page(f"""{b.sec("+", "Grammar reference: telling a plot", "")}
+<div class="box" style="margin-top:0"><h4>STORIES IN THE PRESENT</h4>We tell the <b>plot</b> of a film or book in the <b>present</b>, as if it were happening now. Use the past for facts about <b>making</b> it and about <b>your visit</b>.<br>
+<span class="small"><i>A woman <b>finds</b> a ticket.</i> (plot) · <i>They <b>shot</b> it in winter. I <b>saw</b> it on Friday.</i> (real past)</span></div>
+{_h("1. WHICH PRESENT?")}
+{_tbl(["tense", "use in a plot", "example"], [
+    ["<b>present simple</b>", "the main events", "<i>He <b>opens</b> the door and <b>leaves</b>.</i>"],
+    ["<b>present continuous</b>", "the scene in progress", "<i>When it starts, she <b>is waiting</b> for a ferry.</i>"],
+    ["<b>present perfect</b>", "before that moment", "<i>She <b>has lost</b> her job.</i>"],
+    ["<b>will / going to</b>", "what comes later", "<i>He doesn't know it <b>will</b> change everything.</i>"]], "7.8pt")}
+{_h("2. REVIEW LANGUAGE")}
+{_tbl(["purpose", "example"], [
+    ["set the scene", "<i>The film <b>is set in</b> a small port.</i>"],
+    ["the story", "<i>It <b>tells the story of</b> a night clerk.</i>"],
+    ["the cast", "<i>She <b>is played by</b> a newcomer. · He <b>plays</b> the captain.</i>"],
+    ["opinion", "<i>What <b>works</b> is the music; what doesn't is the ending.</i>"]], "7.8pt")}
+{_dont([("The film passes in Rio.", "The film <b>takes place</b> / <b>is set</b> in Rio."), ("He is the actor who makes the captain.", "He <b>plays</b> the captain."), ("In the end she was going home. (plot)", "In the end she <b>goes</b> home."), ("The history of the film is good.", "The <b>story / plot</b> is good.")])}""",
+    28, """<p>Ask for the plot of any film in five present-tense sentences, without giving away the ending. Practice with track 27.2.</p>""")

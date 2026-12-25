@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-27": {
+   "27.1 The last ferry": "Bruno: So? You two went to the movies without me. What was it about?\nDanny: It's called The Last Ferry. It's set in a small port in winter.\nFernanda: When it starts, a woman is waiting for a boat. She has just lost her job, and she's going home to her father.\nDanny: But the ferry is canceled, so she has to spend the night in the waiting room.\nBruno: And that's it? Two hours in a waiting room?\nFernanda: No. There's an old man who sells tickets. He starts telling her stories, and she slowly realizes that all of them are about the same family.\nDanny: Her family.\nFernanda: You can't say that! He might want to see it.\nBruno: I might. Who plays the old man?\nDanny: An actor I didn't know. He's wonderful. He barely moves, and you can't stop looking at him.\nFernanda: The music works, too. The only thing that doesn't is the ending.\nDanny: What are you talking about? The ending is the best part.\nFernanda: She gets on the ferry, it leaves, and the screen goes black. We never find out if she arrives.\nBruno: Now you've told me the ending.\nDanny: I didn't say a word.\nBruno: Would you recommend it, at least?\nFernanda: Definitely. It's slow, but it's worth seeing on a big screen.\nDanny: I'd give it five stars.\nFernanda: He cried.\nDanny: There was something in my eye. It was a long ending.\nBruno: Fine. I'll watch something with a car chase.",
+   "27.2 Repeat: telling a plot": "Narrator: The film is set in a small port.\nNarrator: A woman is waiting for a boat.\nNarrator: She has just lost her job.\nNarrator: The ferry is canceled.\nNarrator: He starts telling her stories.\nNarrator: In the end, the screen goes black."
+  }
+ },
+ "images": {
+  "b2-unit-27": {
+   "A": "cinema seats audience screen",
+   "B": "ferry boat harbor winter night",
+   "C": "film clapperboard",
+   "D": "empty waiting room bench",
+   "E": "friends eating popcorn cinema"
+  }
+ }
+}
