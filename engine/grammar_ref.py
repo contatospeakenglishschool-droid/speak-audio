@@ -3194,3 +3194,26 @@ def spoken_grammar(b):
     ["<b>stuff / and things</b>", "other similar things", "<i>Shoes <b>and stuff</b>.</i>"]], "7.8pt")}
 {_dont([("(in an essay) Great idea, this.", "This is a great idea."), ("I have a stuff to do.", "I have <b>some stuff</b> to do."), ("It's funny, he.", "It's funny, <b>that</b>. / He's funny, <b>he is</b>."), ("I'm kind of like very tired.", "I'm <b>kind of</b> tired.")])}""",
     28, """<p>Say a neutral sentence and ask the student to make it sound spoken. Point out that a little is natural, a lot sounds odd. Practice with track 29.2.</p>""")
+
+
+def seem_appear_look(b):
+    """B2 Unit 31: seem / appear (+ perfect infinitive), look as if."""
+    b.page(f"""{b.sec("+", "Grammar reference: seem, appear, look", "")}
+<div class="box" style="margin-top:0"><h4>SAYING HOW THINGS LOOK</h4>We use <b>seem, appear</b> and <b>look</b> when we are judging from what we see or hear and are not completely sure.<br>
+<span class="small"><i>He is bored. → He <b>seems to be</b> bored.</i></span></div>
+{_h("1. SEEM AND APPEAR + INFINITIVE")}
+{_tbl(["time", "form", "example"], [
+    ["now", "<b>to</b> + verb", "<i>She seems <b>to know</b> him.</i>"],
+    ["in progress", "<b>to be</b> + -ing", "<i>They appear <b>to be waiting</b>.</i>"],
+    ["before now", "<b>to have</b> + past participle", "<i>He appears <b>to have left</b>.</i>"],
+    ["activity before now", "<b>to have been</b> + -ing", "<i>You seem <b>to have been crying</b>.</i>"],
+    ["negative", "<b>don't seem to</b> / <b>seem not to</b>", "<i>He doesn't seem <b>to have noticed</b>.</i>"]], "7.8pt")}
+{_h("2. LOOK, AS IF AND IT")}
+{_tbl(["pattern", "example"], [
+    ["<b>look</b> + adjective", "<i>You look tired.</i>"],
+    ["<b>look like</b> + noun", "<i>He looks like a tourist.</i>"],
+    ["<b>look as if / as though</b> + clause", "<i>You look as if you haven't slept.</i>"],
+    ["<b>It seems / appears that</b> + clause", "<i>It appears that the bus has left.</i>"]], "7.8pt")}
+<div class="box sand"><h4>SEEM OR APPEAR?</h4><b>appear</b> is a little more formal and more about what we can observe. <b>seem</b> also works with an adjective or noun alone: <i>It seems a good idea.</i></div>
+{_dont([("He seems that he is tired.", "He <b>seems to be</b> tired."), ("She looks like tired.", "She <b>looks tired</b>."), ("He appears to left.", "He appears <b>to have left</b>.")])}""",
+    28, """<p>Make a face or change your posture on camera. The student makes one sentence with seem, one with a perfect infinitive and one with look as if. Then drill with track 31.2.</p>""")

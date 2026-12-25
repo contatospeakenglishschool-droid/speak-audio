@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-31": {
+   "31.1 What I thought they were saying": "Danny: What I thought they were saying.\nDanny: I have been a guide for more than a year, and I used to think I was good at reading people. A man with folded arms was bored. A woman looking at her phone was not listening. A nod meant yes. It was a simple system, and it gave me great confidence.\nDanny: Last week it collapsed. A visitor from Germany stood through my whole talk with his arms crossed, frowning at the pavement. He appeared to be hating every minute. I hurried, skipped my best story and apologized. At the end he said it was the best tour of his trip. He had left his jacket on the bus and was freezing.\nDanny: Gestures travel badly, too. At home in Chicago, I used to make a circle with my finger and thumb to say that everything was fine. I did it here in my first month, to a waiter. He looked as if I had insulted his family. In Brazil, it turns out, I had.\nDanny: Distance is another trap. People here tend to stand closer than I am used to, and they touch your arm while they talk. For weeks I kept stepping back. My neighbors seemed to think that I did not like them. In fact, I was only trying to find my usual space.\nDanny: So what can you actually read? In my experience, one signal tells you very little, but several together tell you more. It also helps to notice a change. If a talkative person suddenly goes quiet and starts fidgeting, something may well have happened.\nDanny: The best method, however, is embarrassingly simple: ask. Are you cold? has saved more of my tours than any theory. Bodies give us clues, but they do not give us answers. I seem to have spent a year guessing things that people would gladly have told me.\nFernanda: You also think I'm angry when I'm only hungry.\nMrs. Lima: When I raise one eyebrow, there is nothing to interpret. Pay your share of the bill.\nBruno: He appears to have forgotten the day he thought a man was waving at him. The man was washing a window.",
+   "31.2 Repeat: seem, appear and look": "Narrator: You seem to be tired.\nNarrator: He appears to have left.\nNarrator: She seems to have been crying.\nNarrator: They appear to be waiting.\nNarrator: It looks as if it's going to rain.\nNarrator: You look as though you haven't slept."
+  }
+ },
+ "images": {
+  "b2-unit-31": {
+   "A": "man arms crossed serious portrait",
+   "B": "thumbs up hand gesture",
+   "C": "woman raised eyebrows surprised face",
+   "D": "job interview two people across table",
+   "E": "friends talking laughing cafe"
+  }
+ }
+}
