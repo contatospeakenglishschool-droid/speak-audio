@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "15.2": 2500,
+  "15.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-15": {
+   "15.1 Dialogue": "Narratrice: Dialogue un. Lundi, au bureau.\nThomas: Camila, grande nouvelle ! Julien a un bébé !\nCamila: Oh ! Félicitations ! C'est une fille ou un garçon ?\nThomas: C'est une fille. Elle s'appelle Emma.\nNarratrice: Dialogue deux. Mercredi, au café de Nadia.\nNadia: Camila, qu'est-ce que tu as fait hier soir ?\nCamila: Hier, j'ai fêté l'anniversaire de Hugo !\nNadia: Super ! Et qu'est-ce que vous avez préparé ?\nCamila: J'ai préparé un gâteau au chocolat et j'ai acheté un cadeau.\nNadia: Et Thomas ?\nCamila: Il a chanté ! Très mal !\nNarratrice: Dialogue trois. Vendredi, dans l'immeuble.\nHugo: Camila, j'ai terminé mon examen !\nCamila: Bravo, Hugo ! Félicitations !\nHugo: Merci ! La semaine prochaine, je vais fêter ça. Tu viens ?\nCamila: Avec plaisir !",
+   "15.2 Les fêtes": "Narratrice: l'anniversaire\nNarratrice: le cadeau\nNarratrice: la carte\nNarratrice: le diplôme\nNarratrice: les fleurs\nNarratrice: le gâteau\nNarratrice: le mariage\nNarratrice: la naissance",
+   "15.3 Les phrases": "Narratrice: Joyeux anniversaire !\nNarratrice: Félicitations !\nNarratrice: Qu'est-ce que tu as fait hier ?\nNarratrice: J'ai préparé un gâteau.\nNarratrice: Il a chanté.\nNarratrice: Vous avez dansé ?\nNarratrice: hier... la semaine dernière\nNarratrice: demain... la semaine prochaine"
+  }
+ },
+ "images": {
+  "fr-a1-unite-15": {
+   "A": "birthday cake candles",
+   "B": "greeting card envelope handwritten",
+   "C": "wedding bride groom",
+   "D": "birthday party friends balloons",
+   "E": "graduation diploma cap",
+   "F": "newborn baby hand mother",
+   "G": "gift box ribbon",
+   "H": "bouquet of flowers"
+  }
+ }
+}
