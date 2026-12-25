@@ -1,0 +1,24 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Paco": "es-US-Chirp3-HD-Puck",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "17.2": 2500,
+  "17.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-17": {
+   "17.1 Diálogo": "Narradora: Diálogo uno.\nLucía: Pedro, ¿con qué frecuencia vas al gimnasio?\nPedro: Voy dos veces por semana. ¿Y tú?\nLucía: Yo nunca voy. Prefiero hacer yoga.\nNarradora: Diálogo dos.\nJavier: ¿Qué haces los viernes, Pedro?\nPedro: Primero vuelvo a casa, después me ducho y luego salgo con amigos.\nJavier: ¿Siempre?\nPedro: Casi siempre. A veces estoy cansado y duermo.\nNarradora: Diálogo tres.\nPaco: Pedro, el sábado hay música aquí. ¿Puede venir?\nPedro: El sábado no puedo. Juego fútbol.\nPaco: ¿Y el domingo?\nPedro: El domingo sí. ¿Usted nunca descansa?\nPaco: A veces. Los lunes hago la comida para mi familia.",
+   "17.2 Repite palabras": "Narradora: ir al gimnasio\nNarradora: andar en bicicleta\nNarradora: ver la tele\nNarradora: ir de compras\nNarradora: hacer yoga\nNarradora: salir con amigos\nNarradora: escuchar música\nNarradora: limpiar la casa\nNarradora: siempre, casi siempre, a veces, casi nunca, nunca\nNarradora: primero, después, luego",
+   "17.3 Repite frases": "Narradora: ¿Con qué frecuencia vas al gimnasio?\nNarradora: Voy dos veces por semana.\nNarradora: Nunca voy.\nNarradora: Salgo con amigos.\nNarradora: El sábado no puedo.\nNarradora: Primero me ducho, después salgo."
+  }
+ },
+ "images": {
+  "es-a1-unidad-17": {}
+ }
+}
