@@ -2991,3 +2991,28 @@ def advanced_comparisons(b):
     ["<b>the</b> + comparative, <b>the</b> + comparative", "<i><b>The more</b>, <b>the better</b>.</i>"]], "7.9pt")}
 {_dont([("It's more cheaper.", "It's <b>much cheaper</b>."), ("It's very bigger.", "It's <b>much bigger</b>."), ("The more I read, more I learn.", "The more I read, <b>the</b> more I learn."), ("nowhere near as big than", "nowhere near as big <b>as</b>")])}""",
     28, """<p>Give two things and ask the student to compare them three times, with a bigger or smaller difference each time. Practice with track 19.2.</p>""")
+
+
+def comment_adverbs(b):
+    """B2 Unit 21: comment adverbs and attitude markers."""
+    b.page(f"""{b.sec("+", "Grammar reference: comment adverbs", "")}
+<div class="box" style="margin-top:0"><h4>SHOW WHAT YOU THINK</h4>A comment adverb tells us the speaker's <b>attitude</b> to the whole sentence, not how an action happens.<br>
+<span class="small"><i>He spoke <b>frankly</b>.</i> (how he spoke) · <i><b>Frankly</b>, he's wrong.</i> (my honest opinion)</span></div>
+{_h("1. WHAT THEY MEAN")}
+{_tbl(["attitude", "words", "example"], [
+    ["I heard or read it", "<b>apparently, supposedly</b>", "<i><b>Apparently</b>, it starts in May.</i>"],
+    ["I'm being honest", "<b>frankly, honestly, to be honest</b>", "<i><b>Frankly</b>, I don't care.</i>"],
+    ["I accept the other side", "<b>admittedly, granted</b>", "<i><b>Admittedly</b>, it's noisy.</i>"],
+    ["it's clear to me", "<b>clearly, obviously</b>", "<i><b>Obviously</b>, we need a vote.</i>"],
+    ["I suppose so", "<b>presumably</b>", "<i><b>Presumably</b>, someone will pay.</i>"],
+    ["my feeling", "<b>surprisingly, unfortunately, hopefully</b>", "<i><b>Surprisingly</b>, she agreed.</i>"],
+    ["the real truth", "<b>actually, in fact</b>", "<i>I <b>actually</b> like it.</i>"],
+    ["only my view", "<b>personally, as far as I'm concerned</b>", "<i><b>Personally</b>, I'd say no.</i>"]], "7.7pt")}
+{_h("2. POSITION")}
+{_tbl(["position", "example"], [
+    ["start + comma", "<i><b>Admittedly</b>, I haven't asked.</i>"],
+    ["before the main verb", "<i>She <b>apparently</b> knows.</i>"],
+    ["after <i>be</i> or first auxiliary", "<i>It's <b>clearly</b> unfair. · They've <b>obviously</b> left.</i>"],
+    ["end + comma", "<i>It's a good idea, <b>actually</b>.</i>"]], "7.7pt")}
+{_dont([("Actually I live in Rio. (= now)", "<b>Currently</b>, I live in Rio."), ("Of course, you're wrong!", "<b>Actually</b>, I'm not sure that's right."), ("For me, I think it's bad.", "<b>Personally</b>, I think it's bad."), ("Apparently he is tall (I can see him).", "<b>Clearly</b>, he's tall.")])}""",
+    28, """<p><i>Actually</i> never means <i>now</i>. Give any opinion and ask the student to react starting with three different adverbs. Practice with track 21.2.</p>""")

@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-21": {
+   "21.1 The first episode": "Danny: Hello, and welcome to the first episode of The Second Year, a podcast about living in Brazil, recorded at my kitchen table. Today's question: should our street be closed to cars on Sundays? Apparently, the neighborhood association is going to discuss it next month. My guests are Fernanda and Mrs. Lima.\nFernanda: Personally, I love the idea. Children could play, people could sit outside, and frankly, we need some quiet.\nMrs. Lima: Quiet? Obviously, you've never seen a street party. There's nothing quiet about it.\nDanny: So you're against it?\nMrs. Lima: I didn't say that. Admittedly, the traffic is terrible. But my guests arrive by taxi with heavy suitcases. Are they supposed to walk?\nFernanda: It's only one block, and it's only on Sundays. Presumably, taxis could still stop at the corner.\nMrs. Lima: Presumably. And who is going to carry the suitcases? Danny?\nDanny: Unfortunately, I work on Sundays.\nFernanda: Surprisingly, the baker is in favor. He wants to put tables outside.\nMrs. Lima: He would. He sells coffee. Clearly, he isn't thinking about suitcases.\nDanny: To be honest, I thought this would be a calm conversation.\nMrs. Lima: It is calm. You should hear the meetings. Actually, you should come. The association elects a new president soon, and as far as I'm concerned, someone needs to listen to both sides.\nFernanda: Are you going to run?\nMrs. Lima: Supposedly, I'm too busy.\nDanny: Supposedly?\nMrs. Lima: Turn off the microphone, Danny.",
+   "21.2 Repeat: comment adverbs": "Narrator: Personally, I love the idea.\nNarrator: Frankly, we need some quiet.\nNarrator: Admittedly, the traffic is terrible.\nNarrator: Presumably, taxis could still stop at the corner.\nNarrator: To be honest, I'm not sure.\nNarrator: As far as I'm concerned, it's a good plan."
+  }
+ },
+ "images": {
+  "b2-unit-21": {
+   "A": "friends discussing at table coffee",
+   "B": "podcast microphone headphones table",
+   "C": "man reading newspaper cafe",
+   "D": "people cycling on car free street",
+   "E": "traffic jam city street cars"
+  }
+ }
+}
