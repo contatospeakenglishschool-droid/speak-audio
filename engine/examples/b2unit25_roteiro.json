@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Mr. Nogueira": "en-US-Chirp3-HD-Charon",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-25": {
+   "25.1 The missing bike": "Bruno: It's gone. My bike's gone. I left it outside the building last night.\nDanny: Did you lock it?\nBruno: I think so.\nDanny: That means no.\nMrs. Lima: Good morning. What's all the noise? I have been president for two weeks, and I was hoping for three.\nBruno: Someone stole my bike.\nMrs. Lima: Have you asked the neighbors?\nDanny: We asked six of them, none of whom saw anything.\nMr. Nogueira: And that is exactly why we need cameras.\nMrs. Lima: Good morning to you too.\nMr. Nogueira: There were three thefts on this street last year, two of which happened at night. Nobody was arrested.\nMrs. Lima: And the cameras cost more than all three bikes together.\nDanny: Should we call the police?\nMr. Nogueira: Of course. You make a report, which you can usually do online. Include a description, photos and the serial number.\nDanny: Bruno, do you have the serial number?\nBruno: I have a photo of me with the bike.\nDanny: That shows your face, which the police don't need.\nMrs. Lima: Wait. What color was it?\nBruno: Green, with a black basket.\nMrs. Lima: Then come with me to the bakery. There's a green bike behind the counter.\nBruno: Behind the counter?\nMrs. Lima: The baker found it outside at midnight, without a lock. He took it in to keep it safe.\nDanny: So the only crime here was Bruno's memory.\nBruno: I'd like to thank my neighbors, all of whom were completely useless except one.\nMr. Nogueira: A camera would have shown you that in thirty seconds.\nMrs. Lima: A lock would have been quicker.",
+   "25.2 Repeat: some of whom, all of which": "Narrator: We asked six of them, none of whom saw anything.\nNarrator: There were three thefts, two of which happened at night.\nNarrator: I have two brothers, both of whom are lawyers.\nNarrator: We have new rules, all of which are simple.\nNarrator: Sixty people came, most of whom agreed.\nNarrator: He bought two locks, neither of which he used."
+  }
+ },
+ "images": {
+  "b2-unit-25": {
+   "A": "bicycle locked to post street",
+   "B": "security camera on wall",
+   "C": "judge gavel",
+   "D": "police officer talking to man street",
+   "E": "green bicycle with basket"
+  }
+ }
+}

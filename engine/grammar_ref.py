@@ -3084,3 +3084,25 @@ def unreal_past(b):
 <p class="small" style="margin:.4mm 0"><i>It's time we <b>left</b>.</i> · <i>I'd rather you <b>didn't</b> tell anyone.</i></p>
 {_dont([("He talks like if he knew.", "He talks <b>as if</b> he knew."), ("Suppose you would win.", "Suppose you <b>won</b>."), ("I'd rather you don't say.", "I'd rather you <b>didn't</b> say."), ("It's time we go.", "It's time we <b>went</b>.")])}""",
     28, """<p>Compare <i>What if she finds out?</i> (possible) with <i>What if she found out?</i> (less likely). Start a dilemma and ask the student to answer with <i>would</i>. Practice with track 24.2.</p>""")
+
+
+def relative_quantifiers(b):
+    """B2 Unit 25: relative clauses with quantifiers."""
+    b.page(f"""{b.sec("+", "Grammar reference: some of whom, all of which", "")}
+<div class="box" style="margin-top:0"><h4>TWO SENTENCES IN ONE</h4>To say <b>how many</b> of a group, put a quantifier + <b>of</b> + <b>whom</b> (people) or <b>which</b> (things).<br>
+<span class="small"><i>I asked three neighbors. None of them saw anything. → I asked three neighbors, <b>none of whom</b> saw anything.</i></span></div>
+{_h("1. FORM")}
+{_tbl(["quantifier", "people", "things"], [
+    ["all", "<i>all of whom</i>", "<i>all of which</i>"],
+    ["most / many", "<i>most of whom</i>", "<i>many of which</i>"],
+    ["some / a few", "<i>some of whom</i>", "<i>a few of which</i>"],
+    ["none", "<i>none of whom</i>", "<i>none of which</i>"],
+    ["two options", "<i>both / neither of whom</i>", "<i>both / neither of which</i>"],
+    ["numbers, fractions", "<i>two of whom · half of whom</i>", "<i>one of which</i>"]], "7.8pt")}
+{_h("2. RULES")}
+{_tbl(["rule", "example"], [
+    ["a comma before the clause", "<i>We have five rules<b>,</b> two of which are new.</i>"],
+    ["<b>not</b> <i>them</i> or <i>that</i>", "<i>… , two of <b>which</b> …</i>"],
+    ["formal: <i>the</i> + noun + <i>of which</i>", "<i>a law, <b>the aim of which</b> is safety</i>"]], "7.8pt")}
+{_dont([("I have two brothers, both of them are lawyers.", "I have two brothers, <b>both of whom</b> are lawyers."), ("three bikes, one of that was new", "three bikes, <b>one of which</b> was new"), ("many people, most of who agreed", "many people, <b>most of whom</b> agreed")])}""",
+    28, """<p>Ask about groups the student knows (classes, relatives, apps) and let them add a clause: <i>I have four colleagues, one of whom…</i>. Practice with track 25.2.</p>""")
