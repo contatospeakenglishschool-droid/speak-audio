@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Doktor Braun": "de-DE-Chirp3-HD-Charon",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "W3.2": 4000
+ },
+ "units": {
+  "de-a1-wiederholung-3": {
+   "W3.1 Interview": "Narrator: Lena schreibt für die Firmenzeitung. Heute: Rafael spricht schon gut Deutsch!\nLena: Rafael, hast du jetzt Zeit für ein Interview?\nRafael: Ja, nach der Besprechung habe ich für eine Stunde Zeit.\nLena: Was willst du in diesem Jahr machen?\nRafael: Ich will mit Jonas in die Berge fahren. Ohne Laptop!\nLena: Du warst krank. Wie geht es dir?\nRafael: Jetzt gut. Doktor Braun hat gesagt: Trinken Sie viel Tee!\nLena: Wie warst du als Kind?\nRafael: Ich war oft unpünktlich. Und ich hatte lange Haare.\nLena: Und heute? Was musst du zu Hause machen?\nRafael: Ich muss die Küche aufräumen. Jonas hilft mir.\nLena: Was trägst du am liebsten?\nRafael: Am liebsten Jeans und Pullover, denn in Hamburg ist es oft kalt.\nLena: Wann hast du Geburtstag?\nRafael: Am dritten Mai. Ich würde gern wieder eine Party im Garten machen.\nLena: Super! Ich komme. Danke, Rafael!",
+   "W3.2 Diktat": "Narrator: Hör zu und schreib die Zahlen und Wörter.\nNarrator: Eins. Der Termin ist in zwei Stunden.\nNarrator: Zwei. Mein Geburtstag ist am dritten Mai.\nNarrator: Drei. Heute sind es minus fünf Grad.\nNarrator: Vier. Die Jacke kostet siebzig Euro.\nNarrator: Fünf. Am Sonntag ist es sonnig.\nNarrator: Sechs. Er hatte früher einen Bart.\nNarrator: Sieben. Die Party ist am einundzwanzigsten Juni.\nNarrator: Acht. Der Arzt hat um zehn Uhr Zeit.",
+   "W3.3 Dialoge": "Narrator: Dialog eins. Beim Arzt.\nDoktor Braun: Guten Tag, Herr Costa. Was tut Ihnen weh?\nRafael: Mein Kopf tut weh.\nDoktor Braun: Trinken Sie viel Tee.\nRafael: Muss ich zu Hause bleiben?\nDoktor Braun: Ja, zwei Tage.\nNarrator: Dialog zwei. Im Geschäft.\nLena: Die Jacke hier ist schöner als die da.\nRafael: Ja, aber sie ist teurer.\nLena: Welche gefällt dir am besten?\nRafael: Die hier. Ich nehme sie."
+  }
+ }
+}
