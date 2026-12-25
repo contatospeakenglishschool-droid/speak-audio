@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Operatrice": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {"42.2": 3200},
+ "images": {"it-b1-unita-42": {
+   "A": "parcel cardboard box doorstep",
+   "B": "delivery courier van parcel",
+   "C": "woman phone call at home",
+   "D": "mailboxes apartment building"
+ }},
+ "units": {"it-b1-unita-42": {
+   "42.1 Il pacco non è arrivato": "Narrator: Martedì 11 gennaio, a casa di Júlia. Il telefono suona a lungo.\nOperatrice: Servizio clienti, buongiorno. Come posso aiutarla?\nJúlia: Buongiorno. Chiamo per un pacco che non è arrivato. Aspettavo una lampada da disegno.\nOperatrice: Mi può dire il numero dell'ordine?\nJúlia: Sì: due, sette, cinque, nove, tre.\nOperatrice: E il suo cognome?\nJúlia: Souza. Esse, o, u, zeta, a.\nOperatrice: Un attimo, controllo. Ecco: il pacco risulta consegnato ieri alle undici.\nJúlia: Consegnato? Ma io non ho ricevuto niente! Ieri alle undici ero in studio.\nOperatrice: Qui è scritto che è stato lasciato a una vicina.\nJúlia: A quale vicina? Sul portone non c'era nessun avviso.\nOperatrice: Mi dispiace. C'è solo una firma, con la lettera C.\nJúlia: Vorrei che controllaste con il corriere, per favore.\nOperatrice: Certo. Apro una segnalazione. La richiameranno entro due giorni.\nJúlia: Due giorni? La lampada mi serve per un lavoro.\nOperatrice: Capisco. Se non la trovasse, gliene spediremmo un'altra.\nJúlia: Aspetti... C come Como... Camila! La mia vicina del terzo piano!\nOperatrice: Allora le consiglio di suonare il suo campanello.\nJúlia: Lo faccio subito. Se è lei, la richiamo per chiudere la segnalazione.\nOperatrice: Perfetto. Buona giornata, signora Souza.",
+   "42.2 Ripeti": "Narrator: Chiamo per un pacco che non è arrivato.\nNarrator: Mi può dire il numero dell'ordine?\nNarrator: Il pacco risulta consegnato.\nNarrator: Vorrei che controllaste, per favore.\nNarrator: Può ripetere, per cortesia?\nNarrator: La richiamo più tardi."
+ }}
+}
