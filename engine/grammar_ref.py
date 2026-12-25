@@ -3150,3 +3150,26 @@ def plot_present_tenses(b):
     ["opinion", "<i>What <b>works</b> is the music; what doesn't is the ending.</i>"]], "7.8pt")}
 {_dont([("The film passes in Rio.", "The film <b>takes place</b> / <b>is set</b> in Rio."), ("He is the actor who makes the captain.", "He <b>plays</b> the captain."), ("In the end she was going home. (plot)", "In the end she <b>goes</b> home."), ("The history of the film is good.", "The <b>story / plot</b> is good.")])}""",
     28, """<p>Ask for the plot of any film in five present-tense sentences, without giving away the ending. Practice with track 27.2.</p>""")
+
+
+def formal_markers(b):
+    """B2 Unit 28: formal discourse markers."""
+    b.page(f"""{b.sec("+", "Grammar reference: formal linkers", "")}
+<div class="box" style="margin-top:0"><h4>JOINING IDEAS IN FORMAL ENGLISH</h4>Linkers show how one idea connects to the next. In essays and reports they replace <i>also, but</i> and <i>so</i>.<br>
+<span class="small"><i>It's cheap, but it's slow. → It is cheap. <b>Nevertheless</b>, it is slow.</i></span></div>
+{_h("1. WHAT THEY DO")}
+{_tbl(["job", "formal", "everyday"], [
+    ["add", "<b>furthermore, moreover, in addition</b>", "also, and"],
+    ["contrast", "<b>nevertheless, however, nonetheless</b>", "but, still"],
+    ["result", "<b>consequently, therefore, as a result</b>", "so"],
+    ["concede", "<b>although, despite, in spite of</b>", "even though"],
+    ["compare", "<b>whereas, while</b>", "but"],
+    ["sum up", "<b>in conclusion, overall</b>", "so, anyway"]], "7.8pt")}
+{_h("2. PUNCTUATION AND GRAMMAR")}
+{_tbl(["type", "example"], [
+    ["new sentence + comma", "<i>Sales fell. <b>Consequently,</b> the shop closed.</i>"],
+    ["joins two clauses", "<i><b>Although</b> it rained, we walked.</i>"],
+    ["+ noun or -ing", "<i><b>Despite</b> the rain, we walked. · <b>Despite</b> being tired…</i>"],
+    ["<b>In addition to</b> + -ing", "<i><b>In addition to</b> teaching, he writes.</i>"]], "7.8pt")}
+{_dont([("Despite of the rain…", "<b>Despite</b> the rain…"), ("Despite it was late…", "<b>Although</b> it was late…"), ("Although it's cheap, but it's slow.", "<b>Although</b> it's cheap, it's slow."), ("In other hand…", "<b>On the other hand</b>…")])}""",
+    28, """<p>Give two short sentences and ask the student to join them in three ways: addition, contrast, result. Practice with track 28.2.</p>""")
