@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-23": {
+   "23.1 Front page": "Bruno: Danny, have you seen The Corner Post this morning? Mrs. Lima is on the front page.\nDanny: That's great news! Free publicity.\nBruno: Read the headline before you celebrate.\nDanny: Hostel owner to ban cars. Ban cars? She only wants to close one block on Sundays.\nBruno: And underneath it says, Neighbors furious.\nDanny: How many neighbors?\nBruno: I read the whole article. One. He has a garage.\nMrs. Lima: Good morning. I see you've found it. My sister has already called me twice.\nDanny: It's completely misleading. You should demand a correction.\nMrs. Lima: I did call the editor. He says a headline is to be short, not complete.\nBruno: That's convenient.\nDanny: Did he at least print your side?\nMrs. Lima: In the last line. Mrs. Lima was not available for comment. I was in my kitchen all day.\nDanny: Right. This is a job for The Second Year. I'll interview you tonight, and we'll publish the full story.\nBruno: Your podcast has thirty-one listeners.\nDanny: Thirty-two. My mother in Chicago has two phones.\nMrs. Lima: Thirty-two people are better than none. But no dramatic titles.\nDanny: How about, Candidate breaks silence?\nMrs. Lima: I never had a silence. I was cooking.\nBruno: The election is to be held on Saturday, so whatever you do, do it today.\nMrs. Lima: Fine. Tonight at eight. And Danny, you're to ask about the sidewalks, the lunches and the repair list. Not only the cars.\nDanny: Yes, boss.",
+   "23.2 Repeat: headlines and be to": "Narrator: The election is to be held on Saturday.\nNarrator: Residents are to vote in person.\nNarrator: The result is to be announced at eight.\nNarrator: Hostel owner to ban cars.\nNarrator: Neighbors furious.\nNarrator: Candidate breaks silence."
+  }
+ },
+ "images": {
+  "b2-unit-23": {
+   "A": "newspapers stack",
+   "B": "woman reading newspaper surprised",
+   "C": "old radio",
+   "D": "journalist interview microphone",
+   "E": "person scrolling news on smartphone"
+  }
+ }
+}

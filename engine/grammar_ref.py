@@ -3039,3 +3039,27 @@ def nominalization(b):
     ["The street is <b>safe</b>. That matters.", "<i>The <b>safety</b> of the street matters.</i>"]], "7.8pt")}
 {_dont([("the decide", "the <b>decision</b>"), ("an increase of prices", "an increase <b>in</b> prices"), ("do a decision", "<b>make</b> a decision"), ("the participation on the vote", "participation <b>in</b> the vote")])}""",
     28, """<p>Say a simple spoken sentence and ask the student to make it formal with a noun. Point out that too much nominalization makes writing heavy. Practice with track 22.2.</p>""")
+
+
+def headlines_be_to(b):
+    """B2 Unit 23: headline English and be to + infinitive."""
+    b.page(f"""{b.sec("+", "Grammar reference: headlines and be to", "")}
+<div class="box" style="margin-top:0"><h4>NEWS ENGLISH</h4>Headlines are short: they drop small words and change tenses. News reports often use <b>be to</b> + base verb for official plans.<br>
+<span class="small"><i>MAYOR TO OPEN PARK → The mayor <b>is to open</b> the park.</i></span></div>
+{_h("1. HEADLINE RULES")}
+{_tbl(["rule", "headline", "full sentence"], [
+    ["no <i>a, an, the</i>", "<i>BAKER WINS PRIZE</i>", "<i><b>A</b> baker has won <b>a</b> prize.</i>"],
+    ["present = recent past", "<i>FIRE CLOSES SCHOOL</i>", "<i>A fire <b>has closed</b> a school.</i>"],
+    ["<b>to</b> + verb = future", "<i>CITY TO CUT FEES</i>", "<i>The city <b>is going to cut</b> fees.</i>"],
+    ["no <i>be</i> in the passive", "<i>THREE ARRESTED</i>", "<i>Three people <b>have been</b> arrested.</i>"],
+    ["<b>-ing</b> = happening now", "<i>PRICES RISING</i>", "<i>Prices <b>are</b> rising.</i>"]], "7.8pt")}
+{_h("2. BE TO + BASE VERB")}
+{_tbl(["form", "example"], [
+    ["official plan", "<i>Residents <b>are to vote</b> on Saturday.</i>"],
+    ["passive", "<i>The result <b>is to be announced</b> at eight.</i>"],
+    ["negative", "<i>The fee <b>is not to rise</b> this year.</i>"],
+    ["past plan", "<i>She <b>was to speak</b>, but she was ill.</i>"]], "7.8pt")}
+{_h("3. SHORT HEADLINE WORDS")}
+<p class="small" style="margin:.4mm 0"><b>ban</b> = forbid · <b>back</b> = support · <b>bid</b> = attempt · <b>axe</b> = cut · <b>row</b> = argument · <b>vow</b> = promise</p>
+{_dont([("The mayor is to visits.", "The mayor is to <b>visit</b>."), ("The result is to announce.", "The result is to <b>be announced</b>."), ("I am to the gym later. (my own plan)", "I<b>'m going to</b> the gym later.")])}""",
+    28, """<p><i>Be to</i> is formal: news and instructions, not everyday plans. Write a headline on the spot and ask the student to say the full sentence. Practice with track 23.2.</p>""")
