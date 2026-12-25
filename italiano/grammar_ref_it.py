@@ -2602,5 +2602,5 @@ def esortativo_b2(b):
 {_h("3. PROVERBI")}
 {_tbl(["proverbio", "vuol dire"], prov, "7.4pt", ["78mm", None])}
 <p class="small" style="margin:.8mm 0">Con il congiuntivo i pronomi vanno <b>prima</b> del verbo (<i>si accomodi</i>); con l'imperativo di <i>tu / noi / voi</i> vanno <b>dopo</b> (<i>accomodati</i>).</p>
-{_dont([("Che entra pure!", "Che <b>entri</b> pure!"), ("Accomodi-se!", "<b>Si accomodi</b>!"), ("Que seja un anno felice!", "<b>Che sia</b> un anno felice!"), ("Chi fa, aspetta.", "<b>Chi la fa l'aspetti</b>.")])}""",
+{_dont([("Che entra pure!", "Che <b>entri</b> pure!"), ("Accomodi-se!", "<b>Si accomodi</b>!"), ("Che è un anno felice!", "<b>Che sia</b> un anno felice!"), ("Chi fa, aspetta.", "<b>Chi la fa l'aspetti</b>.")])}""",
     33, """<p>Em português: <i>que entre!</i>, <i>que seja feliz!</i>, funciona igual. "Aqui se faz, aqui se paga" = <i>chi la fa l'aspetti</i>. "Cavalo dado não se olha os dentes" = <i>a caval donato non si guarda in bocca</i>.</p>""")

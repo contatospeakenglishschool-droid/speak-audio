@@ -76,7 +76,7 @@ C = dict(
          ("«Questa casa mi piace.»", "Ha detto che quella casa le piaceva.")]),
     watch=[("Ha parlato che era stanca.", "Ha <b>detto</b> che era stanca.", "<i>parlare</i> non regge <i>che</i>."),
            ("Disse che verrebbe.", "Disse che <b>sarebbe venuta</b>.", "futuro nel passato."),
-           ("Ho scritto una carta.", "Ho scritto una <b>lettera</b>.", "<i>la carta</i> = papel, cartão.")],
+           ("Ho scritto una carta.", "Ho scritto una <b>lettera</b>.", "<i>la carta</i> è il materiale.")],
     write=("Riferisci una telefonata o un messaggio importante che hai ricevuto: chi era, che cosa ha detto, che cosa ti ha chiesto.",
            "La settimana scorsa mi ha chiamato…", ["<i>ha detto che</i>", "una domanda con <i>se</i>", "una richiesta con <i>di</i> + infinito"]),
     cando="So riferire una lettera o una telefonata cambiando tempi, persone e indicazioni di tempo.",

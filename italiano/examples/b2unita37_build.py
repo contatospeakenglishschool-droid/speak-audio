@@ -73,7 +73,7 @@ C = dict(
          ("Che è un anno felice!", "Che sia un anno felice!")]),
     watch=[("Ho portato una lembrancina.", "Ho portato un <b>pensiero</b>.", "<i>lembrancina</i> non esiste."),
            ("Faccio un brinde.", "Faccio un <b>brindisi</b>.", "<i>il brindisi</i>."),
-           ("Passo il Natale con i miei paesi.", "Passo il Natale con i miei <b>genitori</b>.", "<i>paese</i> = país, cidadezinha.")],
+           ("Passo il Natale con i miei paesi.", "Passo il Natale con i miei <b>genitori</b>.", "<i>il paese</i> è una nazione o una piccola città.")],
     write=("Una festa indimenticabile: racconta chi c'era, che cosa si è mangiato, che cosa è successo e con quale augurio è finita.",
            "A casa mia il Natale comincia…", ["un proverbio", "un augurio con <i>che</i> + congiuntivo", "una cosa riferita: <i>ha detto che</i>"]),
     cando="So accogliere gli ospiti, fare auguri e usare i proverbi al momento giusto.",
