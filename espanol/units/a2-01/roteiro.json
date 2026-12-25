@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Paco": "es-US-Chirp3-HD-Puck"
+ },
+ "pauses": {
+  "01.2": 2500,
+  "01.3": 3000
+ },
+ "units": {
+  "es-a2-unidad-01": {
+   "01.1 Diálogo": "Narradora: Diálogo uno. En casa de Sofía.\nSofía: Pedro, ¿desde cuándo estudias español?\nPedro: Estudio español desde hace un año. Y vivo en México desde marzo.\nSofía: ¡Pues hablas muy bien!\nPedro: Gracias, pero todavía me cuesta hablar por teléfono.\nSofía: ¿Y por qué?\nPedro: Porque no veo la cara de la persona.\nNarradora: Diálogo dos. En la oficina.\nLucía: ¿Cómo te sientes en las reuniones?\nPedro: Me siento un poco nervioso. La gente habla muy rápido.\nLucía: ¿Y qué haces para practicar?\nPedro: Veo series y escucho pódcast en el metro.\nLucía: ¿Te cuesta entender las series?\nPedro: Las mexicanas, un poco. Me cuestan las expresiones.\nLucía: A mí también, ¡y soy mexicana!\nNarradora: Diálogo tres. En el café.\nPaco: Pedro, los jueves hay intercambio de idiomas en mi café. ¿Por qué no viene?\nPedro: ¡Qué buena idea! ¿Desde cuándo lo hacen?\nPaco: Hace tres años que lo hacemos. La gente viene para conversar.\nPedro: Pero yo todavía no hablo muy bien.\nPaco: Usted habla portugués. Aquí muchos quieren aprenderlo.\nPedro: Perfecto. Así me siento útil.",
+   "01.2 Repite palabras": "Narradora: ver series.\nNarradora: escuchar pódcast.\nNarradora: tomar apuntes.\nNarradora: cantar canciones.\nNarradora: escribir mensajes.\nNarradora: usar una aplicación.\nNarradora: conversar con amigos.\nNarradora: leer el periódico.",
+   "01.3 Repite frases": "Narradora: Estudio español desde hace un año.\nNarradora: ¿Desde cuándo vives aquí?\nNarradora: Me cuesta hablar por teléfono.\nNarradora: Me cuestan las expresiones.\nNarradora: Me siento un poco nervioso.\nNarradora: Hace tres años que lo hacemos."
+  }
+ },
+ "images": {
+  "es-a2-unidad-01": {
+   "A": "watching tv series couch laptop",
+   "B": "woman headphones subway",
+   "C": "taking notes notebook pen",
+   "D": "adult singing headphones",
+   "E": "typing message smartphone hands",
+   "F": "language learning app phone",
+   "G": "friends talking cafe",
+   "H": "reading newspaper"
+  }
+ }
+}
