@@ -71,7 +71,7 @@ C = dict(
     hB=("Riscrivi in modo più formale.",
         [("Ciao a tutti!", "Cari amici, buonasera a tutti."), ("Grazie ai colleghi, senza di loro non ce la facevo.", "Ringrazio i colleghi, senza i quali non ce l'avrei fatta."),
          ("Dai, beviamo!", "Vi invito a brindare.")]),
-    watch=[("Faccio un discorso di inaugurazione dello studio.", "Faccio il discorso <b>per l'inaugurazione</b>.", "<i>per</i> indica l'occasione."),
+    watch=[("Faccio uno speech.", "Faccio un <b>discorso</b>.", "in italiano c'è già la parola."),
            ("Voglio ringraziare a tutti.", "Vorrei ringraziare <b>tutti</b>.", "<i>ringraziare</i> senza <i>a</i>."),
            ("Alziamo le tazze.", "Alziamo i <b>bicchieri</b>.", "si brinda con i bicchieri.")],
     write=("Scrivi il tuo discorso per un'occasione speciale, con saluto, occasione, ringraziamenti, futuro e brindisi.",
