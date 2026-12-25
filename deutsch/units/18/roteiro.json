@@ -1,0 +1,20 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Kellner": "de-DE-Chirp3-HD-Charon",
+  "Herr Schneider": "de-DE-Studio-B",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "W2.2": 4000
+ },
+ "units": {
+  "de-a1-wiederholung-2": {
+   "W2.1 Interview": "Narrator: Lena schreibt wieder für die Firmenzeitung. Heute: Rafael in Hamburg.\nLena: Rafael, hast du am Freitag Zeit für ein Interview?\nRafael: Ja, am Freitag um vier Uhr habe ich Zeit.\nNarrator: Am Freitag, im Café.\nLena: Was möchtest du?\nRafael: Ich möchte einen Kaffee. Ich mag das Café von Aylin.\nLena: Wie kommst du ins Büro?\nRafael: Ich nehme die U-Bahn. Am Hauptbahnhof steige ich um.\nLena: Was hast du am Sonntag gemacht?\nRafael: Ich habe lange geschlafen. Dann habe ich mit Mama telefoniert.\nLena: Bist du schon viel gefahren?\nRafael: Ja. Ich bin mit dir nach Berlin gefahren. Und im Januar bin ich nach Brasilien geflogen.\nLena: Wo wohnst du genau?\nRafael: In Altona, neben Aylin. Ihre Wohnung hat einen Balkon.\nLena: Wo kaufst du ein?\nRafael: Im Supermarkt. Er ist neben dem Bahnhof.\nLena: Und gefällt dir Hamburg?\nRafael: Ja, die Stadt gefällt mir sehr. Und die Kollegen helfen mir.\nLena: Danke, Rafael!",
+   "W2.2 Diktat": "Narrator: Hör zu und schreib die Zahlen und Wörter.\nNarrator: Eins. Der Film ist um acht Uhr.\nNarrator: Zwei. Rafael arbeitet von neun bis fünf.\nNarrator: Drei. Der Zug kommt um elf Uhr an.\nNarrator: Vier. Die Wohnung kostet achthundert Euro.\nNarrator: Fünf. Rafael ist im Januar geflogen.\nNarrator: Sechs. Die Party ist am Samstag.\nNarrator: Sieben. Der Kaffee kostet drei Euro.\nNarrator: Acht. Lena ist im Juli nach Spanien geflogen.",
+   "W2.3 Dialoge": "Narrator: Dialog eins. Im Restaurant.\nKellner: Guten Abend! Was möchten Sie?\nRafael: Ich möchte einen Apfelsaft und eine Suppe, bitte.\nKellner: Gern. Und Sie?\nLena: Ich nehme den Salat. Ich mag keinen Fisch.\nNarrator: Dialog zwei. Auf der Straße.\nHerr Schneider: Herr Costa, wo ist die neue Apotheke?\nRafael: Sie ist neben der Bank.\nHerr Schneider: Und wo ist die Bank?\nRafael: Vor dem Bahnhof. Ich helfe Ihnen.\nHerr Schneider: Ich danke Ihnen!"
+  }
+ }
+}
