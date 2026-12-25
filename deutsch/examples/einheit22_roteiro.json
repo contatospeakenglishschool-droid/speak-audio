@@ -1,0 +1,34 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Herr Schneider": "de-DE-Studio-B",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "22.2": 2500,
+  "22.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-22": {
+   "22.1 Dialog": "Narrator: Dialog eins. Im Café.\nAylin: Rafael, wer ist das auf dem Foto?\nRafael: Das bin ich. Ich war zehn.\nAylin: Du hattest lange Haare!\nRafael: Ja. Und ich war oft unpünktlich.\nNarrator: Dialog zwei. Im Treppenhaus.\nRafael: Herr Schneider, wie war Hamburg früher?\nHerr Schneider: Früher waren die Wohnungen billig.\nRafael: Hatten Sie ein Auto?\nHerr Schneider: Nein, ich hatte nur ein Fahrrad. Und ich hatte einen Bart!\nNarrator: Dialog drei. Im Büro.\nLena: Was hast du gestern gemacht?\nRafael: Ich habe Herrn Schneider besucht. Er hat viel erzählt.\nLena: War es langweilig?\nRafael: Nein, es war sehr interessant. Ich habe auch Kuchen bekommen.",
+   "22.2 Wörter": "Narrator: der Bart.\nNarrator: die Brille.\nNarrator: das Foto.\nNarrator: die Haare.\nNarrator: die Schallplatte.\nNarrator: die Schreibmaschine.\nNarrator: die Schule.\nNarrator: das Telefon.",
+   "22.3 Sätze": "Narrator: Früher war ich dünn.\nNarrator: Ich hatte lange Haare.\nNarrator: Wie war das früher?\nNarrator: Heute habe ich ein Handy.\nNarrator: Ich habe ihn besucht.\nNarrator: Er hat viel erzählt.\nNarrator: Ich habe Kuchen bekommen.\nNarrator: Er ist unpünktlich."
+  }
+ },
+ "images": {
+  "de-a1-einheit-22": {
+   "A": "vinyl record player",
+   "B": "eyeglasses on table",
+   "C": "classroom school empty",
+   "D": "man full beard portrait",
+   "E": "vintage typewriter",
+   "F": "old black and white family photo",
+   "G": "long hair woman",
+   "H": "old rotary telephone"
+  }
+ }
+}
