@@ -3106,3 +3106,26 @@ def relative_quantifiers(b):
     ["formal: <i>the</i> + noun + <i>of which</i>", "<i>a law, <b>the aim of which</b> is safety</i>"]], "7.8pt")}
 {_dont([("I have two brothers, both of them are lawyers.", "I have two brothers, <b>both of whom</b> are lawyers."), ("three bikes, one of that was new", "three bikes, <b>one of which</b> was new"), ("many people, most of who agreed", "many people, <b>most of whom</b> agreed")])}""",
     28, """<p>Ask about groups the student knows (classes, relatives, apps) and let them add a clause: <i>I have four colleagues, one of whom…</i>. Practice with track 25.2.</p>""")
+
+
+def adjective_noun_patterns(b):
+    """B2 Unit 26: patterns after adjectives and nouns."""
+    b.page(f"""{b.sec("+", "Grammar reference: worth watching, no point in", "")}
+<div class="box" style="margin-top:0"><h4>WHAT COMES NEXT?</h4>Some adjectives and nouns are followed by <b>-ing</b>, others by <b>to</b> + verb or a preposition. Learn them as a unit.<br>
+<span class="small"><i>It's <b>worth watching</b>. · We had the <b>chance to see</b> it. · There's <b>no point in arguing</b>.</i></span></div>
+{_h("1. + -ING")}
+{_tbl(["pattern", "example"], [
+    ["<b>worth</b> + -ing", "<i>The last episode is <b>worth seeing</b>.</i>"],
+    ["<b>no point (in)</b> + -ing", "<i>There's <b>no point in waiting</b>.</i>"],
+    ["<b>no use / no good</b> + -ing", "<i>It's <b>no use complaining</b>.</i>"],
+    ["<b>difficulty / trouble</b> + -ing", "<i>I have <b>trouble following</b> the plot.</i>"],
+    ["<b>busy</b> + -ing", "<i>She's <b>busy cooking</b>.</i>"]], "7.8pt")}
+{_h("2. + TO + VERB")}
+{_tbl(["pattern", "example"], [
+    ["noun: <b>chance, decision, ability, attempt</b>", "<i>a <b>chance to choose</b></i>"],
+    ["adjective: <b>likely, able, willing, bound</b>", "<i>He's <b>likely to fall</b> asleep.</i>"],
+    ["<b>easy / hard / impossible</b>", "<i>It's <b>hard to stop</b> watching.</i>"]], "7.8pt")}
+{_h("3. + PREPOSITION + -ING")}
+<p class="small" style="margin:.4mm 0"><i><b>interested in</b> watching · <b>tired of</b> hearing · <b>keen on</b> trying · the <b>idea of</b> paying</i></p>
+{_dont([("It's worth to watch.", "It's worth <b>watching</b>."), ("It's worth it watching.", "It's <b>worth watching</b>."), ("There's no point to argue.", "There's no point <b>in arguing</b>."), ("I had the chance of to go.", "I had the chance <b>to go</b>.")])}""",
+    28, """<p>Name a show, a film or an app and ask the student to react with <i>worth</i>, <i>no point</i> and <i>likely</i>. Practice with track 26.2.</p>""")
