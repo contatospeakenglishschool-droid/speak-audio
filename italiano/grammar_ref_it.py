@@ -2577,3 +2577,30 @@ def discorso_indiretto_b2(b):
 <p class="small" style="margin:.8mm 0">L'imperfetto e il trapassato <b>non cambiano</b>. Cambiano anche persone e possessivi: <i>«il <b>tuo</b> letto» → il <b>mio</b> letto</i>.</p>
 {_dont([("Ha detto che verrà (un anno fa).", "Ha detto che <b>sarebbe venuta</b>."), ("Mi ha chiesto di che mangio.", "Mi ha chiesto <b>se mangiassi</b>."), ("Ha detto per coprirmi.", "Ha detto <b>di</b> coprirmi."), ("Ha parlato che…", "Ha <b>detto</b> che…")])}""",
     33, """<p>Em português o mecanismo é parecido, com duas armadilhas: futuro no passado = <i>condizionale <b>passato</b></i> (disse que viria = <i>sarebbe venuta</i>), e "falou que" = <i>ha <b>detto</b> che</i>. Com o verbo no presente, nada muda.</p>""")
+
+
+def esortativo_b2(b):
+    """B2 Indipendenza 37: congiuntivo esortativo e proverbi."""
+    forme = [("tu (imperativo)", "entra!", "accomodati!", "non ti disturbare"),
+             ("Lei", "entri!", "si accomodi!", "non si disturbi"),
+             ("lui / lei / loro", "che entri pure", "che si accomodino", "che nessuno tocchi"),
+             ("noi", "entriamo!", "accomodiamoci!", "non disturbiamo")]
+    fisse = [("augurio", "<i><b>Che sia</b> un anno felice! · <b>Che Dio</b> ve <b>la mandi</b> buona!</i>"),
+             ("sollievo", "<i><b>Sia</b> lodato il cielo!</i>"),
+             ("concessione", "<i><b>Che</b> ridano pure. · <b>Faccia</b> come crede.</i>"),
+             ("ordine a terzi", "<i><b>Che aspetti</b> il suo turno!</i>")]
+    prov = [("Chi la fa l'aspetti.", "chi fa uno scherzo ne riceverà uno"),
+            ("Natale con i tuoi, Pasqua con chi vuoi.", "a Natale si sta in famiglia"),
+            ("A caval donato non si guarda in bocca.", "un regalo non si critica"),
+            ("L'appetito vien mangiando.", "più si ha, più si vuole")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: il congiuntivo esortativo", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Un <b>congiuntivo</b> da solo che <b>invita, augura o permette</b>: <i><b>Che entri</b> pure!</i> Si usa con il <b>Lei</b> e per parlare a una <b>terza persona</b> che non ascolta direttamente.</div>
+{_h("1. LE FORME")}
+{_tbl(["a chi", "entrare", "accomodarsi", "negativo"], forme, "7.4pt", ["38mm", "40mm", "44mm", None])}
+{_h("2. FORMULE")}
+{_tbl(["funzione", "esempio"], fisse, "7.4pt", ["34mm", None])}
+{_h("3. PROVERBI")}
+{_tbl(["proverbio", "vuol dire"], prov, "7.4pt", ["78mm", None])}
+<p class="small" style="margin:.8mm 0">Con il congiuntivo i pronomi vanno <b>prima</b> del verbo (<i>si accomodi</i>); con l'imperativo di <i>tu / noi / voi</i> vanno <b>dopo</b> (<i>accomodati</i>).</p>
+{_dont([("Che entra pure!", "Che <b>entri</b> pure!"), ("Accomodi-se!", "<b>Si accomodi</b>!"), ("Que seja un anno felice!", "<b>Che sia</b> un anno felice!"), ("Chi fa, aspetta.", "<b>Chi la fa l'aspetti</b>.")])}""",
+    33, """<p>Em português: <i>que entre!</i>, <i>que seja feliz!</i>, funciona igual. "Aqui se faz, aqui se paga" = <i>chi la fa l'aspetti</i>. "Cavalo dado não se olha os dentes" = <i>a caval donato non si guarda in bocca</i>.</p>""")

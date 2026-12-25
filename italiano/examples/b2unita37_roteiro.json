@@ -1,0 +1,21 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux"
+ },
+ "pauses": {"37.2": 3000},
+ "images": {"it-b2-unita-37": {
+   "A": "tortellini in broth bowl",
+   "B": "wrapped christmas gift box",
+   "C": "christmas tree decoration home",
+   "D": "friends toast christmas dinner"
+ }},
+ "units": {"it-b2-unita-37": {
+   "37.1 Il pranzo di Natale": "Narrator: Domenica 17 dicembre, a casa della signora Rossi. Il pranzo di Natale si fa prima, perché Júlia sta per partire.\nSignora Rossi: Avanti, avanti! Che entrino pure tutti, la porta è aperta.\nJúlia: Buon Natale, signora. Abbiamo portato il pandoro.\nSignora Rossi: Non dovevate disturbarvi. Ma sia lodato il cielo, perché il mio dolce si è bruciato.\nDavide: Bruno, questo è per te. Un piccolo pensiero.\nBruno: Che scatola grande! E come pesa... Davide, è un mattone!\nDavide: A caval donato non si guarda in bocca.\nSignora Rossi: Che ridano pure, intanto i tortellini sono pronti. Accomodatevi.\nBruno: Signora, sono squisiti. Posso averne ancora?\nSignora Rossi: L'appetito vien mangiando. Ce n'è per tutti.\nJúlia: Mia madre mi ha scritto. Dice che Natale si passa con la famiglia.\nSignora Rossi: Natale con i tuoi, Pasqua con chi vuoi. Fai bene a partire.\nBruno: Io invece resto qui e parto a gennaio.\nSignora Rossi: E allora a Natale vieni da me. Che nessuno dica che ti ho lasciato solo.\nDavide: E il mio regalo, signora?\nSignora Rossi: Eccolo.\nDavide: Un grembiule... e una spugna?\nSignora Rossi: I piatti sono in cucina. Chi la fa l'aspetti.\nBruno: Sia lodato il cielo! Il mattone è vendicato.\nDavide: E va bene. Che nessuno mi fotografi, però.\nJúlia: Troppo tardi.\nSignora Rossi: Un brindisi. Che sia un anno felice per tutti, a Bologna e a Belo Horizonte.",
+   "37.2 Ripeti": "Narrator: Che entrino pure.\nNarrator: Si accomodi, prego.\nNarrator: Che sia un anno felice.\nNarrator: Sia lodato il cielo.\nNarrator: Chi la fa l'aspetti.\nNarrator: Natale con i tuoi, Pasqua con chi vuoi."
+ }}
+}
