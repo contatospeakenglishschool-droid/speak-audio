@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Julien": "fr-FR-Chirp3-HD-Orus",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "26.2": 2500,
+  "26.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-26": {
+   "26.1 Dialogue": "Narratrice: Dialogue un. Lundi, au bureau.\nThomas: Alors, ce week-end, c'était bien ?\nCamila: C'était super ! J'ai fait une randonnée.\nThomas: Ce n'était pas trop fatigant ?\nCamila: Un peu, mais c'était très beau.\nNarratrice: Dialogue deux. À la gare.\nCamila: Tu as aimé Lyon ?\nJulien: Beaucoup ! J'ai adoré le pique-nique.\nCamila: Tu vas revenir ?\nJulien: Oui, je vais revenir en été.\nNarratrice: Dialogue trois. Au café de Nadia.\nNadia: Et les films français, tu les aimes ?\nCamila: Je les adore ! Hier, j'ai vu une comédie.\nNadia: C'était comment ?\nCamila: Très drôle. Ce soir, je vais voir un autre film.",
+   "26.2 Les sorties": "Narratrice: l'exposition\nNarratrice: la fête\nNarratrice: le film\nNarratrice: le match\nNarratrice: le pique-nique\nNarratrice: la randonnée\nNarratrice: le spectacle\nNarratrice: le voyage",
+   "26.3 Les phrases": "Narratrice: C'était bien ?\nNarratrice: C'était super !\nNarratrice: C'était très intéressant.\nNarratrice: C'était un peu fatigant.\nNarratrice: Ce n'était pas mal.\nNarratrice: C'était comment ?\nNarratrice: J'ai adoré !\nNarratrice: Je vais revenir."
+  }
+ },
+ "images": {
+  "fr-a1-unite-26": {
+   "A": "hikers trail backpack",
+   "B": "cinema audience screen",
+   "C": "suitcase travel train station",
+   "D": "art exhibition visitors paintings",
+   "E": "theater stage performance",
+   "F": "football match stadium",
+   "G": "party friends celebration adults",
+   "H": "picnic basket blanket"
+  }
+ }
+}
