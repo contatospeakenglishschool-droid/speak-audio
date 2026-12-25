@@ -1,0 +1,20 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Farmacista": "it-IT-Chirp3-HD-Charon",
+  "Dottoressa": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {"43.2": 3200},
+ "images": {"it-b1-unita-43": {
+   "A": "sick woman blanket tissue cold",
+   "B": "pharmacist counter pharmacy",
+   "C": "thermometer fever medicine",
+   "D": "family doctor stethoscope patient consultation"
+ }},
+ "units": {"it-b1-unita-43": {
+   "43.1 In farmacia e dal medico": "Narrator: Giovedì 13 gennaio, in farmacia.\nFarmacista: Buonasera, mi dica.\nJúlia: Buonasera. Ho mal di gola, il naso chiuso e un po' di tosse. Mi può dare qualcosa?\nFarmacista: Da quanto tempo sta così?\nJúlia: Da ieri sera.\nFarmacista: Ha la febbre?\nJúlia: Non l'ho misurata, ma ho freddo.\nFarmacista: Allora è meglio che la misuri appena arriva a casa. Per la gola le do queste pastiglie: ne prenda una ogni quattro ore.\nJúlia: E per la tosse?\nFarmacista: C'è questo sciroppo. Un cucchiaio dopo i pasti. È allergica a qualche medicina?\nJúlia: No, a nessuna. Posso andare a lavorare domani?\nFarmacista: Dovrebbe riposarsi. E se la febbre non passa in tre giorni, vada dal medico.\nNarrator: Lunedì 17 gennaio, nello studio della dottoressa.\nDottoressa: Si accomodi. Che cosa si sente?\nJúlia: Ho avuto la febbre a trentotto per tutto il fine settimana. Adesso mi fa male la testa e sono stanchissima.\nDottoressa: Apra la bocca... La gola è un po' rossa. Respiri profondamente. I polmoni sono puliti.\nJúlia: Meno male. Devo prendere l'antibiotico?\nDottoressa: No, è un'influenza. L'antibiotico non serve. Bisogna che beva molto e che stia a casa fino a mercoledì.\nJúlia: Fino a mercoledì? Ho una consegna in studio.\nDottoressa: La salute viene prima. Le faccio il certificato per il lavoro.\nJúlia: Va bene. E se peggiorassi?\nDottoressa: In quel caso mi chiami subito.",
+   "43.2 Ripeti": "Narrator: Ho mal di gola e un po' di tosse.\nNarrator: Mi fa male la testa.\nNarrator: Da quanto tempo sta così?\nNarrator: È meglio che la misuri.\nNarrator: Bisogna che beva molto.\nNarrator: Mi può dare qualcosa?"
+ }}
+}
