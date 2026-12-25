@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Giulia": "it-IT-Chirp3-HD-Leda"
+ },
+ "pauses": {"41.2": 3000},
+ "images": {"it-b1-unita-41": {
+   "A": "gift shop wrapped presents",
+   "B": "italian cafe bar counter",
+   "C": "christmas stocking sweets",
+   "D": "woman shopping gift store"
+ }},
+ "units": {"it-b1-unita-41": {
+   "41.1 Che regalo faccio?": "Narrator: Mercoledì 5 gennaio, al Bar Giulia. Domani è la Befana.\nJúlia: Giulia, mi serve un consiglio. Domani pranzo dalla signora Rossi e non ho ancora il regalo.\nGiulia: E il caffè del Brasile? Non gliel'hai portato?\nJúlia: Gliel'ho già dato lunedì. Non ha resistito: l'ha aperto subito.\nGiulia: Allora un libro di ricette?\nJúlia: Ce l'ha. Gliel'ha regalato Davide l'anno scorso.\nGiulia: Una sciarpa?\nJúlia: Ne ha almeno dieci. Me le ha fatte vedere tutte.\nGiulia: Senti, lei che cosa ti chiede sempre?\nJúlia: Le foto della mia famiglia. Me le chiede ogni volta.\nGiulia: Eccolo, il regalo! Gliene stampi una e gliela metti in una bella cornice.\nJúlia: Che bella idea! E per Bruno?\nGiulia: A Bruno una calza piena di dolci. Te la preparo io, se vuoi.\nJúlia: Davvero me la prepari? Quanto ti devo?\nGiulia: Niente. Me li offri tu i cannoli, la prossima volta.\nJúlia: Affare fatto. E la calza, quando me la dai?\nGiulia: Stasera. Ma non dirglielo: deve essere una sorpresa.\nJúlia: Tranquilla. Non glielo dico.",
+   "41.2 Ripeti": "Narrator: Gliel'ho già dato.\nNarrator: Me le ha fatte vedere tutte.\nNarrator: Te la preparo io.\nNarrator: Quando me la dai?\nNarrator: Non glielo dico.\nNarrator: Gliene stampo una."
+ }}
+}
