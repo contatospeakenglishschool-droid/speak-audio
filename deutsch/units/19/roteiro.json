@@ -1,0 +1,34 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Herr Schneider": "de-DE-Studio-B",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "19.2": 2500,
+  "19.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-19": {
+   "19.1 Dialog": "Narrator: Dialog eins. Im Büro.\nLena: Rafael, hast du heute Zeit für einen Kaffee?\nRafael: Ja, nach der Besprechung.\nLena: Wann ist die Besprechung?\nRafael: In einer Stunde.\nLena: Gut. Dann bis nach der Besprechung!\nNarrator: Dialog zwei. Am Telefon.\nRafael: Herr Schneider, ich habe ein Problem. Die Heizung ist kaputt.\nHerr Schneider: Oh! Ich komme in einer Stunde.\nRafael: In einer Stunde bin ich nicht da. Geht es nach der Arbeit?\nHerr Schneider: Ja, um sechs Uhr. Ich habe dann für eine Stunde Zeit.\nRafael: Vielen Dank!\nNarrator: Dialog drei. Im Treppenhaus.\nJonas: Rafael, hier ist eine Einladung. Am Samstag ist eine Party.\nRafael: Gern! Kochen wir vor der Party?\nJonas: Ja! Und nach der Party fahre ich für zwei Tage nach Wien.\nRafael: Dann gute Reise!",
+   "19.2 Wörter": "Narrator: die Besprechung.\nNarrator: die Einladung.\nNarrator: der Friseur.\nNarrator: die Heizung.\nNarrator: das Mittagessen.\nNarrator: die Prüfung.\nNarrator: der Sport.\nNarrator: der Zahnarzt.",
+   "19.3 Sätze": "Narrator: Wann hast du Zeit?\nNarrator: Vor dem Mittagessen.\nNarrator: Nach der Arbeit.\nNarrator: In einer Stunde.\nNarrator: In zwei Tagen.\nNarrator: Wie lange?\nNarrator: Für eine Stunde.\nNarrator: Ich habe einen Termin beim Zahnarzt."
+  }
+ },
+ "images": {
+  "de-a1-einheit-19": {
+   "A": "dentist patient treatment",
+   "B": "radiator heating room",
+   "C": "lunch plate restaurant table",
+   "D": "hairdresser cutting hair salon",
+   "E": "student writing exam",
+   "F": "business meeting office table",
+   "G": "invitation card envelope",
+   "H": "woman jogging park"
+  }
+ }
+}
