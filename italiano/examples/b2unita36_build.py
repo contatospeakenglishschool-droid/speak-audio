@@ -55,7 +55,7 @@ C = dict(
     rule="Con un verbo introduttivo al passato: <b>presente → imperfetto</b> · <b>passato prossimo → trapassato</b> · <b>futuro → condizionale passato</b> · <b>imperativo → di + infinito</b> · <b>domanda → se + congiuntivo</b> · <b>domani → il giorno dopo</b> · <b>qui → lì</b>.",
     use=["Che cosa ti ha detto ieri un collega?", "Che cosa ti ha chiesto l'ultima persona che ti ha telefonato?",
          "Che cosa ti diceva sempre tua madre?", "Che cosa hai promesso che avresti fatto?", "Che consiglio ti hanno dato di recente?"],
-    n4="A: 1 e 2 tempi · 4 di + infinito · 5 congiuntivo (accettare anche «se mangiavo» nel parlato). B: di · se · detto · aspettavano.",
+    n4="A: 4 di + infinito · 5 congiuntivo. B: di · se · detto · aspettavano.",
     t5="il messaggero",
     fl=(["introdurre", "riferire una domanda", "riferire una richiesta", "commentare"],
         ["Ha detto che… · Ha scritto che… · Ha aggiunto che…", "Voleva sapere se… · Mi ha chiesto quando…",
