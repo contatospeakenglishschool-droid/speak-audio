@@ -1,0 +1,34 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede",
+  "Pharmacienne": "fr-FR-Chirp3-HD-Erinome"
+ },
+ "pauses": {
+  "21.2": 2500,
+  "21.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-21": {
+   "21.1 Dialogue": "Narratrice: Dialogue un. Lundi, au bureau.\nThomas: Camila, il est dix heures !\nCamila: Pas de chance ! Je me suis réveillée à neuf heures.\nThomas: Oh là là !\nCamila: Et après, je me suis trompée de bus.\nNarratrice: Dialogue deux. Au café de Nadia.\nHugo: Aïe ! J'ai mal à la jambe.\nNadia: Qu'est-ce qui s'est passé ?\nHugo: Je suis tombé dans l'escalier.\nNadia: Tu t'es blessé ?\nHugo: Oui, un peu. J'ai aussi mal au bras.\nNarratrice: Dialogue trois. À la pharmacie.\nPharmacienne: Bonjour, madame. Qu'est-ce qui ne va pas ?\nCamila: J'ai mal à la tête et au dos.\nPharmacienne: Il faut vous reposer. Voilà pour la tête.\nCamila: Merci, au revoir !",
+   "21.2 Le corps": "Narratrice: le bras\nNarratrice: les dents\nNarratrice: le dos\nNarratrice: la jambe\nNarratrice: la main\nNarratrice: le pied\nNarratrice: la tête\nNarratrice: le ventre",
+   "21.3 Les phrases": "Narratrice: J'ai mal à la tête.\nNarratrice: J'ai mal au dos.\nNarratrice: J'ai mal aux dents.\nNarratrice: Qu'est-ce qui s'est passé ?\nNarratrice: Je me suis réveillé tard.\nNarratrice: Elle s'est blessée.\nNarratrice: Vous vous êtes trompé.\nNarratrice: Pas de chance !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-21": {
+   "A": "bare foot",
+   "B": "back pain person",
+   "C": "woman head headache",
+   "D": "arm muscle",
+   "E": "legs walking adult",
+   "F": "stomach ache belly",
+   "G": "teeth smile close up",
+   "H": "open hand palm"
+  }
+ }
+}
