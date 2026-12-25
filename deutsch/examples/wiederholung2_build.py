@@ -35,7 +35,7 @@ def build(teacher):
 <div class="bank">{" &nbsp;·&nbsp; ".join(BANK)}</div>
 {photo_grid(T, PHOTOS)}
 <p class="small" style="margin-top:2mm"><b>Beispiel:</b> der Balkon → <i>Die Wohnung hat einen Balkon.</i></p>""",
-    22, """<p>Die Fotos A–H kommen aus den Einheiten 10–17, in dieser Reihenfolge (darum hier nicht gemischt). Jeden richtigen Satz akzeptieren: <i>Gehen wir ins Kino? · Ich mag Käse. · Ich nehme die U-Bahn. · Ich habe um acht Uhr gefrühstückt. · Mein Koffer ist rot. · Die Apotheke ist neben der Bank. · Aylin hat einen Balkon. · Das Dorf gefällt mir.</i> Auf Artikel und Verbposition achten.</p>""", cover=cover)
+    22, """<p>Fotos A–H = Einheiten 10–17 (darum nicht gemischt). Jeden richtigen Satz akzeptieren, z. B. <i>Ich mag Käse. · Ich nehme die U-Bahn. · Das Dorf gefällt mir.</i> Auf Artikel und Verbposition achten.</p>""", cover=cover)
 
     b.extra("Überblick über die Wiederholung · 55 Min.", """
 <table><tr><th>Phase</th><th>Zeit</th><th>Einheiten</th><th>Seite</th></tr>
