@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Madame Lefèvre": "fr-FR-Studio-A",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede",
+  "Léa": "fr-FR-Chirp3-HD-Zephyr"
+ },
+ "pauses": {
+  "17.2": 2500,
+  "17.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-17": {
+   "17.1 Dialogue": "Narratrice: Dialogue un. Lundi, dans l'immeuble.\nMadame Lefèvre: Camila, dans l'immeuble, il y a des règles.\nCamila: Je vous écoute, madame.\nMadame Lefèvre: Il faut fermer la porte le soir. Et il est interdit de fumer dans l'escalier.\nCamila: Pas de problème. La porte, je la ferme toujours.\nNarratrice: Dialogue deux. Mercredi, chez Hugo.\nLéa: Hugo, la vaisselle ! Tu la fais ?\nHugo: Oui, je la fais ce soir.\nLéa: Et le linge ?\nHugo: Je le fais demain.\nLéa: Et les courses ?\nHugo: Les courses ? Tu les fais, toi !\nNarratrice: Dialogue trois. Vendredi soir.\nCamila: Hugo, il est dix heures. Il est interdit de faire du bruit !\nHugo: Oh, pardon ! La musique, je l'arrête tout de suite.\nCamila: Merci. Bonne nuit !",
+   "17.2 La maison": "Narratrice: l'aspirateur\nNarratrice: la clé\nNarratrice: les courses\nNarratrice: la fenêtre\nNarratrice: le linge\nNarratrice: la porte\nNarratrice: la poubelle\nNarratrice: la vaisselle",
+   "17.3 Les phrases": "Narratrice: Il faut fermer la porte.\nNarratrice: Il est interdit de fumer.\nNarratrice: La vaisselle ? Je la fais.\nNarratrice: Le linge ? Je le fais.\nNarratrice: Les courses ? Je les fais.\nNarratrice: La musique ? Je l'arrête.\nNarratrice: le linge ... les courses\nNarratrice: Bonne nuit !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-17": {
+   "A": "front door house",
+   "B": "grocery shopping bag vegetables",
+   "C": "trash bin kitchen",
+   "D": "vacuum cleaner floor",
+   "E": "window apartment",
+   "F": "dirty dishes sink",
+   "G": "house key",
+   "H": "laundry basket clothes"
+  }
+ }
+}
