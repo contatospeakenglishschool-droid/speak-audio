@@ -149,7 +149,7 @@ def build(teacher):
 {sub("B", "Mes objectifs pour le niveau A2. Écrivez deux choses.", "2 min")}
 <div class="wline"></div><div class="wline"></div>
 {sub("C", "Devoirs", "1 min")}
-<p><b>Un message pour Hugo : « Mon année ».</b> Écrivez 6 phrases :</p>
+<p><b>Un message pour Hugo : « Mon année ».</b> Écrivez 5 ou 6 phrases :</p>
 <ol><li>depuis quand vous apprenez le français ;</li><li>un voyage (au passé composé) ;</li><li>une comparaison ;</li><li>s'il fait beau, ce que vous faites ;</li><li>une sortie : c'était comment ?</li></ol>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
     22, """<p>Fin du niveau A1 : félicitez l'élève ! Regardez les lignes « Pas encore » avant de commencer le niveau A2. Corrigez le devoir avec attention et gardez-le comme exemple d'écriture.</p>""")
