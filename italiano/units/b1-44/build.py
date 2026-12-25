@@ -71,7 +71,7 @@ C = dict(
         [("Quanti fratelli hai? (due)", "Ne ho due."), ("Quanto pane vuoi? (un chilo)", "Ne voglio un chilo."),
          ("Ci sono bicchieri? (dieci)", "Sì, ce ne sono dieci.")]),
     watch=[("Ho due.", "<b>Ne</b> ho due.", "con la quantità serve <i>ne</i>."),
-           ("Tem vino? / Ha vino.", "<b>C'è</b> del vino.", "<i>c'è / ci sono</i> per l'esistenza."),
+           ("In frigo ha del vino.", "In frigo <b>c'è</b> del vino.", "<i>c'è / ci sono</i> per l'esistenza."),
            ("Ci vuole sei uova.", "<b>Ci vogliono</b> sei uova.", "plurale: <i>ci vogliono</i>.")],
     write=("Invita un amico a una cena: quando, dove, che cosa prepari, quante persone ci sono e che cosa gli chiedi di portare.",
            "Ciao! Sabato organizzo una cena a casa mia…", ["ne due volte", "ci vuole / ci vogliono", "una richiesta gentile"]),
