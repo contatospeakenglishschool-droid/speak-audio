@@ -1,0 +1,34 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Herr Schneider": "de-DE-Studio-B",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "20.2": 2500,
+  "20.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-20": {
+   "20.1 Dialog": "Narrator: Dialog eins. Im Büro.\nLena: Rafael, was willst du im Urlaub machen?\nRafael: Ich will in die Berge fahren.\nLena: Allein?\nRafael: Nein, mit Jonas. Und ohne Laptop!\nNarrator: Dialog zwei. Im Café.\nRafael: Aylin, was ist dein Wunsch?\nAylin: Ich will ein Kochbuch schreiben.\nRafael: Toll! Mit deinen Rezepten?\nAylin: Ja. Und ich will eine Woche ohne Handy leben.\nNarrator: Dialog drei. Im Treppenhaus.\nJonas: Rafael, du wirst bald dreißig, oder?\nRafael: Ja, im Mai werde ich dreißig.\nJonas: Was willst du dann machen?\nRafael: Ich will gut Deutsch sprechen. Und du?\nJonas: Ich will Lehrer werden.",
+   "20.2 Wörter": "Narrator: das Boot.\nNarrator: die Gitarre.\nNarrator: der Hund.\nNarrator: das Klavier.\nNarrator: das Kochbuch.\nNarrator: der Marathon.\nNarrator: das Motorrad.\nNarrator: die Weltreise.",
+   "20.3 Sätze": "Narrator: Was willst du machen?\nNarrator: Ich will eine Weltreise machen.\nNarrator: Ich will Gitarre spielen.\nNarrator: Ich werde dreißig.\nNarrator: Er will Lehrer werden.\nNarrator: Mit dem Hund.\nNarrator: Ohne das Handy.\nNarrator: Das ist mein Wunsch."
+  }
+ },
+ "images": {
+  "de-a1-einheit-20": {
+   "A": "motorcycle road trip",
+   "B": "globe map travel suitcase",
+   "C": "dog portrait park",
+   "D": "piano keys hands",
+   "E": "marathon runners city",
+   "F": "sailing boat lake",
+   "G": "acoustic guitar playing",
+   "H": "cookbook kitchen"
+  }
+ }
+}
