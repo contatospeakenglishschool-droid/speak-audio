@@ -1,0 +1,10 @@
+{
+ "material": "speak-essenziell",
+ "characters": {"Rafael": "de-DE-Chirp3-HD-Iapetus", "Lena": "de-DE-Chirp3-HD-Achernar", "Aylin": "de-DE-Chirp3-HD-Kore", "Jonas": "de-DE-Chirp3-HD-Puck", "Herr Schneider": "de-DE-Studio-B", "Narrator": "de-DE-Chirp3-HD-Aoede"},
+ "pauses": {"17.2": 2500, "17.3": 3000},
+ "units": {"de-a1-einheit-17": {
+  "17.1 Dialog": "Narrator: Dialog eins. In Aylins Wohnung.\nJonas: Hallo, Aylin! Ich helfe dir.\nAylin: Danke, das ist nett!\nJonas: Gefällt dir die Wohnung?\nAylin: Ja, sie gefällt mir sehr.\nNarrator: Dialog zwei. Am Sonntag auf dem Land.\nLena: Gefällt dir das Dorf, Rafael?\nRafael: Ja, der Wald und die Wiesen gefallen mir.\nLena: Und? Stadt oder Land?\nRafael: Die Stadt. Hier ist es ruhig, aber in Hamburg gibt es Cafés und Museen.\nLena: Mir gefällt das Land.\nNarrator: Dialog drei. Im Treppenhaus.\nHerr Schneider: Herr Costa, gefällt Ihnen Hamburg?\nRafael: Ja, Hamburg gefällt mir sehr. Ich helfe Ihnen, Herr Schneider.\nHerr Schneider: Ich danke Ihnen!",
+  "17.2 Wiederhole Landschaft": "Narrator: der Baum\nNarrator: das Dorf\nNarrator: das Feld\nNarrator: der Fluss\nNarrator: die Insel\nNarrator: die Stadt\nNarrator: der Wald\nNarrator: die Wiese",
+  "17.3 Wiederhole Sätze": "Narrator: Gefällt dir die Stadt?\nNarrator: Ja, sie gefällt mir.\nNarrator: Die Berge gefallen mir.\nNarrator: Gefällt Ihnen Hamburg?\nNarrator: Ich helfe dir.\nNarrator: Ich danke Ihnen.\nNarrator: Auf dem Land ist es ruhig."
+ }}
+}
