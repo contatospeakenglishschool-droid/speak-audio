@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Reporter": "en-US-Studio-O",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-22": {
+   "22.1 Two candidates, one street": "Reporter: Two candidates, one street. Neighborhood Association newsletter, October.\nReporter: The election of a new association president will take place on the last Saturday of the month. After eight years in the job, the current president has announced his retirement. His departure has produced something that the neighborhood has not seen for a long time: a real competition.\nReporter: The first candidate is Mr. Nogueira, who owns the pharmacy on the corner. His main proposal is the installation of better lighting and security cameras. He argues that safety must come first, and that a small increase in the monthly fee would pay for both. His experience as treasurer is, in his opinion, his greatest strength.\nReporter: The second candidate is Mrs. Lima, the owner of the hostel. Her entry into the race was a surprise, above all to people who had heard her refusal in September. Her program includes the creation of a car-free Sunday, a shared list of trusted repair workers and a monthly lunch for residents who live alone. She is opposed to any increase in the fee.\nReporter: Last week's debate attracted an attendance of more than sixty people, three times the usual number. The discussion was lively. Mr. Nogueira expressed doubts about the closure of the street, and Mrs. Lima questioned the need for cameras. There was, however, agreement on one point: the sidewalks are in urgent need of repair.\nReporter: Participation is the real issue. At the last election, only twenty-three members voted. Any resident over sixteen can register, and registration closes on Friday. The vote is secret, and the announcement of the result will be made the same evening. Whatever your preference, your absence will be a decision too.\nMrs. Lima: I didn't refuse. I said I was busy. There is a difference.\nDanny: I'm a member of her campaign team. Admittedly, I'm also the whole team.\nBruno: I'll vote for whoever fixes the sidewalk outside our door.",
+   "22.2 Repeat: nouns in formal English": "Narrator: The election will take place on Saturday.\nNarrator: His departure has produced a real competition.\nNarrator: Her entry into the race was a surprise.\nNarrator: There was agreement on one point.\nNarrator: Registration closes on Friday.\nNarrator: The announcement of the result will be made."
+  }
+ },
+ "images": {
+  "b2-unit-22": {
+   "A": "ballot box voting",
+   "B": "neighborhood community meeting people",
+   "C": "hand raised vote meeting",
+   "D": "pharmacy pharmacist counter",
+   "E": "broken sidewalk pavement"
+  }
+ }
+}

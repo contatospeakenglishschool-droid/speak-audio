@@ -3016,3 +3016,26 @@ def comment_adverbs(b):
     ["end + comma", "<i>It's a good idea, <b>actually</b>.</i>"]], "7.7pt")}
 {_dont([("Actually I live in Rio. (= now)", "<b>Currently</b>, I live in Rio."), ("Of course, you're wrong!", "<b>Actually</b>, I'm not sure that's right."), ("For me, I think it's bad.", "<b>Personally</b>, I think it's bad."), ("Apparently he is tall (I can see him).", "<b>Clearly</b>, he's tall.")])}""",
     28, """<p><i>Actually</i> never means <i>now</i>. Give any opinion and ask the student to react starting with three different adverbs. Practice with track 21.2.</p>""")
+
+
+def nominalization(b):
+    """B2 Unit 22: nominalization and word formation for formal register."""
+    b.page(f"""{b.sec("+", "Grammar reference: nominalization", "")}
+<div class="box" style="margin-top:0"><h4>FROM ACTIONS TO THINGS</h4>Formal writing often turns a verb or adjective into a <b>noun</b>. It sounds more objective and packs more information into one sentence.<br>
+<span class="small"><i>The members <b>decided</b> quickly. → The members' <b>decision</b> was quick.</i></span></div>
+{_h("1. NOUN ENDINGS")}
+{_tbl(["ending", "verb or adjective", "noun"], [
+    ["<b>-tion / -sion</b>", "elect · participate · decide", "<i>election · participation · decision</i>"],
+    ["<b>-ment</b>", "improve · announce · agree", "<i>improvement · announcement · agreement</i>"],
+    ["<b>-ance / -ence</b>", "attend · important · absent", "<i>attendance · importance · absence</i>"],
+    ["<b>-al</b>", "propose · approve", "<i>proposal · approval</i>"],
+    ["<b>-ity / -ness</b>", "secure · able · fair", "<i>security · ability · fairness</i>"],
+    ["no change", "vote · increase · support · debate", "<i>a vote · an increase · support · a debate</i>"]], "7.8pt")}
+{_h("2. HOW THE SENTENCE CHANGES")}
+{_tbl(["spoken", "formal"], [
+    ["Prices <b>rose</b>, so people complained.", "<i>The <b>rise</b> in prices led to complaints.</i>"],
+    ["We <b>will announce</b> the result on Monday.", "<i>The <b>announcement</b> of the result will be on Monday.</i>"],
+    ["He <b>refused</b>. That surprised us.", "<i>His <b>refusal</b> surprised us.</i>"],
+    ["The street is <b>safe</b>. That matters.", "<i>The <b>safety</b> of the street matters.</i>"]], "7.8pt")}
+{_dont([("the decide", "the <b>decision</b>"), ("an increase of prices", "an increase <b>in</b> prices"), ("do a decision", "<b>make</b> a decision"), ("the participation on the vote", "participation <b>in</b> the vote")])}""",
+    28, """<p>Say a simple spoken sentence and ask the student to make it formal with a noun. Point out that too much nominalization makes writing heavy. Practice with track 22.2.</p>""")
