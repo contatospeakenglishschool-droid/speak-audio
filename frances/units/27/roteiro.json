@@ -1,0 +1,23 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Pharmacienne": "fr-FR-Chirp3-HD-Erinome",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "R3.2": 4500
+ },
+ "units": {
+  "fr-a1-revision-3": {
+   "R3.1 Interview": "Narratrice: C'est l'hiver. Camila habite à Lyon depuis un an. Hugo termine son projet pour l'université.\nHugo: Camila, tu travailles à l'agence depuis quand ?\nCamila: Depuis un an. Avant, j'ai travaillé cinq ans à Recife.\nHugo: Qu'est-ce que tu as fait en été ?\nCamila: Je suis allée à Recife. Je suis partie le deux août.\nHugo: Tu as été malade cette année ?\nCamila: Oui ! J'ai eu de la fièvre. Nadia m'a préparé une soupe.\nHugo: Tu préfères Lyon ou Recife ?\nCamila: Lyon est plus calme que Recife, mais à Recife il fait plus chaud.\nHugo: Et s'il fait beau dimanche ?\nCamila: S'il fait beau, je vais à la campagne. J'y vais à vélo.\nHugo: Ton année à Lyon, c'était bien ?\nCamila: C'était super !\nHugo: Merci, Camila. Mon projet est fini !\nCamila: Bravo, Hugo !",
+   "R3.2 Dictée": "Narratrice: Écoutez et écrivez les phrases.\nNarratrice: Un. J'ai mal à la tête.\nNarratrice: Deux. Vous devez boire beaucoup d'eau.\nNarratrice: Trois. Je suis restée à la maison.\nNarratrice: Quatre. Hier, il faisait très froid.\nNarratrice: Cinq. Je travaille ici depuis un an.\nNarratrice: Six. S'il pleut, on va au cinéma.\nNarratrice: Sept. C'est la ville que j'adore.\nNarratrice: Huit. Il y a moins de voitures.",
+   "R3.3 Dialogues": "Narratrice: Dialogue un.\nPharmacienne: Bonjour ! Qu'est-ce qui ne va pas ?\nCamila: J'ai mal au dos.\nPharmacienne: Vous devez rester au lit.\nCamila: Et les médicaments ?\nPharmacienne: S'il y a un problème, appelez le médecin.\nNarratrice: Dialogue deux.\nNadia: Alors, ce dimanche ?\nCamila: Je suis allée au lac.\nNadia: C'était comment ?\nCamila: C'était super ! Il y a plus d'arbres qu'en ville.\nNadia: Tu vas revenir ?\nCamila: Oui, j'y vais dimanche !"
+  }
+ },
+ "images": {
+  "fr-a1-revision-3": {}
+ }
+}
