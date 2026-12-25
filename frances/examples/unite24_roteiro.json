@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Julien": "fr-FR-Chirp3-HD-Orus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "24.2": 2500,
+  "24.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-24": {
+   "24.1 Dialogue": "Narratrice: Dialogue un. Au bureau.\nThomas: Qu'est-ce que tu fais samedi ?\nCamila: S'il fait beau, je vais au parc.\nThomas: Et s'il pleut ?\nCamila: S'il pleut, je vais au musée.\nNarratrice: Dialogue deux. Au café de Nadia.\nNadia: Julien, c'est le frère qui habite à Paris ?\nThomas: Oui, c'est le frère qui travaille à la SNCF.\nNadia: Et il arrive quand ?\nThomas: Samedi. C'est un jour que j'aime bien !\nNarratrice: Dialogue trois. Samedi, à la gare.\nJulien: Tu es la graphiste qui vient de Recife ?\nCamila: Oui ! Et toi, tu es le papa qui a un bébé !\nJulien: Si tu veux, on va au restaurant.\nCamila: Avec plaisir ! Il y a un restaurant que j'adore.",
+   "24.2 Les lieux": "Narratrice: la bibliothèque\nNarratrice: le cinéma\nNarratrice: le concert\nNarratrice: le marché\nNarratrice: le musée\nNarratrice: le parc\nNarratrice: la piscine\nNarratrice: le restaurant",
+   "24.3 Les phrases": "Narratrice: S'il fait beau, je vais au parc.\nNarratrice: S'il pleut, je reste chez moi.\nNarratrice: Si tu veux, on y va.\nNarratrice: C'est le frère qui habite à Paris.\nNarratrice: C'est le film que j'aime.\nNarratrice: C'est une ville qu'on adore.\nNarratrice: Et si on allait au cinéma ?\nNarratrice: Avec plaisir !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-24": {
+   "A": "city park trees path",
+   "B": "concert stage crowd",
+   "C": "swimming pool indoor",
+   "D": "library bookshelves",
+   "E": "farmers market stall",
+   "F": "restaurant interior tables",
+   "G": "cinema seats screen",
+   "H": "art museum gallery"
+  }
+ }
+}
