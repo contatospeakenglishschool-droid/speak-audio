@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Mesero": "es-US-Studio-B",
+  "Mesera": "es-US-Chirp3-HD-Leda",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "20.2": 2500,
+  "20.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-20": {
+   "20.1 Diálogo": "Narradora: Diálogo uno.\nMesero: Buenas tardes. ¿Mesa para dos?\nLucía: Sí, gracias.\nMesero: Aquí está el menú. Hoy hay comida corrida: sopa, plato fuerte y agua fresca.\nPedro: Para mí, la comida corrida, por favor.\nMesero: ¿La sopa de tomate o de verduras?\nPedro: De tomate. La quiero sin chile.\nNarradora: Diálogo dos.\nPedro: Perdón, ¿me trae una cuchara, por favor?\nMesera: Sí, ahora la traigo.\nLucía: ¿Y el pollo?\nMesera: Lo traigo ahora.\nLucía: ¿Y las tortillas?\nMesera: Las traigo enseguida.\nNarradora: Diálogo tres.\nPedro: La cuenta, por favor.\nMesero: Sí, señor. ¿Quieren postre?\nLucía: No, gracias.\nMesero: Son doscientos cincuenta pesos.\nPedro: ¿Puedo pagar con tarjeta?\nMesero: Sí, claro.",
+   "20.2 Repite palabras": "Narradora: el menú\nNarradora: el tenedor\nNarradora: la cuchara\nNarradora: la sopa\nNarradora: la ensalada\nNarradora: el vaso\nNarradora: el postre\nNarradora: la cuenta",
+   "20.3 Repite frases": "Narradora: Para mí, la comida corrida.\nNarradora: ¿Me trae un vaso de agua?\nNarradora: Ahora lo traigo.\nNarradora: La quiero sin chile.\nNarradora: La cuenta, por favor.\nNarradora: ¿Puedo pagar con tarjeta?"
+  }
+ },
+ "images": {
+  "es-a1-unidad-20": {
+   "A": "restaurant menu",
+   "B": "fork",
+   "C": "spoon",
+   "D": "tomato soup",
+   "E": "fresh salad plate",
+   "F": "glass of water",
+   "G": "flan dessert",
+   "H": "restaurant bill"
+  }
+ }
+}
