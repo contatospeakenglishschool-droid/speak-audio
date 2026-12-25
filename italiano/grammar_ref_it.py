@@ -2477,3 +2477,25 @@ def proposte_b2(b):
 <p class="small" style="margin:.8mm 0">Periodo ipotetico: <i><b>Se</b> per te <b>fossero</b> troppi, <b>potremmo</b> pagare a rate.</i> Mai il condizionale subito dopo <i>se</i>.</p>
 {_dont([("E se apriremmo un bar?", "E se <b>aprissimo</b> un bar?"), ("Che ne diresti andare?", "Che ne diresti <b>di</b> andare?"), ("Se avresti tempo…", "Se <b>avessi</b> tempo…"), ("E se noi abrissimo?", "E se <b>aprissimo</b>?")])}""",
     32, """<p>Em português: "E se a gente abrisse…?" = <i>E se aprissimo…?</i>; "Que tal…?" = <i>Che ne diresti di…?</i>; "Topa…?" = <i>Ti va / Ti andrebbe di…?</i> O erro mais comum é pôr o condicional depois de <i>se</i>.</p>""")
+
+
+def concessive_b2(b):
+    """B2 Indipendenza 33: concessive avanzate (anche se, malgrado, nonostante, per quanto, comunque, pur + gerundio, a costo di)."""
+    conn = [("anche se", "indicativo", "<i><b>Anche se</b> i primi mesi <b>saranno</b> duri, proviamo.</i>"),
+            ("sebbene, benché, malgrado, nonostante", "congiuntivo", "<i><b>Sebbene</b> <b>abbia</b> paura, accetto.</i>"),
+            ("per quanto", "congiuntivo", "<i><b>Per quanto</b> l'idea mi <b>piaccia</b>, è rischiosa.</i>"),
+            ("comunque", "congiuntivo", "<i><b>Comunque</b> <b>vada</b>, restiamo amici.</i>"),
+            ("pur", "gerundio", "<i><b>Pur essendo</b> bravo, Marco odia i moduli.</i>"),
+            ("malgrado / nonostante", "nome", "<i><b>Malgrado</b> la fatica, sono felice.</i>"),
+            ("a costo di", "infinito", "<i>Finisco, <b>a costo di</b> <b>dormire</b> poco.</i>")]
+    tempi = [("contemporaneo", "<i>Benché <b>piova</b>, esco.</i>", "<i>Benché <b>piovesse</b>, sono uscito.</i>"),
+             ("anteriore", "<i>Benché <b>abbia piovuto</b>, fa caldo.</i>", "<i>Benché <b>avesse piovuto</b>, faceva caldo.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: le concessive", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Una <b>concessiva</b> presenta un ostacolo che <b>non impedisce</b> il risultato: <i>ho paura, ma ci sto</i> → <i><b>Sebbene</b> abbia paura, ci sto.</i> Cambia il modo del verbo secondo la parola che la introduce.</div>
+{_h("1. PAROLA + MODO")}
+{_tbl(["parola", "vuole", "esempio"], conn, "7.2pt", ["56mm", "24mm", None])}
+{_h("2. QUALE TEMPO DEL CONGIUNTIVO?")}
+{_tbl(["azione", "principale al presente", "principale al passato"], tempi, "7.2pt", ["30mm", "66mm", None])}
+<p class="small" style="margin:.8mm 0"><b>Pur</b> + gerundio si usa solo se il soggetto è <b>lo stesso</b>. Al passato: <i>pur <b>avendo studiato</b></i>. Espressioni fisse: <i>comunque sia, costi quel che costi, malgrado tutto</i>.</p>
+{_dont([("Anche se sia tardi…", "Anche se <b>è</b> tardi…"), ("Per quanto mi piace…", "Per quanto mi <b>piaccia</b>…"), ("Pur sono stanco…", "Pur <b>essendo</b> stanco…"), ("Apesar de / a pesar di…", "<b>Malgrado / Nonostante</b>…")])}""",
+    33, """<p>Em português: "embora" = <i>sebbene, benché</i>; "apesar de" = <i>nonostante, malgrado</i>; "por mais que" = <i>per quanto</i> + congiuntivo; "nem que seja" = <i>a costo di</i>. O erro típico é usar congiuntivo com <i>anche se</i> (como em "mesmo que seja").</p>""")

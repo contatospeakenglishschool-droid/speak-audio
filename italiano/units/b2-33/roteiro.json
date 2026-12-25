@@ -1,0 +1,25 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus"
+ },
+ "pauses": {
+  "33.2": 3000
+ },
+ "images": {
+  "it-b2-unita-33": {
+   "A": "balance scale weighing",
+   "B": "italian trattoria table wine",
+   "C": "notebook list pen table",
+   "D": "person walking rain umbrella city"
+  }
+ },
+ "units": {
+  "it-b2-unita-33": {
+   "33.1 I pro e i contro": "Narrator: Domenica 26 novembre, all'ora di pranzo, in una trattoria di via del Pratello. Júlia ha portato un quaderno.\nMarco: Un quaderno? Mi fai paura.\nJúlia: Ho fatto due colonne: i pro e i contro. Cominciamo dai contro.\nMarco: Lo sapevo. Vai.\nJúlia: Per quanto l'idea mi piaccia, lasciare uno stipendio sicuro non è uno scherzo.\nMarco: Hai ragione. Però, anche se i primi mesi saranno duri, abbiamo già due clienti interessati.\nJúlia: Malgrado i due clienti, a marzo dovremo pagare l'affitto, che loro paghino o no.\nMarco: Allora teniamo da parte sei mesi di affitto, a costo di rimandare le ferie.\nJúlia: A costo di rinunciare al Brasile a Natale? Questo no.\nMarco: Va bene, le ferie in Brasile sono sacre. Secondo contro?\nJúlia: Tu. Pur essendo bravissimo nei cantieri, odi la burocrazia.\nMarco: Colpito. Comunque vada, prendiamo un commercialista.\nJúlia: E terzo: l'amicizia. Comunque si mettano le cose, non voglio litigare con te per i soldi.\nMarco: Nemmeno io. Scriviamo tutto prima: chi fa che cosa, quanto guadagna, come si esce dalla società.\nJúlia: Bene. Adesso i pro.\nMarco: Finalmente.\nJúlia: Faremmo i progetti che vogliamo noi. Nonostante la fatica, sarebbe una cosa nostra.\nMarco: E quindi?\nJúlia: E quindi ho ancora paura. Ma, malgrado tutto... ci sto.\nMarco: Davvero? Cameriere! Due bicchieri di Sangiovese!\nJúlia: Aspetta, ho due condizioni. Primo: parliamo con il capo domani, insieme. Secondo: si parte ad aprile, non a marzo.\nMarco: Per quanto mi dispiaccia aspettare, accetto. E il nome?\nJúlia: Studio Ponte mi piace. Malgrado l'abbia scelto tu.",
+   "33.2 Ripeti": "Narrator: Malgrado tutto, ci sto.\nNarrator: Per quanto l'idea mi piaccia, ho paura.\nNarrator: Pur essendo stanco, continuo.\nNarrator: Comunque vada, ne sarà valsa la pena.\nNarrator: A costo di rimandare le ferie.\nNarrator: Anche se è difficile, ci provo."
+  }
+ }
+}
