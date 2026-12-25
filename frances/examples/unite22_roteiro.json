@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Médecin": "fr-FR-Chirp3-HD-Iapetus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "22.2": 2500,
+  "22.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-22": {
+   "22.1 Dialogue": "Narratrice: Dialogue un. Chez le médecin.\nMédecin: Bonjour, madame. Qu'est-ce qui ne va pas ?\nCamila: J'ai mal à la tête et je tousse.\nMédecin: Vous avez de la fièvre. Vous devez rester au lit.\nCamila: Je peux travailler à la maison ?\nMédecin: Non. Il faut vous reposer.\nNarratrice: Dialogue deux. Chez Camila.\nNadia: Camila, voilà une soupe. Tu dois boire beaucoup d'eau.\nCamila: Merci, Nadia. Tu es gentille !\nNadia: Tu peux dormir un peu.\nNarratrice: Dialogue trois. Au téléphone.\nThomas: Tu vas mieux ?\nCamila: Un peu, merci.\nThomas: Et tes parents ? Tu leur téléphones ?\nCamila: Oui, je leur téléphone ce soir.\nThomas: Et Madame Lefèvre ?\nCamila: Je lui envoie un message.",
+   "22.2 La santé": "Narratrice: l'hôpital\nNarratrice: le médecin\nNarratrice: les médicaments\nNarratrice: le mouchoir\nNarratrice: la pharmacie\nNarratrice: le sirop\nNarratrice: le thermomètre\nNarratrice: la tisane",
+   "22.3 Les phrases": "Narratrice: J'ai de la fièvre.\nNarratrice: Je tousse.\nNarratrice: Vous devez rester au lit.\nNarratrice: Tu dois boire de l'eau.\nNarratrice: Je peux travailler ?\nNarratrice: Il faut vous reposer.\nNarratrice: Je lui téléphone.\nNarratrice: Je leur envoie un message."
+  }
+ },
+ "images": {
+  "fr-a1-unite-22": {
+   "A": "cough syrup spoon",
+   "B": "medicine pills box",
+   "C": "medical thermometer",
+   "D": "hospital building",
+   "E": "handkerchief tissue",
+   "F": "herbal tea cup",
+   "G": "doctor stethoscope",
+   "H": "pharmacy green cross france"
+  }
+ }
+}
