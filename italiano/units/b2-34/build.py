@@ -63,7 +63,7 @@ C = dict(
           "<ul style='line-height:1.45;font-size:8.9pt;margin:0;columns:2'><li>un progetto di lavoro</li><li>la mia città</li><li>un edificio che amo</li><li>imparare una lingua</li><li>lavorare da casa</li><li>un viaggio utile</li></ul>",
           "Vorrei soffermarmi su tre punti. Controllare: almeno quattro condizionali, voi al pubblico e Lei nelle risposte."),
     talk5=["Che cosa è andato bene nella tua relazione?", "Che cosa cambieresti, se potessi rifarla?"],
-    n5=["Lo studente deve aprire, passare da un punto all'altro e chiudere con una formula.", "Ripresa B2 33: far difendere un punto con per quanto o pur + gerundio."],
+    n5=["far imitare le pause e l'intonazione; tornare sulle doppie di soffermarmi e attenzione.", "Lo studente deve aprire, passare da un punto all'altro e chiudere con una formula. Ripresa B2 33: far difendere un punto con per quanto o pur + gerundio."],
     hA=("L'e-mail di Júlia al moderatore. Scegli la forma giusta.",
         "<i>Gentile dottore, {0} ringraziarLa per l'invito. Mi {1} ricevere le foto del convegno. La signora della seconda fila {2} avere i disegni della pergola: {3} mandarli la settimana prossima. Resto a {4} disposizione. Cordiali saluti, arch. Júlia</i>",
         [(["voglio", "vorrei"], "vorrei"), (["piacerebbe", "piacerei"], "piacerebbe"), (["vorrebbe", "vorrei"], "vorrebbe"),
