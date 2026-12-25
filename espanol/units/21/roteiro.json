@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "21.2": 2500,
+  "21.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-21": {
+   "21.1 Diálogo": "Narradora: Diálogo uno.\nPedro: Doña Carmen, ¿hay alguna farmacia por aquí?\nDoña Carmen: Sí, hay una en la esquina.\nPedro: ¿Y algún banco?\nDoña Carmen: En esta calle no hay ningún banco. Hay uno cerca del metro.\nNarradora: Diálogo dos.\nLucía: Pedro, ¿te gusta tu colonia?\nPedro: Sí, mucho. Es tranquila y tiene muchos cafés.\nLucía: ¿Qué es lo que más te gusta?\nPedro: Lo que más me gusta es el parque.\nNarradora: Diálogo tres.\nSofía: Pedro, ¿hay algún mercado cerca?\nPedro: Sí, hay uno muy bueno los sábados.\nSofía: ¿Y alguna librería?\nPedro: No, no hay ninguna. Pero hay muchas tiendas.\nSofía: ¡Qué pena! Me encanta leer.",
+   "21.2 Repite palabras": "Narradora: el banco\nNarradora: la escuela\nNarradora: la farmacia\nNarradora: la librería\nNarradora: el mercado\nNarradora: la panadería\nNarradora: el parque\nNarradora: el supermercado",
+   "21.3 Repite frases": "Narradora: ¿Hay alguna farmacia por aquí?\nNarradora: Sí, hay una en la esquina.\nNarradora: No hay ningún banco.\nNarradora: Hay muchas tiendas.\nNarradora: Es una colonia tranquila.\nNarradora: Lo que más me gusta es el parque."
+  }
+ },
+ "images": {
+  "es-a1-unidad-21": {
+   "A": "bookstore shop",
+   "B": "city park trees bench",
+   "C": "bank building facade",
+   "D": "bakery shop bread shelves",
+   "E": "pharmacy",
+   "F": "supermarket aisle",
+   "G": "mexico market stalls",
+   "H": "school building"
+  }
+ }
+}
