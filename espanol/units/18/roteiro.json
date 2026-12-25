@@ -1,0 +1,19 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {"R2.2": 3800},
+ "units": {
+  "es-a1-repaso-2": {
+   "R2.1 Entrevista": "Narradora: Sofía escribe otra vez en su blog «Extranjeros en México». Hoy entrevista a Pedro.\nSofía: Hola, Pedro. ¿Qué tal en México?\nPedro: Muy bien, gracias. Pero en diciembre hace frío por la mañana.\nSofía: ¿Y en Recife?\nPedro: ¡En Recife hace mucho calor!\nSofía: ¿Tienes ropa para el frío?\nPedro: Sí. Tengo una chamarra azul. Es muy bonita.\nSofía: ¿Cómo es tu familia?\nPedro: Tengo una hermana, Ana. Vive en Recife con mis padres. Es baja, tiene el pelo largo y rizado y los ojos verdes.\nSofía: ¿Y en la oficina? ¿Cómo es el señor Ramírez?\nPedro: Es alto y moreno. Tiene barba y lleva lentes. Es muy simpático.\nSofía: ¿Qué te gusta hacer?\nPedro: Me gusta cocinar y me encanta bailar. No me gusta correr.\nSofía: ¿A qué hora te levantas?\nPedro: Me levanto a las seis y media. Voy al gimnasio dos veces por semana.\nSofía: ¿Y los fines de semana?\nPedro: Los viernes salgo con amigos y los sábados juego fútbol.\nSofía: ¡Gracias, Pedro!",
+   "R2.2 Dictado": "Narradora: Escucha y escribe las horas, los precios y los datos.\nNarradora: Uno. Me levanto a las seis y media.\nNarradora: Dos. La chamarra cuesta ochocientos cincuenta pesos.\nNarradora: Tres. Voy al gimnasio los lunes y los jueves.\nNarradora: Cuatro. Hoy estamos a veintiocho grados.\nNarradora: Cinco. Son las diez y media.\nNarradora: Seis. Los zapatos cuestan quinientos pesos.\nNarradora: Siete. Juego fútbol los sábados a las nueve.\nNarradora: Ocho. Mi abuela tiene ochenta años.",
+   "R2.3 Diálogos": "Narradora: Diálogo uno.\nPedro: Buenos días, doña Carmen. ¡Hace mucho frío!\nDoña Carmen: Sí, estamos a ocho grados. ¿Usted sale ahora?\nPedro: Sí. Tengo que comprar un regalo.\nDoña Carmen: ¿Un regalo para su hermana?\nPedro: Sí, para Ana. Le gustan los libros.\nDoña Carmen: ¡Qué bien! ¿Usted puede comer con nosotros el domingo?\nPedro: Sí, claro que puedo.\nNarradora: Diálogo dos.\nLucía: Javier, ¿a qué hora te levantas los sábados?\nJavier: Me levanto a las nueve. Desayuno y después salgo en bicicleta.\nLucía: ¿Quieres ir de compras? Me gustan esos zapatos.\nJavier: ¿Qué zapatos?\nLucía: Esos, los negros. Cuestan quinientos pesos.\nJavier: Son muy bonitos. ¿Y por la tarde?\nLucía: Por la tarde veo la tele."
+  }
+ }
+}
