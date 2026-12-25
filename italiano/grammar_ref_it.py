@@ -2499,3 +2499,34 @@ def concessive_b2(b):
 <p class="small" style="margin:.8mm 0"><b>Pur</b> + gerundio si usa solo se il soggetto è <b>lo stesso</b>. Al passato: <i>pur <b>avendo studiato</b></i>. Espressioni fisse: <i>comunque sia, costi quel che costi, malgrado tutto</i>.</p>
 {_dont([("Anche se sia tardi…", "Anche se <b>è</b> tardi…"), ("Per quanto mi piace…", "Per quanto mi <b>piaccia</b>…"), ("Pur sono stanco…", "Pur <b>essendo</b> stanco…"), ("Apesar de / a pesar di…", "<b>Malgrado / Nonostante</b>…")])}""",
     33, """<p>Em português: "embora" = <i>sebbene, benché</i>; "apesar de" = <i>nonostante, malgrado</i>; "por mais que" = <i>per quanto</i> + congiuntivo; "nem que seja" = <i>a costo di</i>. O erro típico é usar congiuntivo com <i>anche se</i> (como em "mesmo que seja").</p>""")
+
+
+def attenuazione_b2(b):
+    """B2 Indipendenza 34: registro formale orale e condizionale di attenuazione."""
+    forme = [("volere", "vorrei", "<i><b>Vorrei</b> ringraziare gli organizzatori.</i>"),
+             ("piacere", "mi piacerebbe", "<i><b>Mi piacerebbe</b> mostrarvi due foto.</i>"),
+             ("potere", "potrei · si potrebbe", "<i><b>Si potrebbe</b> dire che il palazzo è rinato.</i>"),
+             ("dire", "direi", "<i><b>Direi</b> che il problema principale è stato il tempo.</i>"),
+             ("dovere", "dovrei · si dovrebbe", "<i>Qui <b>dovrei</b> fare una precisazione.</i>"),
+             ("essere", "sarebbe", "<i><b>Sarebbe</b> opportuno distinguere due fasi.</i>")]
+    mosse = [("aprire", "<i>Buongiorno a tutti. <b>Vorrei</b> innanzitutto ringraziare…</i>"),
+             ("annunciare", "<i><b>Vorrei soffermarmi su</b> tre punti.</i>"),
+             ("passare avanti", "<i><b>Passerei</b> ora <b>al</b> secondo punto.</i>"),
+             ("mostrare", "<i><b>Come potete vedere</b> in questa diapositiva…</i>"),
+             ("rispondere", "<i>La ringrazio per la domanda. <b>Direi</b> che…</i>"),
+             ("chiudere", "<i><b>Per concludere</b>, vorrei ricordare che…</i>")]
+    reg = [("Voglio parlare del tetto.", "Vorrei soffermarmi sul tetto."),
+           ("Adesso vi faccio vedere…", "Ora mi piacerebbe mostrarvi…"),
+           ("Secondo me è così.", "Direi che le cose stanno così."),
+           ("Ho finito. Domande?", "Concluderei qui. Ci sono domande?")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: il registro formale", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>In pubblico il <b>condizionale</b> rende la frase più <b>cortese e prudente</b>: <i>voglio dire una cosa</i> → <i><b>Vorrei</b> fare un'osservazione.</i> Non esprime un'ipotesi: è un modo di <b>attenuare</b>.</div>
+{_h("1. LE FORME DI ATTENUAZIONE")}
+{_tbl(["verbo", "forma", "esempio"], forme, "7.2pt", ["22mm", "36mm", None])}
+{_h("2. LE MOSSE DI UNA RELAZIONE")}
+{_tbl(["per…", "si dice"], mosse, "7.2pt", ["34mm", None])}
+{_h("3. DAL PARLATO AL FORMALE")}
+{_tbl(["tra amici", "al convegno"], reg, "7.2pt", ["58mm", None])}
+<p class="small" style="margin:.8mm 0">Con il pubblico: <b>voi</b> (<i>come potete vedere</i>). Con una sola persona che fa una domanda: <b>Lei</b> (<i>La ringrazio</i>). Per un rimpianto cortese: <i><b>avrei voluto</b> mostrarvi di più</i>.</p>
+{_dont([("Voglio falar… / Vou parlare…", "<b>Vorrei</b> parlare…"), ("Soffermarmi in questo punto", "Soffermarmi <b>su</b> questo punto"), ("La mia palestra di oggi", "La mia <b>relazione</b> di oggi"), ("Grazie per la sua attenzione a voi", "Grazie per <b>l'attenzione</b>")])}""",
+    33, \"\"\"<p>Em português também se atenua com "gostaria", "diria". Cuidado: <i>palestra</i> = academia; a palestra é <i>la relazione, la conferenza, l'intervento</i>. "Parterre/plateia" = <i>il pubblico, la platea</i>.</p>\"\"\")

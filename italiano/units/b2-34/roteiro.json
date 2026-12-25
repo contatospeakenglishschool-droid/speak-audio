@@ -1,0 +1,26 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Moderatore": "it-IT-Chirp3-HD-Charon",
+  "Signora": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {
+  "34.2": 3000
+ },
+ "images": {
+  "it-b2-unita-34": {
+   "A": "speaker microphone conference podium",
+   "B": "conference hall audience presentation",
+   "C": "laptop notes desk preparing presentation",
+   "D": "woman giving presentation screen"
+  }
+ },
+ "units": {
+  "it-b2-unita-34": {
+   "34.1 La relazione": "Narrator: Sabato 2 dicembre, in una sala del centro di Bologna. Al convegno sul restauro degli edifici storici è il turno di Júlia.\nModeratore: Passiamo ora al prossimo intervento. L'architetta Júlia ci parlerà di un palazzo del centro diventato albergo. Prego.\nJúlia: Buongiorno a tutti. Vorrei innanzitutto ringraziare gli organizzatori. Confesso che sono un po' emozionata: è la mia prima relazione in italiano.\nJúlia: Mi piacerebbe soffermarmi su tre punti: il vincolo, gli imprevisti e la terrazza.\nJúlia: Cominciamo dal vincolo. Trattandosi di un edificio protetto, ogni intervento doveva essere autorizzato dalla Soprintendenza. Direi che non è stato un ostacolo, ma una guida.\nJúlia: Passerei ora agli imprevisti. Come potete vedere in questa diapositiva, a maggio il terzo piano era ancora senza finestre. Metà degli infissi aveva le misure sbagliate, e abbiamo dovuto aspettare tre settimane.\nJúlia: Nonostante questo, i lavori sono durati meno di otto mesi.\nJúlia: Infine, la terrazza. Si potrebbe dire che è il cuore del progetto. La pergola di legno chiaro è leggera, e lascia vedere i tetti e le torri.\nJúlia: Per concludere, vorrei ricordare che un palazzo storico non è un museo: deve essere abitato. Vi ringrazio per l'attenzione.\nModeratore: Grazie a Lei. Ci sono domande? Sì, la signora in seconda fila.\nSignora: Vorrei farle una domanda, se mi permette. Un giornale aveva parlato di una piscina sul tetto. Che cosa è successo?\nJúlia: La ringrazio per la domanda. La piscina è esistita soltanto sul giornale. Non sarebbe stato possibile: il tetto non l'avrebbe retta, e la Soprintendenza non l'avrebbe mai permessa.\nSignora: E se potesse rifare qualcosa?\nJúlia: Direi che controllerei le misure due volte. Anzi, tre.\nModeratore: Un consiglio prezioso per tutti. Grazie ancora, architetta.",
+   "34.2 Ripeti": "Narrator: Vorrei innanzitutto ringraziare gli organizzatori.\nNarrator: Mi piacerebbe soffermarmi su tre punti.\nNarrator: Passerei ora agli imprevisti.\nNarrator: Si potrebbe dire che è il cuore del progetto.\nNarrator: La ringrazio per la domanda.\nNarrator: Vi ringrazio per l'attenzione."
+  }
+ }
+}
