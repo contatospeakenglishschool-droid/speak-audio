@@ -1,0 +1,20 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Lúcia": "it-IT-Chirp3-HD-Sulafat",
+  "Roberto": "it-IT-Chirp3-HD-Algenib"
+ },
+ "pauses": {"R4.2": 5500},
+ "units": {
+  "it-b2-ripasso-4": {
+   "R4.1 Conversazione": "Narrator: Sabato 11 maggio 2030. Sulla terrazza di Júlia sono arrivati Lúcia e Roberto. Ci sono anche Bruno, Marco e la signora Rossi.\nSignora Rossi: Si accomodino! Che si siedano qui, all'ombra. Ho portato le lasagne.\nLúcia: Grazie, signora. Júlia ci ha scritto che senza di Lei non avrebbe mai imparato a fare la sfoglia.\nSignora Rossi: Ha detto così? Sia lodato il cielo, qualcosa ha imparato.\nRoberto: Innanzitutto, complimenti. Per quanto mi dispiaccia avere una figlia lontana, questa terrazza è bellissima.\nJúlia: Ce l'avete fatta a salire tutte le scale?\nRoberto: A malapena. Vorrei soltanto un bicchiere d'acqua, se non disturbo.\nBruno: Papà, qui puoi dare del tu a tutti.\nLúcia: E il lavoro? Tuo padre si preoccupava.\nMarco: Il primo anno non è stato facile. Tuttavia, lo Studio Ponte ha già tre clienti.\nJúlia: Attualmente sono quattro: ieri ha chiamato un nuovo cliente.\nBruno: E se aprissimo una sede a Belo Horizonte?\nMarco: Io in Brasile ci vengo, a patto che qualcuno mi insegni il portoghese.\nLúcia: Volentieri. Chi la fa l'aspetti: Júlia ha imparato l'italiano, adesso tocca a te.\nRoberto: Due parole, allora. Se non ti avessimo lasciata partire, non saremmo qui a brindare. Che sia un anno felice.\nJúlia: Papà, non farmi piangere.",
+   "R4.2 Dettato": "Narrator: Ascolta e scrivi le frasi.\nNarrator: Uno. Alla fine ce l'abbiamo fatta.\nNarrator: Due. E se aprissimo una seconda sede?\nNarrator: Tre. Per quanto sia difficile, non mi arrendo.\nNarrator: Quattro. Vorrei soffermarmi su un punto.\nNarrator: Cinque. In realtà ho intenzione di restare.\nNarrator: Sei. Mi ha chiesto di portare le foto.\nNarrator: Sette. Che si accomodino, prego.\nNarrator: Otto. È stato difficile; tuttavia, eccoci qui.\nNarrator: Nove. Se non fossi venuta, non ti avrei conosciuto.",
+   "R4.3 Dialoghi": "Narrator: Dialogo uno. Allo studio.\nMarco: Il nuovo cliente vorrebbe vederci lunedì. Ce la fai?\nJúlia: Credo di sì. E se preparassimo due proposte?\nMarco: Buona idea. Per quanto sia tardi, comincio subito.\nJúlia: Poi ti do una mano.\nNarrator: Dialogo due. A casa della signora Rossi.\nBruno: La mamma ha detto che sarebbe passata domani.\nSignora Rossi: Che passi pure, la porta è aperta.\nBruno: Mi ha chiesto se facesse ancora freddo.\nSignora Rossi: Dille di portare una giacca."
+  }
+ }
+}
