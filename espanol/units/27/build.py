@@ -94,7 +94,7 @@ def build(teacher):
 <div class="two"><div>{sub("A", "Unidad 23. sé, sabes, puedo o puede.", "2 min")}<ol>{items(sp)}</ol></div>
 <div>{sub("B", "Unidad 26. voy a, vas a, va a, vamos a.", "2 min")}<ol>{items(ir)}</ol></div></div>
 {sub("C", "Unidad 24. Completa con el participio.", "3 min")}
-{twocol(ppl, 2)}
+{twocol(ppl, 3)}
 {sub("D", "Unidades 23–25. Corrige los errores.", "2 min")}
 <ol>{mkl}</ol>""",
     22, """<ol><li>A: <i>saber</i> = habilidad aprendida; <i>poder</i> = posibilidad o permiso. B: <i>ir + a + infinitivo</i>: la <i>a</i> no desaparece.</li>
@@ -114,7 +114,7 @@ def build(teacher):
 <div class="two"><div>{sub("A", "Unidades 21–22. ¿Dónde?", "2 min")}<ol>{pll}</ol></div>
 <div>{sub("B", "Unidad 20. En el restaurante.", "2 min")}<ol>{rsl}</ol></div></div>
 {sub("C", "Unidad 25. ¿Quién es?", "2 min")}
-{twocol(dfl, 3)}
+{twocol(dfl, 4)}
 {sub("D", "Unidades 19–25. ¿Qué palabra es diferente?", "2 min")}
 <ol>{odl}</ol>""",
     20, """<p>A y B: practicar al revés: el profesor dice el lugar o el objeto y el alumno hace una frase. D: preguntar por qué: <i>el puente no está en la mesa; el queso es comida; abogado es una profesión</i>.</p>""")
@@ -123,16 +123,16 @@ def build(teacher):
     da = ["$250", "2 cuadras", "viernes, 8:00", "en la esquina", "3 cafés", "metro, 9:00", "número 35", "julio"]
     dal = [f'<li value="{i+1}">{A(x, "min-width:40mm")}</li>' for i, x in enumerate(da)]
     d1 = [("A", "Buenas tardes. ¿La sopa de tomate o de verduras?", ""), ("B", "De tomate. Quiero la sin chile.", "La quiero"), ("B", "¿Me trae un copo de agua y una cuchara?", "vaso"),
-          ("A", "Sí, ahora lo traigo (la cuchara).", "la"), ("B", "Gracias. La conta, por favor.", "cuenta"), ("A", "Sí, señor. Son doscientos pesos.", ""),
+          ("A", "Sí, ahora lo traigo (la cuchara).", "la"), ("B", "Muchas gracias. La conta, por favor.", "cuenta"), ("A", "Sí, señor. Son doscientos pesos.", ""),
           ("B", "¿Puedo a pagar con tarjeta?", "Puedo pagar")]
     d2 = [("A", "Pedro, ¿qué vas hacer el sábado?", "vas a hacer"), ("B", "Voy a ir en el mercado.", "al mercado"), ("A", "El domingo hay un concierto. ¿Has ido alguna vez?", ""),
-          ("B", "No, nunca no he ido.", "nunca he ido"), ("A", "Pues vamos. ¿Sabes bailar?", ""), ("B", "¡Claro! Yo sabo bailar muy bien.", "sé"),
+          ("B", "No, nunca no he ido.", "nunca he ido"), ("A", "Pues vamos. Hay música para bailar. ¿Sabes bailar?", ""), ("B", "¡Claro! Yo sabo bailar muy bien.", "sé"),
           ("A", "¿Dónde combinamos?", "quedamos"), ("B", "En la estación, a las cinco.", "")]
     def dl(rows): return "".join(f"<div><b>{n}:</b> {t} {R('→ ' + c) if c else ''}</div>" for n, t, c in rows)
     b.page(f"""{sec(6, "Pronunciación y español social", "9 min")}
 {audiocard(["R3.2", "R3.3"])}
 {sub("A", "Unidades 19–26. Dictado. Escucha y escribe los datos: precios, lugares y horas.", "3 min", "R3.2")}
-{twocol(dal, 4)}
+{twocol(dal, 5)}
 {sub("B", "Unidades 19–26. Cada diálogo tiene cinco errores. Corrige. Después, escucha y comprueba.", "4 min", "R3.3")}
 <div class="two"><div class="msg" style="max-width:none;padding:2mm 3mm;line-height:1.5"><b style="color:{TEAL}">Diálogo 1: en el restaurante (usted)</b>{dl(d1)}</div>
 <div class="msg" style="max-width:none;padding:2mm 3mm;line-height:1.5"><b style="color:{TEAL}">Diálogo 2: entre amigos (tú)</b>{dl(d2)}</div></div>
