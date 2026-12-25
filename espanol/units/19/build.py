@@ -122,7 +122,7 @@ def build(teacher):
     gs = [("Un jugo", "naranja.", "de"), ("Un café", "leche, por favor.", "con"), ("No como chile: tacos", "chile.", "sin"),
           ("El ceviche es un plato", "Perú.", "de"), ("Pan", "queso: ¡qué rico!", "con"), ("Las empanadas", "carne.", "de")]
     gl5 = [f'<li value="{i+1}">{c} {A(x, "min-width:16mm")} {t}</li>' for i, (c, t, x) in enumerate(gs)]
-    df = [("Es verde y está en el guacamole.", "el aguacate"), ("Es blanco, de China y de todo el mundo.", "el arroz"), ("Sale de la gallina.", "el huevo"), ("Se hace con leche.", "el queso")]
+    df = [("Es verde y está en el guacamole.", "el aguacate"), ("Es blanco y va muy bien con los frijoles.", "el arroz"), ("Sale de la gallina.", "el huevo"), ("Se hace con leche.", "el queso")]
     fl = [f'<li value="{i+1}">{a} {A(x, "min-width:30mm")}</li>' for i, (a, x) in enumerate(df)]
     od = [("lleva / qué / el / ceviche / ?", "¿Qué lleva el ceviche?"), ("café / sin / tomo / azúcar", "Tomo café sin azúcar."), ("gustan / me / de / pollo / tacos / los", "Me gustan los tacos de pollo.")]
     ol = "".join(f'<div class="wline">{x} → {R(y)}</div>' for x, y in od)
