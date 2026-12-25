@@ -36,10 +36,10 @@ def room():
 <circle cx="70" cy="140" r="14" fill="#8a8a8a"/><path d="M59 131l2-13 9 9M81 131l-2-13-9 9" fill="#8a8a8a"/>{t(105, 222, "le canapé · le chat")}
 <path d="M230 130h130M242 130v70M348 130v70" stroke="{wood}" stroke-width="8" fill="none"/>
 <path d="M275 126v-34" stroke="{ink}" stroke-width="3"/><path d="M258 94h34l-8-22h-18z" fill="{sand}"/><rect x="304" y="120" width="34" height="8" fill="{ink}"/>
-<g stroke="{ink}" stroke-width="3" fill="none"><circle cx="282" cy="180" r="7"/><path d="M289 180h24M305 180v7M312 180v7"/></g>{t(295, 222, "la table · la lampe · le livre · les clés")}
+<g stroke="{ink}" stroke-width="3" fill="none"><circle cx="282" cy="180" r="7"/><path d="M289 180h24M305 180v7M312 180v7"/></g>{t(295, 216, "la table · la lampe")}{t(295, 231, "le livre · les clés")}
 <path d="M420 90v110M420 150h55M475 150v50" stroke="{wood}" stroke-width="7" fill="none"/>
 <rect x="428" y="118" width="42" height="30" rx="4" fill="{ink}"/><path d="M438 118q11-18 22 0" stroke="{ink}" stroke-width="3" fill="none"/>
-<rect x="508" y="182" width="44" height="18" rx="8" fill="{wood}"/>{t(470, 222, "la chaise · le sac · les chaussures")}
+<rect x="508" y="182" width="44" height="18" rx="8" fill="{wood}"/>{t(470, 216, "la chaise · le sac")}{t(470, 231, "les chaussures")}
 </svg>"""
 
 
@@ -122,7 +122,7 @@ def build(teacher):
 <table style="margin:0"><tr><th>Ne dites pas</th><th>Dites</th></tr>
 <tr><td>à côté de le lit</td><td><b>à côté du lit</b></td></tr>
 <tr><td>Je vais y.</td><td><b>J'y vais.</b></td></tr>
-<tr><td>Le chat est sur la chaise. (embaixo)</td><td><b>Le chat est sous la chaise.</b></td></tr></table></div>
+<tr><td>Le chat est sur la chaise. (↓)</td><td><b>Le chat est sous la chaise.</b></td></tr></table></div>
 <div style="height:2mm"></div>
 {sec(4, "Labo de prononciation", "5 min")}
 {audiocard(["16.2", "16.3"])}
@@ -168,7 +168,6 @@ def build(teacher):
           ("Unité 16", "Je peux présenter mon logement."), ("Unité 16", "Je peux dire où sont les objets.")]
     pcr = "".join(f"<tr><td><b>{u}</b></td><td>{s}</td><td>☐</td><td>☐</td><td>☐</td></tr>" for u, s in pc)
     hw = [("Les clés sont", "dans", "le sac."), ("Le lit est", "à côté de", "la fenêtre."), ("Le chat est", "sous", "le lit."), ("La lampe est", "sur", "la table.")]
-    ic = ["(•) dedans", "(• |) à côté", "en bas ↓", "en haut ↑"]
     hl = [f'<li value="{i+1}">{a} {A(x, "min-width:22mm")} {w} <span class="small">({c})</span></li>' for i, ((a, x, w), c) in enumerate(zip(hw, ["dedans", "près", "en bas", "en haut"]))]
     b.page(f"""{sec(7, "Bilan et devoirs", "2 min")}
 {sub("A", "Auto-évaluation", "1 min")}
