@@ -1,0 +1,21 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Rita": "en-US-Chirp3-HD-Aoede",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "pauses": {
+  "R3.2": 6000
+ },
+ "units": {
+  "b2-review-3": {
+   "R3.1 The last episode of the year": "Narrator: The last Saturday of December. Danny is recording the final episode of the year on the hostel roof.\nDanny: Welcome to The Second Year. Frankly, I didn't think anybody would still be listening. With me are Mrs. Lima, Fernanda and Bruno.\nMrs. Lima: Good evening. I was told there would be food.\nDanny: Afterwards. First question. Madam President, what has been the biggest change on our street?\nMrs. Lima: The repair of the street lights. Apparently, people are surprised when a promise is kept.\nFernanda: And car-free Sunday?\nMrs. Lima: The association is to vote on it in February.\nDanny: Mr. Nogueira still wants cameras, I hear.\nMrs. Lima: He does. He talks as if we lived in a bank.\nBruno: To be fair, we did have a crime this year. My bike vanished.\nFernanda: Your bike, which the baker had kindly taken inside.\nBruno: It's time you stopped telling that story.\nDanny: Never. Next, our English club. We have fourteen members, some of whom never miss a class.\nMrs. Lima: Dona Irene, for example. Furthermore, she does her homework, unlike certain people.\nFernanda: What about Harbor Lights? The last episode is on Thursday.\nBruno: So this woman comes back from the sea, right, and nobody recognizes her.\nFernanda: Don't spoil it! You're as bad as Danny with films.\nDanny: I only spoiled one. Last question. Plans for next year?\nBruno: Chicago, October. The marathon. Been running nearly every day.\nMrs. Lima: Suppose you don't finish?\nBruno: Then I'll walk. Slowly.\nFernanda: And you, Danny? What if your mom asked you to stay in Chicago?\nDanny: That is a question I'm not ready for. Let's eat.",
+   "R3.2 Dictation: linking and weak forms": "Narrator: Number one. Frankly, I wouldn't have thought so.\nNarrator: Number two. It's time we went home.\nNarrator: Number three. He talks as if he knew.\nNarrator: Number four. Some of them are going to be late.\nNarrator: Number five. It's worth seeing at least once.\nNarrator: Number six. Kind of lost track of time.",
+   "R3.3 Dialogues": "Narrator: Dialogue one.\nRita: So who won the election?\nDanny: Mrs. Lima. She ran a great campaign.\nRita: And are the police still looking for Bruno's bike?\nDanny: No, the baker had it. It depends on who you ask.\nRita: It's time you came home.\nNarrator: Dialogue two.\nFernanda: Is the film worth seeing?\nBruno: Yes. It is set in Salvador.\nFernanda: Don't tell me the end!\nBruno: Despite the bad acting, I loved it.\nFernanda: You talk as if you were a critic."
+  }
+ }
+}
