@@ -1,0 +1,34 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Herr Schneider": "de-DE-Studio-B",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "23.2": 2500,
+  "23.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-23": {
+   "23.1 Dialog": "Narrator: Dialog eins. Bei Jonas.\nJonas: Rafael, hilf mir bitte!\nRafael: Klar. Was muss ich machen?\nJonas: Räum die Küche auf und bring den Müll raus!\nRafael: Darf ich zuerst einen Kaffee trinken?\nJonas: Ja, aber schnell!\nNarrator: Dialog zwei. Auf der Straße.\nLena: Halt, Rafael! Die Ampel ist rot. Du musst warten.\nRafael: Oh, danke!\nLena: Und fahr nicht ohne Helm!\nRafael: Rufst du mich heute Abend an?\nLena: Ja, ich rufe dich an.\nNarrator: Dialog drei. Im Treppenhaus.\nAylin: Jonas, Rafael! Macht bitte das Fenster zu! Die Musik ist sehr laut.\nJonas: Entschuldigung, Aylin!\nAylin: Ihr dürft Musik hören, aber nicht so laut.",
+   "23.2 Wörter": "Narrator: die Ampel.\nNarrator: das Fenster.\nNarrator: das Geschirr.\nNarrator: der Helm.\nNarrator: der Müll.\nNarrator: der Parkplatz.\nNarrator: der Staubsauger.\nNarrator: die Wäsche.",
+   "23.3 Sätze": "Narrator: Räum die Küche auf!\nNarrator: Bring den Müll raus!\nNarrator: Ich muss arbeiten.\nNarrator: Darf ich?\nNarrator: Du darfst hier nicht parken.\nNarrator: Macht das Fenster zu!\nNarrator: Ruf mich an!\nNarrator: Ich rufe dich an."
+  }
+ },
+ "images": {
+  "de-a1-einheit-23": {
+   "A": "garbage bags trash bin",
+   "B": "red traffic light",
+   "C": "laundry clothes basket",
+   "D": "bicycle helmet",
+   "E": "open window room",
+   "F": "vacuum cleaner",
+   "G": "parking lot cars",
+   "H": "dirty dishes sink"
+  }
+ }
+}
