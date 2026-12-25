@@ -3217,3 +3217,23 @@ def seem_appear_look(b):
 <div class="box sand"><h4>SEEM OR APPEAR?</h4><b>appear</b> is a little more formal and more about what we can observe. <b>seem</b> also works with an adjective or noun alone: <i>It seems a good idea.</i></div>
 {_dont([("He seems that he is tired.", "He <b>seems to be</b> tired."), ("She looks like tired.", "She <b>looks tired</b>."), ("He appears to left.", "He appears <b>to have left</b>.")])}""",
     28, """<p>Make a face or change your posture on camera. The student makes one sentence with seem, one with a perfect infinitive and one with look as if. Then drill with track 31.2.</p>""")
+
+
+def but_for_conditionals(b):
+    """B2 Unit 32: if it weren't for / but for; conditionals review."""
+    b.page(f"""{b.sec("+", "Grammar reference: if it weren't for, but for", "")}
+<div class="box" style="margin-top:0"><h4>THE ONE THING THAT CHANGES EVERYTHING</h4>We use these phrases to name the only thing that stops, or stopped, a different result.<br>
+<span class="small"><i>The heat stops me. → <b>If it weren't for</b> the heat, I'd run.</i></span></div>
+{_h("1. NEW FORMS")}
+{_tbl(["time", "form", "example"], [
+    ["present", "<b>if it weren't for</b> + noun, <b>would</b> + verb", "<i><b>If it weren't for</b> my job, I'd travel.</i>"],
+    ["past", "<b>if it hadn't been for</b> + noun, <b>would have</b> + past participle", "<i><b>If it hadn't been for</b> her, I'd have given up.</i>"],
+    ["either (more formal)", "<b>but for</b> + noun", "<i><b>But for</b> the rain, we'd have gone.</i>"]], "7.8pt")}
+{_h("2. CONDITIONALS YOU ALREADY KNOW")}
+{_tbl(["meaning", "if clause", "main clause", "example"], [
+    ["unreal now", "past simple", "would + verb", "<i>If I slept more, I'd feel better.</i>"],
+    ["unreal past", "past perfect", "would have + p.p.", "<i>If I'd rested, I wouldn't have fallen.</i>"],
+    ["past → now", "past perfect", "would + verb", "<i>If I'd rested, I wouldn't be limping.</i>"],
+    ["now → past", "past simple", "would have + p.p.", "<i>If I were careful, I'd have stopped.</i>"]], "7.8pt")}
+{_dont([("If it wouldn't be for you…", "<b>If it weren't for</b> you…"), ("But for I was tired…", "<b>But for</b> my tiredness…"), ("If I would have known…", "<b>If I had known</b>…")])}""",
+    28, """<p>Ask: What would your life be like but for one person, job or decision? Then drill with track 32.2.</p>""")

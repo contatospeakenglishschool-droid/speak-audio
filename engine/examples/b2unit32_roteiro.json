@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Dona Irene": "en-US-Chirp3-HD-Gacrux",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-32": {
+   "32.1 Too much, too soon": "Narrator: A Monday morning in January. Bruno is sitting on the hostel steps with one shoe off.\nDona Irene: That knee doesn't look happy. What happened?\nBruno: Nothing serious. I ran twelve kilometers yesterday.\nDanny: Twelve? Last week it was five.\nBruno: I know. If it weren't for the heat, I'd have done fifteen.\nDona Irene: If it weren't for your pride, you mean. How much did you sleep?\nBruno: About five hours. I was up late.\nDona Irene: And breakfast?\nBruno: Coffee.\nDanny: But for Mrs. Lima's cheese bread, you'd have had nothing all morning.\nDona Irene: Listen. I was a nurse for thirty years. If I had a coin for every beginner who did too much too soon, I'd be rich.\nBruno: So what should I do?\nDona Irene: Rest for a few days and put some ice on it. If it still hurts next week, see a doctor.\nBruno: And the marathon?\nDona Irene: The marathon is in October. Build up slowly, a little more each week. Sleep properly, eat real food, and don't run at noon in January.\nDanny: If you'd asked her in December, you wouldn't be limping now.\nBruno: If you had a better sofa, I'd stop worrying about Chicago.\nDona Irene: And you, Danny? You look tired yourself.\nDanny: Me? If it weren't for my podcast, I'd sleep eight hours.\nDona Irene: Then it is a very expensive podcast.",
+   "32.2 Repeat: conditionals": "Narrator: If it weren't for the heat, I'd go.\nNarrator: If it hadn't been for you, I'd have stopped.\nNarrator: But for the rain, we'd have run.\nNarrator: If I'd slept, I wouldn't be tired.\nNarrator: I'd have warmed up if I'd known.\nNarrator: What would you have done?"
+  }
+ },
+ "images": {
+  "b2-unit-32": {
+   "A": "man jogging city park",
+   "B": "man sitting tying running shoe",
+   "C": "fresh vegetables fruit glass of water",
+   "D": "tired office worker desk computer night",
+   "E": "adults cycling park morning"
+  }
+ }
+}
