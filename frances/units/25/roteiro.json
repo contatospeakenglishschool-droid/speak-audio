@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Julien": "fr-FR-Chirp3-HD-Orus",
+  "Madame Lefèvre": "fr-FR-Studio-A",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "25.2": 2500,
+  "25.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-25": {
+   "25.1 Dialogue": "Narratrice: Dialogue un. Samedi soir.\nJulien: Demain, on va à la campagne ?\nCamila: Bonne idée ! Tu y vas souvent ?\nJulien: Oui, j'y vais à vélo.\nNarratrice: Dialogue deux. Au bord du lac.\nCamila: C'est beau ! Il y a beaucoup d'arbres.\nJulien: Oui. Il y a plus d'oiseaux qu'à Paris.\nCamila: Et moins de voitures !\nThomas: Mais il y a autant de monde qu'à Lyon !\nNarratrice: Dialogue trois. Lundi, chez Madame Lefèvre.\nMadame Lefèvre: Vous aimez la campagne ?\nCamila: Oui, beaucoup. J'y suis allée dimanche.\nMadame Lefèvre: La nature, il faut la protéger.\nCamila: Oui ! Moi, je vais au travail à vélo.",
+   "25.2 La nature": "Narratrice: l'arbre\nNarratrice: la campagne\nNarratrice: la fleur\nNarratrice: la forêt\nNarratrice: le lac\nNarratrice: la montagne\nNarratrice: l'oiseau\nNarratrice: la rivière",
+   "25.3 Les phrases": "Narratrice: Il y a plus d'arbres.\nNarratrice: Il y a moins de voitures.\nNarratrice: Il y a autant de monde qu'à Lyon.\nNarratrice: Tu y vas souvent ?\nNarratrice: Oui, j'y vais à vélo.\nNarratrice: J'y suis allée dimanche.\nNarratrice: Il faut protéger la nature.\nNarratrice: Bonne idée !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-25": {
+   "A": "forest path trees",
+   "B": "robin bird branch",
+   "C": "single oak tree field",
+   "D": "mountain alps summer",
+   "E": "french countryside fields",
+   "F": "river countryside",
+   "G": "flower close up",
+   "H": "lake mountains calm"
+  }
+ }
+}
