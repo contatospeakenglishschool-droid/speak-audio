@@ -3173,3 +3173,24 @@ def formal_markers(b):
     ["<b>In addition to</b> + -ing", "<i><b>In addition to</b> teaching, he writes.</i>"]], "7.8pt")}
 {_dont([("Despite of the rain…", "<b>Despite</b> the rain…"), ("Despite it was late…", "<b>Although</b> it was late…"), ("Although it's cheap, but it's slow.", "<b>Although</b> it's cheap, it's slow."), ("In other hand…", "<b>On the other hand</b>…")])}""",
     28, """<p>Give two short sentences and ask the student to join them in three ways: addition, contrast, result. Practice with track 28.2.</p>""")
+
+
+def spoken_grammar(b):
+    """B2 Unit 29: fronting, tails and vague language in spoken English."""
+    b.page(f"""{b.sec("+", "Grammar reference: the way people talk", "")}
+<div class="box" style="margin-top:0"><h4>SPOKEN, NOT WRITTEN</h4>In friendly conversation speakers move words around and add bits at the end. It is correct in speech, but <b>not</b> in a formal email or essay.<br>
+<span class="small"><i>This view is great. → <b>Great view, this.</b></i></span></div>
+{_h("1. PATTERNS")}
+{_tbl(["pattern", "what happens", "example"], [
+    ["<b>fronting</b>", "the important part goes first", "<i><b>That film</b>, I loved. · <b>Crazy</b>, that was.</i>"],
+    ["<b>heads</b>", "name the topic, then comment", "<i><b>My neighbor</b>, he never sleeps.</i>"],
+    ["<b>tails</b>", "add the subject at the end", "<i>He's funny, <b>your friend</b>. · It's hot, <b>this is</b>.</i>"],
+    ["<b>ellipsis</b>", "drop easy words", "<i>Nice place. · Want one? · Been there.</i>"]], "7.8pt")}
+{_h("2. VAGUE LANGUAGE")}
+{_tbl(["words", "meaning", "example"], [
+    ["<b>kind of / sort of</b>", "more or less", "<i>I'm <b>kind of</b> tired.</i>"],
+    ["<b>-ish</b>", "approximately", "<i>Come at eight<b>ish</b>.</i>"],
+    ["<b>or so</b>", "about that number", "<i>Twenty minutes <b>or so</b>.</i>"],
+    ["<b>stuff / and things</b>", "other similar things", "<i>Shoes <b>and stuff</b>.</i>"]], "7.8pt")}
+{_dont([("(in an essay) Great idea, this.", "This is a great idea."), ("I have a stuff to do.", "I have <b>some stuff</b> to do."), ("It's funny, he.", "It's funny, <b>that</b>. / He's funny, <b>he is</b>."), ("I'm kind of like very tired.", "I'm <b>kind of</b> tired.")])}""",
+    28, """<p>Say a neutral sentence and ask the student to make it sound spoken. Point out that a little is natural, a lot sounds odd. Practice with track 29.2.</p>""")

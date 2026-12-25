@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-29": {
+   "29.1 On the roof": "Danny: Nice night, this.\nFernanda: Gorgeous. Want some lemonade?\nDanny: Love some. Where's Bruno? Late, as usual.\nFernanda: Running, apparently.\nDanny: Running? Bruno? Since when?\nFernanda: Couple of weeks or so. Every morning, six-ish.\nBruno: Evening. Sorry. Kind of lost track of time.\nDanny: Look at you. New shoes and stuff. Very serious.\nBruno: Comfortable, these are. Expensive, too.\nFernanda: So what's it all for? A race?\nBruno: Might be. There's this marathon in Chicago next October.\nDanny: Chicago? My Chicago? A whole marathon? You get tired walking to the bakery.\nBruno: Used to. Not anymore. Three kilometers I did this morning, without stopping.\nDanny: Three. Only thirty-nine to go, then.\nBruno: He's very funny, your friend.\nFernanda: He's your flatmate. Your problem.\nDanny: Seriously, though, I think it's great. Bit mad, but great.\nBruno: Thanks. Sort of need somewhere to stay over there.\nDanny: My mom's. Sofa's terrible, but the food's good.\nBruno: Done. Anything to eat up here? Starving.\nFernanda: Cheese bread. Cold, but it's something.\nBruno: Cold cheese bread I can live with.",
+   "29.2 Repeat: the way people talk": "Narrator: Nice night, this.\nNarrator: Want some lemonade?\nNarrator: Couple of weeks or so.\nNarrator: Comfortable, these are.\nNarrator: He's very funny, your friend.\nNarrator: Bit mad, but great."
+  }
+ },
+ "images": {
+  "b2-unit-29": {
+   "A": "friends talking rooftop evening",
+   "B": "city rooftop sunset",
+   "C": "lemonade glasses",
+   "D": "man jogging city morning",
+   "E": "friends relaxing chatting outdoors"
+  }
+ }
+}
