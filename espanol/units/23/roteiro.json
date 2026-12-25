@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "23.2": 2500,
+  "23.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-23": {
+   "23.1 Diálogo": "Narradora: Diálogo uno.\nJavier: Pedro, ¿sabes manejar?\nPedro: Sí, sé manejar. Pero no tengo carro.\nJavier: Yo tengo carro. ¿Puedes manejar el sábado?\nPedro: El sábado no puedo. Juego fútbol. El domingo sí.\nNarradora: Diálogo dos.\nLucía: Pedro, ¿sabes cocinar?\nPedro: Sí, sé cocinar muy bien. ¿Y tú?\nLucía: Yo no sé cocinar. Solo sé hacer huevos.\nNarradora: Diálogo tres.\nSofía: Pedro, ¿sabes tocar la guitarra?\nPedro: Un poco. ¿Y tú? ¿Sabes cantar?\nSofía: Canto muy mal, pero me gusta. ¿Puedes venir a mi casa el viernes?\nPedro: Sí, claro que puedo.",
+   "23.2 Repite palabras": "Narradora: manejar\nNarradora: cocinar\nNarradora: cantar\nNarradora: nadar\nNarradora: pintar\nNarradora: jugar tenis\nNarradora: tocar la guitarra\nNarradora: tocar el piano",
+   "23.3 Repite frases": "Narradora: ¿Sabes manejar?\nNarradora: Sí, sé manejar.\nNarradora: No, no sé cocinar.\nNarradora: Sé tocar la guitarra un poco.\nNarradora: ¿Puedes venir el viernes?\nNarradora: El sábado no puedo."
+  }
+ },
+ "images": {
+  "es-a1-unidad-23": {
+   "A": "woman driving car",
+   "B": "playing piano hands",
+   "C": "singer microphone",
+   "D": "painting canvas artist",
+   "E": "skiing snow",
+   "F": "playing acoustic guitar",
+   "G": "swimmer pool",
+   "H": "man cooking kitchen"
+  }
+ }
+}
