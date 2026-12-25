@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Paco": "es-US-Chirp3-HD-Puck",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "19.2": 2500,
+  "19.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-19": {
+   "19.1 Diálogo": "Narradora: Diálogo uno.\nPaco: Buenos días, Pedro. ¿Qué come usted en el desayuno?\nPedro: En Brasil como pan con queso y tomo café con leche.\nPaco: Aquí tenemos huevos con frijoles.\nPedro: ¿Frijoles en el desayuno?\nPaco: ¡Claro! Son muy ricos.\nNarradora: Diálogo dos.\nPedro: Son las doce. Lucía, ¿comemos?\nLucía: ¡Qué temprano! En México comemos a las dos o a las tres.\nPedro: ¿Y qué comes hoy?\nLucía: Como tacos de pollo con aguacate.\nPedro: ¡Qué rico! ¿Llevan chile?\nLucía: Sí, pero poco.\nNarradora: Diálogo tres.\nSofía: Pedro, ¿te gusta el ceviche?\nPedro: No sé. ¿Qué es?\nSofía: Es un plato de Perú. Lleva pescado, limón y cebolla.\nPedro: ¿Y las arepas?\nSofía: Son de Colombia y de Venezuela. Son de maíz.\nPedro: A mí me gustan las empanadas de carne.\nSofía: Yo prefiero las empanadas de queso.",
+   "19.2 Repite palabras": "Narradora: la fruta\nNarradora: el pollo\nNarradora: el aguacate\nNarradora: el pan\nNarradora: los frijoles\nNarradora: el queso\nNarradora: el huevo\nNarradora: el arroz\nNarradora: el café con leche\nNarradora: el jugo de naranja",
+   "19.3 Repite frases": "Narradora: ¿Qué comes en el desayuno?\nNarradora: Como pan con queso.\nNarradora: Tomo café sin azúcar.\nNarradora: Me gustan los tacos de pollo.\nNarradora: ¿Qué lleva el ceviche?\nNarradora: Lleva pescado, limón y cebolla."
+  }
+ },
+ "images": {
+  "es-a1-unidad-19": {
+   "A": "fresh fruit bowl",
+   "B": "roast chicken",
+   "C": "avocado",
+   "D": "bread loaf",
+   "E": "cooked beans",
+   "F": "cheese",
+   "G": "fried egg",
+   "H": "rice bowl"
+  }
+ }
+}
