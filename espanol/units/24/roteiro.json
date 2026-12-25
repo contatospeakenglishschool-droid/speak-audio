@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "24.2": 2500,
+  "24.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-24": {
+   "24.1 Diálogo": "Narradora: Diálogo uno.\nJavier: Pedro, ¿has subido a las pirámides de Teotihuacán?\nPedro: No, todavía no he ido.\nJavier: ¿Y has volado en globo?\nPedro: No, nunca. ¡Quiero hacerlo!\nNarradora: Diálogo dos.\nLucía: Pedro, ¿alguna vez has comido chapulines?\nPedro: Sí, ya los he probado. Son muy ricos.\nLucía: ¿De verdad? ¡Yo nunca los he comido!\nNarradora: Diálogo tres.\nDoña Carmen: ¿Ya ha visto usted el Zócalo?\nPedro: Sí, ya lo he visto. Es muy bonito.\nDoña Carmen: ¿Y ha ido a Oaxaca?\nPedro: No, todavía no. ¿Y usted?\nDoña Carmen: Yo he ido muchas veces.",
+   "24.2 Repite palabras": "Narradora: acampar\nNarradora: bucear\nNarradora: comer chapulines\nNarradora: montar a caballo\nNarradora: nadar en un cenote\nNarradora: subir a una pirámide\nNarradora: viajar en avión\nNarradora: volar en globo",
+   "24.3 Repite frases": "Narradora: ¿Alguna vez has comido chapulines?\nNarradora: Sí, ya los he probado.\nNarradora: No, todavía no.\nNarradora: No, nunca.\nNarradora: He ido muchas veces.\nNarradora: ¿Ha visto usted el Zócalo?"
+  }
+ },
+ "images": {
+  "es-a1-unidad-24": {
+   "A": "horseback riding adult",
+   "B": "passenger airplane flying",
+   "C": "camping tent night",
+   "D": "teotihuacan pyramid",
+   "E": "fried grasshoppers food",
+   "F": "hot air balloon",
+   "G": "cenote swimming yucatan",
+   "H": "scuba diver underwater"
+  }
+ }
+}
