@@ -1,0 +1,20 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Mesero": "es-US-Studio-B"
+ },
+ "pauses": {
+  "R3.2": 3800
+ },
+ "units": {
+  "es-a1-repaso-3": {
+   "R3.1 Entrevista": "Narradora: Antes de las vacaciones, Sofía entrevista a Pedro para su blog «Extranjeros en México».\nSofía: Hola, Pedro. ¿Qué comes en México?\nPedro: En Brasil como pan con queso, pero aquí como huevos con frijoles. ¡Son muy ricos!\nSofía: ¿Cómo es tu colonia?\nPedro: Es tranquila. Hay muchos cafés y un parque. No hay ninguna librería.\nSofía: ¿Cómo llegas a la oficina?\nPedro: Voy a pie a la estación y después voy en metro.\nSofía: ¿Qué sabes hacer?\nPedro: Sé cocinar muy bien y toco la guitarra un poco. No sé cantar.\nSofía: ¿Has probado algo especial?\nPedro: Sí, he comido chapulines. Pero nunca he volado en globo.\nSofía: ¿Cómo eres?\nPedro: Soy trabajador y bastante organizado, pero un poco impaciente.\nSofía: ¿Y qué vas a hacer en las vacaciones?\nPedro: Voy a ir a Recife. Voy a ver a mi familia.\nSofía: ¡Qué bien! ¡Gracias, Pedro!",
+   "R3.2 Dictado": "Narradora: Escucha y escribe los datos.\nNarradora: Uno. Son doscientos cincuenta pesos.\nNarradora: Dos. El museo está a dos cuadras.\nNarradora: Tres. La fiesta es el viernes a las ocho.\nNarradora: Cuatro. La farmacia está en la esquina.\nNarradora: Cinco. En mi calle hay tres cafés.\nNarradora: Seis. Nos vemos en el metro a las nueve.\nNarradora: Siete. Vivo en el número treinta y cinco.\nNarradora: Ocho. Voy a ir a Oaxaca en julio.",
+   "R3.3 Diálogos": "Narradora: Diálogo uno.\nMesero: Buenas tardes. Hoy hay comida corrida. ¿La sopa de tomate o de verduras?\nPedro: De tomate. La quiero sin chile.\nPedro: ¿Me trae un vaso de agua y una cuchara, por favor?\nMesero: Sí, ahora la traigo.\nPedro: Muchas gracias. La cuenta, por favor.\nMesero: Sí, señor. Son doscientos pesos.\nPedro: ¿Puedo pagar con tarjeta?\nMesero: Sí, claro.\nNarradora: Diálogo dos.\nLucía: Pedro, ¿qué vas a hacer el sábado?\nPedro: Voy a ir al mercado.\nLucía: El domingo hay un concierto en el Zócalo. ¿Has ido alguna vez?\nPedro: No, nunca he ido.\nLucía: Pues vamos. Hay música para bailar. ¿Sabes bailar?\nPedro: ¡Claro! Yo sé bailar muy bien.\nLucía: ¿Dónde quedamos?\nPedro: En la estación, a las cinco."
+  }
+ }
+}
