@@ -30,3 +30,6 @@
 | 25 | (por definir) Ciudades de América Latina | comparar · que / donde |
 | 26 | (por definir) El trabajo | mientras, cuando + presente |
 | 27 | Repaso 3 | 19-26 |
+
+## A1 - Bloque 4 (aprobado 2026-12-25, antes de seguir con el A2)
+28 ¿Dónde vives? · 29 En el hotel · 30 De viaje · 31 Me duele la cabeza · 32 ¡Feliz cumpleaños! · 33 ¿Bueno? · 34 En el trabajo · 35 En el tianguis · 36 Repaso 4 (28-35, cierra el A1)

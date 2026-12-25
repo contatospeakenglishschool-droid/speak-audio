@@ -154,7 +154,7 @@ def build(teacher):
 <div class="msg"><b>A:</b> ¿Vives en casa o en departamento?<br><b>B:</b> En departamento.<br><b>A:</b> ¿Qué hay en tu sala?<br><b>B:</b> Hay un sofá y una mesa. ¿Y en tu sala?</div>
 {sub("C", "¿Cuál es tu lugar favorito de la casa? ¿Por qué?", "2 min")}
 <div class="wline">Mi lugar favorito es {R("la cocina, porque me gusta cocinar.")}</div>""",
-    24, """<ol><li>A: hay un sofá, una lámpara, una mesa, un libro, un gato, un clóset y una ventana. Enseñar <i>gato</i> y <i>ventana</i>.</li>
+    24, """<ol><li>A: hay un sofá, una lámpara, una mesa, un libro, un gato, un clóset y un cuadro. Enseñar <i>gato</i> y <i>cuadro</i>.</li>
 <li>B: El alumno puede mostrar su casa por la cámara si quiere.</li></ol>""")
 
     # Página 7
