@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Señora": "es-US-Chirp3-HD-Leda",
+  "Señor": "es-US-Studio-B",
+  "Narradora": "es-US-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "22.2": 2500,
+  "22.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-22": {
+   "22.1 Diálogo": "Narradora: Diálogo uno.\nPedro: Perdón, señora, ¿cómo llego al museo?\nSeñora: Siga derecho por esta calle y gire a la izquierda en el semáforo.\nPedro: ¿Está lejos?\nSeñora: No, está cerca. A cinco minutos a pie.\nNarradora: Diálogo dos.\nPedro: Javier, ¿dónde está el cine?\nJavier: Está enfrente de la plaza, al lado del banco.\nPedro: ¿Voy a pie o en metro?\nJavier: En metro. La estación está en la esquina.\nNarradora: Diálogo tres.\nSeñor: Perdón, ¿hay un hospital por aquí?\nPedro: Sí, cruce la plaza y siga derecho. El hospital está a la derecha.\nSeñor: ¿Está lejos de aquí?\nPedro: No, a dos cuadras.\nSeñor: Muchas gracias.\nPedro: De nada.",
+   "22.2 Repite palabras": "Narradora: el cine\nNarradora: la estación\nNarradora: el hospital\nNarradora: la iglesia\nNarradora: el museo\nNarradora: la plaza\nNarradora: el puente\nNarradora: el semáforo",
+   "22.3 Repite frases": "Narradora: ¿Cómo llego al museo?\nNarradora: Siga derecho.\nNarradora: Gire a la derecha.\nNarradora: Gire a la izquierda.\nNarradora: Cruce la calle.\nNarradora: Está al lado del banco."
+  }
+ },
+ "images": {
+  "es-a1-unidad-22": {
+   "A": "church facade mexico",
+   "B": "bridge over river",
+   "C": "cinema theater building",
+   "D": "town square plaza mexico",
+   "E": "hospital building",
+   "F": "traffic light street",
+   "G": "museum building",
+   "H": "metro station platform"
+  }
+ }
+}
