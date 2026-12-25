@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "19.2": 2500,
+  "19.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-19": {
+   "19.1 Dialogue": "Narratrice: Dialogue un. En juin, au café de Nadia.\nNadia: Camila, qu'est-ce que tu choisis pour les vacances ?\nCamila: Je choisis Recife ! Il fait plus chaud qu'à Lyon.\nNadia: Moi, j'hésite : la mer ou la montagne ?\nNarratrice: Dialogue deux. Au bureau.\nThomas: Nadia, la montagne est plus calme que la mer.\nNadia: Oui, mais la mer est aussi belle que la montagne !\nThomas: En août, la plage est moins tranquille.\nNadia: D'accord. Je choisis la montagne.\nNarratrice: Dialogue trois. Dans l'immeuble.\nCamila: Hugo, tu finis les examens quand ?\nHugo: Je finis vendredi. Après, c'est les vacances !\nCamila: Qu'est-ce que tu choisis ? L'hôtel ?\nHugo: Non, le camping. C'est moins cher que l'hôtel.\nCamila: Bonnes vacances, Hugo !\nHugo: Merci ! Bonnes vacances à toi aussi !",
+   "19.2 Les vacances": "Narratrice: le camping\nNarratrice: la forêt\nNarratrice: l'hôtel\nNarratrice: le lac\nNarratrice: la mer\nNarratrice: la montagne\nNarratrice: la plage\nNarratrice: la valise",
+   "19.3 Les phrases": "Narratrice: plus chaud que\nNarratrice: moins cher que\nNarratrice: aussi belle que\nNarratrice: Je choisis la mer.\nNarratrice: Vous choisissez quoi ?\nNarratrice: Tu finis quand ?\nNarratrice: Il finit vendredi.\nNarratrice: Bonnes vacances !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-19": {
+   "A": "mountain peak alps",
+   "B": "hotel facade entrance",
+   "C": "sandy beach",
+   "D": "camping tent",
+   "E": "mountain lake",
+   "F": "suitcase",
+   "G": "forest path",
+   "H": "sea waves horizon"
+  }
+ }
+}
