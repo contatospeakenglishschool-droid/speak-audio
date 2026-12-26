@@ -1,0 +1,32 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Vendedor": "es-US-Studio-B"
+ },
+ "pauses": {
+  "35.2": 2500,
+  "35.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-35": {
+   "35.1 Diálogo": "Narradora: Diálogo uno.\nDoña Carmen: Pedro, ¿vamos al tianguis?\nPedro: ¡Claro! Doña Carmen, ¿qué es esto?\nDoña Carmen: Es un chile poblano.\nPedro: ¿Y eso?\nDoña Carmen: Eso es una tuna. Es una fruta.\nNarradora: Diálogo dos.\nVendedor: ¿Qué va a llevar?\nDoña Carmen: Cuatro aguacates, seis limones y dos cebollas.\nVendedor: Muy bien. Los aguacates están muy ricos.\nPedro: ¿Cuánto cuesta todo?\nVendedor: Ochenta pesos.\nNarradora: Diálogo tres.\nPedro: Este tianguis es muy grande.\nDoña Carmen: Sí. Es el más grande de la colonia.\nPedro: ¿Y las fresas?\nDoña Carmen: Son las más dulces del tianguis.\nPedro: Entonces llevamos fresas para la cena.",
+   "35.2 Repite palabras": "Narradora: el aguacate.\nNarradora: la cebolla.\nNarradora: el chile.\nNarradora: la fresa.\nNarradora: el jitomate.\nNarradora: el limón.\nNarradora: el mango.\nNarradora: la piña.",
+   "35.3 Repite frases": "Narradora: ¿Qué es esto?\nNarradora: ¿Y eso?\nNarradora: Cuatro aguacates y seis limones.\nNarradora: ¿Cuánto cuesta todo?\nNarradora: Es el más grande de la colonia.\nNarradora: Son las más dulces.\nNarradora: Un limón, dos limones.\nNarradora: Una flor, dos flores.\nNarradora: Un lápiz, dos lápices."
+  }
+ },
+ "images": {
+  "es-a1-unidad-35": {
+   "A": "lime fruit",
+   "B": "chili pepper",
+   "C": "pineapple",
+   "D": "avocado",
+   "E": "strawberries",
+   "F": "mango fruit",
+   "G": "onion",
+   "H": "ripe red tomato"
+  }
+ }
+}
