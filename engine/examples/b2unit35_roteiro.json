@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-35": {
+   "35.1 How to talk about sport": "Danny: How to talk about sport when you know nothing.\nDanny: In Chicago, I could get through a winter on three sentences about basketball. Here they are useless. In this neighborhood, the conversation is about soccer, it starts on Monday morning and it does not seem to have an end. After a year of nodding politely, I have developed a survival guide.\nDanny: First, learn the timetable. A ninety-minute match is not a ninety-minute event. There is a two-hour build-up on television, a fifteen-minute break in which everyone becomes a coach, and a three-day discussion afterwards. If someone invites you for a quick game, cancel your evening.\nDanny: Second, ask questions instead of giving opinions. What did you make of the referee? is perfect. The question works after a win, a loss or a draw, and it buys you at least ten minutes of silence on your side. My neighbor's answer once lasted the whole of a bus ride.\nDanny: Third, borrow other people's phrases, but carefully. I heard someone say that the team needed a week's rest and a new striker, and I repeated it at the bakery. Unfortunately, it was the wrong team. The bakery owner's face is something I will not forget.\nDanny: Fourth, be honest sooner or later. When I finally admitted that I did not know the offside rule, nobody laughed. Mrs. Lima took a salt cellar, two coffee cups and a sugar packet, and gave me a twenty-minute lesson at the kitchen table. I understood it for almost a whole day.\nDanny: What I have learned is that the talk is not really about sport. It is a way of being together. You do not need to know who scored. You need to care that your friend cares. That, and a good pair of walking shoes for when the other side wins.\nBruno: A day's work at the hostel is easier than a five-minute talk with you about tactics.\nMrs. Lima: The sugar packet was the defender. You ate the defender.\nFernanda: My five-year-old cousin explains offside better than you do.",
+   "35.2 Repeat: compound noun phrases": "Narrator: It was a two-hour match.\nNarrator: She took a day's rest.\nNarrator: We had a ten-minute break.\nNarrator: He's on a three-week training program.\nNarrator: I need new running shoes.\nNarrator: They won a five-set final."
+  }
+ },
+ "images": {
+  "b2-unit-35": {
+   "A": "friends watching football on tv cheering",
+   "B": "referee showing yellow card",
+   "C": "soccer ball on grass close up",
+   "D": "amateur football match adults park",
+   "E": "women volleyball game"
+  }
+ }
+}

@@ -3326,3 +3326,27 @@ def reported_questions_verbs(b):
     ["verb + <b>(that)</b> + clause", "admit · explain · insist · warn", "<i>She <b>explained that</b> she felt stuck.</i>"]], "8.1pt")}
 {_dont([("He asked me what did I want.", "He asked me what <b>I wanted</b>."), ("She said me to wait.", "She <b>told me</b> to wait."), ("She suggested me to go.", "She suggested <b>that I go</b> / suggested <b>going</b>."), ("He explained me the problem.", "He explained the problem <b>to me</b>.")])}""",
     30, """<p>Two big problems for Brazilians: question word order in reported questions, and copying the Portuguese pattern of the verb (<i>suggested me to, explained me</i>). Teach each verb as a chunk with its pattern. Use Jo's answer on page 2: <i>What did Jo advise her to do? What did Jo suggest?</i></p>""")
+
+def compound_noun_phrases(b):
+    """B2 Unit 35: compound noun phrases (a two-hour match, a day's rest)."""
+    b.page(f"""{b.sec("+", "Grammar reference: compound noun phrases", "")}
+<div class="box" style="margin-top:0"><h4>SAYING MORE WITH FEWER WORDS</h4>English often puts the description <b>before</b> the noun.<br>
+<span class="small"><i>a match that lasts two hours → <b>a two-hour match</b></i></span></div>
+{_h("1. NUMBER + NOUN AS AN ADJECTIVE")}
+{_tbl(["rule", "example"], [
+    ["hyphen between number and noun", "<i>a <b>ten-minute</b> break</i>"],
+    ["the noun stays <b>singular</b>", "<i>a <b>five-set</b> final</i>"],
+    ["age and size work the same way", "<i>a <b>five-year-old</b> boy</i>"],
+    ["after <b>be</b>, use the plural, no hyphen", "<i>The break is <b>ten minutes</b>.</i>"]], "7.8pt")}
+{_h("2. TIME WITH AN APOSTROPHE")}
+{_tbl(["how much", "form", "example"], [
+    ["one", "<b>noun's</b>", "<i>a <b>day's</b> rest</i>"],
+    ["more than one", "<b>nouns'</b>", "<i>two <b>weeks'</b> training</i>"],
+    ["same idea, other form", "number-noun, no apostrophe", "<i>a <b>two-week</b> vacation</i>"]], "7.8pt")}
+{_h("3. NOUN + NOUN")}
+{_tbl(["meaning", "example"], [
+    ["what it is for", "<i><b>running shoes</b>, a <b>tennis court</b></i>"],
+    ["what it is about or where", "<i>a <b>sports page</b>, the <b>kitchen table</b></i>"],
+    ["parts of things and people's things: <b>of</b> or <b>'s</b>", "<i>the end <b>of</b> the game, the coach<b>'s</b> plan</i>"]], "7.8pt")}
+{_dont([("a two-hours match", "a <b>two-hour</b> match"), ("two weeks vacation", "two <b>weeks'</b> vacation"), ("shoes of running", "<b>running shoes</b>")])}""",
+    28, """<p>Say a long description (a class that lasts one hour); the student shortens it. Then drill with track 35.2.</p>""")
