@@ -40,7 +40,7 @@ def build(teacher):
 <tr><td>2 Hören</td><td>10 Min.</td><td>Ansage, Nachricht, Café</td><td>2</td></tr>
 <tr><td>3 Grammatik</td><td>10 Min.</td><td><i>Präsens · Fragen · Woher? Wo? Wohin?</i></td><td>3–4</td></tr>
 <tr><td>4 Aussprache-Labor</td><td>5 Min.</td><td>Fragen und Bitten</td><td>4</td></tr>
-<tr><td>5 Lesen und Schreiben</td><td>12 Min.</td><td>E-Mail, Schilder, Formular</td><td>5</td></tr>
+<tr><td>5 Lesen und Schreiben</td><td>12 Min.</td><td>E-Mail, Formular, Antwort</td><td>5</td></tr>
 <tr><td>6 Sprechen</td><td>10 Min.</td><td>sich vorstellen, fragen, bitten</td><td>6</td></tr>
 <tr><td>7 Abschluss</td><td>2 Min.</td><td>Selbstevaluation und Hausaufgaben</td><td>7</td></tr></table>
 <div class="box"><h4>SO FUNKTIONIERT DIESES HANDBUCH</h4>Jede Seite entspricht der Seite im Kursbuch mit derselben Nummer. Deine Notizen stehen im <b>gelben Kasten</b>.
@@ -107,7 +107,7 @@ def build(teacher):
     mail = "Hallo Rafael und Lena,<br>am Samstag habe ich Geburtstag. Wir feiern bei mir in Altona, ab 18 Uhr. Habt ihr Zeit? Bringt bitte Getränke mit!<br>Liebe Grüße, Jonas"
     lr = [("Jonas hat am Sonntag Geburtstag.", "F"), ("Die Party ist in Altona.", "R"), ("Rafael und Lena bringen Getränke mit.", "R")]
     lt = "".join(f"<tr><td>{s}</td><td style='width:25mm;text-align:center'>{ch(['R', 'F'], a)}</td></tr>" for s, a in lr)
-    form = "".join(f"<tr><td style='width:35%'><b>{a}</b></td><td>{R(x)}</td></tr>" for a, x in [("Vorname", ""), ("Familienname", ""), ("Land", ""), ("Wohnort", ""), ("Beruf", "")])
+    form = "".join(f"<tr><td style='width:35%'><b>{a}</b></td><td>{A(x, "min-width:80mm")}</td></tr>" for a, x in [("Vorname", ""), ("Familienname", ""), ("Land", ""), ("Wohnort", ""), ("Beruf", "")])
     b.page(f"""{sec(5, "Lesen und Schreiben", "12 Min.")}
 {sub("A", "Lies die E-Mail. Richtig (R) oder falsch (F)?", "4 Min.")}
 <div class="msg">{mail}</div>
