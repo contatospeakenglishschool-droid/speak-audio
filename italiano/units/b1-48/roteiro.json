@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux"
+ },
+ "pauses": {"48.2": 3200},
+ "images": {"it-b1-unita-48": {
+   "A": "epiphany befana witch broom doll",
+   "B": "christmas stocking fireplace",
+   "C": "tangerines walnuts christmas",
+   "D": "old family photo album"
+ }},
+ "units": {"it-b1-unita-48": {
+   "48.1 La Befana": "Narrator: Venerdì 4 febbraio, a casa della signora Rossi. Sul mobile c'è ancora una vecchia calza.\nJúlia: Signora, che bella calza! È antica?\nSignora Rossi: Antichissima. Me l'ha fatta mia madre quando avevo cinque anni.\nJúlia: E che cosa ci trovava dentro?\nSignora Rossi: Mandarini, noci, qualche caramella. E un pezzo di carbone, perché non ero sempre buona.\nJúlia: Carbone vero?\nSignora Rossi: Verissimo! Mia madre lo prendeva dal forno della panetteria dove lavorava.\nJúlia: E Lei ci credeva, alla Befana?\nSignora Rossi: Certo. La sera lasciavo un bicchiere di vino sul tavolo, perché la vecchietta aveva freddo. La mattina il bicchiere era vuoto.\nJúlia: Chi lo beveva?\nSignora Rossi: Mio padre, naturalmente. L'ho scoperto a nove anni, quando l'ho visto in pigiama con il bicchiere in mano.\nJúlia: Che delusione!\nSignora Rossi: Un po'. Però non ho detto niente per due anni, altrimenti la calza finiva. E da te, in Brasile?\nJúlia: Noi non avevamo la Befana. Da piccola, il sei gennaio aiutavo mia nonna a smontare il presepe.\nSignora Rossi: Niente dolci?\nJúlia: I dolci li mangiavamo lo stesso. Faceva caldissimo e dopo correvamo sotto la doccia in giardino.\nSignora Rossi: La doccia a gennaio! Questa non me la immagino proprio.\nJúlia: E io non mi immagino la Befana senza freddo.\nSignora Rossi: Allora l'anno prossimo te ne faccio una anch'io, di calza. Con un po' di carbone.",
+   "48.2 Ripeti": "Narrator: Quando avevo cinque anni.\nNarrator: Che cosa ci trovava dentro?\nNarrator: Ci credeva, alla Befana?\nNarrator: La mattina il bicchiere era vuoto.\nNarrator: Da piccola aiutavo mia nonna.\nNarrator: Che delusione!"
+ }}
+}
