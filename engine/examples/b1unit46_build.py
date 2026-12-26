@@ -29,9 +29,9 @@ def build(teacher):
         return '<div class="wline"></div>' * n
 
     # Page 1 - Warm-up
-    cover = cover_html(T, "LEVEL B1 · UNIT 46", "<span style=\"font-size:.72em\">Apologies, excuses and promises</span>", "Saying sorry · <b>Sorry I'm late · I apologize for… · It won't happen again</b>",
+    cover = cover_html(T, "LEVEL B1 · UNIT 46", "<span style=\"font-size:.72em\">Apologies, excuses and promises</span>", "Saying sorry · <b>Sorry I'm late · I should have called · It won't happen again</b>",
                        [("YOU CAN", "apologize, make an excuse, accept or refuse an apology and make a promise"),
-                        ("LANGUAGE", "apologize for · blame · forgive · make an excuse · regret · sorry about / for / to · I'll…"),
+                        ("LANGUAGE", "apologize for · blame · forgive · make an excuse · regret · I should have… · you must have… · I'll…"),
                         ("PRONUNCIATION", "sounding sincere: stress on SO sorry, aPOLogize, aGAIN")])
     kw = [("to stop being angry with somebody for something they did", "forgive somebody for"),
           ("to feel sorry about something you did or didn't do, and wish it were different", "regret"),
@@ -52,10 +52,10 @@ def build(teacher):
 
     b.extra("Lesson overview · 55–60 min", lean.overview(
         lean.std_rows("Four short scenes: Danny late for class, Bruno and the sandwich, a lost delivery, no fish at the restaurant · where, who, what for, accepted? · promises · Talk about it",
-                      "sorry about / for / to / (that); apologize (to somebody) for; blame / forgive / thank somebody for + -ing; regret + -ing; promises with will", "Choose the correct form · match apologies and promises · Use it (oral)",
+                      "should have / shouldn't have; must have / might have / can't have; quick review of sorry and apologize", "Choose the correct form · what should they have done? · Use it (oral)",
                       "apologies and promises (46.2) · role-plays: apologize, make an excuse, promise; the teacher decides to forgive or not", "Danny's complaint email · put a conversation in order · watch out · writing an apology email"),
-        """The Linguahouse lesson has vocabulary (apologize, forgive, make an excuse, blame, explain, regret), six short dialogues in different places, a grammar focus on <i>sorry</i> and <i>apologize</i>, matching apologies with promises, and role-plays. We kept the structure and the grammar, with original dialogues about our characters. Story: (1) Danny is late for class at the language school because his bus broke down; the director (Studio-O) says his students are still arriving. (2) Bruno ate Danny's chicken sandwich from the hostel fridge; he buys Danny lunch. (3) Danny's lamp, ordered ten days ago with express delivery, went to the wrong address; the agent (Charon) sends a new one and refunds the delivery. (4) At a restaurant, the waiter (Charon) has no fish left for Carol; she has the chicken, and he brings a free dessert for Carol and Ana. No real-world facts are given.""",
-        """<i>Excuse me</i> to apologize after a mistake (it's <i>Sorry</i>); <i>apologize you</i>; <i>explain me</i>; <i>sorry for to be</i>; <i>forgive me to forget</i>; <i>I promise I call</i> (no <i>will</i>). Pronunciation: a flat <i>sorry</i> sounds rude; stress <i>SO sorry</i> and let the voice fall.""",
+        """The Linguahouse lesson has vocabulary (apologize, forgive, make an excuse, blame, explain, regret), six short dialogues in different places, a grammar focus on <i>sorry</i> and <i>apologize</i>, matching apologies with promises, and role-plays. We kept the structure, with original dialogues about our characters. Story: (1) Danny is late for class at the language school because his bus broke down; the director (Studio-O) says his students are still arriving. (2) Bruno ate Danny's chicken sandwich from the hostel fridge; he buys Danny lunch. (3) Danny's lamp, ordered ten days ago with express delivery, went to the wrong address; the agent (Charon) sends a new one and refunds the delivery. (4) At a restaurant, the waiter (Charon) has no fish left for Carol; she has the chicken, and he brings a free dessert for Carol and Ana. The grammar is <i>must have / should have</i> (B1 base), with a short review of <i>sorry</i> and <i>apologize</i>. No real-world facts are given.""",
+        """<i>I should called / should of called</i>; <i>you must waited</i>; <i>Excuse me</i> to apologize after a mistake (it's <i>Sorry</i>); <i>apologize you</i>; <i>explain me</i>; <i>sorry for to be</i>; <i>forgive me to forget</i>; <i>I promise I call</i> (no <i>will</i>). Pronunciation: a flat <i>sorry</i> sounds rude; stress <i>SO sorry</i> and let the voice fall.""",
         "Track 46.1 Four apologies (natural and slow; Danny, the director, Bruno, an agent, a waiter, Carol and Ana) · Track 46.2 Repeat: apologies and promises"))
 
     # Page 2 - Listening
@@ -83,34 +83,31 @@ def build(teacher):
 <li>Talk about it: 4 minutes. Accepting: <i>That's OK. Don't worry. It doesn't matter.</i> Refusing: <i>I'm afraid that's not good enough.</i></li></ol>""")
 
     # Page 3
-    lean.grammar_in_class(b, grammar_ref.apologies_promises)
+    lean.grammar_in_class(b, grammar_ref.apologies_past_modals)
 
     # Page 4 - Practice
-    pc = [("Sorry", ["to keep", "for keep"], "to keep", "you waiting."), ("We apologize", ["for", "about"], "for", "the delay."),
-          ("I'm sorry", ["for losing", "to lose"], "for losing", "your book last week."), ("Don't blame Tom", ["of", "for"], "for", "the mistake. It wasn't his fault."),
-          ("I really regret", ["not taking", "to not take"], "not taking", "the train."), ("Will you forgive me", ["for forgetting", "to forget"], "for forgetting", "your birthday?"),
-          ("Could you explain", ["to me", "me"], "to me", "what happened?"), ("I promise I", ["call", "'ll call"], "'ll call", "you tomorrow.")]
+    pc = [("We apologize", ["for", "about"], "for", "the delay."), ("I'm sorry", ["for losing", "to lose"], "for losing", "your book."),
+          ("I'm late. I should", ["have left", "left"], "have left", "home earlier."), ("You shouldn't", ["have eaten", "ate"], "have eaten", "my sandwich!"),
+          ("The lights are off. They", ["must have gone", "must go"], "must have gone", "home."), ("I locked it. I", ["can't have left", "mustn't have left"], "can't have left", "it open."),
+          ("You waited an hour? You", ["must have been", "should have been"], "must have been", "angry."), ("I promise I", ["call", "'ll call"], "'ll call", "you tomorrow.")]
     cl = "".join(f"<li>{a} {ch(o, r)} {z}</li>" for a, o, r, z in pc)
-    ap = ["I apologize for breaking your window.", "Sorry I didn't call you today.", "I'm sorry, I left your dictionary at home.",
-          "Sorry about the mess in your kitchen.", "I'm so sorry for losing the book you lent me.", "We apologize for not telling you about the new class time."]
-    pr = ["I'll buy you a new one.", "I'll clean it up right now.", "I'll call you first thing tomorrow.", "I'll pay for the damage.",
-          "We'll make sure to contact you next time.", "I won't forget to bring it next time."]
-    order = [4, 3, 0, 5, 1, 2]  # letters a-f show these promises; apology i matches promise i
-    letter = {o: "abcdef"[k] for k, o in enumerate(order)}
-    key = {0: 3, 1: 2, 2: 5, 3: 1, 4: 0, 5: 4}  # apology -> promise
-    apl = "".join(f'<li>{x} {A(letter[key[i]], "min-width:6mm")}</li>' for i, x in enumerate(ap))
-    prl = "".join(f'<div><b>{"abcdef"[k]}</b>&nbsp; {pr[o]}</div>' for k, o in enumerate(order))
-    use = ["Is there anything you regret doing, or not doing, last year?", "Is it easy for you to forgive people? Who do you forgive fastest?",
-           "What's the worst excuse you've ever heard at work or school?", "Have you ever made a promise you couldn't keep?", "Who apologizes more in your family?"]
-    b.page(f"""{sec(4, "Practice: sorry for or sorry to?", "10 min")}
+    sc = [("Danny didn't call the director.", "He", "should have called", "the director. (call)"),
+          ("Bruno ate Danny's sandwich.", "He", "shouldn't have eaten", "it. (eat)"),
+          ("The lamp went to the wrong address.", "The driver", "should have checked", "the number. (check)"),
+          ("The website says \"delivered\", but Danny has nothing.", "Somebody else", "must have received", "it. (receive)"),
+          ("The waiter had no fish left.", "A lot of people", "must have ordered", "fish. (order)")]
+    scl = "".join(f"<li>{a} {w} {A(v, 'min-width:38mm')} {z}</li>" for a, w, v, z in sc)
+    use = ["What's something you should have done last week, but didn't?", "What's something you shouldn't have bought?",
+           "Your friend didn't answer all day. What might have happened?", "What's the worst excuse you've ever heard at work or school?", "Is it easy for you to forgive people?"]
+    b.page(f"""{sec(4, "Practice: what should they have done?", "10 min")}
 {sub("A", "Choose the correct words.", "3 min")}
 <ol style="line-height:1.7;font-size:8.7pt;margin:0;columns:2;column-gap:6mm">{cl}</ol>
-{sub("B", "Match the apologies (1–6) with the promises (a–f).", "3 min")}
-<div style="display:flex;gap:5mm;font-size:8.5pt"><ol style="flex:1.1;margin:0;line-height:1.5">{apl}</ol><div style="flex:1;line-height:1.5">{prl}</div></div>
+{sub("B", "Look back at the four scenes. Complete with must have, should have or shouldn't have + the verb.", "3 min")}
+<ol style="line-height:1.7;font-size:8.6pt;margin:0">{scl}</ol>
 {talk(use, "USE IT: ANSWER OUT LOUD")}""",
-    30, """<ol><li>A: 3 minutes. Item 1: <i>sorry to</i> for something happening now. Item 8: a promise needs <i>will</i>.</li>
-<li>B: this is the Linguahouse matching task. Ask: which apologies are more formal? (<i>I apologize, We apologize</i>.)</li>
-<li>Use it: 4 minutes, all oral. Listen for <i>regret + -ing</i> and <i>forgive somebody for</i>.</li></ol>""")
+    30, """<ol><li>A: 3 minutes. Item 6: the opposite of <i>must have</i> is <i>can't have</i>. Item 8: a promise needs <i>will</i>.</li>
+<li>B: <i>should / shouldn't have</i> = criticism; <i>must have</i> = a sure guess. Accept <i>might have</i> in the last two if the student explains it.</li>
+<li>Use it: 4 minutes, all oral. Listen for <i>have</i> + past participle.</li></ol>""")
 
     # Page 5 - Speaking
     sit = ["You borrowed your teacher's book and lost it. Apologize and promise something.",
@@ -122,7 +119,7 @@ def build(teacher):
     b.page(f"""{sec(5, "Speaking: I'm so sorry!", "18 min")}
 <div class="box sand" style="margin-top:0"><h4>FUNCTIONAL LANGUAGE</h4>
 <table style="margin:0;font-size:8.2pt"><tr><th>apologizing</th><th>excuses and explaining</th><th>accepting / refusing</th><th>promising</th></tr>
-<tr><td><i>I'm so sorry about… · I'm really sorry I… · I'd like to apologize for…</i></td><td><i>You see, … · It's just that… · It wasn't me, I promise! · I didn't mean to.</i></td><td><i>Don't worry about it. · It doesn't matter. · I'm afraid that's not good enough.</i></td><td><i>It won't happen again. · I'll make it up to you. · I promise I'll…</i></td></tr></table></div>
+<tr><td><i>I'm so sorry about… · I'm really sorry I… · I should have…</i></td><td><i>You see, … · It's just that… · It wasn't me, I promise! · I didn't mean to.</i></td><td><i>Don't worry about it. · It doesn't matter. · I'm afraid that's not good enough.</i></td><td><i>It won't happen again. · I'll make it up to you. · I promise I'll…</i></td></tr></table></div>
 {audiocard(["46.2"])}
 {sub("A", "Listen and repeat. Sound sincere: I'm SO sorry · It won't happen aGAIN.", "3 min", "46.2")}
 <p style="margin:.3mm 0;font-size:8.6pt;line-height:1.6">{" &nbsp;·&nbsp; ".join(f"<b>{i+1}</b> {x}" for i, x in enumerate(S462))}</p>
@@ -130,25 +127,25 @@ def build(teacher):
 <ol style="line-height:1.5;font-size:8.6pt;margin:0">{sl}</ol>{card}
 {talk(["What's the hardest apology you've ever had to make? Did the person forgive you?"], "TALK ABOUT IT")}""",
     30, """<ol><li>A: a flat, quick <i>sorry</i> sounds rude. Model a slow fall on <i>SO sorry</i>.</li>
-<li>B: the Linguahouse role-plays, adapted for 1:1. Push for three parts: apology + excuse or explanation + promise. Last 3 minutes: wrap-up (two corrections, and ask <i>Can you now apologize and make a promise?</i>).</li></ol>""")
+<li>B: the Linguahouse role-plays, adapted for 1:1. Push for three parts: apology (with <i>I should have…</i>) + excuse or explanation + promise. Last 3 minutes: wrap-up (two corrections, and ask <i>Can you now apologize and make a promise?</i>).</li></ol>""")
 
     # Homework
     pc2 = [(["about", "for"], "about"), (["for", "about"], "for"), (["would", "will"], "would"), (["to say", "for say"], "to say"),
            (["for", "of"], "for"), (["to me", "me"], "to me")]
     p = [ch(o, a) for o, a in pc2]
-    conv = ["I was stuck in a traffic jam on the bridge. I really regret not taking the subway!", "Thanks for your understanding. It won't happen again.",
-            "I'm so sorry for arriving late this morning.", "Oh, don't blame yourself. We're all late sometimes.", "Don't worry about it. What happened?"]
-    cnum = {0: 3, 1: 5, 2: 1, 3: 4, 4: 2}
-    cvl = "".join(f'<li style="list-style:none">{A(str(cnum[i]), "min-width:6mm")} {x}</li>' for i, x in enumerate(conv))
+    conv = [("The kitchen is a mess. Bruno", "must have cooked", "last night. (cook)"), ("I'm so sorry. I", "should have told", "you earlier. (tell)"),
+            ("Danny is still tired. He", "can't have slept", "well. (sleep)"), ("We're lost! We", "should have taken", "a map. (take)"),
+            ("That was rude. You", "shouldn't have said", "that. (say)")]
+    cvl = "".join(f"<li>{a} {A(v, 'min-width:38mm')} {z}</li>" for a, v, z in conv)
     b.page(f"""{sec("H", "Homework", "at home")}
 <div style="display:flex;gap:3mm;align-items:flex-start"><div style="flex:1">
 {sub("A", "The new lamp didn't arrive either. Danny writes to the company. Choose the correct words.", "")}</div>{img('C', 30, 19)}</div>
 <div class="box" style="line-height:1.85;font-size:8.7pt;margin:.5mm 0"><b>Dear Customer Service,</b> I am writing {p[0]} my order of a desk lamp. On Monday your agent apologized {p[1]} delivering it to the wrong address and promised that a new lamp {p[2]} arrive the next day. I'm sorry {p[3]} that it still hasn't arrived. I don't want to blame your drivers {p[4]} this, but I paid for express delivery. Could you please explain {p[5]} what happened? I would like a full refund. Sincerely, Danny</div>
-{sub("B", "Put the conversation in order (1–5).", "")}
-<ol style="line-height:1.45;font-size:8.6pt;margin:0;padding-left:2mm">{cvl}</ol>
-{lean.watch_out([("Excuse me, I'm late!", "Sorry I'm late!", "<i>Excuse me</i> = before (attention); <i>Sorry</i> = after a mistake."), ("I apologize you.", "I apologize to you. / I apologize.", "<i>apologize to</i> somebody <i>for</i> something."), ("Explain me the problem.", "Explain the problem to me.", "<i>explain</i> something <i>to</i> somebody.")])}
-{lean.writing_task(sub, "You missed a good friend's birthday party. Write an email to apologize.", "Dear …, I'm so sorry I missed your party on Saturday.", ["an apology with sorry or apologize", "an excuse or an explanation", "something you regret", "a promise: I'll make it up to you…", "100–150 words"], "I can apologize, make an excuse, accept or refuse an apology and make a promise.")}""",
-    20, """<p>Check A and B in 3 minutes at the start of the next class. In A, <i>promised that a new lamp would arrive</i>: <i>will</i> becomes <i>would</i> in a reported promise. B is the Linguahouse optional extension. Read the writing at home and choose two mistakes to discuss in class.</p>""")
+{sub("B", "Complete with must have, should have, shouldn't have or can't have.", "")}
+<ol style="line-height:1.55;font-size:8.6pt;margin:0">{cvl}</ol>
+{lean.watch_out([("Excuse me, I'm late!", "Sorry I'm late!", "<i>Excuse me</i> = before (attention); <i>Sorry</i> = after a mistake."), ("I should of called.", "I should have called.", "<i>should've</i> sounds like <i>of</i>, but it is <i>have</i>."), ("Explain me the problem.", "Explain the problem to me.", "<i>explain</i> something <i>to</i> somebody.")])}
+{lean.writing_task(sub, "You missed a good friend's birthday party. Write an email to apologize.", "Dear …, I'm so sorry I missed your party on Saturday.", ["an apology with sorry or apologize", "an excuse or an explanation", "something you should or shouldn't have done", "a promise: I'll make it up to you…", "100–150 words"], "I can apologize, make an excuse, accept or refuse an apology, make a promise and say what I should have done.")}""",
+    20, """<p>Check A and B in 3 minutes at the start of the next class. In A, <i>promised that a new lamp would arrive</i>: <i>will</i> becomes <i>would</i> in a reported promise. B practices the past modals. Read the writing at home and choose two mistakes to discuss in class.</p>""")
 
     script = "".join((f"<p style='margin:1mm 0 .3mm'><b>Scene {t.rstrip('.')}</b></p>" if s == "Narrator" else f"<p style='margin:.4mm 0'><b>{s}:</b> {t}</p>") for s, t in S461)
     b.extra("Audio script", f"""

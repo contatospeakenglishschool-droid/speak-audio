@@ -119,3 +119,6 @@ Story arc (one thread, late November → New Year): Uncle Beto (Bruno's uncle, f
 | 79 Phrasal verbs | VtG 24 | Christmas Eve at Ana's family (Lourdes, Carol, Danny invited); catching up, looking forward to the New Year | three-part phrasal verbs (look forward to, catch up with, come up with, run out of, get on with) |
 | 80 Review 8 | — | New Year's Eve at the hostel: everyone together; Danny's plans for the Amazon and next year (closes B1) | review of 71–79 |
 
+
+## Grammar moved into the base (2026-12-26)
+B1 base = units 01-50 (51-80 are extras). Unit 46 now teaches must have / should have (grammar_ref.apologies_past_modals); Unit 48 teaches reported questions, requests and reporting verbs (reported_questions_verbs); Review 5 updated. Units 51 and 58 are unchanged and work as consolidation.

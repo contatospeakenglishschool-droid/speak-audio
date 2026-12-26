@@ -3284,3 +3284,45 @@ def purpose_clauses(b):
     ["<b>in case</b> + present", "be ready for something possible", "<i>Take water <b>in case</b> you get thirsty.</i>"]], "7.8pt")}
 {_dont([("I came for to train.", "I came <b>to train</b>."), ("I joined for losing weight.", "I joined <b>to lose</b> weight."), ("I left early for not be late.", "I left early <b>so as not to</b> be late.")])}""",
     28, """<p>Ask What for? about three objects near the student. Then drill with track 34.2.</p>""")
+
+
+def apologies_past_modals(b):
+    """B1 Unit 46 (2026-12): must have / should have inside the apologies unit (moved into the B1 base), with a short sorry / apologize review."""
+    b.page(f"""{b.sec("+", "Grammar reference: I should have…, you must have…", "")}
+<div class="box" style="margin-top:0"><h4>LOOKING BACK AT THE PAST</h4>Modal + <b>have</b> + <b>past participle</b> talks about the <b>past</b>. We use it to <b>regret</b> or <b>criticize</b> what happened, and to <b>guess</b> what happened.<br>
+<span class="small"><i>I'm so sorry. I <b>should have called</b> you.</i> (a regret) · <i>You <b>must have been</b> worried.</i> (a guess)</span></div>
+{_h("1. REGRET AND CRITICISM")}
+{_tbl(["modal + have + past participle", "meaning", "example"], [
+    ["<b>should have</b> done", "it was a good idea, but we didn't do it", "<i>I <b>should have taken</b> the subway.</i>"],
+    ["<b>shouldn't have</b> done", "it was a bad idea, but we did it", "<i>I <b>shouldn't have eaten</b> your sandwich.</i>"]], "8.2pt")}
+{_h("2. GUESSING ABOUT THE PAST")}
+{_tbl(["modal + have + past participle", "how sure?", "example"], [
+    ["<b>must have</b> done", "almost sure it happened", "<i>The driver <b>must have gone</b> to the wrong street.</i>"],
+    ["<b>might have</b> done", "maybe, perhaps", "<i>He <b>might have read</b> the address wrong.</i>"],
+    ["<b>can't have</b> done", "almost sure it didn't happen", "<i>He <b>can't have rung</b> the bell. I was home all day.</i>"]], "8.2pt")}
+{_h("3. REMEMBER: SORRY AND APOLOGIZE")}
+<p class="small" style="margin:.5mm 0"><b>sorry about</b> + noun · <b>sorry for</b> + -ing · <b>sorry to</b> + base form (now) · <b>apologize (to</b> somebody) <b>for</b> + noun / -ing · promises: <b>I'll / It won't</b> + base form.<br>
+<b>Pronunciation:</b> <i>should've</i> /ˈʃʊdəv/, <i>must've</i> /ˈmʌstəv/. Write <i>have</i>, never <i>of</i>.</p>
+{_dont([("I should called you.", "I should <b>have called</b> you."), ("I should of called.", "I should <b>have</b> called."), ("You must waited a long time.", "You must <b>have waited</b> a long time."), ("I apologize you.", "I apologize <b>to</b> you."), ("Sorry for to be late.", "Sorry <b>for being</b> late.")])}""",
+    30, """<p>Portuguese builds these with an infinitive (<i>deveria ter ligado</i>), so Brazilians drop <i>have</i> or write <i>of</i>. Insist on <i>have</i> + past participle. Start from the four scenes on page 2: <i>What should Danny have done? What should the driver have done?</i> Section 3 is a quick review: check it in one minute.</p>""")
+
+
+def reported_questions_verbs(b):
+    """B1 Unit 48 (2026-12): reported questions and requests + reporting verbs (moved into the B1 base)."""
+    b.page(f"""{b.sec("+", "Grammar reference: asked, told, advised, warned", "")}
+<div class="box" style="margin-top:0"><h4>REPORTING WHAT PEOPLE SAY</h4>A reported question is <b>not a question</b> any more: use <b>subject + verb</b>, no <i>do / does / did</i>, no question mark. After a past verb, the tense usually moves back (Unit 22).</div>
+{_h("1. QUESTIONS AND REQUESTS")}
+{_tbl(["direct speech", "reported", "structure"], [
+    ["<i>\"Do you want to go alone?\"</i>", "<i>He asked <b>if I wanted</b> to go alone.</i>", "yes / no → <b>if / whether</b>"],
+    ["<i>\"What do you really want?\"</i>", "<i>He asked me <b>what I really wanted</b>.</i>", "wh- word + subject + verb"],
+    ["<i>\"Please tell me how you feel.\"</i>", "<i>She <b>asked him to tell</b> her how he felt.</i>", "<b>ask</b> + person + <b>to</b>"],
+    ["<i>\"Don't pretend you're happy.\"</i>", "<i>She <b>told him not to pretend</b>.</i>", "<b>tell</b> + person + <b>not to</b>"]], "8.1pt")}
+{_h("2. REPORTING VERBS: HOW OR WHY SOMEONE SAID IT")}
+{_tbl(["pattern", "verbs", "example"], [
+    ["verb + <b>to</b>", "agree · offer · promise · refuse", "<i>She <b>promised to call</b> often.</i>"],
+    ["verb + <b>person + (not) to</b>", "advise · encourage · remind · warn", "<i>Jo <b>advised her to go</b>. · He <b>warned me not to</b> wait.</i>"],
+    ["verb + <b>-ing</b>", "admit · deny · recommend · suggest", "<i>Jo <b>suggested agreeing</b> on an end date.</i>"],
+    ["verb + <b>preposition + -ing</b>", "apologize for · insist on · accuse sb of", "<i>He <b>insisted on paying</b> half.</i>"],
+    ["verb + <b>(that)</b> + clause", "admit · explain · insist · warn", "<i>She <b>explained that</b> she felt stuck.</i>"]], "8.1pt")}
+{_dont([("He asked me what did I want.", "He asked me what <b>I wanted</b>."), ("She said me to wait.", "She <b>told me</b> to wait."), ("She suggested me to go.", "She suggested <b>that I go</b> / suggested <b>going</b>."), ("He explained me the problem.", "He explained the problem <b>to me</b>.")])}""",
+    30, """<p>Two big problems for Brazilians: question word order in reported questions, and copying the Portuguese pattern of the verb (<i>suggested me to, explained me</i>). Teach each verb as a chunk with its pattern. Use Jo's answer on page 2: <i>What did Jo advise her to do? What did Jo suggest?</i></p>""")

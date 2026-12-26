@@ -35,7 +35,7 @@ def build(teacher):
 <div class="bank">a bookcase · a check-up · a cooking class · a guest room · a lamp · a sandwich · a saxophone · a sneeze</div>
 {photo_grid(T, PHOTOS)}
 <p class="small" style="margin-top:2mm"><b>Example:</b> a sneeze → <i>When my colleague sneezed, I said "Bless you!"</i></p>""",
-    25, """<p>Photos A–H come from Units 41–48 (Unit 49 is in the listening). Push each unit's language: probability, <i>It's bound to / There's a good chance</i> (41); reactions and exclamations (42); reflexives, <i>Make yourself at home</i> (43); <i>managed to / was able to</i> (44); question tags (45); apologies and promises (46); <i>both / either / neither</i> (47); reported questions and requests (48).</p>""", cover=cover)
+    25, """<p>Photos A–H come from Units 41–48 (Unit 49 is in the listening). Push each unit's language: probability, <i>It's bound to / There's a good chance</i> (41); reactions and exclamations (42); reflexives, <i>Make yourself at home</i> (43); <i>managed to / was able to</i> (44); question tags (45); apologies, promises and <i>should have / must have</i> (46); <i>both / either / neither</i> (47); reported questions, requests and reporting verbs (48).</p>""", cover=cover)
 
     b.extra("Review overview · 60 min", """
 <table><tr><th>Stage</th><th>Time</th><th>Units</th><th>SB page</th></tr>
@@ -49,7 +49,7 @@ def build(teacher):
 <tr><td>8 Reflect and homework</td><td>4 min</td><td>41–49</td><td>8</td></tr></table>
 <div class="box"><h4>HOW THIS GUIDE WORKS</h4>Every page looks like the Student Book page with the same number. Your notes are in the <b>yellow box</b>; <span class="red">answers in red</span> are not in the Student Book. This is a review: don't teach everything again. Let the student work, then focus on the mistakes that come back. The Grammar reference pages of Units 41–49 are useful here.</div>
 <div class="box sand"><h4>THE STORY SO FAR</h4>Friday night: Rafa's jazz band plays again at the bar near the hostel (Unit 47). Danny (Puck) and Bruno (Fenrir) got the best table this time. Ana (Neural2-F) arrives late from a hospital shift and apologizes (46). Neither Danny nor Bruno can dance (47). Rafa speaks for the first time (voice en-US-Chirp3-HD-Umbriel): last year he was stuck in a rut; his brother asked him what he really wanted and told him to join a band (48, homework); if he hadn't called him, he wouldn't have joined the band (49). Grandma Lourdes loved Danny's podcast episode and asked if he would visit her again (49). Dialogues: Ana welcomes Carol (Leda) to her apartment (43, 44); Danny late on his first week at the language school, with the director (Studio-O) (42, 45, 46). There are no real-world facts in this review.</div>
-<div class="box"><h4>THE TOP 5 MISTAKES TO WATCH</h4>1. <i>There's a big chance</i> → <b>a good chance</b>; <i>How beautiful day!</i> → <b>What a beautiful day!</b> 2. <i>I relaxed myself</i> → <b>I relaxed</b>; <i>Yesterday I could finish it</i> → <b>I managed to finish it</b>. 3. <i>You're Brazilian, no?</i> → <b>aren't you?</b>; <i>I apologize you</i> → <b>I apologize to you</b>. 4. <i>I don't like neither</i> → <b>either</b>; <i>He asked me what did I want</i> → <b>what I wanted</b>; <i>She said me to wait</i> → <b>told me to wait</b>. 5. <i>If I would have known</i> → <b>If I had known</b>; <i>would of</i> → <b>would have</b>.</div>
+<div class="box"><h4>THE TOP 5 MISTAKES TO WATCH</h4>1. <i>There's a big chance</i> → <b>a good chance</b>; <i>How beautiful day!</i> → <b>What a beautiful day!</b> 2. <i>I relaxed myself</i> → <b>I relaxed</b>; <i>Yesterday I could finish it</i> → <b>I managed to finish it</b>. 3. <i>You're Brazilian, no?</i> → <b>aren't you?</b>; <i>I apologize you</i> → <b>I apologize to you</b>. 4. <i>I don't like neither</i> → <b>either</b>; <i>He asked me what did I want</i> → <b>what I wanted</b>; <i>She said me to wait</i> → <b>told me to wait</b>. 5. <i>If I would have known</i> → <b>If I had known</b>; <i>would of</i> → <b>would have</b>. Also: <i>I should called</i> → <b>I should have called</b>; <i>suggested me to go</i> → <b>suggested going</b>.</div>
 <div class="box"><h4>AUDIO</h4>Track R5.1 A night of jazz (natural and slow) · Track R5.2 Dictation: weak forms (6-second pauses) · Track R5.3 Two dialogues (correct versions)</div>""")
 
     # Page 2 - Listening
@@ -106,16 +106,17 @@ def build(teacher):
 
     # Page 4 - Grammar 2
     errs = [("not to call", "not calling"), ("both", "both"), ("for to be", "for being"), ("can't", "can"),
-            ("did he want", "he wanted"), ("join", "to join"), ("didn't call", "hadn't called"), ("wouldn't join", "wouldn't have joined")]
+            ("did he want", "he wanted"), ("join", "to join"), ("didn't call", "hadn't called"), ("wouldn't join", "wouldn't have joined"),
+            ("should called", "should have called"), ("me to visit", "that I visit / visiting")]
     def e(i):
         w, c = errs[i]
         return f"<u>{w}</u>" + (f" {R('→ ' + c)}" if T and w != c else (f" {R('✓')}" if T else ""))
     b.page(f"""{sec(4, "Grammar 2: Units 46–49", "8 min")}
-{sub("A", "Danny writes to his mom. Eight words or phrases are underlined. Seven are wrong. Correct them.", "6 min")}
-<div class="box" style="line-height:1.95;font-size:9pt">Hi Mom!<br>I'm sorry for {e(0)} you last week. Rafa's band played again on Friday, and {e(1)} Bruno and I went. Ana came too, but she apologized {e(2)} late. Neither of us {e(3)} dance, so we just listened! Rafa told us that his brother once asked him what {e(4)}, and he told him {e(5)} a band. If he {e(6)} his brother, he {e(7)} the band. Funny, isn't it? Love, Danny</div>
+{sub("A", "Danny writes to his mom. Ten words or phrases are underlined. Nine are wrong. Correct them.", "6 min")}
+<div class="box" style="line-height:1.95;font-size:9pt">Hi Mom!<br>I'm sorry for {e(0)} you last week. Rafa's band played again on Friday, and {e(1)} Bruno and I went. Ana came too, but she apologized {e(2)} late. Neither of us {e(3)} dance, so we just listened! Rafa told us that his brother once asked him what {e(4)}, and he told him {e(5)} a band. If he {e(6)} his brother, he {e(7)} the band. Funny, isn't it? I know I {e(8)} you yesterday. By the way, Grandma Lourdes suggested {e(9)} her again. Love, Danny</div>
 {sub("B", "Units 46–49. Complete the sentences so they are true for you. Then tell your teacher.", "2 min")}
-<ol style="line-height:1.35;font-size:8.9pt;margin:0"><li>Once I apologized to someone for…<div class="wline"></div></li><li>Both my… and I…<div class="wline"></div></li><li>A teacher once asked me if…<div class="wline"></div></li><li>If I hadn't…, I wouldn't have…<div class="wline"></div></li></ol>
-<div class="box sand"><h4>REMEMBER</h4><b>sorry for / apologize for</b> + -ing (<i>not calling</i>) · <b>both … and</b>; <b>neither</b> + positive verb · reported questions: <b>asked (me) what / if</b> + subject + verb, no <i>did</i>; <b>told me (not) to</b> + verb · third conditional: <b>If</b> + had + past participle, <b>would have</b> + past participle.</div>""",
+<ol style="line-height:1.35;font-size:8.9pt;margin:0"><li>I should have…, but I didn't.<div class="wline"></div></li><li>Both my… and I…<div class="wline"></div></li><li>A teacher once asked me if…<div class="wline"></div></li><li>If I hadn't…, I wouldn't have…<div class="wline"></div></li></ol>
+<div class="box sand"><h4>REMEMBER</h4><b>sorry for / apologize for</b> + -ing (<i>not calling</i>) · <b>should have / must have</b> + past participle · <b>suggest</b> + -ing or that… · <b>both … and</b>; <b>neither</b> + positive verb · reported questions: <b>asked (me) what / if</b> + subject + verb, no <i>did</i>; <b>told me (not) to</b> + verb · third conditional: <b>If</b> + had + past participle, <b>would have</b> + past participle.</div>""",
     22, """<ol><li>A: word 2 (<i>both</i>) is correct. For 1, <i>I'm sorry I didn't call you</i> is also correct.</li>
 <li>B: correct with the student, then ask follow-up questions in the same structures.</li></ol>""")
 
@@ -176,8 +177,8 @@ def build(teacher):
     # Page 8 - Reflect
     ck = [("41", "I can plan a busy week and say how probable something is."), ("42", "I can use common social expressions and react to news."),
           ("43", "I can be a good host or guest."), ("44", "I can offer help and say what I could or managed to do."),
-          ("45", "I can keep a conversation going with question tags."), ("46", "I can apologize, make an excuse and make a promise."),
-          ("47", "I can compare my musical tastes with someone else's."), ("48", "I can give advice and report questions and requests."),
+          ("45", "I can keep a conversation going with question tags."), ("46", "I can apologize, make a promise and say what I should have done."),
+          ("47", "I can compare my musical tastes with someone else's."), ("48", "I can report questions, requests and advice."),
           ("49", "I can explain reasons and imagine a different past.")]
     ckr = "".join(f"<tr><td><b>Unit {u}</b></td><td>{s}</td><td>☐</td><td>☐</td><td>☐</td></tr>" for u, s in ck)
     b.page(f"""{sec(8, "Reflect and homework", "4 min")}
@@ -186,7 +187,7 @@ def build(teacher):
 {sub("B", "My language notes. Look at your notes from Units 41–49. Which mistake do you still make? What are your two goals for Units 51–59?", "2 min")}
 {lines(3)}
 {sub("C", "Homework: writing (100–150 words)", "1 min")}
-<p style="margin:.3mm 0"><b>A night to remember.</b> Write about a party, a concert or a visit that you remember well. Use at least five of these: <i>be bound to / a good chance · What a…! · yourself / each other · managed to · a question tag · I apologize for… · both / neither · asked me if / told me to · If I hadn't…, I wouldn't have…</i>.</p>
+<p style="margin:.3mm 0"><b>A night to remember.</b> Write about a party, a concert or a visit that you remember well. Use at least five of these: <i>I should have… · be bound to / a good chance · What a…! · yourself / each other · managed to · a question tag · I apologize for… · both / neither · asked me if / told me to · If I hadn't…, I wouldn't have…</i>.</p>
 {lines(6)}""",
     22, """<p>Compare this writing with the one from Review 4: is it longer, more accurate, more varied? Use the "Not yet" lines to plan extra practice before Unit 51.</p>""")
 
