@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Giulia": "it-IT-Chirp3-HD-Leda"
+ },
+ "pauses": {"46.2": 3200},
+ "images": {"it-b1-unita-46": {
+   "A": "snow city street italy winter",
+   "B": "train station snow platform",
+   "C": "bus in snow road",
+   "D": "hot chocolate cup winter"
+ }},
+ "units": {"it-b1-unita-46": {
+   "46.1 La neve": "Narrator: Mercoledì 2 febbraio, al Bar Giulia. Fuori nevica ancora.\nGiulia: Júlia! Sei bianca di neve. Che cosa ti è successo?\nJúlia: Una giornata incredibile. Dovevo andare a Modena per vedere un fornitore.\nGiulia: Con questo tempo?\nJúlia: Quando mi sono svegliata, aveva già nevicato tutta la notte, però il treno sembrava in orario.\nGiulia: E poi?\nJúlia: Aspettavo l'autobus da venti minuti quando ho capito che non sarebbe passato. Allora sono andata a piedi.\nGiulia: Fino alla stazione?\nJúlia: Sì. E davanti alla stazione sono scivolata e sono caduta.\nGiulia: Mamma mia! Ti sei fatta male?\nJúlia: No, solo una brutta figura. Ma quando sono arrivata al binario, il treno era appena stato cancellato.\nGiulia: E il fornitore?\nJúlia: L'ho chiamato. Mi ha detto che era rimasto a casa anche lui.\nGiulia: Quindi hai fatto tutta quella strada per niente!\nJúlia: Per niente. Mentre tornavo, ho visto dei ragazzi che facevano un pupazzo di neve in piazza Maggiore.\nGiulia: E tu ti sei fermata.\nJúlia: Certo! In Brasile non l'avevo mai fatto. Gli ho dato la mia sciarpa.\nGiulia: Al pupazzo?\nJúlia: Al pupazzo. Adesso però ho freddo.\nGiulia: Siediti. Ti preparo una cioccolata calda.",
+   "46.2 Ripeti": "Narrator: Che cosa ti è successo?\nNarrator: Aveva già nevicato tutta la notte.\nNarrator: Il treno era appena stato cancellato.\nNarrator: Mamma mia! Ti sei fatta male?\nNarrator: Mentre tornavo, ho visto un pupazzo di neve.\nNarrator: Per niente!"
+ }}
+}
