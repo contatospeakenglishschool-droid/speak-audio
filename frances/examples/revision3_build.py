@@ -23,7 +23,7 @@ def build(teacher):
         return "" if a.endswith("'") else " "
 
     cover = cover_html(T, "NIVEAU A1 · RÉVISION 3", "Révision 3", "Unités 19–26 · les vacances · les voyages · le corps · la santé · le travail · les sorties · la nature",
-                       [("VOUS POUVEZ", "vérifier ce que vous savez des unités 19–26 et fêter la fin du niveau A1"),
+                       [("VOUS POUVEZ", "vérifier ce que vous savez des unités 19–26 avant le dernier bloc du niveau A1"),
                         ("LANGUE", "plus … que · je suis allé(e) · je dois · depuis · si · qui / que · y · c'était"),
                         ("PRONONCIATION", "la dictée · à la pharmacie et au café")])
     b.page(f"""{sec(1, "Échauffement : mémoire photo", "5 min")}
@@ -44,7 +44,7 @@ def build(teacher):
 <tr><td>7 Bilan et devoirs</td><td>5 min</td><td>19–26</td><td>7</td></tr></table>
 <div class="box"><h4>COMMENT UTILISER CE GUIDE</h4>Chaque page correspond à la page du livre de l'élève avec le même numéro. Vos notes sont dans l'<b>encadré jaune</b>.
 <span class="red">Les réponses en rouge</span> ne sont pas dans le livre de l'élève. C'est une révision : n'expliquez pas tout de nouveau. L'élève travaille seul ; vous corrigez les erreurs qui reviennent.</div>
-<div class="box sand"><h4>L'HISTOIRE JUSQU'ICI</h4>C'est l'hiver : Camila habite à Lyon depuis un an. Hugo termine son projet pour l'université avec une dernière interview. C'est la fin du niveau A1 : félicitez l'élève !</div>
+<div class="box sand"><h4>L'HISTOIRE JUSQU'ICI</h4>C'est l'hiver : Camila habite à Lyon depuis un an. Hugo termine son projet pour l'université avec une dernière interview. Le bloc 3 est terminé : félicitez l'élève !</div>
 <div class="box"><h4>LES 5 ERREURS À VÉRIFIER</h4>1. <i>J'ai allé</i> → <b>Je suis allé(e).</b> 2. <i>à le dos</i> → <b>au dos.</b> 3. <i>Si il pleut</i> → <b>S'il pleut.</b> 4. <i>plus des arbres</i> → <b>plus d'arbres.</b> 5. <i>Je vais y</i> → <b>J'y vais.</b></div>
 <div class="box"><h4>AUDIO</h4>Piste R3.1 Interview (lent et naturel) · Piste R3.2 Dictée · Piste R3.3 Deux dialogues</div>""")
 
@@ -146,13 +146,13 @@ def build(teacher):
     b.page(f"""{sec(7, "Bilan et devoirs", "5 min")}
 {sub("A", "Ça va ? Cochez une case pour chaque ligne.", "2 min")}
 <table class="ck"><tr><th style="width:17mm"></th><th>En français …</th><th style="width:18mm">Facile !</th><th style="width:18mm">Parfois</th><th style="width:18mm">Pas encore</th></tr>{cdr}</table>
-{sub("B", "Mes objectifs pour le niveau A2. Écrivez deux choses.", "2 min")}
+{sub("B", "Mes objectifs pour le bloc 4. Écrivez deux choses.", "2 min")}
 <div class="wline"></div><div class="wline"></div>
 {sub("C", "Devoirs", "1 min")}
 <p><b>Un message pour Hugo : « Mon année ».</b> Écrivez 5 ou 6 phrases :</p>
 <ol><li>depuis quand vous apprenez le français ;</li><li>un voyage (au passé composé) ;</li><li>une comparaison ;</li><li>s'il fait beau, ce que vous faites ;</li><li>une sortie : c'était comment ?</li></ol>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>Fin du niveau A1 : félicitez l'élève ! Regardez les lignes « Pas encore » avant de commencer le niveau A2. Corrigez le devoir avec attention et gardez-le comme exemple d'écriture.</p>""")
+    22, """<p>Fin du bloc 3 : félicitez l'élève ! Regardez les lignes « Pas encore » avant de commencer le bloc 4 (unités 28–35). Corrigez le devoir avec attention et gardez-le comme exemple d'écriture.</p>""")
 
     b.extra("Transcriptions", f"""
 {sub("R3.1", "L'interview (lent et naturel)")}
