@@ -113,7 +113,7 @@ def build(teacher):
 <div class="bank" style="font-weight:600;background:#fff">{" &nbsp;·&nbsp; ".join(x.rstrip(".") for x in S192)}</div>
 {sub("B", "Escucha y repite.", "3 min", "30.3")}
 <div class="bank" style="font-weight:600">{" &nbsp;·&nbsp; ".join(S193)}</div>
-<div class="box"><h4>SONIDOS</h4><b>j</b> suena como una «r» fuerte suave: <i>via<b>j</b>e</i> &nbsp;·&nbsp; <b>ll</b> = «y»: <i><b>ll</b>egar</i> &nbsp;·&nbsp; <b>b</b> y <b>v</b> suenan igual: <i><b>v</b>uelta, <b>b</b>oleto, a<b>v</b>ión</i></div>""",
+<div class="box"><h4>SONIDOS</h4><b>j</b> sale de la garganta, como la «rr» de <i>carro</i> en portugués: <i>via<b>j</b>e</i> &nbsp;·&nbsp; <b>ll</b> = «y»: <i><b>ll</b>egar</i> &nbsp;·&nbsp; <b>b</b> y <b>v</b> suenan igual: <i><b>v</b>uelta, <b>b</b>oleto, a<b>v</b>ión</i></div>""",
     36, """<ol><li>Errores: el alumno tapa la columna «Di» y corrige.</li>
 <li>4A/4B: Repetir dos veces. La <i>v</i> no suena como en portugués.</li></ol>""")
 
