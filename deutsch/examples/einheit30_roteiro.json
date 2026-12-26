@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Postangestellter": "de-DE-Chirp3-HD-Charon",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "30.2": 2500,
+  "30.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-30": {
+   "30.1 Dialog": "Narrator: Dialog eins. Bei der Post.\nPostangestellter: Guten Tag. Was möchten Sie?\nRafael: Guten Tag. Ich möchte ein Paket nach Brasilien schicken.\nPostangestellter: Gern. Haben Sie Ihr Formular?\nRafael: Ja, hier ist es.\nPostangestellter: Gut. Das macht siebzehn Euro.\nRafael: Ich brauche auch eine Briefmarke.\nPostangestellter: Für einen Brief oder eine Postkarte?\nRafael: Für eine Postkarte.\nNarrator: Dialog zwei. Am Geldautomaten.\nRafael: Lena, ich brauche Geld.\nLena: Da ist ein Geldautomat. Hast du deine Karte?\nRafael: Ja, hier ist meine Karte. Aber ich brauche meine Geheimzahl.\nLena: Und? Wie ist deine Geheimzahl?\nRafael: Das sage ich nicht!",
+   "30.2 Wörter": "Narrator: der Brief.\nNarrator: der Briefkasten.\nNarrator: die Briefmarke.\nNarrator: das Geld.\nNarrator: der Geldautomat.\nNarrator: die Karte.\nNarrator: das Paket.\nNarrator: die Postkarte.",
+   "30.3 Sätze": "Narrator: Was möchten Sie?\nNarrator: Ich möchte ein Paket schicken.\nNarrator: Ich brauche eine Briefmarke.\nNarrator: Haben Sie Ihren Pass?\nNarrator: Das macht siebzehn Euro.\nNarrator: Wo ist der Geldautomat?\nNarrator: Ich brauche Geld.\nNarrator: Hier ist meine Karte."
+  }
+ },
+ "images": {
+  "de-a1-einheit-30": {
+   "A": "cardboard parcel package",
+   "B": "euro banknotes",
+   "C": "german yellow mailbox deutsche post",
+   "D": "credit card in hand",
+   "E": "postcards",
+   "F": "envelope letter",
+   "G": "atm cash machine",
+   "H": "postage stamp germany"
+  }
+ }
+}
