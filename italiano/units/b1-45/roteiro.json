@@ -1,0 +1,20 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Giulia": "it-IT-Chirp3-HD-Leda",
+  "Camila": "it-IT-Chirp3-HD-Despina"
+ },
+ "pauses": {"45.2": 3200},
+ "images": {"it-b1-unita-45": {
+   "A": "notebook pen new year goals",
+   "B": "friends coffee cafe talking women",
+   "C": "running shoes morning jogging",
+   "D": "reading book armchair"
+ }},
+ "units": {"it-b1-unita-45": {
+   "45.1 Buoni propositi": "Narrator: Giovedì 27 gennaio, al Bar Giulia. Il mese sta per finire.\nGiulia: Ragazze, è quasi febbraio. Come vanno i buoni propositi?\nCamila: I miei? Benissimo. Ne avevo dieci, adesso ne ho due.\nJúlia: Solo due? E quali sono?\nCamila: Leggerò un libro in italiano al mese e chiamerò mia madre ogni domenica.\nJúlia: E se la domenica sarai in montagna con Pietro?\nCamila: La chiamerò dalla montagna. Se c'è campo, naturalmente. E tu?\nJúlia: Quest'anno voglio salire a San Luca a piedi tutte le domeniche.\nGiulia: Tutte? Con questo freddo?\nJúlia: Comincerò a marzo, quando farà più caldo.\nCamila: Ah, ecco. Un proposito di primavera.\nJúlia: E poi vorrei imparare a fare le tagliatelle. Se la signora Rossi avrà pazienza, me lo insegnerà lei.\nGiulia: Se avesse tanta pazienza, sarebbe una santa.\nJúlia: E tu, Giulia? Non hai propositi?\nGiulia: Uno: andare a letto presto. Ma se chiudessi il bar alle sei, chi vi farebbe l'aperitivo?\nCamila: Nessuno. Quindi è un proposito sbagliato.\nGiulia: Allora ne scelgo un altro: mangerò meno cornetti.\nJúlia: Cominci adesso?\nGiulia: Domani. Questo l'ho già in mano.\nCamila: Secondo me, se scriviamo i propositi su un foglio, li rispettiamo.\nGiulia: Scriveteli e dateli a me. A dicembre li leggiamo tutti insieme.\nJúlia: Affare fatto. Ma se non li avremo rispettati, offri tu lo spumante.\nGiulia: E perché io?",
+   "45.2 Ripeti": "Narrator: Leggerò un libro al mese.\nNarrator: Comincerò a marzo, quando farà più caldo.\nNarrator: Se avrà pazienza, me lo insegnerà.\nNarrator: Se avessi più tempo, leggerei di più.\nNarrator: Vorrei imparare a cucinare.\nNarrator: Cominci adesso?"
+ }}
+}
