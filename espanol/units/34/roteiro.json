@@ -1,0 +1,32 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Señor Ramírez": "es-US-Chirp3-HD-Orus"
+ },
+ "pauses": {
+  "34.2": 2500,
+  "34.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-34": {
+   "34.1 Diálogo": "Narradora: Diálogo uno.\nSeñor Ramírez: Buenos días. ¿A qué hora llegan ustedes a la oficina?\nLucía: Llegamos a las ocho y media.\nPedro: Yo me levanto a las seis y media.\nSeñor Ramírez: ¡Qué temprano! Hoy tenemos una reunión en la sala de juntas.\nNarradora: Diálogo dos.\nPedro: Lucía, ¿dónde comen ustedes?\nLucía: Comemos en la fonda de la esquina.\nPedro: ¿Y los jefes?\nLucía: Ellos comen en la oficina. Trabajan mucho.\nNarradora: Diálogo tres.\nSeñor Ramírez: Pedro, ¿a qué hora salen ustedes los viernes?\nPedro: Salimos a las cinco.\nSeñor Ramírez: ¿Y después?\nPedro: Cenamos juntos y hablamos de todo.\nSeñor Ramírez: ¡Qué bien! Este viernes cenamos todos.\nPedro: ¡Claro!",
+   "34.2 Repite palabras": "Narradora: el escritorio.\nNarradora: la impresora.\nNarradora: el pizarrón.\nNarradora: la silla.\nNarradora: la carpeta.\nNarradora: la agenda.\nNarradora: la taza.\nNarradora: la sala de juntas.",
+   "34.3 Repite frases": "Narradora: ¿A qué hora llegan ustedes?\nNarradora: Llegamos a las ocho y media.\nNarradora: ¿Dónde comen ustedes?\nNarradora: Comemos en la fonda.\nNarradora: Salimos a las cinco.\nNarradora: Trabajamos, trabajan.\nNarradora: Comemos, comen.\nNarradora: Escribimos, escriben.\nNarradora: Me levanto, nos levantamos, se levantan."
+  }
+ },
+ "images": {
+  "es-a1-unidad-34": {
+   "A": "office printer",
+   "B": "office chair",
+   "C": "file folder documents",
+   "D": "whiteboard office",
+   "E": "coffee mug",
+   "F": "planner notebook calendar pen",
+   "G": "meeting room table",
+   "H": "office desk"
+  }
+ }
+}
