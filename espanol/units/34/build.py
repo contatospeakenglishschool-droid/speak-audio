@@ -85,7 +85,7 @@ def build(teacher):
           ("ustedes · ellos · ellas", "trabajan", "comen", "escriben", "se levantan")]
     th = "<tr><th></th><th>trabajar</th><th>comer</th><th>escribir</th><th>levantarse</th></tr>" + "".join(
         f"<tr><td><b>{p}</b></td>" + "".join(f"<td>{'<b>%s</b>' % v if i > 2 else v}</td>" for v in vs) + "</tr>" for i, (p, *vs) in enumerate(tb))
-    chk = [("Nosotros … a las nueve.", ["llegamos", "llegan"], "llegamos"), ("¿Ustedes … en la fonda?", ["comemos", "comen"], "comen"), ("Ellos … correos.", ["escriben", "escribimos"], "escriben"), ("Nosotros … levantamos temprano.", ["se", "nos"], "nos")]
+    chk = [("Nosotros … temprano.", ["llegamos", "llegan"], "llegamos"), ("¿Ustedes … en la fonda?", ["comemos", "comen"], "comen"), ("Ellos … correos.", ["escriben", "escribimos"], "escriben"), ("Nosotros … levantamos temprano.", ["se", "nos"], "nos")]
     wt = "".join(f'<td style="width:25%"><span class="small">{q}</span><br>{ch(o, a)}</td>' for q, o, a in chk)
     b.page(f"""{sec(3, "Gramática: el presente en plural", "10 min")}
 {sub("A", "Lee.", "3 min")}
