@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {
+  "38.2": 2500,
+  "38.3": 4000
+ },
+ "units": {
+  "it-a2-unita-38": {
+   "38.1 Dialoghi": "Narrator: Prima parte. Giovedì 24 dicembre. Prima di cena, Júlia e Bruno fanno una videochiamata con il Brasile. Poi la signora Rossi guarda le foto.\nSignora Rossi: Quante persone! Júlia, chi è la signora con il vestito rosso? È tua madre?\nJúlia: Sì, è mia madre, Lúcia. E l'uomo con gli occhiali è mio padre, Roberto.\nSignora Rossi: E le due signore vicino all'albero? Sono le tue sorelle?\nJúlia: No, sono le mie zie! Zia Cláudia e zia Regina, le sorelle di mio padre.\nBruno: La mia zia preferita è Regina. Il suo dolce di cocco è il migliore del mondo.\nSignora Rossi: E il ragazzo alto? È tuo fratello?\nJúlia: Mio fratello è qui, signora! Quello è nostro cugino Thiago, il figlio di zia Cláudia.\nSignora Rossi: E la signora con i capelli bianchi?\nJúlia: È mia nonna Teresa. Ha ottantadue anni.\nNarrator: Seconda parte. A tavola.\nSignora Rossi: La tua famiglia è grande. La mia è piccola: mio fratello Franco e sua figlia.\nBruno: Sua figlia non viene stasera?\nSignora Rossi: No, mia nipote è a Rimini con la sua famiglia. La vostra è lontana, ma è molto allegra.\nJúlia: I miei genitori vogliono venire in primavera.\nSignora Rossi: Bene! I miei non ci sono più, ma ho le loro foto. Guardate: questa è mia madre.\nJúlia: Che bella! Ha i Suoi occhi.\nSignora Rossi: Sì, gli occhi sono i suoi. Il carattere, invece, è quello di mio padre.\nBruno: Di chi è questo bicchiere? È mio o è il tuo?\nJúlia: È il mio. Il tuo è lì, vicino al panettone.",
+   "38.2 Ripeti": "Narrator: È mia madre.\nNarrator: Sono le mie zie.\nNarrator: Mio fratello è qui.\nNarrator: La mia famiglia è grande.\nNarrator: La tua è piccola.\nNarrator: I loro figli sono in Brasile.",
+   "38.3 Chi": "Narrator: Numero uno. È il fratello di mia madre.\nNarrator: Numero due. È la figlia di mio zio.\nNarrator: Numero tre. È la madre di mio padre.\nNarrator: Numero quattro. È il marito di mia sorella.\nNarrator: Numero cinque. È il figlio di mio fratello.\nNarrator: Numero sei. È la moglie di mio padre, e non è mia zia."
+  }
+ },
+ "images": {
+  "it-a2-unita-38": {
+   "A": "video call family laptop",
+   "B": "grandmother white hair portrait",
+   "C": "elderly man grandfather portrait",
+   "D": "mature couple portrait",
+   "E": "two sisters women smiling",
+   "F": "bride and groom wedding couple",
+   "G": "old family photo album",
+   "H": "family dinner toast christmas table"
+  }
+ }
+}

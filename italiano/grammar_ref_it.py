@@ -2675,3 +2675,27 @@ def quantita_ne(b):
 {_dont([("Porto due.", "<b>Ne</b> porto due."), ("Un etto del formaggio.", "Un etto <b>di</b> formaggio."), ("Compro ne due.", "<b>Ne</b> compro due."),
         ("Le uova? Ne ho comprato sei.", "<b>Ne</b> ho comprat<b>e</b> sei.")])}""",
     20, """<p>Ripasso delle unità 12 e 14. Lavorare con domande veloci: <i>Quanto? Quanti? → Ne…</i></p>""")
+
+
+def possessivi_famiglia(b):
+    """A2 Ponte 38: possessivi con i nomi di parentela, pronomi possessivi, di chi è."""
+    forms = [("io", "mio", "mia", "miei", "mie"), ("tu", "tuo", "tua", "tuoi", "tue"), ("lui / lei / Lei", "suo", "sua", "suoi", "sue"),
+             ("noi", "nostro", "nostra", "nostri", "nostre"), ("voi", "vostro", "vostra", "vostri", "vostre"), ("loro", "loro", "loro", "loro", "loro")]
+    fam = [("singolare, senza aggettivo", "<b>senza</b> articolo", "<i>mia madre · tuo padre · sua figlia</i>"),
+           ("plurale", "<b>con</b> l'articolo", "<i><b>le</b> mie zie · <b>i</b> miei genitori</i>"),
+           ("con <b>loro</b>", "<b>con</b> l'articolo", "<i><b>il</b> loro figlio</i>"),
+           ("con aggettivo o diminutivo", "<b>con</b> l'articolo", "<i><b>la</b> mia zia preferita · <b>la</b> mia sorellina</i>"),
+           ("mamma, papà", "tutti e due", "<i>mia mamma</i> · <i>la mia mamma</i>")]
+    pro = [("La tua famiglia è grande. <b>La mia</b> è piccola.", "= la mia famiglia"), ("È il mio bicchiere o <b>il tuo</b>?", "= il tuo bicchiere"),
+           ("<b>I miei</b> vengono in primavera.", "= i miei genitori"), ("Di chi è? — È <b>mio</b>. / È <b>il mio</b>.", "a chi appartiene / quale")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: i possessivi e la famiglia", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Il possessivo si accorda con <b>la cosa</b>, non con la persona: <i>suo padre</i> (di lui o di lei), <i>sua madre</i>. Da solo, con l'articolo, sostituisce il nome: <i>il mio, la tua</i>.</div>
+{_h("1. LE FORME")}
+{_tbl(["persona", "m. sing.", "f. sing.", "m. plur.", "f. plur."], forms, "8.4pt", ["30mm", None, None, None, None])}
+{_h("2. CON LA FAMIGLIA: ARTICOLO SÌ O NO?")}
+{_tbl(["quando", "articolo", "esempio"], fam, "8.4pt", ["48mm", "32mm", None])}
+{_h("3. SENZA IL NOME: I PRONOMI")}
+{_tbl(["esempio", "significa"], pro, "8.4pt", ["110mm", None])}
+{_dont([("La mia madre è qui.", "<b>Mia</b> madre è qui."), ("Mie zie sono brasiliane.", "<b>Le</b> mie zie."), ("Loro figlio.", "<b>Il</b> loro figlio."),
+        ("Sua famiglia è grande, Júlia.", "<b>La tua</b> famiglia è grande.")])}""",
+    20, """<p>Il brasiliano dice <i>sua mãe</i> parlando con <i>você</i>: in italiano, con il <i>tu</i>, è <b>tua</b> madre; <i>sua</i> è di lui, di lei o (con la maiuscola) del <i>Lei</i>.</p>""")
