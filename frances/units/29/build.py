@@ -17,11 +17,11 @@ S293 = [l.split(": ", 1)[1] for l in RD["29.3 Les phrases"].split("\n")]
 
 
 def plan():
-    def bx(x, y, t):
-        return f'<rect x="{x}" y="{y}" width="150" height="38" rx="5" fill="#E8F0F2" stroke="#155e70"/><text x="{x+75}" y="{y+24}" font-size="14" text-anchor="middle" fill="#134a58">{t}</text>'
+    def bx(x, y, t, w=150):
+        return f'<rect x="{x}" y="{y}" width="{w}" height="38" rx="5" fill="#E8F0F2" stroke="#155e70"/><text x="{x+w//2}" y="{y+24}" font-size="14" text-anchor="middle" fill="#134a58">{t}</text>'
     road = "#d9d2c3"
     g = f'<rect x="232" y="50" width="36" height="160" fill="{road}"/><rect x="40" y="60" width="420" height="24" fill="{road}"/><rect x="40" y="134" width="420" height="24" fill="{road}"/>'
-    g += bx(175, 8, "le parc") + bx(50, 90, "la pharmacie") + bx(300, 90, "la banque") + bx(50, 18, "la poste") + bx(300, 18, "le musée")
+    g += bx(208, 8, "le parc", 84) + bx(50, 90, "la pharmacie") + bx(300, 90, "la banque") + bx(50, 18, "la poste") + bx(300, 18, "le musée")
     g += bx(50, 164, "la boulangerie") + bx(300, 164, "le supermarché")
     g += '<circle cx="250" cy="202" r="7" fill="#c0392b"/><text x="250" y="226" font-size="13" text-anchor="middle" fill="#c0392b">Vous êtes ici</text>'
     return f'<div style="text-align:center"><svg width="125mm" viewBox="0 0 500 232">{g}</svg></div>'
