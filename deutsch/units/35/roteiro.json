@@ -1,0 +1,33 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Katrin": "de-DE-Chirp3-HD-Callirrhoe",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "35.2": 2500,
+  "35.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-35": {
+   "35.1 Hoertexte": "Narrator: Eins. Eine Ansage im Zug.\nKatrin: Liebe Fahrgäste! Der Zug nach Berlin kommt heute um zehn Uhr fünfzehn an.\nNarrator: Zwei. Eine Nachricht am Telefon.\nLena: Hallo Rafael, hier ist Lena. Wir kochen am Freitag bei Jonas. Kommst du auch? Wir fangen um sieben Uhr an.\nNarrator: Drei. Im Café.\nRafael: Was kostet der Salat?\nAylin: Der Salat kostet acht Euro.\nRafael: Gut. Und ein Wasser, bitte.\nAylin: Sehr gern. Das macht zehn Euro fünfzig.",
+   "35.2 Wörter": "Narrator: die Fahrkarte.\nNarrator: das Formular.\nNarrator: das Handy.\nNarrator: das Paket.\nNarrator: der Pass.\nNarrator: die Rechnung.\nNarrator: der Wecker.\nNarrator: der Zug.",
+   "35.3 Sätze": "Narrator: Wie heißt du?\nNarrator: Woher kommst du?\nNarrator: Wo wohnt ihr?\nNarrator: Habt ihr Zeit?\nNarrator: Wir kommen gern.\nNarrator: Kann ich bitte das Salz haben?\nNarrator: Entschuldigung, wo ist der Bahnhof?\nNarrator: Vielen Dank!"
+  }
+ },
+ "images": {
+  "de-a1-einheit-35": {
+   "A": "parcel package box",
+   "B": "alarm clock bedside",
+   "C": "train ticket",
+   "D": "restaurant bill receipt",
+   "E": "german train ICE",
+   "F": "hand holding smartphone",
+   "G": "passport document",
+   "H": "filling out form pen"
+  }
+ }
+}
