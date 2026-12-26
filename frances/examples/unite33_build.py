@@ -76,7 +76,7 @@ def build(teacher):
     pr = ["moi", "toi", "lui", "elle", "nous", "vous", "eux"]
     sj = ["je", "tu", "il", "elle", "nous", "vous", "ils"]
     tt = "<tr>" + "".join(f"<td>{x}</td>" for x in sj) + "</tr><tr>" + "".join(f"<td><b>{x}</b></td>" for x in pr) + "</tr>"
-    ck = [("On", ["va", "allons"], "va", "au match."), ("Tu viens avec", ["je", "moi"], "moi", "?"), ("Thomas ? Je vais chez", ["lui", "il"], "lui", "."), ("", ["Pourquoi", "Parce que"], "Pourquoi", "? Tu es libre ?")]
+    ck = [("On", ["va", "allons"], "va", "au match."), ("Tu viens avec", ["je", "moi"], "moi", "?"), ("Thomas ? Je vais chez", ["lui", "il"], "lui", "."), ("", ["Pourquoi", "Parce que"], "Parce que", "je travaille.")]
     ct = "".join(f'<td style="width:25%">{s} {ch(o, a)} {e}</td>' for s, o, a, e in ck)
     b.page(f"""{sec(3, "Grammaire : on · parce que · moi, toi", "10 min")}
 {sub("A", "Lisez : on = nous.", "2 min")}
@@ -90,9 +90,8 @@ def build(teacher):
 <p>Camila : « {A("Parce que", "min-width:28mm")} Julien est à Lyon. {A("On", "min-width:18mm")} va au cinéma. »</p>
 {sub("E", "Choisissez.", "3 min")}
 <table class="ck"><tr>{ct}</tr></table>""",
-    18, """<ol><li>A : dites <i>nous allons, nous faisons</i> ; l'élève transforme avec <i>on</i>.</li>
-<li>B : posez trois fois <i>Pourquoi ?</i> ; l'élève répond avec <i>Parce que …</i></li>
-<li>C : montrez une personne avec un geste ; l'élève dit <i>avec moi, avec toi, avec lui …</i></li></ol>""")
+    18, """<ol><li>A : <i>nous allons</i> → l'élève dit <i>on va</i>.</li>
+<li>C : montrez une personne ; l'élève dit <i>avec moi, avec lui …</i></li></ol>""")
 
     b.page(f"""{sub("F", "Erreurs fréquentes", "2 min")}
 <div class="box sand"><h4>ATTENTION : ERREURS FRÉQUENTES</h4>
@@ -130,7 +129,7 @@ def build(teacher):
 
     tb = "".join(f"<tr><td style='width:30mm'><b>{d}</b></td><td>{m}</td><td>{s}</td></tr>" for d, m, s in
                  [("vendredi", "travail", "libre"), ("samedi", "piscine (10 h)", "cinéma (19 h)"), ("dimanche", "libre", "dîner chez Camila")])
-    qs = [("Tu es libre vendredi soir ?", "Oui, je suis libre."), ("On va à la piscine samedi soir ?", "Non, je vais au cinéma."), ("Et dimanche matin ?", "Avec plaisir !")]
+    qs = [("Tu es libre vendredi soir ?", "Oui, je suis libre."), ("On va à la piscine samedi soir ?", "Non, je vais au cinéma."), ("Dimanche soir, on va au cinéma ?", "Non, je fais un dîner chez moi.")]
     qt = "".join(f'<tr><td style="width:45%"><b>{a}</b></td><td>{A(x, "min-width:80mm")}</td></tr>' for a, x in qs)
     b.page(f"""{sec(6, "Parler", "12 min")}
 {sub("A", "Regardez l'agenda de Camila. Répondez pour Camila.", "5 min")}
