@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Kellner": "de-DE-Chirp3-HD-Charon",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "32.2": 2500,
+  "32.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-32": {
+   "32.1 Dialog": "Narrator: Dialog eins. Im Restaurant.\nKellner: Guten Abend. Hier ist die Speisekarte.\nLena: Danke. Ich hätte gern eine Pizza, bitte.\nRafael: Und ich hätte gern ein Curry.\nKellner: Scharf oder nicht scharf?\nRafael: Nicht scharf, bitte. Und kein Fleisch.\nKellner: Und zu trinken?\nLena: Ein Wasser, bitte.\nRafael: Für mich eine Apfelschorle.\nNarrator: Dialog zwei. Die Rechnung.\nKellner: Hat es geschmeckt?\nRafael: Ja, sehr gut. Aber jetzt habe ich keinen Hunger mehr.\nLena: Die Rechnung, bitte.\nKellner: Zusammen oder getrennt?\nRafael: Zusammen. Heute zahle ich.\nKellner: Das macht zweiunddreißig Euro.\nRafael: Fünfunddreißig. Stimmt so.",
+   "32.2 Wörter": "Narrator: das Curry.\nNarrator: die Lasagne.\nNarrator: die Pizza.\nNarrator: die Rechnung.\nNarrator: der Salat.\nNarrator: die Speisekarte.\nNarrator: die Suppe.\nNarrator: das Sushi.",
+   "32.3 Sätze": "Narrator: Die Speisekarte, bitte.\nNarrator: Ich hätte gern eine Suppe.\nNarrator: Ich hätte gern einen Salat.\nNarrator: Ich esse kein Fleisch.\nNarrator: Nicht scharf, bitte.\nNarrator: Die Rechnung, bitte.\nNarrator: Zusammen oder getrennt?\nNarrator: Stimmt so."
+  }
+ },
+ "images": {
+  "de-a1-einheit-32": {
+   "A": "bowl of soup",
+   "B": "restaurant menu card",
+   "C": "vegetable curry with rice",
+   "D": "restaurant bill receipt",
+   "E": "pizza margherita",
+   "F": "sushi plate",
+   "G": "fresh salad bowl",
+   "H": "lasagna"
+  }
+ }
+}
