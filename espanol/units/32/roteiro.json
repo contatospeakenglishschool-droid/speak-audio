@@ -1,0 +1,32 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Lucía": "es-US-Chirp3-HD-Kore"
+ },
+ "pauses": {
+  "32.2": 2500,
+  "32.3": 3000
+ },
+ "units": {
+  "es-a1-unidad-32": {
+   "32.1 Diálogo": "Narradora: Diálogo uno.\nPedro: Javier, ¿cuándo es el cumpleaños de Lucía?\nJavier: Es el veinte de mayo.\nPedro: ¡Es el sábado! ¿Cuántos años cumple?\nJavier: Veintisiete.\nNarradora: Diálogo dos.\nJavier: El sábado hay una fiesta en el café de Paco.\nPedro: ¿A qué hora es?\nJavier: A las siete.\nPedro: ¿Qué le regalo?\nJavier: A Lucía le gustan los libros.\nNarradora: Diálogo tres.\nPedro: ¡Feliz cumpleaños, Lucía!\nLucía: ¡Gracias, Pedro! ¿Y cuándo es tu cumpleaños?\nPedro: Es el tres de agosto.\nLucía: ¿Quieres pastel?\nPedro: ¡Sí, claro! ¡Felicidades!",
+   "32.2 Repite palabras": "Narradora: el pastel.\nNarradora: el regalo.\nNarradora: las velas.\nNarradora: los globos.\nNarradora: las flores.\nNarradora: la tarjeta.\nNarradora: el calendario.\nNarradora: la fiesta.",
+   "32.3 Repite frases": "Narradora: ¿Cuándo es tu cumpleaños?\nNarradora: Es el tres de agosto.\nNarradora: ¿Cuántos años cumples?\nNarradora: ¡Feliz cumpleaños!\nNarradora: enero, febrero, marzo, abril.\nNarradora: mayo, junio, julio, agosto.\nNarradora: septiembre, octubre, noviembre, diciembre."
+  }
+ },
+ "images": {
+  "es-a1-unidad-32": {
+   "A": "birthday candles",
+   "B": "colorful balloons",
+   "C": "gift box ribbon",
+   "D": "wall calendar",
+   "E": "bouquet of flowers",
+   "F": "greeting card envelope",
+   "G": "friends party celebration",
+   "H": "birthday cake"
+  }
+ }
+}
