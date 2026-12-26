@@ -128,7 +128,7 @@ def build(teacher):
 {sub("B", "Und dein Tag? Spiel mit der Lehrkraft.", "5 Min.")}
 <div class="two"><div class="msg"><b>Du fragst</b><br>Wann stehst du auf?<br>Was machst du am Mittag?<br>Was machst du am Abend?</div>
 <div class="msg"><b>Du antwortest</b><br>Ich stehe um … Uhr auf.<br>Am Mittag … ich.<br>Am Abend … ich und …</div></div>
-{sub("C", "Was macht ihr zusammen? Erzähl: Wir …", "3 Min.")}
+{sub("C", "Du und deine Freunde: Erzähl mit Wir …", "3 Min.")}
 <div class="bank">Wir kochen … · Wir sehen fern. · Wir spielen … · Wir kaufen ein.</div>""",
     22, """<ol><li>A: Antwort: <i>Um sieben Uhr steht er auf.</i></li><li>C: Familie, Freunde oder Kollegen.</li></ol>""")
 
