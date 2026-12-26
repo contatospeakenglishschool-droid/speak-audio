@@ -121,4 +121,4 @@ Story arc (one thread, late November → New Year): Uncle Beto (Bruno's uncle, f
 
 
 ## Grammar moved into the base (2026-12-26)
-B1 base = units 01-50 (51-80 are extras). Unit 46 now teaches must have / should have (grammar_ref.apologies_past_modals); Unit 48 teaches reported questions, requests and reporting verbs (reported_questions_verbs); Review 5 updated. Units 51 and 58 are unchanged and work as consolidation.
+B1 base = units 01-50 (51-80 are extras). Unit 46 now teaches must have / should have / could have (grammar_ref.apologies_past_modals); Unit 48 teaches reported questions, requests and reporting verbs (reported_questions_verbs); Review 5 updated. Units 51 and 58 are unchanged and work as consolidation.

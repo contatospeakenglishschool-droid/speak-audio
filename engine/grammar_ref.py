@@ -3287,14 +3287,15 @@ def purpose_clauses(b):
 
 
 def apologies_past_modals(b):
-    """B1 Unit 46 (2026-12): must have / should have inside the apologies unit (moved into the B1 base), with a short sorry / apologize review."""
+    """B1 Unit 46 (2026-12): must have / should have / could have inside the apologies unit (moved into the B1 base), with a short sorry / apologize review."""
     b.page(f"""{b.sec("+", "Grammar reference: I should have…, you must have…", "")}
-<div class="box" style="margin-top:0"><h4>LOOKING BACK AT THE PAST</h4>Modal + <b>have</b> + <b>past participle</b> talks about the <b>past</b>. We use it to <b>regret</b> or <b>criticize</b> what happened, and to <b>guess</b> what happened.<br>
+<div class="box" style="margin-top:0"><h4>LOOKING BACK AT THE PAST</h4>Modal + <b>have</b> + <b>past participle</b> talks about the <b>past</b>. We use it to <b>regret</b> or <b>criticize</b> what happened, to talk about a <b>lost chance</b>, and to <b>guess</b> what happened.<br>
 <span class="small"><i>I'm so sorry. I <b>should have called</b> you.</i> (a regret) · <i>You <b>must have been</b> worried.</i> (a guess)</span></div>
-{_h("1. REGRET AND CRITICISM")}
+{_h("1. REGRET, CRITICISM AND LOST CHANCES")}
 {_tbl(["modal + have + past participle", "meaning", "example"], [
     ["<b>should have</b> done", "it was a good idea, but we didn't do it", "<i>I <b>should have taken</b> the subway.</i>"],
-    ["<b>shouldn't have</b> done", "it was a bad idea, but we did it", "<i>I <b>shouldn't have eaten</b> your sandwich.</i>"]], "8.2pt")}
+    ["<b>shouldn't have</b> done", "it was a bad idea, but we did it", "<i>I <b>shouldn't have eaten</b> your sandwich.</i>"],
+    ["<b>could have</b> done", "it was possible, but we didn't do it", "<i>I <b>could have sent</b> you a message.</i>"]], "8.2pt")}
 {_h("2. GUESSING ABOUT THE PAST")}
 {_tbl(["modal + have + past participle", "how sure?", "example"], [
     ["<b>must have</b> done", "almost sure it happened", "<i>The driver <b>must have gone</b> to the wrong street.</i>"],
@@ -3302,9 +3303,9 @@ def apologies_past_modals(b):
     ["<b>can't have</b> done", "almost sure it didn't happen", "<i>He <b>can't have rung</b> the bell. I was home all day.</i>"]], "8.2pt")}
 {_h("3. REMEMBER: SORRY AND APOLOGIZE")}
 <p class="small" style="margin:.5mm 0"><b>sorry about</b> + noun · <b>sorry for</b> + -ing · <b>sorry to</b> + base form (now) · <b>apologize (to</b> somebody) <b>for</b> + noun / -ing · promises: <b>I'll / It won't</b> + base form.<br>
-<b>Pronunciation:</b> <i>should've</i> /ˈʃʊdəv/, <i>must've</i> /ˈmʌstəv/. Write <i>have</i>, never <i>of</i>.</p>
+<b>Pronunciation:</b> <i>should've</i> /ˈʃʊdəv/, <i>could've</i> /ˈkʊdəv/, <i>must've</i> /ˈmʌstəv/. Write <i>have</i>, never <i>of</i>.</p>
 {_dont([("I should called you.", "I should <b>have called</b> you."), ("I should of called.", "I should <b>have</b> called."), ("You must waited a long time.", "You must <b>have waited</b> a long time."), ("I apologize you.", "I apologize <b>to</b> you."), ("Sorry for to be late.", "Sorry <b>for being</b> late.")])}""",
-    30, """<p>Portuguese builds these with an infinitive (<i>deveria ter ligado</i>), so Brazilians drop <i>have</i> or write <i>of</i>. Insist on <i>have</i> + past participle. Start from the four scenes on page 2: <i>What should Danny have done? What should the driver have done?</i> Section 3 is a quick review: check it in one minute.</p>""")
+    30, """<p>Portuguese builds these with an infinitive (<i>deveria ter ligado</i>), so Brazilians drop <i>have</i> or write <i>of</i>. Insist on <i>have</i> + past participle. Start from the four scenes on page 2: <i>What should Danny have done? What could he have done on the bus? What must the driver have done?</i> Section 3 is a quick review: check it in one minute.</p>""")
 
 
 def reported_questions_verbs(b):
