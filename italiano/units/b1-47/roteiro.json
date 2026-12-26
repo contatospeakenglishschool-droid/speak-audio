@@ -1,0 +1,19 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Commessa": "it-IT-Chirp3-HD-Vindemiatrix"
+ },
+ "pauses": {"47.2": 3200},
+ "images": {"it-b1-unita-47": {
+   "A": "sale sign clothing shop window",
+   "B": "clothing store sweaters rack",
+   "C": "wool sweater folded",
+   "D": "shop receipt paying counter"
+ }},
+ "units": {"it-b1-unita-47": {
+   "47.1 I saldi": "Narrator: Giovedì 3 febbraio, in un negozio di via Indipendenza.\nCommessa: Buongiorno, posso aiutarla?\nJúlia: Buongiorno. Vorrei cambiare questo maglione, che ho comprato sabato con i saldi.\nCommessa: Ha lo scontrino?\nJúlia: Sì, eccolo.\nCommessa: Qual è il problema? Non le va bene la taglia?\nJúlia: La taglia va benissimo. Il problema è che c'è un buco sulla manica, di cui non mi ero accorta.\nCommessa: Vediamo... Ha ragione. È sicura che non si sia rovinato a casa?\nJúlia: Sicurissima. Non l'ho ancora messo: c'è ancora l'etichetta.\nCommessa: Va bene. Il capo è difettoso, quindi lo cambiamo. Purtroppo quello verde in taglia M è finito.\nJúlia: Peccato, era il colore che mi piaceva. Avete qualcosa di simile?\nCommessa: C'è questo blu, che costa dieci euro in più.\nJúlia: Scusi, ma non mi sembra giusto pagare la differenza. Il difetto non è colpa mia.\nCommessa: Un attimo, chiedo alla responsabile. Sì: può prendere quello blu senza pagare niente.\nJúlia: La ringrazio. Posso provarlo?\nCommessa: Certo, il camerino è in fondo a destra.\nJúlia: E se poi non mi convincesse?\nCommessa: In quel caso le facciamo un buono, che vale sei mesi.",
+   "47.2 Ripeti": "Narrator: Vorrei cambiare questo maglione.\nNarrator: Ha lo scontrino?\nNarrator: C'è un buco sulla manica.\nNarrator: Avete qualcosa di simile?\nNarrator: Scusi, ma non mi sembra giusto.\nNarrator: Il capo che ho comprato è difettoso."
+ }}
+}
