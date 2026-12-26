@@ -167,11 +167,11 @@ def build(teacher):
     22, """<p>Próxima clase: Unidad 34, <b>En el trabajo</b>.</p>""")
 
     b.extra("Transcripciones", f"""
-{sub("33.1", "¿Quién habla? (lento y natural)")}
+{sub("A", "Pista 33.1 · ¿Quién habla? (lento y natural)")}
 <p style="line-height:1.45">{"<br>".join(f"<b>{n}:</b> {t}" for n, t in SCRIPT)}</p>
-{sub("33.2", "Las palabras")}
+{sub("B", "Pista 33.2 · Las palabras")}
 <p>{" · ".join(x.rstrip(".") for x in S2)}</p>
-{sub("33.3", "Las frases y los verbos")}
+{sub("C", "Pista 33.3 · Las frases y los verbos")}
 <p>{" · ".join(S3)}</p>""")
     return b.html()
 
