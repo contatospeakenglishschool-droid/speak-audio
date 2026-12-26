@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Julien": "fr-FR-Chirp3-HD-Orus",
+  "Guichetier": "fr-FR-Chirp3-HD-Iapetus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "30.2": 2500,
+  "30.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-30": {
+   "30.1 Dialogue": "Narratrice: Dialogue un. À la gare, au guichet.\nCamila: Bonjour. Un billet pour Paris, s'il vous plaît.\nGuichetier: Aller simple ou aller-retour ?\nCamila: Aller-retour. Samedi et dimanche.\nGuichetier: Ça fait quatre-vingt-dix euros.\nCamila: Le train part à quelle heure ?\nGuichetier: À neuf heures, voie trois.\nNarratrice: Dialogue deux. Au bureau.\nThomas: Tu vas à la gare comment ? En bus ?\nCamila: Non, en métro. Et toi, tu viens au bureau comment ?\nThomas: Moi ? À vélo. Ou à pied.\nCamila: Tous les jours ?\nThomas: Non ! Quand il pleut, je prends le tramway.\nNarratrice: Dialogue trois. Au téléphone.\nJulien: Tu arrives à quelle heure, samedi ?\nCamila: Le train arrive à onze heures.\nJulien: Parfait. Je viens à la gare en voiture.\nCamila: Merci, Julien. À samedi !",
+   "30.2 Les transports": "Narratrice: l'avion\nNarratrice: le billet\nNarratrice: le bus\nNarratrice: le métro\nNarratrice: le train\nNarratrice: le tramway\nNarratrice: le vélo\nNarratrice: la voiture",
+   "30.3 Les phrases": "Narratrice: Un billet pour Paris, s'il vous plaît.\nNarratrice: Aller simple ou aller-retour ?\nNarratrice: Le train part à quelle heure ?\nNarratrice: À neuf heures, voie trois.\nNarratrice: Je vais au travail en métro.\nNarratrice: Il vient à vélo.\nNarratrice: On va à pied.\nNarratrice: Bon voyage !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-30": {
+   "A": "tramway city street",
+   "B": "city bus",
+   "C": "car road",
+   "D": "airplane flying",
+   "E": "bicycle street",
+   "F": "metro subway station train",
+   "G": "train tickets",
+   "H": "high speed train"
+  }
+ }
+}
