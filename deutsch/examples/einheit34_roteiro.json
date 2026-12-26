@@ -1,0 +1,33 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Katrin": "de-DE-Chirp3-HD-Callirrhoe",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "34.2": 2500,
+  "34.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-34": {
+   "34.1 Dialog": "Narrator: Dialog eins. Am Samstag auf der Straße.\nRafael: Hallo Lena! Hallo Katrin! Woher kommt ihr?\nLena: Wir kommen vom Bahnhof.\nKatrin: Ich komme aus Berlin.\nRafael: Und wohin geht ihr jetzt?\nLena: Wir gehen zu Aylin ins Café.\nRafael: Habt ihr Hunger?\nKatrin: Ja, wir haben Hunger!\nNarrator: Dialog zwei. Am Abend am Telefon.\nJonas: Hallo Rafael! Wo seid ihr?\nRafael: Wir sind bei Lena.\nJonas: Ich komme vom Supermarkt. Ich habe Pizza.\nRafael: Super! Dann komm zu Lena!\nJonas: Ist Katrin auch da?\nRafael: Ja. Aber morgen fährt sie nach Berlin.",
+   "34.2 Wörter": "Narrator: die Apotheke.\nNarrator: der Arzt.\nNarrator: die Bäckerei.\nNarrator: der Bahnhof.\nNarrator: das Büro.\nNarrator: das Café.\nNarrator: der Park.\nNarrator: der Supermarkt.",
+   "34.3 Sätze": "Narrator: Woher kommt ihr?\nNarrator: Wir kommen vom Bahnhof.\nNarrator: Ich komme aus Berlin.\nNarrator: Wo seid ihr?\nNarrator: Wir sind bei Lena.\nNarrator: Wohin geht ihr?\nNarrator: Wir gehen zu Aylin.\nNarrator: Habt ihr Hunger?"
+  }
+ },
+ "images": {
+  "de-a1-einheit-34": {
+   "A": "train station platform",
+   "B": "city park path summer",
+   "C": "pharmacy shelves",
+   "D": "cafe interior tables",
+   "E": "supermarket aisle",
+   "F": "bakery bread shelves",
+   "G": "modern office desks",
+   "H": "doctor with stethoscope"
+  }
+ }
+}
