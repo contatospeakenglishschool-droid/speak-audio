@@ -173,7 +173,7 @@ def build(teacher):
 <p><b>Il mio percorso in italiano.</b> Scrivi a Júlia e racconta il tuo B2:</p>
 <ol style="line-height:1.4"><li>da quanto tempo studi e perché (<i>studio da…</i>);</li><li>una difficoltà che hai superato (<i>per quanto fosse difficile, ce l'ho fatta</i>);</li><li>un consiglio che ti hanno dato (<i>mi hanno detto di…</i>);</li><li>un augurio per il futuro (<i>che sia…</i>).</li></ol>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>Guardare con lo studente le righe «Non ancora» e decidere che cosa ripassare (il riferimento grammaticale dell'unità corrispondente). È la fine del B2 Indipendenza: festeggiare i risultati e parlare degli obiettivi per il C1.</p>""")
+    22, """<p>Guardare con lo studente le righe «Non ancora» e decidere che cosa ripassare (il riferimento grammaticale dell'unità corrispondente). Festeggiare i risultati delle prime 40 lezioni: il B2 Indipendenza continua con l'unità 41.</p>""")
 
     b.extra("Trascrizioni audio", f"""
 {sub("R4.1", "Sulla terrazza (naturale e lenta)")}

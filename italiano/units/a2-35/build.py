@@ -59,7 +59,7 @@ def build(teacher):
 <tr><td>5 Pratica</td><td>9 min</td><td>La storia di Júlia · da, fa, tra, per · costruisci le parole</td><td>6</td></tr>
 <tr><td>6 Parlare</td><td>12 min</td><td>L'intervista · il mio italiano</td><td>7</td></tr>
 <tr><td>7 Conclusione</td><td>2 min</td><td>Autovalutazione e compiti</td><td>8</td></tr></table>
-<div class="box sand"><h4>LA STORIA CONTINUA (E FINISCE L'A2)</h4>Venerdì 27 novembre: il primo venerdì brasiliano al bar di Giulia (unità 34). Più di sessanta persone, la feijoada finisce alle nove; Marco ammette: <i>avevate ragione voi</i>. La signora Rossi vuole un'altra tapioca di Camila, al cocco, e la ricetta. Giulia vuole farlo ogni mese: il prossimo sarà con il pão de queijo. Poi Davide intervista Júlia per il suo progetto, come un anno fa (unità A1 26): il primo giorno non conosceva nessuno; adesso parla italiano ogni giorno, lavora con Marco, è orgogliosa del giardino (unità 29); i ricordi dell'anno (Venezia, Rimini, la maratona); l'anno prossimo vorrebbe visitare finalmente la Sicilia (il desiderio dell'unità A1 26) e spera che i genitori vengano in primavera. <i>Abito qui da due anni e Bologna è casa mia.</i></div>
+<div class="box sand"><h4>LA STORIA CONTINUA</h4>Venerdì 27 novembre: il primo venerdì brasiliano al bar di Giulia (unità 34). Più di sessanta persone, la feijoada finisce alle nove; Marco ammette: <i>avevate ragione voi</i>. La signora Rossi vuole un'altra tapioca di Camila, al cocco, e la ricetta. Giulia vuole farlo ogni mese: il prossimo sarà con il pão de queijo. Poi Davide intervista Júlia per il suo progetto, come un anno fa (unità A1 26): il primo giorno non conosceva nessuno; adesso parla italiano ogni giorno, lavora con Marco, è orgogliosa del giardino (unità 29); i ricordi dell'anno (Venezia, Rimini, la maratona); l'anno prossimo vorrebbe visitare finalmente la Sicilia (il desiderio dell'unità A1 26) e spera che i genitori vengano in primavera. <i>Abito qui da due anni e Bologna è casa mia.</i></div>
 <div class="box"><h4>IL PROBLEMA PER I BRASILIANI</h4><i>Moro aqui há dois anos</i> diventa <i>ho abitato qui da due anni</i> o <i>abito qui per due anni</i>: in italiano <b>da</b> + <b>presente</b>. <i>Há dois anos</i> nel senso di <i>tempo fa</i> è <i>due anni <b>fa</b></i>; <i>daqui a um mês</i> è <i>tra un mese</i>. Nel racconto lo studente mette tutto al passato prossimo: ricordare l'imperfetto per com'era prima (<i>non conoscevo, non capivo</i>).</div>
 <div class="box"><h4>LA REALTÀ ITALIANA</h4>Bologna è una delle città italiane con più studenti e lavoratori stranieri, e molti dopo gli studi restano a vivere qui. Chi arriva in Italia dice spesso che il primo anno è il più difficile (la lingua, la burocrazia, gli amici) e che dal secondo anno ci si sente <i>a casa</i>.</div>
 <div class="box"><h4>AUDIO</h4>Traccia 35.1 I due dialoghi (lento e naturale) · Traccia 35.2 Ascolta e ripeti · Traccia 35.3 Passato, presente o futuro?</div>""")
@@ -79,7 +79,7 @@ def build(teacher):
 <table style="margin:0">{vfr}</table>
 {sub("C", "Júlia si sente bolognese? Perché?", "2 min")}
 <div class="wline">{R("Un po' sì: abita lì da due anni e Bologna è casa sua, ma beve ancora il caffè brasiliano.")}</div>""",
-    22, """<ol><li>A: prima versione <b>lenta</b>. È l'ultima unità con una storia nuova dell'A2: chiedere allo studente che cosa ricorda dei personaggi.</li>
+    22, """<ol><li>A: prima versione <b>lenta</b>. Chiedere allo studente che cosa ricorda dei personaggi.</li>
 <li>B: frase 2: lavora con <b>Marco</b>; frase 4: la <b>Sicilia</b>.</li></ol>""")
 
     # Page 3
@@ -178,7 +178,7 @@ def build(teacher):
 <ol style="line-height:1.6">{hwl}</ol>
 <p style="margin-top:2mm"><b>2. Il mio percorso con l'italiano (50–75 parole).</b> Racconta: com'era il tuo italiano all'inizio, che cosa hai fatto per impararlo, che cosa sai fare adesso, che cosa vorresti fare in futuro. Usa l'imperfetto, il passato prossimo, il presente con <i>da</i> e il condizionale.</p>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>Prossima lezione: lo studente legge il testo; l'insegnante fa domande con tutti i tempi. Unità 36: <i>Ripasso 4</i> (unità 29–35), fine dell'A2.</p>""")
+    22, """<p>Prossima lezione: lo studente legge il testo; l'insegnante fa domande con tutti i tempi. Unità 36: <i>Ripasso 4</i> (unità 29–35).</p>""")
 
     b.extra("Trascrizioni audio", f"""
 {sub("35.1", "I due dialoghi (lento e naturale)")}

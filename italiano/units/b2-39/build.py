@@ -27,7 +27,7 @@ C = dict(
     n1=["A: <i>la valigia</i> = a mala · <i>costruire</i> = construir · <i>il percorso</i> = a trajetória.", "Ripresa B2 38: il discorso di Júlia. Chi ha ringraziato?"],
     aims=["La lettera di Júlia ai genitori · Parliamone", "i tempi del passato e le mosse dell'argomentazione",
           "Lingua per decidere · ripeti (39.2) · difendi la tua scelta", "Una lettera su una decisione · scrittura (150–200 parole)"],
-    story="Bologna, dicembre 2029. JÚLIA ritrova il diario del primo Natale e scrive ai genitori: era arrivata con due valigie pensando di restare un anno; ora ha DECISO DI RESTARE, senza una data. La distanza pesa e il Brasile resta suo, ma a Bologna ha lo studio, Marco, la signora Rossi e gli amici. Invita LÚCIA e ROBERTO a maggio. È la fine della storia del B2 (manca il Ripasso).",
+    story="Bologna, dicembre 2029. JÚLIA ritrova il diario del primo Natale e scrive ai genitori: era arrivata con due valigie pensando di restare un anno; ora ha DECISO DI RESTARE, senza una data. La distanza pesa e il Brasile resta suo, ma a Bologna ha lo studio, Marco, la signora Rossi e gli amici. Invita LÚCIA e ROBERTO a maggio. Dopo questa lezione c'è il Ripasso 4.",
     prob="\"Faz quatro anos que moro aqui\" → <b>abito qui da quattro anni</b>. \"Sinto falta de tudo\" → <b>mi manca tutto</b>. \"Se eu fosse embora\" → <b>se me ne andassi</b> (mai <s>se andrei</s>). \"Para sempre\" → <b>per sempre</b>.",
     real="Molti stranieri che restano a lungo in Italia parlano di <b>due case</b>. Una lettera ai genitori si chiude spesso con <i>vi abbraccio forte</i>. <b>Tutto sommato</b> è un modo comune per tirare le conclusioni.",
     reading=dict(kicker="LA LETTERA DI JÚLIA", head="«Ho deciso di restare»", body=LETTER),

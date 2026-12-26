@@ -182,7 +182,7 @@ def build(teacher):
 <p><b>Il mio anno.</b> Scrivi una mail a un amico italiano e fai il bilancio del tuo anno:</p>
 <ol style="line-height:1.4"><li>un fatto importante e com'è andata (<i>così… che</i>, <i>finito/a…</i>);</li><li>una cosa che qualcuno ti ha chiesto o consigliato (<i>mi ha chiesto di… / se…</i>);</li><li>una decisione: <i>ne è valsa la pena?</i> Che cosa avresti fatto se…?</li><li>un progetto per l'anno nuovo, con una condizione (<i>purché, a patto che</i>).</li></ol>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>Guardare con lo studente le righe «Non ancora» e decidere che cosa ripassare (pagina 3 dell'unità corrispondente). È l'ultima lezione del <b>B1 Progresso</b>: rileggere insieme i progressi dell'anno prima di passare al livello successivo.</p>""")
+    22, """<p>Guardare con lo studente le righe «Non ancora» e decidere che cosa ripassare (pagina 3 dell'unità corrispondente). Rileggere insieme i progressi dell'anno: il <b>B1 Progresso</b> continua con l'unità 41.</p>""")
 
     b.extra("Trascrizioni audio", f"""
 {sub("R4.1", "Bentornati! (naturale e lenta)")}

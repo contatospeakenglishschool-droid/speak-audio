@@ -28,7 +28,7 @@ def build(teacher):
         return "<b>" + " / ".join(R(f"<u>{x}</u>") if (T and x == ans) else x for x in opts) + "</b>"
 
     # Page 1
-    cover = cover_html(T, "LIVELLO A2 · RIPASSO 4", "Ripasso 4", "Unità 29–35 · giardino · consigli · storia · sfide · coppie · opinioni · due anni · fine dell'A2",
+    cover = cover_html(T, "LIVELLO A2 · RIPASSO 4", "Ripasso 4", "Unità 29–35 · giardino · consigli · storia · sfide · coppie · opinioni · due anni",
                        [("SAI FARE", "controllare che cosa hai imparato nelle unità 29–35 e in tutto l'A2"),
                         ("LINGUA", "voglio che + congiuntivo · dovresti, comprala · il XII secolo · ce la faccio, ci metto · ci siamo conosciuti, mentre · che ne pensi? · da due anni"),
                         ("PRONUNCIA", "dettato di frasi · sulle scale e al bar")])
@@ -168,13 +168,13 @@ def build(teacher):
     b.page(f"""{sec(7, "Riflessione e compiti", "5 min")}
 {sub("A", "Come va? Segna una casella per ogni riga.", "2 min")}
 <table class="ck"><tr><th style="width:17mm"></th><th>In italiano…</th><th style="width:18mm">Facile!</th><th style="width:18mm">A volte</th><th style="width:18mm">Non ancora</th></tr>{cdr}</table>
-{sub("B", "I miei obiettivi. Hai finito l'A2! Che cosa vuoi ripassare prima del B1? Scrivi due cose.", "2 min")}
+{sub("B", "I miei obiettivi. Che cosa vuoi ripassare prima di continuare l'A2? Scrivi due cose.", "2 min")}
 <div class="wline"></div><div class="wline"></div>
 {sub("C", "Compiti", "1 min")}
 <p><b>Il mio anno.</b> Scrivi una mail a Camila (50–75 parole) e raccontale:</p>
 <ol><li>una cosa che hai fatto quest'anno e quanto tempo ci hai messo (<i>ci ho messo…, ce l'ho fatta</i>);</li><li>un consiglio per il suo viaggio (<i>ti consiglio di…, dovresti…</i>);</li><li>che cosa pensi di fare l'anno prossimo (<i>penso di…, vorrei…</i>);</li><li>una cosa che speri (<i>spero che…</i>).</li></ol>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    22, """<p>Complimenti: con questo ripasso finisce l'A2 Ponte. Guardare le righe «Non ancora» di questo ripasso e dei ripassi 1–3 e preparare un piano di ripasso personale. Il livello B1 (Progresso) è in preparazione.</p>""")
+    22, """<p>Complimenti: lo studente ha completato 36 lezioni dell'A2 Ponte. Guardare le righe «Non ancora» di questo ripasso e dei ripassi 1–3 e preparare un piano di ripasso personale. L'A2 continua con l'unità 37.</p>""")
 
     b.extra("Trascrizioni audio", f"""
 {sub("R4.1", "La festa di Natale (lenta e naturale)")}
