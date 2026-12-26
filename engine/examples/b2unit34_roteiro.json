@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Instructor": "en-US-Studio-O",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-34": {
+   "34.1 A week for free": "Narrator: The end of January. Bruno's knee is better, and he has taken Danny to a gym.\nInstructor: Welcome! So, what brings you here?\nBruno: I hurt my knee. I need to get stronger so that it doesn't happen again.\nInstructor: Good reason. And you?\nDanny: I'm only here so as not to lose an argument.\nBruno: He's here so that he can sleep better. He just doesn't know it yet.\nInstructor: All right. We always warm up first in order to avoid injuries. Five minutes on the bike.\nDanny: And those big machines? What are they for?\nInstructor: That one is for strengthening your legs. Start light, so as not to strain your back.\nBruno: Can I add more weight?\nInstructor: Not today. Do three sets of twelve, and rest for a minute in between so that your muscles can recover.\nDanny: Is there a locker? I want to put my phone away in case it falls.\nInstructor: In the changing room. Bring your own lock, so that nobody borrows your shoes.\nDanny: How much is the membership?\nInstructor: Ninety reais a month. You can try a week for free so that you can decide.\nBruno: He'll take it.\nDanny: I'll take the free week. In order not to hurt your feelings.\nInstructor: Come on Mondays and Wednesdays. It's quieter then, so I can watch your knee.\nBruno: See? We have a plan.",
+   "34.2 Repeat: purpose": "Narrator: I stretch so that I don't get hurt.\nNarrator: He left early so as not to be late.\nNarrator: She trains in order to feel stronger.\nNarrator: It's a machine for strengthening your back.\nNarrator: Take some water in case you get thirsty.\nNarrator: I wrote it down so that I wouldn't forget."
+  }
+ },
+ "images": {
+  "b2-unit-34": {
+   "A": "adults exercising in gym",
+   "B": "treadmills in gym",
+   "C": "dumbbells rack close up",
+   "D": "woman stretching in gym",
+   "E": "man lifting barbell gym"
+  }
+ }
+}

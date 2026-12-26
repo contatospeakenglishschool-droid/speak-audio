@@ -3260,3 +3260,27 @@ def negative_inversion(b):
 <div class="box sand"><h4>WHEN TO USE IT</h4>In speeches, articles and stories. In everyday conversation, normal order is more natural: <i>I've never seen anything like it.</i></div>
 {_dont([("Never I have seen it.", "Never <b>have I</b> seen it."), ("No sooner I arrived than he left.", "No sooner <b>had I arrived</b> than he left."), ("Not until did I retire I slept well.", "Not until I retired <b>did I sleep</b> well.")])}""",
     28, """<p>Say a normal sentence; the student restarts it with Never, Rarely or Not only. Then drill with track 33.2.</p>""")
+
+
+def purpose_clauses(b):
+    """B2 Unit 34: purpose clauses (so that, so as to, in order not to)."""
+    b.page(f"""{b.sec("+", "Grammar reference: saying why", "")}
+<div class="box" style="margin-top:0"><h4>PURPOSE</h4>These forms answer the question <b>What for?</b><br>
+<span class="small"><i>Why do you stretch? → <b>So that</b> I don't get hurt.</i></span></div>
+{_h("1. SAME SUBJECT: INFINITIVE")}
+{_tbl(["form", "note", "example"], [
+    ["<b>to</b> + verb", "the most common", "<i>I joined <b>to get</b> fit.</i>"],
+    ["<b>in order to / so as to</b> + verb", "more formal", "<i>We warm up <b>in order to</b> avoid injuries.</i>"],
+    ["<b>in order not to / so as not to</b>", "negative (not just <i>not to</i>)", "<i>Start light <b>so as not to</b> strain your back.</i>"]], "7.8pt")}
+{_h("2. SO THAT + SUBJECT + VERB")}
+{_tbl(["time", "form", "example"], [
+    ["present / future", "<b>so that</b> + can / will / present", "<i>Rest <b>so that</b> your muscles <b>can</b> recover.</i>"],
+    ["past", "<b>so that</b> + could / would", "<i>I wrote it down <b>so that</b> I <b>wouldn't</b> forget.</i>"],
+    ["new subject", "use <b>so that</b>", "<i>Speak up <b>so that</b> everyone can hear.</i>"]], "7.8pt")}
+{_h("3. ALSO USEFUL")}
+{_tbl(["form", "use", "example"], [
+    ["<b>for</b> + -ing", "what a thing is used for", "<i>a machine <b>for rowing</b></i>"],
+    ["<b>for</b> + noun", "what you want", "<i>I went <b>for</b> a swim.</i>"],
+    ["<b>in case</b> + present", "be ready for something possible", "<i>Take water <b>in case</b> you get thirsty.</i>"]], "7.8pt")}
+{_dont([("I came for to train.", "I came <b>to train</b>."), ("I joined for losing weight.", "I joined <b>to lose</b> weight."), ("I left early for not be late.", "I left early <b>so as not to</b> be late.")])}""",
+    28, """<p>Ask What for? about three objects near the student. Then drill with track 34.2.</p>""")
