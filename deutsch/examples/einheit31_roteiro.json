@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Katrin": "de-DE-Chirp3-HD-Callirrhoe",
+  "Mitarbeiter": "de-DE-Chirp3-HD-Charon",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "31.2": 2500,
+  "31.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-31": {
+   "31.1 Dialog": "Narrator: Dialog eins. Am Schalter.\nMitarbeiter: Guten Tag. Was kann ich für Sie tun?\nRafael: Eine Fahrkarte nach Berlin, bitte.\nMitarbeiter: Einfach oder hin und zurück?\nRafael: Hin und zurück. Wann fährt der Zug ab?\nMitarbeiter: Um neun Uhr dreißig, von Gleis acht.\nRafael: Und wann kommt er an?\nMitarbeiter: Um elf Uhr fünfzehn.\nNarrator: Dialog zwei. Im Zug.\nKatrin: Guten Morgen. Die Fahrkarten, bitte.\nRafael: Hallo, Katrin!\nKatrin: Rafael! Wie schön!\nRafael: Kommen wir pünktlich an?\nKatrin: Nein, wir haben zehn Minuten Verspätung.\nRafael: Kein Problem. Wo muss ich aussteigen?\nKatrin: Am Hauptbahnhof. Dort kannst du in die S-Bahn umsteigen.",
+   "31.2 Wörter": "Narrator: der Bahnhof.\nNarrator: die Fahrkarte.\nNarrator: der Fahrkartenautomat.\nNarrator: der Fahrplan.\nNarrator: das Gleis.\nNarrator: der Koffer.\nNarrator: die Uhr.\nNarrator: der Zug.",
+   "31.3 Sätze": "Narrator: Eine Fahrkarte nach Berlin, bitte.\nNarrator: Hin und zurück.\nNarrator: Wann fährt der Zug ab?\nNarrator: Wann kommt er an?\nNarrator: Von Gleis acht.\nNarrator: Der Zug hat Verspätung.\nNarrator: Wo muss ich umsteigen?\nNarrator: Es ist halb zehn."
+  }
+ },
+ "images": {
+  "de-a1-einheit-31": {
+   "A": "suitcase travel",
+   "B": "empty train platform tracks germany",
+   "C": "station clock",
+   "D": "hamburg central station building",
+   "E": "train ticket",
+   "F": "german ice train",
+   "G": "departure board train station",
+   "H": "ticket vending machine station"
+  }
+ }
+}
