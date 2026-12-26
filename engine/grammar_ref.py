@@ -3237,3 +3237,26 @@ def but_for_conditionals(b):
     ["now → past", "past simple", "would have + p.p.", "<i>If I were careful, I'd have stopped.</i>"]], "7.8pt")}
 {_dont([("If it wouldn't be for you…", "<b>If it weren't for</b> you…"), ("But for I was tired…", "<b>But for</b> my tiredness…"), ("If I would have known…", "<b>If I had known</b>…")])}""",
     28, """<p>Ask: What would your life be like but for one person, job or decision? Then drill with track 32.2.</p>""")
+
+
+def negative_inversion(b):
+    """B2 Unit 33: inversion after negative and limiting adverbials."""
+    b.page(f"""{b.sec("+", "Grammar reference: inversion for emphasis", "")}
+<div class="box" style="margin-top:0"><h4>WHAT CHANGES</h4>When a negative or limiting expression <b>starts</b> the sentence, the word order after it is like a <b>question</b>. It sounds emphatic and fairly formal.<br>
+<span class="small"><i>I have never been so tired. → <b>Never have I been</b> so tired.</i></span></div>
+{_h("1. NEVER, RARELY, SELDOM, UNDER NO CIRCUMSTANCES")}
+{_tbl(["normal order", "with inversion"], [
+    ["I <b>have never</b> seen it.", "<i><b>Never have I</b> seen it.</i>"],
+    ["We <b>rarely think</b> about it.", "<i><b>Rarely do we</b> think about it.</i>"],
+    ["He <b>seldom complained</b>.", "<i><b>Seldom did he</b> complain.</i>"],
+    ["You <b>should not</b> open it.", "<i><b>Under no circumstances should you</b> open it.</i>"]], "7.8pt")}
+{_h("2. TWO-PART AND DELAYED PATTERNS")}
+{_tbl(["pattern", "example"], [
+    ["<b>Not only</b> + inversion, <b>but</b> … <b>also</b>", "<i>Not only is it cheap, but it is also safe.</i>"],
+    ["<b>No sooner</b> had … <b>than</b>", "<i>No sooner had I sat down than the phone rang.</i>"],
+    ["<b>Hardly</b> had … <b>when</b>", "<i>Hardly had we left when it rained.</i>"],
+    ["<b>Only then / Only now</b> + inversion", "<i>Only then did I understand.</i>"],
+    ["<b>Only when / Not until</b> + clause, inversion in the <b>second</b> part", "<i>Not until I retired <b>did I sleep</b> well.</i>"]], "7.8pt")}
+<div class="box sand"><h4>WHEN TO USE IT</h4>In speeches, articles and stories. In everyday conversation, normal order is more natural: <i>I've never seen anything like it.</i></div>
+{_dont([("Never I have seen it.", "Never <b>have I</b> seen it."), ("No sooner I arrived than he left.", "No sooner <b>had I arrived</b> than he left."), ("Not until did I retire I slept well.", "Not until I retired <b>did I sleep</b> well.")])}""",
+    28, """<p>Say a normal sentence; the student restarts it with Never, Rarely or Not only. Then drill with track 33.2.</p>""")
