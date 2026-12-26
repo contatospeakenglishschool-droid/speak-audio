@@ -115,7 +115,7 @@ def build(teacher):
 <div class="bank" style="font-weight:600">{" &nbsp;·&nbsp; ".join(S193)}</div>
 <div class="box"><h4>SONIDOS</h4>La <b>h</b> no suena: <i><b>h</b>otel, <b>h</b>abitación, <b>h</b>ora</i> &nbsp;·&nbsp; <b>qui, que</b> sin «u»: <i><b>qui</b>siera, ¿a <b>qué</b> hora?</i> &nbsp;·&nbsp; <b>r</b> suave al final: <i>reserva<b>r</b>, paga<b>r</b></i></div>""",
     36, """<ol><li>Errores: el alumno tapa la columna «Di» y corrige.</li>
-<li>4A/4B: Repetir dos veces. La <i>r</i> final no suena como la «r» carioca o paulista del interior.</li></ol>""")
+<li>4A/4B: Repetir dos veces. La <i>r</i> final es un toque suave, nunca aspirada.</li></ol>""")
 
     # Página 5
     gs = [("Buenas tardes.", "una habitación.", "Quisiera"), ("¿", "pagar en efectivo?", "Puedo"), ("", "reservar para tres noches.", "Quisiera"),
@@ -139,7 +139,7 @@ def build(teacher):
     # Página 6
     cards = [("Hotel Colonial · Guadalajara", ["habitación sencilla o doble", "desayuno de 7 a 10", "elevador · wifi", "salida: 12 h"]),
              ("Hotel Sol · Oaxaca", ["habitación doble", "desayuno de 8 a 11", "no hay elevador · wifi", "salida: 13 h"])]
-    cd = "".join(f'<td style="width:50%;vertical-align:top"><b>{n}</b><br>{"<br>".join(x)}</td>' for n, x in cards)
+    cd = "".join(f'<td style="width:50%;vertical-align:top;text-align:center"><b>{n}</b><br>{"<br>".join(x)}</td>' for n, x in cards)
     b.page(f"""{sec(6, "Conversación", "12 min")}
 {sub("A", "Llama al Hotel Colonial y reserva. El profesor es el recepcionista.", "4 min")}
 <table class="ck"><tr>{cd}</tr></table>
