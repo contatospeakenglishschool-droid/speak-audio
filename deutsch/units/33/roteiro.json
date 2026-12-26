@@ -1,0 +1,31 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "33.2": 2500,
+  "33.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-33": {
+   "33.1 Dialog": "Narrator: Dialog eins. Am Samstag im Café.\nJonas: Rafael, wie ist dein Tag? Am Montag zum Beispiel.\nRafael: Ich stehe um sieben Uhr auf. Dann frühstücke ich.\nJonas: Um sieben? Ich stehe um neun Uhr auf.\nRafael: Du studierst. Ich arbeite!\nJonas: Und am Mittag?\nRafael: Am Mittag esse ich mit Lena. Wir essen in der Firma.\nNarrator: Dialog zwei. Und am Abend?\nJonas: Was machst du am Abend?\nRafael: Am Abend kaufe ich ein und koche.\nJonas: Am Freitag spielen wir Karten, oder?\nRafael: Ja, gern! Kommen deine Freunde auch?\nJonas: Ja. Sie kommen um acht. Sie kochen gern.\nRafael: Super. Aber am Samstag schlafe ich lange.",
+   "33.2 Wörter": "Narrator: arbeiten.\nNarrator: aufstehen.\nNarrator: duschen.\nNarrator: einkaufen.\nNarrator: fernsehen.\nNarrator: frühstücken.\nNarrator: kochen.\nNarrator: schlafen.",
+   "33.3 Sätze": "Narrator: Ich stehe um sieben auf.\nNarrator: Dann frühstücke ich.\nNarrator: Wir essen in der Firma.\nNarrator: Am Abend koche ich.\nNarrator: Wir spielen Karten.\nNarrator: Sie kommen um acht.\nNarrator: Und du?\nNarrator: Ich schlafe lange."
+  }
+ },
+ "images": {
+  "de-a1-einheit-33": {
+   "A": "woman shopping supermarket cart",
+   "B": "man cooking kitchen",
+   "C": "man working laptop office",
+   "D": "woman eating breakfast",
+   "E": "man sleeping bed",
+   "F": "shower head water bathroom",
+   "G": "couple watching tv sofa",
+   "H": "woman waking up stretching bed"
+  }
+ }
+}
