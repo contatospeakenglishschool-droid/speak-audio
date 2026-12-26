@@ -44,7 +44,7 @@ Story (approved): Danny's second year in Brazil (Jan–Dec). Block 1 Amazon trip
 | 33 | Worry more, live longer | EfL 15 | inversion after negative adverbials (Never have I…, Not only…, No sooner…) |
 | 34 | At the gym | VtG 39 | purpose clauses: so that, so as to, in order not to |
 | 35 | Talking about sport | S&C 9 | compound noun phrases (a two-hour match, a day's rest) |
-| 36 | Challenges | EfL 14 | advanced concession (no matter how, however much, much as, even so) |
+| 36 | Challenges | EfL 14 | advanced concession and -ever words (whatever, whoever, whichever, wherever, however much, no matter how, much as, even so) |
 | 37 | Success and failure | VtG 45 | dependent prepositions + -ing (succeed in, insist on, object to) |
 | 38 | Optimism and pessimism | VtG 38 | probability expressions (chances are, there's bound to be, may well) |
 | 39 | Phrasal verbs with get | VtG 33 | meanings of particles (up = completion, out, over, through) |
@@ -55,7 +55,7 @@ Story (approved): Danny's second year in Brazil (Jan–Dec). Block 1 Amazon trip
 | 44 | Talking about fashion | S&C 3 | speculating about the future (may well, could easily, might just) |
 | 45 | Music | EfL 12 | perfect passive infinitive (is thought to have been) |
 | 46 | Talking about music | S&C 11 | gerund with a subject (I don't mind you playing) |
-| 47 | Art | VtG 55 | noun clauses (what…, whether…, how… as subject or object) |
+| 47 | Art | VtG 55 | noun clauses and cleft sentences (What I love is… · It's the color that… · whether…, how… as subject or object) |
 | 48 | Visiting Italy | VP 2 | fronting and inversion after place adverbials (Above the city stands…) |
 | 49 | Visiting Peru | VP 1 | might as well / had better / would sooner |
 | 50 | **Review 5** | — | 41–49 |
