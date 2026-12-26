@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Coiffeuse": "fr-FR-Chirp3-HD-Erinome",
+  "Femme": "fr-FR-Chirp3-HD-Leda",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "31.2": 2500,
+  "31.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-31": {
+   "31.1 Dialogue": "Narratrice: Dialogue un. Chez le coiffeur.\nCoiffeuse: Salon Belle Tête, bonjour !\nCamila: Allô, bonjour. Je voudrais un rendez-vous, s'il vous plaît.\nCoiffeuse: Vous pouvez venir mardi à dix heures ?\nCamila: Non, désolée, je ne peux pas. Mardi soir ?\nCoiffeuse: Oui, à dix-huit heures.\nCamila: Parfait. À mardi !\nNarratrice: Dialogue deux. Au bureau.\nFemme: Bonjour. Je voudrais parler à Thomas, s'il vous plaît.\nCamila: Il n'est pas là. Vous voulez laisser un message ?\nFemme: Oui. Il peut me rappeler ?\nCamila: Bien sûr. Quel est votre numéro ?\nFemme: Zéro six, douze, trente, quarante-cinq, vingt.\nNarratrice: Dialogue trois. Un message de Thomas.\nThomas: Camila, c'est Thomas. Tu peux venir à la réunion à quinze heures ?\nCamila: Oui, je peux. Tu veux un café après ?\nThomas: Je veux bien, merci !",
+   "31.2 Les mots": "Narratrice: l'agenda\nNarratrice: le coiffeur\nNarratrice: le message\nNarratrice: le numéro\nNarratrice: l'ordinateur\nNarratrice: le rendez-vous\nNarratrice: la réunion\nNarratrice: le téléphone",
+   "31.3 Les phrases": "Narratrice: Allô, bonjour !\nNarratrice: Je voudrais un rendez-vous.\nNarratrice: Je voudrais parler à Thomas.\nNarratrice: Vous pouvez venir mardi ?\nNarratrice: Désolé, je ne peux pas.\nNarratrice: Vous voulez laisser un message ?\nNarratrice: Il peut me rappeler ?\nNarratrice: Je veux bien, merci."
+  }
+ },
+ "images": {
+  "fr-a1-unite-31": {
+   "A": "business meeting two people handshake",
+   "B": "smartphone text message",
+   "C": "telephone desk",
+   "D": "planner diary agenda",
+   "E": "office team meeting",
+   "F": "phone keypad numbers",
+   "G": "hairdresser cutting hair salon",
+   "H": "laptop computer desk"
+  }
+ }
+}
