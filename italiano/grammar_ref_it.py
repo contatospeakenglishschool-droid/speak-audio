@@ -2649,3 +2649,29 @@ def raccontare_argomentare_b2(b):
 <p class="small" style="margin:.8mm 0"><b>Se</b> + congiuntivo imperfetto → condizionale presente; <b>se</b> + congiuntivo trapassato → condizionale passato: <i>se non <b>fossi venuta</b>, non <b>avrei conosciuto</b> Marco</i>.</p>
 {_dont([("Se me andaria, sentirei falta.", "Se me ne <b>andassi</b>, ne <b>sentirei</b> la mancanza."), ("Sono convinta che ha ragione.", "Sono convinta che <b>abbia</b> ragione."), ("Pensavo che resterei.", "Pensavo che <b>sarei rimasta</b>."), ("Faz quatro anos que sono qui.", "<b>Sono</b> qui <b>da</b> quattro anni.")])}""",
     33, """<p>Em português: "faz quatro anos que moro" = <i>abito qui <b>da</b> quattro anni</i>; "sinto falta de Bologna" = <i>mi manca Bologna</i>. No período hipotético, nunca condicional depois de <i>se</i>.</p>""")
+
+
+def quantita_ne(b):
+    """A2 Ponte 37: quantità + di, ne partitivo, accordo al passato, troppo/abbastanza, lo/la vs ne."""
+    q = [("peso", "un chilo · mezzo chilo · un etto (100 g) <b>di</b>", "due etti <b>di</b> parmigiano"),
+         ("liquidi", "un litro · mezzo litro · una bottiglia <b>di</b>", "due bottiglie <b>di</b> vino"),
+         ("contenitori", "un pacco · un barattolo · una scatola <b>di</b>", "un pacco <b>di</b> caffè"),
+         ("numero", "una dozzina · un paio <b>di</b>", "una dozzina <b>di</b> uova")]
+    ne = [("un numero", "Quante uova vuole? — <b>Ne</b> prendo sei."), ("una quantità", "Quanti tortellini? — <b>Ne</b> prendiamo otto etti."),
+          ("molto / poco / troppo", "<b>Ne</b> mangio tanti. · <b>Ne</b> è rimasto pochissimo."), ("zero", "Il caffè? Non <b>ne</b> ho più.")]
+    pp = [("ne ho comprat<b>o</b> un etto", "ne ho comprat<b>i</b> due barattoli"), ("ne ho comprat<b>a</b> una bottiglia", "ne ho comprat<b>e</b> sei (uova)")]
+    cmp = [("<b>lo, la, li, le</b>", "tutta la cosa", "<i>Il vino <b>lo</b> porto io.</i>"), ("<b>ne</b>", "una parte, una quantità", "<i><b>Ne</b> compro una bottiglia.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: le quantità e il ne", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Per dire <b>quanto</b>, usiamo una misura + <b>di</b> + nome. Per non ripetere il nome, usiamo <b>ne</b> prima del verbo.</div>
+{_h("1. LE QUANTITÀ")}
+{_tbl(["per…", "misura", "esempio"], q, "8.6pt", ["26mm", "76mm", None])}
+{_h("2. NE: QUANDO?")}
+{_tbl(["con…", "esempio"], ne, "8.6pt", ["44mm", None])}
+{_h("3. AL PASSATO: L'ACCORDO")}
+{_tbl(["singolare", "plurale"], pp, "8.6pt", ["75mm", None])}
+<p class="small" style="margin:.6mm 0"><i>Molto, poco, tanto, troppo</i> davanti a un nome si accordano (<i>troppi dolci, poca farina</i>). Da soli dopo il verbo non cambiano (<i>mangio troppo</i>).</p>
+{_h("4. LO O NE?")}
+{_tbl(["pronome", "per…", "esempio"], cmp, "8.6pt", ["24mm", "46mm", None])}
+{_dont([("Porto due.", "<b>Ne</b> porto due."), ("Un etto del formaggio.", "Un etto <b>di</b> formaggio."), ("Compro ne due.", "<b>Ne</b> compro due."),
+        ("Le uova? Ne ho comprato sei.", "<b>Ne</b> ho comprat<b>e</b> sei.")])}""",
+    20, """<p>Ripasso delle unità 12 e 14. Lavorare con domande veloci: <i>Quanto? Quanti? → Ne…</i></p>""")

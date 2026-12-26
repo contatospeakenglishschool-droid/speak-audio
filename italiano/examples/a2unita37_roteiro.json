@@ -1,0 +1,33 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Salumiere": "it-IT-Chirp3-HD-Charon",
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {
+  "37.2": 2500,
+  "37.3": 3500
+ },
+ "units": {
+  "it-a2-unita-37": {
+   "37.1 Dialoghi": "Narrator: Prima parte. Lunedì 21 dicembre: la cucina della signora Rossi.\nSignora Rossi: Júlia, per la vigilia siamo in quattro: tu, Bruno, mio fratello Franco e io. E Briciola, naturalmente.\nJúlia: Che cosa porto, signora?\nSignora Rossi: Il caffè brasiliano. L'ultimo pacco è quasi finito: ne è rimasto pochissimo.\nJúlia: Va bene, ne porto due pacchi. E faccio un dolce brasiliano, il brigadeiro.\nSignora Rossi: Quanti ne fai?\nJúlia: Ne faccio venti. Cinque a testa!\nSignora Rossi: Venti? Sono troppi! Ne bastano dodici. Ci sono anche il panettone e la frutta.\nJúlia: E il libro di ricette brasiliane che Le ho promesso non è ancora arrivato. Arriva a gennaio.\nSignora Rossi: Non c'è fretta. Lo aspetto!\nNarrator: Seconda parte. Il giorno dopo Júlia e Bruno fanno la spesa al mercato.\nSalumiere: Buongiorno! Che cosa vi do?\nJúlia: Dei tortellini, per favore. Siamo in quattro.\nSalumiere: Per quattro persone ne servono sei etti.\nBruno: Facciamo un chilo: io ne mangio tanti!\nJúlia: Un chilo è troppo. Ne prendiamo otto etti.\nSalumiere: Otto etti. E il parmigiano? Ne volete un pezzo?\nJúlia: Sì, due etti. Ha anche le uova?\nSalumiere: Certo. Quante ne volete?\nJúlia: Ne prendo sei.\nBruno: Júlia, il latte condensato per il dolce! Ne hai comprato?\nJúlia: Sì, ne ho comprati due barattoli ieri. Manca solo il vino.\nBruno: Il vino lo porto io: ne compro una bottiglia.\nJúlia: Due, Bruno. Due bottiglie.",
+   "37.2 Ripeti": "Narrator: Ne porto due pacchi.\nNarrator: Ne bastano dodici.\nNarrator: Un chilo è troppo.\nNarrator: Ne prendiamo otto etti.\nNarrator: Una bottiglia di vino e un barattolo di latte.",
+   "37.3 Quanto": "Narrator: Numero uno. Vorrei tre etti di prosciutto.\nNarrator: Numero due. Mi dia mezzo chilo di pane.\nNarrator: Numero tre. Prendo una dozzina di uova.\nNarrator: Numero quattro. Due litri di latte, per favore.\nNarrator: Numero cinque. Un pacco di zucchero.\nNarrator: Numero sei. Un chilo e mezzo di mandarini."
+  }
+ },
+ "images": {
+  "it-a2-unita-37": {
+   "A": "tortellini pasta",
+   "B": "wine bottle",
+   "C": "shopping list paper",
+   "D": "panettone christmas cake",
+   "E": "eggs carton",
+   "F": "broth soup bowl",
+   "G": "glass jar",
+   "H": "parmesan cheese wedge"
+  }
+ }
+}
