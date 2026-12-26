@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "33.2": 2500,
+  "33.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-33": {
+   "33.1 Dialogue": "Narratrice: Dialogue un. Dans l'escalier.\nCamila: Hugo, tu es libre samedi ?\nHugo: Samedi ? Pourquoi ?\nCamila: Parce que Julien est à Lyon. On va au cinéma. Tu viens avec nous ?\nHugo: Désolé, je ne peux pas. Je dois travailler au café.\nNarratrice: Dialogue deux. Au café.\nCamila: Nadia, dimanche, on fait un dîner chez moi. Tu viens ?\nNadia: Avec plaisir ! Julien vient avec sa femme ?\nCamila: Oui, avec elle et le bébé.\nNadia: Super ! J'apporte le pain pour vous.\nNarratrice: Dialogue trois. Au bureau.\nThomas: Camila, ce soir, on va au match. Tu viens avec moi ?\nCamila: Non, merci.\nThomas: Pourquoi ?\nCamila: Parce que je n'aime pas le football ! Mais samedi, tu viens au cinéma avec nous ?\nThomas: Oui, je veux bien. On se retrouve où ?\nCamila: Chez moi, à sept heures.",
+   "33.2 Les mots": "Narratrice: le cinéma\nNarratrice: le concert\nNarratrice: le dîner\nNarratrice: l'exposition\nNarratrice: la fête\nNarratrice: le match\nNarratrice: la piscine\nNarratrice: le théâtre",
+   "33.3 Les phrases": "Narratrice: Tu es libre samedi ?\nNarratrice: On va au cinéma ?\nNarratrice: Tu viens avec nous ?\nNarratrice: Avec plaisir !\nNarratrice: Désolé, je ne peux pas.\nNarratrice: Je dois travailler.\nNarratrice: Pourquoi ?\nNarratrice: Parce que je travaille.\nNarratrice: On se retrouve où ?\nNarratrice: Chez moi, à sept heures."
+  }
+ },
+ "images": {
+  "fr-a1-unite-33": {
+   "A": "football stadium match players",
+   "B": "friends dinner table home",
+   "C": "theatre stage red curtain audience",
+   "D": "cinema hall screen seats",
+   "E": "indoor swimming pool lanes",
+   "F": "art exhibition gallery visitors",
+   "G": "concert crowd stage lights",
+   "H": "birthday party friends balloons adults"
+  }
+ }
+}
