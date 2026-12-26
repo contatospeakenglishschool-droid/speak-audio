@@ -72,7 +72,7 @@ C = dict(
          ("Quanti anni avevi quando hai cominciato la scuola?", "… (Avevo … anni.)")]),
     watch=[("Quando avevo stato piccolo.", "Quando <b>ero</b> piccolo.", "descrizione: imperfetto di <i>essere</i>."),
            ("Ho avuto cinque anni e lasciavo il vino.", "<b>Avevo</b> cinque anni.", "l'età: imperfetto."),
-           ("Io credevo nella Befana.", "Io credevo <b>alla</b> Befana.", "<i>credere a</i> un personaggio.")],
+           ("Io credevo a la Befana.", "Io credevo <b>alla</b> Befana.", "<i>a</i> + <i>la</i> = <i>alla</i>.")],
     write=("Racconta un ricordo di festa della tua infanzia: com'era, che cosa facevate di solito e che cosa è successo una volta.",
            "Quando ero piccolo/a, la festa che aspettavo di più era…", ["abitudini all'imperfetto", "un fatto al passato prossimo", "che cosa pensi oggi"]),
     cando="So raccontare tradizioni e ricordi d'infanzia.",
