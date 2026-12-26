@@ -115,10 +115,10 @@ def build(teacher):
 {sub("A", "Danny writes to his mom. Ten words or phrases are underlined. Nine are wrong. Correct them.", "6 min")}
 <div class="box" style="line-height:1.95;font-size:9pt">Hi Mom!<br>I'm sorry for {e(0)} you last week. Rafa's band played again on Friday, and {e(1)} Bruno and I went. Ana came too, but she apologized {e(2)} late. Neither of us {e(3)} dance, so we just listened! Rafa told us that his brother once asked him what {e(4)}, and he told him {e(5)} a band. If he {e(6)} his brother, he {e(7)} the band. Funny, isn't it? I know I {e(8)} you yesterday. By the way, Grandma Lourdes suggested {e(9)} her again. Love, Danny</div>
 {sub("B", "Units 46–49. Complete the sentences so they are true for you. Then tell your teacher.", "2 min")}
-<ol style="line-height:1.35;font-size:8.9pt;margin:0"><li>I should have…, but I didn't.<div class="wline"></div></li><li>Both my… and I…<div class="wline"></div></li><li>A teacher once asked me if…<div class="wline"></div></li><li>If I hadn't…, I wouldn't have…<div class="wline"></div></li></ol>
+<ol style="line-height:1.35;font-size:8.9pt;margin:0"><li>A friend didn't answer my last message. They must have…<div class="wline"></div></li><li>Both my… and I…<div class="wline"></div></li><li>A teacher once asked me if…<div class="wline"></div></li><li>If I hadn't…, I wouldn't have…<div class="wline"></div></li></ol>
 <div class="box sand"><h4>REMEMBER</h4><b>sorry for / apologize for</b> + -ing (<i>not calling</i>) · <b>should have / must have</b> + past participle · <b>suggest</b> + -ing or that… · <b>both … and</b>; <b>neither</b> + positive verb · reported questions: <b>asked (me) what / if</b> + subject + verb, no <i>did</i>; <b>told me (not) to</b> + verb · third conditional: <b>If</b> + had + past participle, <b>would have</b> + past participle.</div>""",
     22, """<ol><li>A: word 2 (<i>both</i>) is correct. For 1, <i>I'm sorry I didn't call you</i> is also correct.</li>
-<li>B: correct with the student, then ask follow-up questions in the same structures.</li></ol>""")
+<li>B: item 1 is a guess about the past: <i>must have</i> + past participle (<i>They must have been busy. / They must have forgotten.</i>). Correct with the student, then ask follow-up questions in the same structures.</li></ol>""")
 
     # Page 5 - Vocabulary
     vc = [("to pay for a meal in a restaurant", "settle"), ("a person who receives visitors in their home", "a host"), ("what you say when someone sneezes", "Bless you"),
