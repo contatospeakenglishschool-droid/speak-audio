@@ -83,12 +83,12 @@ def build(teacher):
 {sub("A", "Lies die Erklärung.", "4 Min.")}
 <table style="margin:0"><tr><th style="width:30%">Person</th><th>sein</th><th>haben</th></tr>{vt}</table>
 <table style="margin:2mm 0 0"><tr><th style="width:33%">Woher?</th><th style="width:33%">Wo?</th><th>Wohin?</th></tr>{pt}</table>
-<div class="box" style="margin-top:2mm"><h4>REGELN</h4><b>aus · in · nach</b>: Stadt und Land. <b>von · bei · zu</b>: Person. <b>vom · beim · zum</b>: Ort mit <i>der</i> oder <i>das</i>.</div>
+<div class="box" style="margin-top:2mm"><h4>REGELN</h4><b>aus · in · nach</b>: Stadt und Land. <b>von · bei · zu</b>: Person. Mit <i>der</i> oder <i>das</i>: <b>vom · beim · zum</b> (von dem, bei dem, zu dem).</div>
 {sub("B", "Wähle.", "3 Min.")}
 <ol>{cl}</ol>
 {sub("C", "Und du? Schreib.", "3 Min.")}
 <div class="two"><div class="wline">Ich komme aus {R("Brasilien.")}</div><div class="wline">Heute gehe ich {R("zum Supermarkt.")}</div></div>""",
-    24, """<ol><li>A: <i>Er ist in der Bank / in die Bank</i> heute nicht erklären. Nur die Muster der Tabelle.</li></ol>""")
+    24, """<ol><li>A: Nur die Muster der Tabelle üben, keine neuen Fälle erklären.</li></ol>""")
 
     # Seite 4
     b.page(f"""{sub("D", "Typische Fehler", "2 Min.")}
