@@ -126,7 +126,7 @@ def build(teacher):
 
     tb = "".join(f"<tr><td style='width:30mm'><b>{d}</b></td><td>{m}</td><td>{s}</td></tr>" for d, m, s in
                  [("lundi", "réunion (9 h)", "libre"), ("mardi", "libre", "coiffeur (18 h)"), ("mercredi", "libre", "tennis"), ("jeudi", "médecin (10 h)", "libre")])
-    qs = [("Vous pouvez venir lundi matin ?", "Non, je ne peux pas. J'ai une réunion."), ("Et mardi matin ?", "Oui, je peux."), ("Tu veux jouer au tennis mercredi matin ?", "Je veux bien !")]
+    qs = [("Vous pouvez venir lundi matin ?", "Non, je ne peux pas. J'ai une réunion."), ("Et mardi matin ?", "Oui, je peux."), ("Tu veux prendre un café mercredi matin ?", "Je veux bien !")]
     qt = "".join(f'<tr><td style="width:45%"><b>{a}</b></td><td>{A(x, "min-width:80mm")}</td></tr>' for a, x in qs)
     b.page(f"""{sec(6, "Parler", "12 min")}
 {sub("A", "Regardez l'agenda de Camila. Répondez pour Camila.", "5 min")}
@@ -134,7 +134,7 @@ def build(teacher):
 <table class="ck">{qt}</table>
 {sub("B", "Jeu de rôle : appelez et prenez un rendez-vous. Puis laissez un message.", "7 min")}
 <div class="bank">Allô, bonjour ! · Je voudrais un rendez-vous. · Vous pouvez … ? · Désolé(e), je ne peux pas. · Je voudrais parler à … · Il peut me rappeler ?</div>""",
-    24, """<ol><li>A : <i>jouer au tennis</i> : expression à apprendre comme un bloc.</li>
+    24, """<ol><li>A : puis inventez d'autres invitations avec les jours libres.</li>
 <li>B : dos à dos. D'abord le salon de coiffure, puis le message. L'élève dit son numéro (ou un numéro inventé).</li></ol>""")
 
     pc = [("Unité 31", "Je peux répondre au téléphone."), ("Unité 31", "Je peux prendre un rendez-vous."),
