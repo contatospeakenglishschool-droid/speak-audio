@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Bibliothekar": "de-DE-Chirp3-HD-Charon",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "29.2": 2500,
+  "29.3": 3000
+ },
+ "units": {
+  "de-a1-einheit-29": {
+   "29.1 Dialog": "Narrator: Dialog eins. In der Bibliothek.\nBibliothekar: Guten Tag. Was kann ich für Sie tun?\nRafael: Guten Tag. Ich möchte einen Ausweis für die Bibliothek.\nBibliothekar: Gern. Sie müssen das Formular ausfüllen. Wie ist Ihr Familienname?\nRafael: Costa.\nBibliothekar: Wann sind Sie geboren?\nRafael: Am dritten Mai neunzehnhundertvierundneunzig.\nBibliothekar: Wo wohnen Sie?\nRafael: In Hamburg, Lange Straße zwölf.\nBibliothekar: Gut. Bitte unterschreiben Sie hier.\nNarrator: Dialog zwei. Die Schilder.\nRafael: Lena, darf man hier essen?\nLena: Nein, hier darf man nicht essen. Da ist ein Schild.\nRafael: Und darf man hier telefonieren?\nLena: Nein. Du musst das Handy ausschalten.\nRafael: Muss ich leise sein?\nLena: Ja! Psst!",
+   "29.2 Wörter": "Narrator: die Bibliothek.\nNarrator: das Formular.\nNarrator: das Foto.\nNarrator: der Kugelschreiber.\nNarrator: der Pass.\nNarrator: das Schild.\nNarrator: der Stempel.\nNarrator: die Unterschrift.",
+   "29.3 Sätze": "Narrator: Wie ist Ihr Familienname?\nNarrator: Wann sind Sie geboren?\nNarrator: Am dritten Mai.\nNarrator: Wo wohnen Sie?\nNarrator: Bitte unterschreiben Sie hier.\nNarrator: Sie müssen das Formular ausfüllen.\nNarrator: Darf man hier essen?\nNarrator: Hier darf man nicht rauchen."
+  }
+ },
+ "images": {
+  "de-a1-einheit-29": {
+   "A": "passport document",
+   "B": "no smoking sign",
+   "C": "signing signature pen paper",
+   "D": "application form paper pen",
+   "E": "library bookshelves interior",
+   "F": "rubber stamp office",
+   "G": "passport photos portrait",
+   "H": "ballpoint pen"
+  }
+ }
+}
