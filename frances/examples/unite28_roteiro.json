@@ -1,0 +1,32 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Serveur": "fr-FR-Chirp3-HD-Iapetus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "28.2": 2500,
+  "28.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-28": {
+   "28.1 Dialogue": "Narratrice: Dialogue un. Samedi soir, au restaurant.\nServeur: Bonsoir ! Vous êtes combien ?\nCamila: Bonsoir. Nous sommes deux.\nServeur: Voici une table. Et voici la carte.\nNadia: Merci beaucoup.\nNarratrice: Dialogue deux. La commande.\nServeur: Vous avez choisi ?\nCamila: Oui. Je voudrais une salade et le poulet, s'il vous plaît.\nServeur: Et pour vous, madame ?\nNadia: Moi, je prends la soupe et les pâtes.\nServeur: Et comme boisson ?\nCamila: De l'eau, s'il vous plaît.\nNarratrice: Dialogue trois. Après le repas.\nServeur: Vous prenez un dessert ?\nNadia: Oui ! Je prends une glace.\nCamila: Pour moi, un café. Et l'addition, s'il vous plaît.\nServeur: Voilà. Ça fait trente-huit euros.",
+   "28.2 Les plats": "Narratrice: le gâteau au chocolat\nNarratrice: la glace\nNarratrice: les pâtes\nNarratrice: la pizza\nNarratrice: le poulet\nNarratrice: la salade\nNarratrice: la soupe\nNarratrice: les sushis",
+   "28.3 Les phrases": "Narratrice: Je voudrais une salade.\nNarratrice: Je prends la soupe.\nNarratrice: Et pour vous ?\nNarratrice: Pour moi, un café.\nNarratrice: Vous avez choisi ?\nNarratrice: Comme boisson, de l'eau.\nNarratrice: L'addition, s'il vous plaît.\nNarratrice: Bon appétit !"
+  }
+ },
+ "images": {
+  "fr-a1-unite-28": {
+   "A": "salad bowl restaurant",
+   "B": "spaghetti plate",
+   "C": "sushi plate",
+   "D": "chocolate cake slice",
+   "E": "soup bowl",
+   "F": "pizza",
+   "G": "ice cream scoops bowl",
+   "H": "roast chicken plate"
+  }
+ }
+}
