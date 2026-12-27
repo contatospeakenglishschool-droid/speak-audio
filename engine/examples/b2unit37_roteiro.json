@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-37": {
+   "37.1 The vote we lost": "Danny: The vote we lost.\nDanny: Last Sunday our neighborhood voted on closing the street to cars one day a week. We lost, twenty-four votes to twenty-one. I had spent weeks helping with the campaign. I had recorded two episodes about it and I was looking forward to celebrating. Instead, I spent the evening folding chairs.\nDanny: At first I blamed Mr. Nogueira for frightening people with stories about crime on empty streets. That was not entirely fair. He had objected to closing the street from the beginning, but he had never hidden it. He went from door to door, listening to people. We concentrated on making posters.\nDanny: Some neighbors were worried about not being able to get their parents to the doctor. Others, like the baker, depend on receiving flour early in the morning. We had answers to all of this, but we never succeeded in explaining them. We were too busy being enthusiastic.\nDanny: Mrs. Lima did not seem upset. She has been accused of being stubborn, and she takes it as a compliment. On Monday she apologized to the members for not preparing them better, and then she insisted on trying again in a smaller way: one Sunday a month, for three months, with a path for emergencies. Mr. Nogueira said he was not interested in arguing about a trial. The members approved it.\nDanny: So did we fail or succeed? I honestly don't know. We did not get what we asked for. However, thirty neighbors who had never spoken to each other are now capable of disagreeing politely in the same room, and most of them are planning on coming back.\nDanny: Bruno says that runners think about this differently. A bad race is not the end of anything. It is information about what to do next. I am not convinced that losing is good for you. I am starting to believe in not wasting it.\nMrs. Lima: You forgot to mention that you are very good at folding chairs.\nBruno: Today I finally succeeded in running fifteen kilometers. It only took four attempts.\nFernanda: Thank you for admitting you were wrong about Mr. Nogueira. He's quite proud of being mentioned.",
+   "37.2 Repeat: prepositions": "Narrator: She succeeded in passing the test.\nNarrator: He insisted on paying for lunch.\nNarrator: They objected to closing the street.\nNarrator: I'm looking forward to seeing you.\nNarrator: He apologized for not calling.\nNarrator: We had no chance of winning."
+  }
+ },
+ "images": {
+  "b2-unit-37": {
+   "A": "winner podium celebration",
+   "B": "ballot box voting",
+   "C": "trophy close up",
+   "D": "disappointed football team",
+   "E": "graduation students celebrating"
+  }
+ }
+}

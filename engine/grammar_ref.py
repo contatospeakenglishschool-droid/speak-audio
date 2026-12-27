@@ -3376,3 +3376,28 @@ def concession_ever(b):
     ["<b>even so</b>", "new sentence: despite that", "<i>It was hot. <b>Even so</b>, he finished.</i>"]], "7.8pt")}
 {_dont([("However I am tired, I go.", "<b>However tired</b> I am, I go."), ("No matter it is difficult.", "No matter <b>how difficult</b> it is."), ("Whatever will happen, I'll go.", "Whatever <b>happens</b>, I'll go.")])}""",
     28, """<p>Say a challenge; the student answers with However…, Whatever… or Much as…. Then drill with track 36.2.</p>""")
+
+
+def dependent_prep_ing(b):
+    """B2 Unit 37: verbs, adjectives and nouns with a dependent preposition + -ing."""
+    b.page(f"""{b.sec("+", "Grammar reference: succeed in, insist on, object to", "")}
+<div class="box" style="margin-top:0"><h4>THE RULE</h4>Many verbs, adjectives and nouns always take the same preposition. After a preposition, the verb ends in <b>-ing</b>.<br>
+<span class="small"><i>She succeeded <b>in passing</b>. (not: in pass / to pass)</i></span></div>
+{_h("1. VERB + PREPOSITION + -ING")}
+{_tbl(["preposition", "verbs", "example"], [
+    ["<b>in</b>", "succeed, believe", "<i>We never <b>succeeded in explaining</b>.</i>"],
+    ["<b>on</b>", "insist, depend, concentrate, plan", "<i>She <b>insisted on trying</b> again.</i>"],
+    ["<b>to</b>", "object, look forward, be used", "<i>I was <b>looking forward to celebrating</b>.</i>"]], "7.8pt")}
+{_h("2. VERB + PERSON + PREPOSITION + -ING")}
+{_tbl(["verb", "pattern", "example"], [
+    ["<b>blame / thank / apologize to</b>", "someone <b>for</b> -ing", "<i>I <b>blamed</b> him <b>for frightening</b> people.</i>"],
+    ["<b>accuse</b>", "someone <b>of</b> -ing", "<i>They <b>accused</b> her <b>of being</b> stubborn.</i>"],
+    ["<b>prevent / stop</b>", "someone <b>from</b> -ing", "<i>Rain <b>prevented</b> us <b>from playing</b>.</i>"],
+    ["<b>congratulate</b>", "someone <b>on</b> -ing", "<i>I <b>congratulated</b> him <b>on winning</b>.</i>"]], "7.8pt")}
+{_h("3. ADJECTIVES AND NOUNS")}
+{_tbl(["type", "examples", "example"], [
+    ["adjective", "good at · capable of · interested in · proud of · worried about", "<i>He's <b>proud of being</b> mentioned.</i>"],
+    ["noun", "chance of · difficulty in · reason for · hope of", "<i>We had no <b>chance of winning</b>.</i>"],
+    ["negative", "preposition + <b>not</b> + -ing", "<i>She apologized <b>for not preparing</b> them.</i>"]], "7.8pt")}
+{_dont([("I look forward to hear from you.", "I look forward to <b>hearing</b> from you."), ("He insisted to pay.", "He insisted <b>on paying</b>."), ("She succeeded to pass.", "She succeeded <b>in passing</b>.")])}""",
+    28, """<p>Say a verb; the student gives the preposition and a sentence about their life. Then drill with track 37.2.</p>""")
