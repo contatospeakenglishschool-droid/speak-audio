@@ -158,7 +158,7 @@ def build(teacher):
 <p><b>Meine Familie früher (50–75 Wörter).</b> Schreib über deine Familie: Wo habt ihr gewohnt? Was waren deine Eltern oder Großeltern von Beruf? Was habt ihr zusammen gemacht?</p>
 <div class="bank">Unsere Familie … · Früher haben wir … · Meine Mutter war … · Mein Opa hat als … gearbeitet.</div>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    18, """<p>Beispiel: <i>Früher haben wir in Recife gewohnt. Meine Mutter war Verkäuferin und mein Vater hat als Mechaniker gearbeitet. Mein Opa war Bäcker.</i><br>Nächste Stunde: Einheit 02, <i>Wohin mit dem Sofa?</i></p>""")
+    26, """<p>Beispiel: <i>Früher haben wir in Recife gewohnt. Meine Mutter war Verkäuferin und mein Vater hat als Mechaniker gearbeitet. Mein Opa war Bäcker.</i><br>Nächste Stunde: Einheit 02, <i>Wohin mit dem Sofa?</i></p>""")
 
     b.extra("Hörtexte", f"""
 {sub("01.1", "Alte Fotos (langsam und natürlich)")}
