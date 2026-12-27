@@ -5,7 +5,7 @@
   "Pedro": "es-US-Chirp3-HD-Charon",
   "Sofía": "es-ES-Chirp3-HD-Despina",
   "Lucía": "es-US-Chirp3-HD-Kore",
-  "Paco": "es-US-Chirp3-HD-Puck"
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux"
  },
  "pauses": {
   "01.2": 2500,
@@ -13,21 +13,21 @@
  },
  "units": {
   "es-a2-unidad-01": {
-   "01.1 Diálogo": "Narradora: Diálogo uno. En casa de Sofía.\nSofía: Pedro, ¿desde cuándo estudias español?\nPedro: Estudio español desde hace un año. Y vivo en México desde marzo.\nSofía: ¡Pues hablas muy bien!\nPedro: Gracias, pero todavía me cuesta hablar por teléfono.\nSofía: ¿Y por qué?\nPedro: Porque no veo la cara de la persona.\nNarradora: Diálogo dos. En la oficina.\nLucía: ¿Cómo te sientes en las reuniones?\nPedro: Me siento un poco nervioso. La gente habla muy rápido.\nLucía: ¿Y qué haces para practicar?\nPedro: Veo series y escucho pódcast en el metro.\nLucía: ¿Te cuesta entender las series?\nPedro: Las mexicanas, un poco. Me cuestan las expresiones.\nLucía: A mí también, ¡y soy mexicana!\nNarradora: Diálogo tres. En el café.\nPaco: Pedro, los jueves hay intercambio de idiomas en mi café. ¿Por qué no viene?\nPedro: ¡Qué buena idea! ¿Desde cuándo lo hacen?\nPaco: Hace tres años que lo hacemos. La gente viene para conversar.\nPedro: Pero yo todavía no hablo muy bien.\nPaco: Usted habla portugués. Aquí muchos quieren aprenderlo.\nPedro: Perfecto. Así me siento útil.",
-   "01.2 Repite palabras": "Narradora: ver series.\nNarradora: escuchar pódcast.\nNarradora: tomar apuntes.\nNarradora: cantar canciones.\nNarradora: escribir mensajes.\nNarradora: usar una aplicación.\nNarradora: conversar con amigos.\nNarradora: leer el periódico.",
-   "01.3 Repite frases": "Narradora: Estudio español desde hace un año.\nNarradora: ¿Desde cuándo vives aquí?\nNarradora: Me cuesta hablar por teléfono.\nNarradora: Me cuestan las expresiones.\nNarradora: Me siento un poco nervioso.\nNarradora: Hace tres años que lo hacemos."
+   "01.1 Diálogo": "Narradora: Diálogo uno. En casa de Sofía.\nSofía: Pedro, ¿desde cuándo estás aquí?\nPedro: Estoy en México desde marzo del año pasado. Hace más de un año.\nSofía: ¿Y desde cuándo trabajas en tu empresa?\nPedro: Desde hace cinco años. Antes en Recife y ahora aquí.\nSofía: ¿Cómo es un día normal?\nPedro: Me levanto a las seis y media y voy a la oficina en metro. Por la tarde hago ejercicio o estudio español.\nNarradora: Diálogo dos. En la oficina.\nLucía: Pedro, ¡hace un año que trabajamos juntos!\nPedro: ¡Es verdad! ¿Y desde cuándo trabajan aquí el señor Ramírez y tú?\nLucía: Estamos en la empresa desde hace tres años.\nPedro: ¿Y siempre comen juntos?\nLucía: Los viernes, sí. Ahora comemos los tres.\nNarradora: Diálogo tres. En casa de Doña Carmen.\nPedro: Doña Carmen, ¿cuánto tiempo hace que vive usted aquí?\nDoña Carmen: Hace treinta años que vivo en esta casa. Mis nietos vienen los domingos. ¿Y su familia?\nPedro: Mis padres y mi hermana Ana viven en Recife. Hablamos por videollamada los domingos.\nDoña Carmen: ¿Y cocina usted como en Brasil?\nPedro: Sí, pero ahora también preparo salsas mexicanas.",
+   "01.2 Repite palabras": "Narradora: andar en bicicleta.\nNarradora: cocinar.\nNarradora: estudiar español.\nNarradora: hacer ejercicio.\nNarradora: ir al mercado.\nNarradora: llamar a la familia.\nNarradora: salir con amigos.\nNarradora: trabajar en la oficina.",
+   "01.3 Repite frases": "Narradora: ¿Desde cuándo estás aquí?\nNarradora: Estoy aquí desde marzo.\nNarradora: Vivo aquí desde hace un año.\nNarradora: Hace un año que trabajamos juntos.\nNarradora: ¿Cuánto tiempo hace que vive aquí?\nNarradora: Hace treinta años que vivo en esta casa."
   }
  },
  "images": {
   "es-a2-unidad-01": {
-   "A": "watching tv series couch laptop",
-   "B": "woman headphones subway",
-   "C": "taking notes notebook pen",
-   "D": "adult singing headphones",
-   "E": "typing message smartphone hands",
-   "F": "language learning app phone",
-   "G": "friends talking cafe",
-   "H": "reading newspaper"
+   "A": "adult jogging exercise park",
+   "B": "friends laughing cafe table",
+   "C": "adult riding bicycle city",
+   "D": "man video call laptop family",
+   "E": "adult studying notebook dictionary desk",
+   "F": "man working office computer",
+   "G": "man cooking kitchen",
+   "H": "woman buying vegetables market"
   }
  }
 }

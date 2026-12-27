@@ -38,3 +38,29 @@ def desde_costar(b):
 {_dont([("Estudio español hace un año.", "Estudio español <b>desde hace</b> un año."), ("desde hace marzo", "<b>desde</b> marzo"),
         ("Me cuesta los verbos.", "Me <b>cuestan</b> los verbos."), ("Estoy estudiando desde hace un año atrás.", "Estudio <b>desde hace</b> un año.")])}""",
     16, """<p>Pregunta clave: ¿un <b>momento</b> (desde) o una <b>cantidad</b> de tiempo (desde hace)? El portugués <i>faz um ano que estudo</i> corresponde a <i>hace un año que estudio</i>, siempre en presente.</p>""")
+
+def desde_presente(b):
+    """A2 Puente 01: desde, desde hace, hace ... que; repaso del presente (singular y plural)."""
+    t1 = [("<b>desde</b> + fecha / momento", "el punto de inicio", "<i>Vivo en México <b>desde</b> marzo.</i>"),
+          ("<b>desde hace</b> + cantidad de tiempo", "la duración", "<i>Trabajo aquí <b>desde hace</b> un año.</i>"),
+          ("<b>hace</b> + tiempo + <b>que</b> + presente", "la duración (frase al revés)", "<i><b>Hace</b> treinta años <b>que</b> vivo aquí.</i>")]
+    q = [("¿<b>Desde cuándo</b> estás aquí?", "Desde marzo. / Desde el año pasado."),
+         ("¿<b>Cuánto tiempo hace que</b> estás aquí?", "Hace un año. / Desde hace un año.")]
+    reg = [("yo", "habl<b>o</b>", "com<b>o</b>", "viv<b>o</b>"), ("tú", "habl<b>as</b>", "com<b>es</b>", "viv<b>es</b>"), ("él, ella, usted", "habl<b>a</b>", "com<b>e</b>", "viv<b>e</b>"),
+           ("nosotros/as", "habl<b>amos</b>", "com<b>emos</b>", "viv<b>imos</b>"), ("ustedes, ellos/as", "habl<b>an</b>", "com<b>en</b>", "viv<b>en</b>")]
+    irr = [("yo", "soy", "estoy", "tengo", "voy", "hago"), ("tú", "eres", "estás", "tienes", "vas", "haces"), ("él, ella, usted", "es", "está", "tiene", "va", "hace"),
+           ("nosotros/as", "somos", "estamos", "tenemos", "vamos", "hacemos"), ("ustedes, ellos/as", "son", "están", "tienen", "van", "hacen")]
+    b.page(f"""{b.sec("+", "Referencia gramatical: desde cuándo y el presente", "")}
+<div class="box" style="margin-top:0"><h4>¿PARA QUÉ SIRVE?</h4>Para hablar de algo que <b>empezó antes y continúa hoy</b>. El verbo va en <b>presente</b>.</div>
+{_h("1. DESDE, DESDE HACE, HACE … QUE")}
+{_tbl(["forma", "indica", "ejemplo"], t1, "8.8pt", ["56mm", "36mm", None])}
+{_h("2. LAS PREGUNTAS")}
+{_tbl(["pregunta", "respuesta"], q, "8.8pt")}
+{_h("3. EL PRESENTE REGULAR (repaso)")}
+{_tbl(["persona", "hablar", "comer", "vivir"], reg, "8.8pt", ["40mm", None, None, None])}
+{_h("4. CINCO VERBOS IRREGULARES (repaso)")}
+{_tbl(["persona", "ser", "estar", "tener", "ir", "hacer"], irr, "8.8pt", ["36mm", None, None, None, None, None])}
+<p class="small" style="margin:.8mm 0">Reflexivos: <i><b>me</b> levanto, <b>te</b> levantas, <b>se</b> levanta, <b>nos</b> levantamos, <b>se</b> levantan.</i></p>
+{_dont([("Vivo aquí hace un año.", "Vivo aquí <b>desde hace</b> un año."), ("desde hace marzo", "<b>desde</b> marzo"),
+        ("Hace un año que estoy aquí desde.", "<b>Hace</b> un año <b>que</b> estoy aquí.")])}""",
+    16, """<p>Pregunta clave: ¿un <b>momento</b> (desde) o una <b>cantidad</b> de tiempo (desde hace)? El portugués <i>faz um ano que moro</i> corresponde a <i>hace un año que vivo</i>, siempre en presente.</p>""")
