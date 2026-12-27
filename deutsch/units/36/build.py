@@ -71,7 +71,7 @@ def build(teacher):
 
     fr = [("", ["Kann", "Kannst"], "Kann", "ich Lena sprechen?"), ("", ["Wann", "Wer"], "Wann", "kommt der Zug?"), ("Was", ["möchtest", "möchtet"], "möchtet", "ihr?")]
     mu = [("Sie", ["müssen", "dürfen"], "müssen", "hier unterschreiben."), ("Hier", ["muss", "darf"], "darf", "man nicht rauchen."), ("Ich", ["muss", "musst"], "muss", "zur Post.")]
-    ak = [("Ich brauche", "einen", "Stift. (der)"), ("Ich habe", "ein", "Paket. (das)"), ("Ihr", "en", "Pass, bitte."), ("Ich nehme", "die", "Karte. (die)")]
+    ak = [("Ich brauche", "einen", "Stift. (der)"), ("Ich habe", "ein", "Paket. (das)"), ("Ich möchte", "einen", "Kaffee. (der)"), ("Ich nehme", "die", "Karte. (die)")]
     tr = [("ich · um sieben · aufstehen", "Ich stehe um sieben auf."), ("der Zug · um neun · ankommen", "Der Zug kommt um neun an."), ("du · heute · anrufen · ?", "Rufst du heute an?")]
     b.page(f"""{sec(3, "Grammatik: Einheit 28–31", "10 Min.")}
 <div class="box" style="margin:0 0 1.5mm"><h4>KURZ ERINNERT</h4>Ja/Nein-Frage: Verb auf Platz 1 · <b>müssen</b> = Pflicht, <b>nicht dürfen</b> = verboten · Akkusativ: <b>einen</b> (der), <b>ein</b> (das), <b>eine</b> (die) · trennbar: <b>Ich stehe … auf.</b></div>
@@ -79,9 +79,9 @@ def build(teacher):
 <div>{sub("B", "Einheit 29. Wähle.", "2 Min.")}<ol>{choose(mu)}</ol></div></div>
 {sub("C", "Einheit 30. Ergänze.", "3 Min.")}<ol>{gaps(ak, 22)}</ol>
 {sub("D", "Einheit 31. Schreib Sätze.", "3 Min.")}<ol>{lines(tr)}</ol>""",
-    20, """<p>Zuerst den Kasten „Kurz erinnert“ laut lesen. C: <i>Ihr</i> → <i>Ihren Pass</i> (der). D: Fragen: <i>Wo steht „auf“, „an“?</i></p>""")
+    20, """<p>Zuerst den Kasten „Kurz erinnert“ laut lesen. C: Zuerst nach dem Artikel fragen. D: Fragen: <i>Wo steht „auf“, „an“?</i></p>""")
 
-    kn = [("Ich habe", ["kein", "nicht"], "kein", "Auto."), ("Ich komme", ["kein", "nicht"], "nicht", "."), ("Ich hätte", ["gern", "gut"], "gern", "eine Suppe.")]
+    kn = [("Ich habe", ["kein", "nicht"], "kein", "Auto."), ("Ich komme", ["kein", "nicht"], "nicht", "heute."), ("Ich hätte", ["gern", "gut"], "gern", "eine Suppe.")]
     ws = [("Wir", "sind", "aus Brasilien. (sein)"), ("Ihr", "seid", "nett. (sein)"), ("Ihr", "habt", "Zeit. (haben)"), ("Wir", "kochen", "heute. (kochen)")]
     v2 = [("Am Freitag · wir · Karten spielen", "Am Freitag spielen wir Karten."), ("Ich komme. · Aber · ich · spät kommen", "Aber ich komme spät.")]
     ww = [("Katrin kommt", "aus", "Berlin."), ("Ich bin", "bei", "Lena."), ("Wir fahren", "nach", "Berlin."), ("Ich gehe", "zum", "Arzt.")]
