@@ -81,7 +81,7 @@ def build(teacher):
     22, """<ol><li>A: <b>langsame</b> Version. B: <b>natürliche</b> Version.</li><li><i>Schaut mal!</i> = Seht her. <i>Zeigen</i> = mostrar (mit der Hand erklären).</li></ol>""")
 
     # Seite 3
-    rl = [("<i>unser</i> = von", ["mir und dir / uns", "euch"], "mir und dir / uns"), ("<i>euer</i> = von", ["uns", "euch"], "euch"),
+    rl = [("<i>unser</i> = von", ["uns", "euch"], "uns"), ("<i>euer</i> = von", ["uns", "euch"], "euch"),
           ("Bei <i>die Mutter</i> sagt man", ["unser", "unsere"], "unsere"), ("Bei <i>der Vater</i> sagt man", ["euer", "eure"], "euer"),
           ("Mit <i>sein</i> und <i>haben</i> sagt man meistens", ["war, hatte", "Perfekt"], "war, hatte"), ("<i>ziehen</i> (nach Hamburg) hat das Perfekt mit", ["haben", "sein"], "sein")]
     rll = "".join(f"<li>{s} {ch(o, a)}.</li>" for s, o, a in rl)
@@ -158,7 +158,7 @@ def build(teacher):
 <p><b>Meine Familie früher (50–75 Wörter).</b> Schreib über deine Familie: Wo habt ihr gewohnt? Was waren deine Eltern oder Großeltern von Beruf? Was habt ihr zusammen gemacht?</p>
 <div class="bank">Unsere Familie … · Früher haben wir … · Meine Mutter war … · Mein Opa hat als … gearbeitet.</div>
 <div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
-    18, """<p>Beispiel: <i>Früher haben wir in Recife gewohnt. Unser Haus war klein, aber schön. Meine Mutter war Verkäuferin und mein Vater hat als Mechaniker gearbeitet. Mein Opa war Bäcker.</i><br>Nächste Stunde: Einheit 02, <i>Wohin mit dem Sofa?</i></p>""")
+    18, """<p>Beispiel: <i>Früher haben wir in Recife gewohnt. Meine Mutter war Verkäuferin und mein Vater hat als Mechaniker gearbeitet. Mein Opa war Bäcker.</i><br>Nächste Stunde: Einheit 02, <i>Wohin mit dem Sofa?</i></p>""")
 
     b.extra("Hörtexte", f"""
 {sub("01.1", "Alte Fotos (langsam und natürlich)")}
