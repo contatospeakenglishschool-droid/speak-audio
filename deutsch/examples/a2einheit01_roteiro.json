@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Katrin": "de-DE-Chirp3-HD-Callirrhoe",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "01.2": 2500,
+  "01.3": 3000
+ },
+ "units": {
+  "de-a2-einheit-01": {
+   "01.1 Gespräch": "Narrator: Rafaels Mutter kommt bald nach Hamburg. Rafael, Lena und Katrin sehen alte Fotos.\nRafael: Schaut mal, das ist unser Haus in Curitiba.\nLena: Schön! Und wer ist das? Eure Großeltern?\nRafael: Ja. Unser Großvater war Bauer. Er hatte einen Garten.\nKatrin: Und eure Mutter? Was war sie von Beruf?\nRafael: Sie war Lehrerin. Sie hat dreißig Jahre in einer Schule gearbeitet.\nLena: Unsere Mutter war Ärztin. Sie hatte wenig Zeit.\nKatrin: Aber unser Vater hat jeden Abend gekocht. Er war Koch.\nRafael: Und wo habt ihr früher gewohnt?\nLena: Wir haben in Lübeck gewohnt. Dann sind wir nach Hamburg gezogen.\nRafael: Meine Mutter kommt in zwei Wochen. Dann könnt ihr sie kennenlernen!\nKatrin: Super! Und wir zeigen ihr unsere Stadt.",
+   "01.2 Wörter": "Narrator: die Ärztin.\nNarrator: der Bäcker.\nNarrator: der Bauer.\nNarrator: die Großeltern.\nNarrator: der Koch.\nNarrator: die Lehrerin.\nNarrator: der Mechaniker.\nNarrator: die Verkäuferin.",
+   "01.3 Aussprache": "Narrator: unser Haus.\nNarrator: unsere Mutter.\nNarrator: euer Vater.\nNarrator: eure Eltern.\nNarrator: der Lehrer.\nNarrator: die Lehrerin.\nNarrator: Er war Bäcker.\nNarrator: Wir haben dort gewohnt."
+  }
+ },
+ "images": {
+  "de-a2-einheit-01": {
+   "A": "chef cooking kitchen",
+   "B": "female doctor stethoscope",
+   "C": "car mechanic repairing engine",
+   "D": "farmer tractor field",
+   "E": "saleswoman shop counter",
+   "F": "grandparents portrait",
+   "G": "baker bread bakery",
+   "H": "teacher woman classroom blackboard"
+  }
+ }
+}
