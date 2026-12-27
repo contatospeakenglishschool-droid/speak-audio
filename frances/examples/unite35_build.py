@@ -87,8 +87,7 @@ def build(teacher):
 <p>Camila : « Ils {A("habitent", "min-width:24mm")} à Recife. » &nbsp; Hugo : « {A("Qui", "min-width:16mm")} est-ce, sur la photo ? »</p>
 {sub("D", "Choisissez.", "3 min")}
 <table class="ck"><tr>{ct}</tr></table>""",
-    12, """<ol><li>A : lisez surtout <i>nous</i> et <i>ils</i>.</li>
-<li>D : l'élève lit chaque phrase complète.</li></ol>""")
+    12, """<p>A : insistez sur <i>nous</i> et <i>ils</i>.</p>""")
 
     b.page(f"""{sub("E", "Erreurs fréquentes", "2 min")}
 <div class="box sand"><h4>ATTENTION : ERREURS FRÉQUENTES</h4>
@@ -103,7 +102,7 @@ def build(teacher):
 <div class="bank" style="font-weight:600;background:#fff">{" &nbsp;·&nbsp; ".join(S352)}</div>
 {sub("B", "Écoutez et répétez. Les phrases.", "3 min", "35.3")}
 <div class="bank" style="font-weight:600">{" &nbsp;·&nbsp; ".join(S353)}</div>
-<div class="box"><h4>LES SONS</h4><i>ils‿ont</i> [ilzɔ̃] (avoir) · <i>ils sont</i> [ilsɔ̃] (être). &nbsp;·&nbsp; <i>il habite</i> = <i>ils habitent</i> : liaison [ilzabit] au pluriel.</div>""",
+<div class="box"><h4>LES SONS</h4><i>ils‿ont</i> [ilzɔ̃] (avoir) · <i>ils sont</i> [ilsɔ̃] (être). &nbsp;·&nbsp; <i>il habite</i> [ilabit] · <i>ils habitent</i> [ilzabit].</div>""",
     36, """<ol><li>Erreurs : répétez la phrase correcte deux fois.</li>
 <li>4A : piste 35.2. 4B : piste 35.3. Insistez sur [z] × [s].</li></ol>""")
 
