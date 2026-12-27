@@ -3351,3 +3351,28 @@ def compound_noun_phrases(b):
     ["parts of things and people's things: <b>of</b> or <b>'s</b>", "<i>the end <b>of</b> the game, the coach<b>'s</b> plan</i>"]], "7.8pt")}
 {_dont([("a two-hours match", "a <b>two-hour</b> match"), ("two weeks vacation", "two <b>weeks'</b> vacation"), ("shoes of running", "<b>running shoes</b>")])}""",
     28, """<p>Say a long description (a class that lasts one hour); the student shortens it. Then drill with track 35.2.</p>""")
+
+
+def concession_ever(b):
+    """B2 Unit 36: advanced concession and -ever words."""
+    b.page(f"""{b.sec("+", "Grammar reference: even so, however hard", "")}
+<div class="box" style="margin-top:0"><h4>CONCESSION</h4>We admit that something is true, but it <b>does not change</b> the result.<br>
+<span class="small"><i>It's very hard. I'll do it. → <b>However hard it is</b>, I'll do it.</i></span></div>
+{_h("1. -EVER WORDS: IT DOESN'T MATTER WHAT / WHO / WHICH / WHERE")}
+{_tbl(["form", "meaning", "example"], [
+    ["<b>whatever</b>", "no matter what", "<i><b>Whatever</b> I do, the start is horrible.</i>"],
+    ["<b>whoever</b>", "no matter who / the person who", "<i><b>Whoever</b> disagrees helps me prepare.</i>"],
+    ["<b>whichever</b>", "no matter which (limited choice)", "<i><b>Whichever</b> date I choose, someone can't come.</i>"],
+    ["<b>wherever</b>", "no matter where", "<i><b>Wherever</b> you are, start small.</i>"]], "7.8pt")}
+{_h("2. HOW MUCH? HOW HARD?")}
+{_tbl(["form", "word order", "example"], [
+    ["<b>however</b> + adjective / adverb", "+ subject + verb", "<i><b>However tired I am</b>, I go.</i>"],
+    ["<b>however much / many</b>", "+ (noun) + subject + verb", "<i><b>However much I explain</b>, he asks.</i>"],
+    ["<b>no matter how / what</b>", "+ subject + verb", "<i><b>No matter how close</b> it is, I'll stop.</i>"]], "7.8pt")}
+{_h("3. MORE FORMAL OR EMPHATIC")}
+{_tbl(["form", "note", "example"], [
+    ["<b>much as</b> + clause", "= although I very much…", "<i><b>Much as I love</b> it, it hurts.</i>"],
+    ["adjective + <b>though / as</b> + subject + be", "adjective comes first", "<i><b>Small as it was</b>, it helped.</i>"],
+    ["<b>even so</b>", "new sentence: despite that", "<i>It was hot. <b>Even so</b>, he finished.</i>"]], "7.8pt")}
+{_dont([("However I am tired, I go.", "<b>However tired</b> I am, I go."), ("No matter it is difficult.", "No matter <b>how difficult</b> it is."), ("Whatever will happen, I'll go.", "Whatever <b>happens</b>, I'll go.")])}""",
+    28, """<p>Say a challenge; the student answers with However…, Whatever… or Much as…. Then drill with track 36.2.</p>""")

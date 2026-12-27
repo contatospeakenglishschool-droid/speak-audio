@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-36": {
+   "36.1 Never say never": "Narrator: Late February. Danny is recording a new episode of his podcast on the roof. Today's subject is challenges.\nDanny: My first guest is training for the Chicago marathon in October. Bruno, how's the knee?\nBruno: Much better. But whatever I do, the first two kilometers are horrible.\nDanny: So why carry on?\nBruno: Because after that I feel I can go anywhere. However tired I am, I never regret a run.\nDanny: Never? What about last Tuesday?\nBruno: All right. Much as I love running, I didn't love running in that heat. Even so, I finished.\nDanny: And if the knee complains again?\nBruno: Then I stop. Dona Irene made me promise. No matter how close the race is, I'm not running on an injury.\nDanny: My second guest is the president of our neighborhood association. Mrs. Lima, what's your biggest challenge?\nMrs. Lima: Pleasing people. Whichever date I choose for a meeting, somebody can't come.\nDanny: And the car-free Sunday? The vote is next week.\nMrs. Lima: However much I explain it, Mr. Nogueira asks about the cameras.\nDanny: Is that a problem?\nMrs. Lima: Not really. Difficult though he is, he reads every document. Whoever disagrees with me helps me prepare.\nDanny: Any advice for people who want to give up?\nMrs. Lima: Wherever you are, start with the smallest job. When I opened the hostel, I had one bed and no money. Small as it was, it paid for the second bed.\nBruno: And what about you, Danny? What's your challenge?\nDanny: Getting more than thirty-two listeners.\nBruno: Whatever you say, I'm not running and listening to myself.",
+   "36.2 Repeat: concession": "Narrator: Whatever I do, the first part is hard.\nNarrator: However tired I am, I never regret it.\nNarrator: Much as I love it, I sometimes want to stop.\nNarrator: It was very hot. Even so, he finished.\nNarrator: No matter how close it is, I won't risk it.\nNarrator: Difficult though it is, I'll keep trying."
+  }
+ },
+ "images": {
+  "b2-unit-36": {
+   "A": "mountain climber reaching summit",
+   "B": "microphone rooftop podcast",
+   "C": "running shoes on road",
+   "D": "marathon runners city",
+   "E": "woman studying late at night desk"
+  }
+ }
+}
