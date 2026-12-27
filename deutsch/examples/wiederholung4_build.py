@@ -28,7 +28,7 @@ def build(teacher):
 
     cover = cover_html(T, "NIVEAU A1 · WIEDERHOLUNG 4", "Wiederholung 4", "Einheiten 28–35 · Telefon · Post · Bahnhof · Restaurant · Mein Tag",
                        [("DU KANNST", "prüfen, was du in Einheit 28–35 gelernt hast, und A1 abschließen"),
-                        ("SPRACHE", "Fragen · müssen / dürfen · Akkusativ · trennbare Verben · kein / nicht · Präsens · wir / ihr · Woher? Wo? Wohin?"),
+                        ("SPRACHE", "müssen · Akkusativ · kein / nicht · wir / ihr · Woher?"),
                         ("AUSSPRACHE", "Zahlen · am Telefon und im Café")])
     b.page(f"""{sec(1, "Einstieg: Foto-Memory", "5 Min.")}
 {sub("A", "Ein Foto für jede Einheit. Schreib das Wort. Dann sag einen Satz mit dem Wort.", "5 Min.")}
