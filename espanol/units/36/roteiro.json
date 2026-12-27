@@ -1,0 +1,21 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Javier": "es-US-Chirp3-HD-Fenrir",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux",
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Recepcionista": "es-US-Chirp3-HD-Leda"
+ },
+ "pauses": {
+  "R4.2": 3800
+ },
+ "units": {
+  "es-a1-repaso-4": {
+   "R4.1 La cena": "Narradora: Pedro invita a sus amigos a cenar en su departamento. Llegan Lucía, Javier y Doña Carmen.\nLucía: ¡Hola, Pedro! ¡Qué bonito departamento! ¿Cuántas recámaras hay?\nPedro: Hay una recámara, una sala, una cocina y un baño. No hay balcón.\nJavier: ¿Y qué vamos a cenar? Tenemos mucha hambre.\nPedro: Hay tacos, guacamole y fresas. Las fresas son las más dulces del tianguis.\nDoña Carmen: Pedro y yo vamos al tianguis los sábados. Allí compramos las frutas y las verduras.\nLucía: Yo hoy estoy muy cansada. En la oficina trabajamos mucho los viernes.\nDoña Carmen: Javier, ¿está usted bien? Tiene mala cara.\nJavier: Me duele un poco la cabeza. Y el lunes voy a Oaxaca con doce turistas.\nPedro: ¿Van en avión?\nJavier: No, vamos en autobús. Salimos a las ocho de la mañana.\nPedro: ¿Y el hotel?\nJavier: Tenemos una reservación para dos noches. Es el hotel más bonito de la ciudad.\nLucía: Pedro, tu cumpleaños es el tres de agosto, ¿verdad?\nPedro: Sí. ¡Y hay fiesta aquí!\nDoña Carmen: ¡Muy bien! Yo preparo el pastel.",
+   "R4.2 Dictado": "Narradora: Escucha y escribe los datos.\nNarradora: Uno. Su habitación es la veintiocho.\nNarradora: Dos. El desayuno es de siete a diez.\nNarradora: Tres. El autobús sale a las ocho.\nNarradora: Cuatro. Mi cumpleaños es el tres de agosto.\nNarradora: Cinco. Las pastillas cuestan ochenta pesos.\nNarradora: Seis. Quiero cuatro aguacates y seis limones.\nNarradora: Siete. Llegamos a las ocho y media.\nNarradora: Ocho. La llave está debajo del periódico.",
+   "R4.3 Diálogos": "Narradora: Diálogo uno.\nRecepcionista: Hotel Colonial, buenas tardes.\nPedro: Buenas tardes. Quisiera reservar una habitación para dos noches.\nRecepcionista: Claro, señor. ¿A nombre de quién?\nPedro: A nombre de Pedro Almeida. ¿Hay elevador?\nRecepcionista: Sí, está al lado de la escalera.\nPedro: ¿A qué hora es el desayuno?\nRecepcionista: De siete a diez.\nPedro: Muy bien. ¿Puedo pedir dos toallas?\nRecepcionista: Por supuesto.\nNarradora: Diálogo dos.\nLucía: ¿Bueno?\nPedro: Hola, Lucía. Soy Pedro. ¿Dónde están?\nLucía: Estamos en el tianguis.\nPedro: ¿Qué compran?\nLucía: Compramos mangos y limones.\nPedro: ¿Cómo está Javier?\nLucía: No muy bien. Le duelen los pies.\nPedro: Los mangos de ese tianguis son los más ricos de la colonia."
+  }
+ }
+}
