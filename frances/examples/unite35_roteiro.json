@@ -1,0 +1,32 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Bibliothécaire": "fr-FR-Chirp3-HD-Erinome",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "35.2": 2500,
+  "35.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-35": {
+   "35.1 Dialogue": "Narratrice: Dialogue un. À la médiathèque.\nBibliothécaire: Bonjour ! Quel est votre nom ?\nCamila: Souza. S, O, U, Z, A.\nBibliothécaire: Quelle est votre adresse ?\nCamila: Douze, rue Royale, à Lyon.\nBibliothécaire: Et votre adresse e-mail ?\nCamila: camila, point, souza, arobase, mail, point, com.\nNarratrice: Dialogue deux. La photo.\nHugo: Qui est-ce, sur la photo ?\nCamila: Ce sont mes parents et mon frère. Dans ma famille, nous sommes quatre.\nHugo: Ils habitent où ?\nCamila: Ils habitent à Recife. Ils ont une petite maison.\nHugo: Ils vont venir à Lyon ?\nCamila: Oui, en juin !\nNarratrice: Dialogue trois. La carte.\nHugo: Et ça, qu'est-ce que c'est ?\nCamila: C'est ma carte de la médiathèque. Maintenant, nous avons des livres, toi et moi !\nHugo: Super ! On y va quand ?\nCamila: Samedi. Nous allons à la médiathèque à dix heures.",
+   "35.2 Les mots": "Narratrice: la bibliothèque\nNarratrice: la boîte aux lettres\nNarratrice: l'enveloppe\nNarratrice: le formulaire\nNarratrice: la maison\nNarratrice: le passeport\nNarratrice: la photo\nNarratrice: le stylo",
+   "35.3 Les phrases": "Narratrice: Quel est votre nom ?\nNarratrice: Quelle est votre adresse ?\nNarratrice: Qui est-ce ?\nNarratrice: Ce sont mes parents.\nNarratrice: Qu'est-ce que c'est ?\nNarratrice: Nous sommes quatre.\nNarratrice: Ils habitent à Recife.\nNarratrice: Ils ont une maison.\nNarratrice: Ils vont venir en juin.\nNarratrice: Nous allons à la médiathèque."
+  }
+ },
+ "images": {
+  "fr-a1-unite-35": {
+   "A": "passport document",
+   "B": "envelope letter",
+   "C": "pen writing",
+   "D": "library bookshelves interior",
+   "E": "instant photos family table",
+   "F": "application form clipboard filling",
+   "G": "mailbox letterbox",
+   "H": "small house garden france"
+  }
+ }
+}
