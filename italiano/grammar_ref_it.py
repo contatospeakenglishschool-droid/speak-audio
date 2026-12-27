@@ -2724,3 +2724,27 @@ def imperativo_negativo(b):
 {_dont([("Non tocca!", "Non <b>toccare</b>!"), ("Non faz così!", "Non <b>fare</b> così!"), ("Non preoccupa!", "Non <b>ti preoccupare</b>!"),
         ("Ragazzi, non toccare!", "Ragazzi, non <b>toccate</b>!")])}""",
     20, """<p>Ripasso delle unità 04 e 08. In portoghese <i>não toca, não mexe</i>: per questo lo studente dice <i>non tocca!</i></p>""")
+
+
+def avverbi_mente(b):
+    """A2 Ponte 40: avverbi in -mente, avverbi irregolari, posizione nella frase."""
+    forms = [("aggettivo in -o", "lent<b>o</b> → lent<b>a</b> + mente", "lentamente · veramente · sicuramente"),
+             ("aggettivo in -e", "veloce + mente", "velocemente · semplicemente"),
+             ("in -le, -re", "cade la <b>e</b>", "facile → <b>facilmente</b> · regolare → <b>regolarmente</b>"),
+             ("senza -mente", "forma propria", "buono → <b>bene</b> · cattivo → <b>male</b> · <b>piano</b>, <b>forte</b>, <b>presto</b>, <b>tardi</b>")]
+    pos = [("con un verbo", "<b>dopo</b> il verbo", "<i>Camminiamo <b>lentamente</b>.</i>"),
+           ("con un aggettivo o un avverbio", "<b>prima</b>", "<i>È <b>veramente</b> bello. · <b>molto</b> piano</i>"),
+           ("già, mai, sempre, ancora, appena", "tra ausiliare e participio", "<i>Ha <b>già</b> smesso. · Non ho <b>mai</b> visto la neve.</i>"),
+           ("su tutta la frase", "spesso all'<b>inizio</b>", "<i><b>Probabilmente</b> nevica tutta la notte.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: gli avverbi e l'ordine della frase", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>L'avverbio dice <b>come</b>, <b>quando</b> o <b>quanto</b>. Non cambia mai: <i>lui cammina lentamente, loro camminano lentamente</i>.</div>
+{_h("1. LA FORMA")}
+{_tbl(["partenza", "regola", "esempi"], forms, "8.6pt", ["34mm", "52mm", None])}
+{_h("2. LA POSIZIONE")}
+{_tbl(["quando", "dove va", "esempio"], pos, "8.6pt", ["52mm", "40mm", None])}
+<p class="small" style="margin:.6mm 0">Ripetere rende più forte: <i><b>piano piano</b></i> (a poco a poco, con calma) · <i><b>quasi quasi</b></i> (forse lo faccio).</p>
+{_h("3. AGGETTIVO O AVVERBIO?")}
+{_tbl(["aggettivo (cambia)", "avverbio (non cambia)"], [("Una neve <b>lenta</b>.", "La neve scende <b>lentamente</b>."), ("È un <b>buon</b> caffè.", "Il caffè è fatto <b>bene</b>."), ("Ho <b>molti</b> guanti.", "Sono <b>molto</b> caldi.")], "8.6pt", ["80mm", None])}
+{_dont([("Cammina lentomente.", "Cammina <b>lentamente</b>."), ("Facilemente.", "<b>Facilmente</b>."), ("Parli molto buono.", "Parli molto <b>bene</b>."),
+        ("Ho visto mai la neve.", "Non ho <b>mai</b> visto la neve.")])}""",
+    20, """<p>In portoghese <i>lentamente</i> e <i>rapidamente</i> sono uguali: il rischio sta in <i>-le / -re</i> (<i>facilmente</i>, non <i>facilemente</i>).</p>""")
