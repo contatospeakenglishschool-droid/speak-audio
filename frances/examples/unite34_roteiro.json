@@ -1,0 +1,32 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Réceptionniste": "fr-FR-Chirp3-HD-Iapetus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "34.2": 2500,
+  "34.3": 3000
+ },
+ "units": {
+  "fr-a1-unite-34": {
+   "34.1 Dialogue": "Narratrice: Dialogue un. Au téléphone.\nRéceptionniste: Hôtel du Lac, bonjour !\nCamila: Bonjour. Est-ce que vous avez une chambre pour deux personnes ?\nRéceptionniste: Oui, madame. Pour combien de nuits ?\nCamila: Deux nuits. C'est combien ?\nRéceptionniste: Cent vingt euros la nuit, avec le petit-déjeuner.\nNarratrice: Dialogue deux. À la réception.\nNadia: Bonjour, nous avons une réservation. Voici nos papiers.\nRéceptionniste: Merci. Voici vos clés. Votre chambre, c'est la deux cent quatorze.\nNarratrice: Dialogue trois. Un problème.\nCamila: Excusez-moi, il y a un problème dans notre chambre. Il n'y a pas de serviettes.\nRéceptionniste: Désolé ! J'apporte vos serviettes tout de suite.\nNadia: Et nos voisins ? Est-ce que vous pouvez parler à nos voisins ?\nRéceptionniste: Bien sûr. Ce sont des étudiants. Leur fête finit à dix heures.",
+   "34.2 Les mots": "Narratrice: la chambre\nNarratrice: la clé\nNarratrice: la douche\nNarratrice: le lit\nNarratrice: le petit-déjeuner\nNarratrice: la réception\nNarratrice: la serviette\nNarratrice: la valise\nNarratrice: cent\nNarratrice: cent vingt\nNarratrice: deux cents\nNarratrice: deux cent quatorze\nNarratrice: cinq cents\nNarratrice: neuf cents\nNarratrice: mille",
+   "34.3 Les phrases": "Narratrice: Est-ce que vous avez une chambre ?\nNarratrice: Pour deux personnes.\nNarratrice: Pour deux nuits.\nNarratrice: C'est combien, la nuit ?\nNarratrice: Nous avons une réservation.\nNarratrice: Voici nos papiers.\nNarratrice: Voici vos clés.\nNarratrice: Il y a un problème dans notre chambre.\nNarratrice: Il n'y a pas de serviettes.\nNarratrice: La douche ne marche pas."
+  }
+ },
+ "images": {
+  "fr-a1-unite-34": {
+   "A": "hotel reception desk bell",
+   "B": "bathroom shower head water",
+   "C": "travel suitcase luggage",
+   "D": "hotel room interior window",
+   "E": "folded white towels",
+   "F": "bed white pillows duvet close up",
+   "G": "room key hotel keychain",
+   "H": "breakfast table croissant coffee orange juice"
+  }
+ }
+}
