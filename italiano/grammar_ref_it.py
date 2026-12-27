@@ -2699,3 +2699,28 @@ def possessivi_famiglia(b):
 {_dont([("La mia madre è qui.", "<b>Mia</b> madre è qui."), ("Mie zie sono brasiliane.", "<b>Le</b> mie zie."), ("Loro figlio.", "<b>Il</b> loro figlio."),
         ("Sua famiglia è grande, Júlia.", "<b>La tua</b> famiglia è grande.")])}""",
     20, """<p>Il brasiliano dice <i>sua mãe</i> parlando con <i>você</i>: in italiano, con il <i>tu</i>, è <b>tua</b> madre; <i>sua</i> è di lui, di lei o (con la maiuscola) del <i>Lei</i>.</p>""")
+
+
+def imperativo_negativo(b):
+    """A2 Ponte 39: imperativo negativo (tu, noi, voi, Lei) e posizione dei pronomi (ripasso di 04 e 08)."""
+    forms = [("tu", "<b>non + infinito</b>", "Non <b>toccare</b>! Non <b>correre</b>! Non <b>uscire</b>!"),
+             ("noi", "non + forma in -iamo", "Non <b>litighiamo</b>!"),
+             ("voi", "non + imperativo voi", "Non <b>aprite</b> il forno!"),
+             ("Lei", "non + imperativo Lei", "Non <b>si preoccupi</b>! Non <b>tocchi</b>!")]
+    pro = [("tu", "Non <b>lo</b> toccare!", "Non toccar<b>lo</b>!"), ("noi", "Non <b>lo</b> facciamo!", "Non facciamo<b>lo</b>!"),
+           ("voi", "Non <b>vi</b> muovete!", "Non muovete<b>vi</b>!"), ("Lei", "Non <b>si</b> preoccupi!", "(solo prima)")]
+    fix = [("essere", "Non <b>essere</b> timido!", "Non <b>siate</b> timidi!"), ("avere", "Non <b>avere</b> paura!", "Non <b>abbiate</b> paura!"),
+           ("andare · fare", "Non andare! Non fare così!", "Non andate! Non fate così!"), ("stare", "Non stare lì!", "Non state lì!")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: l'imperativo negativo", "")}
+<div class="box" style="margin-top:0"><h4>A CHE COSA SERVE?</h4>Per <b>proibire</b> e per dare un consiglio su che cosa <b>non</b> fare: <i>Non toccare! Non ti preoccupare!</i></div>
+{_h("1. LE FORME")}
+{_tbl(["persona", "come si forma", "esempio"], forms, "8.6pt", ["18mm", "55mm", None])}
+{_h("2. I PRONOMI: DUE POSIZIONI, STESSO SIGNIFICATO")}
+{_tbl(["persona", "prima", "dopo (attaccato)"], pro, "8.6pt", ["18mm", "75mm", None])}
+<p class="small" style="margin:.6mm 0">Con l'infinito attaccato cade la <b>e</b>: <i>toccare + lo → toccarlo · preoccupare + ti → preoccuparti</i>.</p>
+{_h("3. I VERBI DA RICORDARE")}
+{_tbl(["verbo", "tu", "voi"], fix, "8.6pt", ["28mm", None, None])}
+<p class="small" style="margin:.6mm 0">Sui cartelli si usa spesso l'infinito per tutti: <i>Non fumare. Non parlare al conducente.</i></p>
+{_dont([("Non tocca!", "Non <b>toccare</b>!"), ("Non faz così!", "Non <b>fare</b> così!"), ("Non preoccupa!", "Non <b>ti preoccupare</b>!"),
+        ("Ragazzi, non toccare!", "Ragazzi, non <b>toccate</b>!")])}""",
+    20, """<p>Ripasso delle unità 04 e 08. In portoghese <i>não toca, não mexe</i>: per questo lo studente dice <i>non tocca!</i></p>""")

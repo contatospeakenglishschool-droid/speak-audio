@@ -1,0 +1,33 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Franco": "it-IT-Chirp3-HD-Charon",
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {
+  "39.2": 2500,
+  "39.3": 4000
+ },
+ "units": {
+  "it-a2-unita-39": {
+   "39.1 Dialoghi": "Narrator: Prima parte. Venerdì 25 dicembre, la mattina: la signora Rossi prepara il pranzo di Natale. Júlia e Bruno la aiutano.\nSignora Rossi: Bruno, non toccare quei tortellini! Sono contati.\nBruno: Ne assaggio solo uno.\nSignora Rossi: No! Non lo mangiare. Piuttosto, lava l'insalata.\nJúlia: Signora, apro il forno per controllare l'arrosto?\nSignora Rossi: Non aprirlo adesso! Aspetta dieci minuti.\nJúlia: Va bene. Allora taglio il pane.\nSignora Rossi: Sì, ma non usare quel coltello: è troppo grande. Non ti tagliare!\nBruno: Júlia, stai attenta: la pentola è calda.\nJúlia: Ahi! Troppo tardi.\nSignora Rossi: Metti il dito sotto l'acqua fredda. Non metterci il burro!\nNarrator: Seconda parte. Alle dodici e mezza arriva Franco con Briciola.\nFranco: Buon Natale! Che profumo!\nSignora Rossi: Franco, non fare entrare il cane in cucina!\nFranco: Troppo tardi: è già sotto il tavolo.\nSignora Rossi: Ragazzi, non dategli niente! Ha lo stomaco delicato.\nBruno: Non si preoccupi, signora. Non gli do niente.\nJúlia: Bruno, non essere bugiardo: hai del prosciutto in mano!\nSignora Rossi: E il panettone dov'è? Non ditemi che l'avete dimenticato!\nJúlia: Stia tranquilla: è qui. E non guardi nella mia borsa: c'è il Suo regalo.\nSignora Rossi: Va bene, non guardo. A tavola! E non parlate di lavoro!",
+   "39.2 Ripeti": "Narrator: Non toccare!\nNarrator: Non aprirlo adesso!\nNarrator: Non ti tagliare!\nNarrator: Non fare entrare il cane!\nNarrator: Non dategli niente!\nNarrator: Non si preoccupi!",
+   "39.3 A chi": "Narrator: Numero uno. Non correte sulle scale!\nNarrator: Numero due. Non accendere il forno.\nNarrator: Numero tre. Non si sieda lì, per favore.\nNarrator: Numero quattro. Non aprite i regali prima di mezzogiorno.\nNarrator: Numero cinque. Non dimenticare il pane.\nNarrator: Numero sei. Non fumi in cucina, per favore."
+  }
+ },
+ "images": {
+  "it-a2-unita-39": {
+   "A": "kitchen oven",
+   "B": "cooking pot on stove",
+   "C": "kitchen knife",
+   "D": "wooden cutting board",
+   "E": "soup ladle",
+   "F": "kitchen apron cooking",
+   "G": "table setting white tablecloth",
+   "H": "burning candle christmas"
+  }
+ }
+}
