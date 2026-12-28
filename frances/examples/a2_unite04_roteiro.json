@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Léa": "fr-FR-Chirp3-HD-Zephyr",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "04.2": 2500,
+  "04.3": 3000
+ },
+ "units": {
+  "fr-a2-unite-04": {
+   "04.1 Dialogue": "Narratrice: Dialogue un. Au café, avec Léa.\nLéa: Alors, Karim, il est comment ?\nCamila: Il est grand et brun. Il a les cheveux courts et il porte des lunettes.\nLéa: Oui, ça, j'ai vu ! Mais il est sympa ?\nCamila: Très sympa. Il est calme et drôle. C'est un garçon intéressant.\nNarratrice: Dialogue deux. Au bureau. Camila doit rencontrer la directrice du musée.\nCamila: Thomas, la directrice du musée, elle est comment ?\nThomas: C'est une femme d'environ cinquante ans. Elle est petite et mince. Elle a les cheveux gris et les yeux bleus.\nCamila: Et elle est sévère ?\nThomas: Non. Elle est exigeante, mais elle est très gentille.\nCamila: Ouf !\nNarratrice: Dialogue trois. Au café, avec Nadia.\nNadia: Mon cousin t'a envoyé les photos ?\nCamila: Oui ! Elles sont magnifiques. Il est très doué.\nNadia: C'est un bon photographe, mais il est un peu timide.\nCamila: Timide ? Lui ?\nNadia: Oui ! Et il n'est pas très organisé. Il est souvent en retard.\nCamila: Alors on est différents. Moi, je suis toujours à l'heure.",
+   "04.2 Les adjectifs": "Narratrice: grand, grande.\nNarratrice: petit, petite.\nNarratrice: brun, brune.\nNarratrice: blond, blonde.\nNarratrice: gentil, gentille.\nNarratrice: sérieux, sérieuse.\nNarratrice: sportif, sportive.\nNarratrice: doux, douce.",
+   "04.3 Les phrases": "Narratrice: Il est comment ?\nNarratrice: Elle est comment ?\nNarratrice: Il a les cheveux courts.\nNarratrice: Elle a les yeux bleus.\nNarratrice: Il porte des lunettes.\nNarratrice: C'est un garçon intéressant.\nNarratrice: Elle est très gentille.\nNarratrice: Il est un peu timide."
+  }
+ },
+ "images": {
+  "fr-a2-unite-04": {
+   "A": "man eyeglasses portrait",
+   "B": "man full beard portrait",
+   "C": "woman curly hair portrait",
+   "D": "woman red hair portrait",
+   "E": "man mustache portrait",
+   "F": "blue eyes close up",
+   "G": "woman smile portrait",
+   "H": "senior woman gray hair portrait"
+  }
+ }
+}

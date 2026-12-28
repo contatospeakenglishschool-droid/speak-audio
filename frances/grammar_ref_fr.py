@@ -78,3 +78,30 @@ def pronoms_toniques_qui(b):
 <p class="small" style="margin:1mm 0"><i>qui</i> = une personne ou une chose. Le verbe vient juste après. <i>qui</i> ne perd jamais son <i>i</i>. · <i>C'est moi <b>qui</b> fais le gâteau.</i> (le verbe s'accorde avec <i>moi</i>)</p>
 <div class="box sand" style="margin-top:2mm"><h4>NE DITES PAS</h4><s>avec je</s> → avec <b>moi</b> · <s>Je aussi.</s> → <b>Moi</b> aussi. · <s>la femme qui elle danse</s> → la femme <b>qui danse</b> · <s>un ami qu'habite ici</s> → un ami <b>qui habite</b> ici.</div>""",
     18, """<p>En portugais : <i>comigo</i> = <b>avec moi</b>, <i>eu também</i> = <b>moi aussi</b>, <i>eu também não</i> = <b>moi non plus</b>. Montrez les personnes du doigt pour pratiquer <i>lui, elle, eux</i>.</p>""")
+
+
+def cest_il_est(b):
+    """A2 unite 04: c'est / il est; adjective agreement; describing people."""
+    h = 'style="color:#0f4a5a;margin:2mm 0 .7mm"'
+    t = 'style="table-layout:fixed;margin-top:0;font-size:8.8pt"'
+    b.page(f"""{b.sec("+", "Référence : c'est / il est et les adjectifs", "")}
+<div class="box" style="margin-top:0"><h4>POURQUOI ?</h4>Pour <b>décrire</b> une personne : son physique et son caractère.</div>
+<h4 {h}>1. C'EST OU IL EST ?</h4>
+<table {t}><tr><th style="width:30mm">forme</th><th style="width:55mm">devant</th><th>exemple</th></tr>
+<tr><td><b>c'est</b> / ce sont</td><td><i>un, une, des, mon, le</i> + nom ; un prénom</td><td><b>C'est</b> un bon photographe. · <b>C'est</b> Karim.</td></tr>
+<tr><td><b>il est</b> / elle est</td><td>un adjectif seul ; une profession sans article</td><td><b>Il est</b> timide. · <b>Elle est</b> directrice.</td></tr></table>
+<h4 {h}>2. LE FÉMININ DES ADJECTIFS</h4>
+<table {t}><tr><th style="width:45mm">règle</th><th>masculin → féminin</th></tr>
+<tr><td>+ e</td><td>grand → grand<b>e</b> · petit → petit<b>e</b> · brun → brun<b>e</b> · blond → blond<b>e</b></td></tr>
+<tr><td>déjà un e : pas de changement</td><td>timide · calme · drôle · mince · sympa (invariable au féminin)</td></tr>
+<tr><td>-il → -ille · -el → -elle</td><td>gentil → genti<b>lle</b> · exceptionnel → exceptionn<b>elle</b></td></tr>
+<tr><td>-eux → -euse · -if → -ive</td><td>sérieux → séri<b>euse</b> · sportif → sporti<b>ve</b></td></tr>
+<tr><td>formes spéciales</td><td>beau → <b>belle</b> · vieux → <b>vieille</b> · roux → <b>rousse</b> · doux → <b>douce</b></td></tr></table>
+<h4 {h}>3. LE PHYSIQUE</h4>
+<table {t}><tr><th style="width:45mm">structure</th><th>exemple</th></tr>
+<tr><td><b>être</b> + adjectif</td><td>Il est grand et brun. · Elle est mince.</td></tr>
+<tr><td><b>avoir les</b> cheveux / yeux</td><td>Il a <b>les</b> cheveux courts. · Elle a <b>les</b> yeux bleus.</td></tr>
+<tr><td><b>porter</b> / avoir + objet</td><td>Il porte des lunettes. · Il a une barbe.</td></tr></table>
+<p class="small" style="margin:1mm 0">Pour nuancer : <b>très</b> gentil · <b>assez</b> grand · <b>un peu</b> timide. Avant le nom : <i>grand, petit, jeune, vieux, beau, bon</i>.</p>
+<div class="box sand" style="margin-top:2mm"><h4>NE DITES PAS</h4><s>Il est un photographe</s> → <b>C'est un</b> photographe. · <s>Il a le cheveu court</s> → <b>les cheveux courts</b>. · <s>Elle est avec les yeux bleus</s> → Elle <b>a les yeux bleus</b>.</div>""",
+    18, """<p>Question clé : « Il y a <i>un / une</i> après le verbe ? » → <b>c'est</b>. Sinon → <b>il est / elle est</b>.</p>""")
