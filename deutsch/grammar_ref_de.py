@@ -64,7 +64,7 @@ def wechselpraepositionen(b):
 def nomen_er_ung(b):
     """A2 Brücke 03: Wortbildung -er / -erin und -ung."""
     er = _tbl(["Verb", "Person (der)", "Person (die)", "Plural"],
-              [["wandern", "der Wander<b>er</b>", "die Wander<b>erin</b>", "die Wanderer"], ["surfen", "der Surf<b>er</b>", "die Surf<b>erin</b>", "die Surfer"],
+              [["wandern", "der Wander<b>er</b>", "die Wander<b>in</b>", "die Wanderer"], ["surfen", "der Surf<b>er</b>", "die Surf<b>erin</b>", "die Surfer"],
                ["fahren", "der Fahr<b>er</b>", "die Fahr<b>erin</b>", "die Fahrer"], ["besuchen", "der Besuch<b>er</b>", "die Besuch<b>erin</b>", "die Besucher"],
                ["verkaufen", "der Verkäuf<b>er</b>", "die Verkäuf<b>erin</b>", "die Verkäufer"]], "8.4pt")
     ung = _tbl(["Verb", "Nomen (die)", "Plural", "Beispiel"],
@@ -74,7 +74,7 @@ def nomen_er_ung(b):
     b.page(f"""{b.sec("+", "Grammatik-Überblick: -er und -ung", "")}
 <div class="box" style="margin-top:0"><h4>WOZU?</h4>Aus einem Verb wird ein Nomen. So verstehst du viele neue Wörter.</div>
 {_h("1. -er / -erin: eine Person")}{er}
-<p class="small" style="margin:.8mm 0">Manchmal mit <b>Umlaut</b>: verkaufen → Verkäufer. <b>-erin</b> im Plural: die Wander<b>erinnen</b>.</p>
+<p class="small" style="margin:.8mm 0">Manchmal mit <b>Umlaut</b>: verkaufen → Verkäufer. <b>-erin</b> im Plural: die Wander<b>innen</b>. Kurz: die Wander<b>in</b>.</p>
 {_h("2. -ung: eine Aktion oder Sache")}{ung}
 <p class="small" style="margin:.8mm 0">Nomen mit <b>-ung</b> sind <b>immer die</b>. Plural immer <b>-ungen</b>.</p>
 {_dont([("der Wanderung", "die Wanderung"), ("die Wanderungs", "die Wanderungen"), ("eine Surfer (Frau)", "eine Surferin"), ("Ich mache ein Wandern.", "Ich mache eine Wanderung.")])}""",
