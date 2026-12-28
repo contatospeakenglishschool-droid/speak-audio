@@ -131,11 +131,11 @@ def build(teacher):
           ("Nadia", "Comment vous allez au parc ?", ""), ("Camila", "De métro. Et nous mange là-bas.", "En métro · nous mangeons"),
           ("Nadia", "Il fait beau dimanche ?", ""), ("Camila", "Oui, il est chaud !", "il fait chaud")]
     def dl(rows): return "".join(f"<div><b>{n} :</b> {t} {R('→ ' + c) if c else ''}</div>" for n, t, c in rows)
-    b.page(f"""{sec(6, "Prononciation et français social", "9 min")}
+    b.page(f"""{sec(6, "Prononciation et français social", "8 min")}
 {audiocard(["R4.2", "R4.3"])}
 {sub("A", "Unités 28–35. Dictée. Écoutez et écrivez les phrases.", "3 min", "R4.2")}
 <ol style="line-height:1.55;margin:0">{"".join(dal)}</ol>
-{sub("B", "Unités 28–35. Chaque dialogue a des erreurs. Corrigez. Puis écoutez et vérifiez.", "4 min", "R4.3")}
+{sub("B", "Unités 28–35. Chaque dialogue a des erreurs. Corrigez. Puis écoutez et vérifiez.", "3 min", "R4.3")}
 <div class="two"><div class="msg" style="max-width:none;padding:2mm 3mm;line-height:1.5"><b style="color:{TEAL}">Dialogue 1 : au restaurant</b>{dl(d1)}</div>
 <div class="msg" style="max-width:none;padding:2mm 3mm;line-height:1.5"><b style="color:{TEAL}">Dialogue 2 : au café</b>{dl(d2)}</div></div>
 {sub("C", "Jouez les dialogues avec l'enseignant. Puis changez : votre menu, votre dimanche.", "2 min")}""",
