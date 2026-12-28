@@ -1,0 +1,23 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Serveur": "fr-FR-Chirp3-HD-Iapetus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "R4.2": 4500
+ },
+ "units": {
+  "fr-a1-revision-4": {
+   "R4.1 Dialogue": "Narratrice: C'est le mois de juin. Les parents de Camila arrivent à Lyon. Hugo veut aider.\nHugo: Camila, tes parents arrivent quand ?\nCamila: Samedi, le six juin. Ils prennent l'avion pour Paris et, après, le train.\nHugo: Ils vont dormir chez toi ?\nCamila: Non, parce que mon appartement est petit. Ils vont à l'hôtel.\nHugo: Il est où, leur hôtel ?\nCamila: En face de la gare, à côté d'une boulangerie.\nHugo: Qu'est-ce que vous voulez faire dimanche ?\nCamila: S'il fait beau, on va au parc. Nous allons faire un pique-nique. Tu viens avec nous ?\nHugo: Avec plaisir ! Et s'il pleut ?\nCamila: Alors, on visite un musée. On y va en métro.\nHugo: Et lundi soir ?\nCamila: Lundi soir, nous dînons chez Nadia. Tu peux venir ?\nHugo: Désolé, je ne peux pas. Je dois travailler.",
+   "R4.2 Dictée": "Narratrice: Écoutez et écrivez les phrases.\nNarratrice: Un. Je voudrais une soupe, s'il vous plaît.\nNarratrice: Deux. Tournez à droite.\nNarratrice: Trois. Je vais à pied.\nNarratrice: Quatre. Vous pouvez répéter ?\nNarratrice: Cinq. Il neige en hiver.\nNarratrice: Six. On va au concert.\nNarratrice: Sept. Notre chambre est petite.\nNarratrice: Huit. Nous habitons à Lyon.",
+   "R4.3 Dialogues": "Narratrice: Dialogue un.\nServeur: Bonsoir ! Qu'est-ce que vous prenez ?\nCamila: Je voudrais une salade et le poulet.\nServeur: Et comme boisson ?\nCamila: De l'eau, s'il vous plaît.\nCamila: Monsieur, l'addition, s'il vous plaît !\nNarratrice: Dialogue deux.\nNadia: Qu'est-ce que vous faites dimanche ?\nCamila: On va au parc avec mes parents.\nNadia: Comment vous allez au parc ?\nCamila: En métro. Et nous mangeons là-bas.\nNadia: Il fait beau dimanche ?\nCamila: Oui, il fait chaud !"
+  }
+ },
+ "images": {
+  "fr-a1-revision-4": {}
+ }
+}
