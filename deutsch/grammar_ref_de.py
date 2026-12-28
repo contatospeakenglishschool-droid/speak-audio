@@ -57,5 +57,5 @@ def wechselpraepositionen(b):
 <p class="small" style="margin:.8mm 0">in + dem = <b>im</b> · an + dem = <b>am</b> · in + das = <b>ins</b> · an + das = <b>ans</b>. Unbestimmt: in ein<b>em</b> Zimmer (Wo?) · in ein <b>Zimmer</b> (Wohin?).</p>
 {_h("2. Die Präpositionen")}{prep}
 {_h("3. Mehr Präpositionen")}{mehr}
-{_dont([("Das Sofa ist an die Wand.", "Das Sofa ist an der Wand."), ("Stell die Lampe neben dem Sofa.", "Stell die Lampe neben das Sofa."), ("in dem Zimmer (gesprochen)", "im Zimmer"), ("auf der Sofa", "auf dem Sofa")])}""",
+{_dont([("Das Sofa ist an die Wand.", "Das Sofa ist an der Wand."), ("Stell die Lampe neben dem Sofa.", "Stell die Lampe neben das Sofa."), ("auf der Sofa", "auf dem Sofa")])}""",
     14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>in, an, auf, unter, vor, neben</b>.</p>""")

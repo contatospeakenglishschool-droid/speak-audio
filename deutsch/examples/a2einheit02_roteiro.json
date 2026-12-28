@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Jonas": "de-DE-Chirp3-HD-Puck",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "02.2": 2500,
+  "02.3": 3000
+ },
+ "units": {
+  "de-a2-einheit-02": {
+   "02.1 Gespräch": "Narrator: Rafael hat eine neue Wohnung. Lena und Jonas helfen beim Umzug.\nJonas: So, hier ist das Sofa. Wohin mit dem Sofa?\nRafael: An die Wand, neben das Fenster, bitte.\nLena: Und der Tisch? Wohin kommt der Tisch?\nRafael: Vor das Sofa. Und der Teppich kommt unter den Tisch.\nJonas: Wo ist die Lampe? Ich finde sie nicht.\nLena: Sie ist in der Kiste. Die Kiste steht im Flur.\nRafael: Die Lampe kommt neben das Sofa.\nJonas: Und das Bett? Wo steht das Bett jetzt?\nRafael: Es steht schon im Schlafzimmer.\nLena: Deine Mutter kommt bald. Wo schläft sie?\nRafael: Sie schläft in meinem Bett. Und ich schlafe auf dem Sofa!",
+   "02.2 Wörter": "Narrator: das Bett.\nNarrator: die Lampe.\nNarrator: das Regal.\nNarrator: der Schrank.\nNarrator: das Sofa.\nNarrator: der Spiegel.\nNarrator: der Teppich.\nNarrator: der Tisch.",
+   "02.3 Aussprache": "Narrator: das Sofa steht.\nNarrator: der Spiegel.\nNarrator: die Straße.\nNarrator: der Stuhl.\nNarrator: Stell den Schrank an die Wand.\nNarrator: der Sport.\nNarrator: die Kiste.\nNarrator: das Fenster."
+  }
+ },
+ "images": {
+  "de-a2-einheit-02": {
+   "A": "sofa living room",
+   "B": "rug carpet floor",
+   "C": "floor lamp",
+   "D": "wooden table furniture",
+   "E": "bookshelf shelf",
+   "F": "bed bedroom",
+   "G": "wall mirror",
+   "H": "wardrobe closet"
+  }
+ }
+}

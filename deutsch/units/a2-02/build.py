@@ -58,8 +58,7 @@ def build(teacher):
 {photo_grid(T, PHOTOS)}
 {sub("B", "Sprich mit der Lehrkraft.", "4 Min.")}
 <ol><li>Was ist in deinem Zimmer?</li><li>Welches Möbelstück findest du wichtig?</li><li>Was möchtest du kaufen?</li></ol>""",
-    20, """<ol><li>A: Die Wörter kennt der Lernende zum Teil aus A1 (Einheit 05). Immer mit Artikel nachsprechen lassen: heute ist der Artikel wichtig.</li>
-<li>B: Kurze Antworten reichen.</li></ol>""", cover=cover)
+    20, """<ol><li>A: Immer mit Artikel nachsprechen: heute ist er wichtig.</li><li>B: Kurze Antworten reichen.</li></ol>""", cover=cover)
 
     b.extra("Stundenüberblick · 55 Min.", """
 <table><tr><th>Phase</th><th>Zeit</th><th>Ziel</th><th>Seite</th></tr>
@@ -155,7 +154,7 @@ def build(teacher):
 {sub("B", "Du ziehst um. Die Lehrkraft hilft und fragt: Wohin mit dem Sofa?", "6 Min.")}
 <div class="two"><div class="box sand" style="margin-top:1mm"><h4>DIE LEHRKRAFT FRAGT</h4>Wohin mit dem Sofa? · Wohin kommt der Schrank? · Wo ist jetzt die Lampe?</div>
 <div class="box" style="margin-top:1mm"><h4>SO ANTWORTEST DU</h4>An die Wand, bitte. · Neben das Fenster. · Jetzt ist sie neben dem Bett.</div></div>""",
-    26, """<ol><li>A: Das Buch ist auf dem Tisch, die Kiste steht vor dem Spiegel, der Teppich liegt unter dem Tisch, die Lampe steht zwischen dem Sofa und dem Regal (nur verstehen).</li>
+    26, """<ol><li>A: Das Buch ist auf dem Tisch, die Kiste steht unter dem Spiegel, der Teppich liegt unter dem Tisch, die Lampe steht zwischen dem Sofa und dem Regal (nur verstehen).</li>
 <li>B: Der Lernende sagt, die Lehrkraft „trägt“ die Möbel. Nur <i>Dativ/Akkusativ</i> am Ende korrigieren. Danach Rollen tauschen.</li></ol>""")
 
     # Seite 8
