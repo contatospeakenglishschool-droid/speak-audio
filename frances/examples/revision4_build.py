@@ -22,7 +22,7 @@ def build(teacher):
     def sp(a):
         return "" if a.endswith("'") else " "
 
-    cover = cover_html(T, "NIVEAU A1 · RÉVISION 4", "Révision 4", "Unités 28–35 · le restaurant · la ville · les transports · le téléphone · la météo · les invitations · l'hôtel · les formulaires",
+    cover = cover_html(T, "NIVEAU A1 · RÉVISION 4", "Révision 4", "Unités 28–35 · restaurant · ville · transports · météo · hôtel",
                        [("VOUS POUVEZ", "vérifier ce que vous savez des unités 28–35 et finir le niveau A1"),
                         ("LANGUE", "prendre · l'impératif · pouvoir / vouloir · faire · on · notre / votre / leur · nous / ils"),
                         ("PRONONCIATION", "la dictée · au restaurant et au café")])
