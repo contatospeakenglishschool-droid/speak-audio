@@ -1,0 +1,34 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Rita": "en-US-Chirp3-HD-Aoede",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "pauses": {
+  "R4.2": 6000
+ },
+ "units": {
+  "b2-review-4": {
+   "R4.1 A call from home": "Narrator: The end of April. It is Sunday evening, and Danny's mother is calling from Chicago.\nRita: Hi, honey. You look as if you haven't slept for a week.\nDanny: I seem to have lost a whole month. Never have I been so busy.\nRita: And Bruno? Is that knee still bothering him?\nDanny: It's fine. If it weren't for Dona Irene, he'd be in bed. She made him rest so that it could heal.\nRita: Good for her. What about you? Are you exercising at all?\nDanny: I joined a gym, so as not to lose an argument.\nRita: And the famous car-free Sunday? Did they vote for it?\nDanny: No. We lost. But Mrs. Lima insisted on trying a three-month trial, and we had the first one two weeks ago.\nRita: How did it go?\nDanny: It poured. However hard it rained, she refused to go inside. Then it cleared, and sixty-two people came.\nRita: Sixty-two! There's bound to be a second one.\nDanny: Next month. Chances are Mr. Nogueira will bring his own chair.\nRita: And Bruno's marathon?\nDanny: He ran fifteen kilometers. It took him four attempts. He can't get over how good it felt.\nRita: And you? Not only do you sound tired, you sound happy.\nDanny: Much as I hate to admit it, I am.\nRita: So, about next January. You haven't forgotten my sofa, have you?\nDanny: No, Mom. I haven't forgotten.",
+   "R4.2 Dictation: linking and weak forms": "Narrator: Number one. He seems to have lost his keys.\nNarrator: Number two. But for your help, I'd have given up.\nNarrator: Number three. Never have I seen it so busy.\nNarrator: Number four. However hard it is, keep going.\nNarrator: Number five. She's bound to be there.\nNarrator: Number six. I couldn't get over it.",
+   "R4.3 Dialogues": "Narrator: Dialogue one.\nDanny: You look as if you've had a long day.\nBruno: I have. Never have I run so far.\nDanny: If it weren't for your knee, would you run again tomorrow?\nBruno: I'm looking forward to resting.\nDanny: You're likely to change your mind.\nNarrator: Dialogue two.\nFernanda: Did you succeed in getting the permit?\nMrs. Lima: Yes. It was a two-hour meeting.\nFernanda: Whatever he says, don't give in.\nMrs. Lima: I went early so that I could speak first.\nFernanda: Chances are you'll get your way."
+  }
+ },
+ "images": {
+  "b2-review-4": {
+   "A": "two people talking hand gestures",
+   "B": "knee pain runner",
+   "C": "worried woman thinking",
+   "D": "gym weights training",
+   "E": "referee whistle soccer",
+   "F": "marathon runners",
+   "G": "ballot box voting",
+   "H": "woman with umbrella rain",
+   "I": "mother video call laptop"
+  }
+ }
+}
