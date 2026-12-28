@@ -62,7 +62,7 @@ def build(teacher):
     gr = [("1", "Con Lucía", ["el sábado y el domingo", "las vacaciones"], "el sábado y el domingo"), ("2", "Con Paco", ["un profesor", "un estudiante"], "un estudiante"), ("3", "Con Doña Carmen", ["sus nietos", "sus vecinos"], "sus nietos")]
     wr = "".join(f'<td style="width:33%"><b>Diálogo {n}</b><br><span class="small">{p}: hablan de …</span><br>{ch(o, a)}</td>' for n, p, o, a in gr)
     tf = [("El sábado Pedro limpió su departamento.", "V"), ("El sábado por la noche Pedro bailó salsa.", "V"), ("Pedro comió mole en un restaurante.", "F: en casa de Lucía."),
-          ("Lucía se levantó muy temprano el sábado.", "F: durmió hasta las doce."), ("Pedro conoció a Diego el viernes.", "V"),
+          ("Lucía se levantó muy temprano el sábado.", "F: se levantó muy tarde."), ("Pedro conoció a Diego el viernes.", "V"),
           ("Diego y Pedro hablaron solo en español.", "F: en español y en portugués."), ("Doña Carmen bailó con sus nietos.", "V")]
     tfl = "".join(f"<li>{s} <b>V / F</b> {R(a)}</li>" for s, a in tf)
     b.page(f"""{sec(2, "Escucha: ¿qué tal el fin de semana?", "10 min")}
