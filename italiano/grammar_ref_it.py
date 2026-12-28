@@ -2771,3 +2771,32 @@ def riflessivi_modali(b):
 {_dont([("Ho dovuto mi vestire.", "Ho dovuto vestir<b>mi</b>."), ("Mi ho dovuto vestire.", "Mi <b>sono</b> dovuto vestire."),
         ("Ci siamo dovuto alzare.", "Ci siamo dovut<b>i</b> alzare."), ("Il film ha finito.", "Il film <b>è</b> finito.")])}""",
     20, """<p>In portoghese <i>tive que me levantar</i> usa sempre <i>ter</i>: far ripetere le due forme in coppia (<i>mi sono dovuto / ho dovuto -mi</i>) finché diventano automatiche.</p>""")
+
+
+def preposizioni_auguri(b):
+    """A2 Ponte 42: preposizioni articolate (sintesi), non solo... ma anche, formule di auguri."""
+    tab = [("<b>di</b>", "del", "dello", "della", "dell'", "dei", "degli", "delle"),
+           ("<b>a</b>", "al", "allo", "alla", "all'", "ai", "agli", "alle"),
+           ("<b>da</b>", "dal", "dallo", "dalla", "dall'", "dai", "dagli", "dalle"),
+           ("<b>in</b>", "nel", "nello", "nella", "nell'", "nei", "negli", "nelle"),
+           ("<b>su</b>", "sul", "sullo", "sulla", "sull'", "sui", "sugli", "sulle")]
+    uso = [("<b>di</b>: di chi, di che cosa", "<i>la ricetta <b>della</b> nonna · la foto <b>del</b> parco</i>"),
+           ("<b>a</b>: dove, a chi, a che ora", "<i><b>al</b> mare · un regalo <b>agli</b> amici · <b>all'</b>una</i>"),
+           ("<b>da</b>: da dove, da chi, dalla persona", "<i>torno <b>dal</b> lavoro · vado <b>dal</b> medico</i>"),
+           ("<b>in</b>: dentro", "<i><b>nel</b> frigorifero · <b>nella</b> borsa</i> (ma: <i>in cucina, in centro, in ufficio</i>)"),
+           ("<b>su</b>: sopra, su un argomento", "<i><b>sul</b> tavolo · un libro <b>sulla</b> fotografia</i>")]
+    aug = [("compleanno", "Tanti auguri! · Buon compleanno! · Cento di questi giorni!"), ("feste", "Buon Natale! · Buone feste! · Buon anno!"),
+           ("brindisi", "Cin cin! · Alla salute!"), ("un successo", "Complimenti! · Congratulazioni!")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: le preposizioni articolate", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Le preposizioni <i>di, a, da, in, su</i> si uniscono all'articolo determinativo. <i>Con, per, tra</i> restano separate: <i>con il nonno, per la festa</i>.</div>
+{_h("1. LA TABELLA")}
+{_tbl(["", "il", "lo", "la", "l'", "i", "gli", "le"], tab, "8.6pt", ["14mm"] + [None] * 7)}
+{_h("2. QUANDO SI USANO")}
+{_tbl(["preposizione", "esempi"], uso, "8.6pt", ["62mm", None])}
+<p class="small" style="margin:.6mm 0">Con i parenti al singolare niente articolo: <i>il regalo <b>di</b> mia sorella</i> (ma <i><b>delle</b> mie sorelle</i>).</p>
+{_h("3. NON SOLO… MA ANCHE")}
+<p class="small" style="margin:.6mm 0"><i>È <b>non solo</b> bello, <b>ma anche</b> utile. · <b>Non solo</b> cucina, <b>ma</b> fa <b>anche</b> foto.</i></p>
+{_h("4. GLI AUGURI")}
+{_tbl(["occasione", "che cosa dire"], aug, "8.6pt", ["32mm", None])}
+{_dont([("Vado in il parco.", "Vado <b>al</b> / <b>nel</b> parco."), ("La festa di il nonno.", "La festa <b>del</b> nonno."), ("Vado al medico.", "Vado <b>dal</b> medico.")])}""",
+    20, """<p>Il portoghese ha già le contrazioni (<i>do, no, ao</i>): usare il confronto, ma insistere su <i>dal</i> (= <i>no médico</i>) e <i>sul</i>.</p>""")

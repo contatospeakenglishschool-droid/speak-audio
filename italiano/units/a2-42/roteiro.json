@@ -1,0 +1,33 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Franco": "it-IT-Chirp3-HD-Charon"
+ },
+ "pauses": {
+  "42.2": 2500,
+  "42.3": 4000
+ },
+ "units": {
+  "it-a2-unita-42": {
+   "42.1 Dialoghi": "Narrator: Prima parte. Domenica 27 dicembre, l'una. A casa della signora Rossi le luci sono spente. Franco apre la porta.\nSignora Rossi: Sorpresa!\nJúlia: Tanti auguri, Franco!\nBruno: Buon compleanno!\nFranco: Una festa per me? Non ci posso credere!\nSignora Rossi: Siediti a capotavola, vicino alla finestra.\nFranco: E quella torta sul tavolo?\nJúlia: È una torta di carote con il cioccolato. È la ricetta della nonna.\nFranco: Allora la assaggio subito!\nSignora Rossi: No, prima il brindisi. Lo spumante è nel frigorifero.\nBruno: Alla salute di Franco! Cin cin!\nFranco: Grazie! Non solo una festa, ma anche lo spumante.\nNarrator: Seconda parte. Dopo il pranzo, i regali.\nSignora Rossi: Questo è da parte mia. Aprilo.\nFranco: Una cravatta... Bella! Ma quando la metto?\nSignora Rossi: A Capodanno, per esempio.\nBruno: Questo è un libro sulla fotografia.\nJúlia: E questo è il mio regalo: la foto della neve, in una cornice.\nFranco: Piazza Maggiore! Ci siete voi, il pupazzo di neve e Briciola. Ma io non ci sono.\nJúlia: Certo: tu eri dietro il telefono!\nFranco: È non solo bella, ma anche speciale. La metto sul comodino, accanto al letto.\nSignora Rossi: Cento di questi giorni, Franco!",
+   "42.2 Ripeti": "Narrator: Tanti auguri!\nNarrator: Cento di questi giorni!\nNarrator: Alla salute!\nNarrator: La ricetta della nonna.\nNarrator: Nella cornice.\nNarrator: Sulla tavola.",
+   "42.3 Quale preposizione": "Narrator: Numero uno. La torta è sul tavolo.\nNarrator: Numero due. Lo spumante è nel frigorifero.\nNarrator: Numero tre. Il regalo arriva dalla zia.\nNarrator: Numero quattro. Le foto sono sulle sedie.\nNarrator: Numero cinque. Ci vediamo all'una.\nNarrator: Numero sei. Questi sono i regali dei bambini."
+  }
+ },
+ "images": {
+  "it-a2-unita-42": {
+   "A": "leather wallet",
+   "B": "chocolate pralines box",
+   "C": "umbrella",
+   "D": "birthday greeting card envelope",
+   "E": "wristwatch",
+   "F": "bouquet of flowers",
+   "G": "necktie",
+   "H": "champagne bottle glasses"
+  }
+ }
+}
