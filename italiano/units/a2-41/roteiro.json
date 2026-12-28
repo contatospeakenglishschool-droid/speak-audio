@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {
+  "41.2": 2500,
+  "41.3": 4000
+ },
+ "units": {
+  "it-a2-unita-41": {
+   "41.1 Dialoghi": "Narrator: Prima parte. Domenica 27 dicembre, le dieci di mattina. Oggi è il compleanno di Franco. La signora Rossi suona alla porta di Júlia.\nSignora Rossi: Júlia! Sei già in piedi?\nJúlia: Buongiorno, signora. Mi sono dovuta alzare alle sette: voglio fare una torta di carote per Franco.\nSignora Rossi: Una torta di carote? Per un compleanno?\nJúlia: È un dolce brasiliano, con il cioccolato sopra.\nSignora Rossi: E Bruno? Dorme ancora?\nJúlia: No, ha dovuto alzarsi anche lui. È andato a comprare le candeline.\nSignora Rossi: Bravi. Franco non sa niente: è una sorpresa. Arriva da me alle dodici e mezza.\nJúlia: Ho cominciato a cucinare alle otto, ma non ho ancora finito.\nSignora Rossi: Calma! La festa comincia all'una.\nNarrator: Seconda parte. Mezzogiorno. La torta è pronta. Júlia no.\nBruno: Júlia, è tardi! Ti sei fatta la doccia?\nJúlia: Non ancora. Non mi sono potuta lavare: ho dovuto pulire la cucina.\nBruno: Io mi sono già vestito. E mi sono anche fatto la barba.\nJúlia: Si vede. Dov'è il mio asciugamano?\nBruno: In bagno. Sbrigati!\nJúlia: Cinque minuti! Faccio la doccia, mi vesto, mi pettino e sono pronta.\nBruno: Cinque minuti... L'ultima volta hai finito dopo un'ora.\nSignora Rossi: Ragazzi! Franco è arrivato!\nJúlia: Arriviamo! Bruno, la torta! E le candeline? Quante sono?\nBruno: Non lo so. Non ho voluto chiedere.",
+   "41.2 Ripeti": "Narrator: La sveglia.\nNarrator: Voglio svegliarmi presto.\nNarrator: L'asciugamano.\nNarrator: Lasciami uscire!\nNarrator: Mi sono dovuta alzare.\nNarrator: Sbrigati!",
+   "41.3 Quale ausiliare": "Narrator: Numero uno. Ho dovuto svegliarmi presto.\nNarrator: Numero due. Mi sono dovuta vestire in fretta.\nNarrator: Numero tre. Abbiamo voluto prepararci bene.\nNarrator: Numero quattro. Ci siamo potuti riposare.\nNarrator: Numero cinque. La lezione è finita tardi.\nNarrator: Numero sei. Ho cominciato a lavorare alle nove."
+  }
+ },
+ "images": {
+  "it-a2-unita-41": {
+   "A": "birthday cake candles",
+   "B": "alarm clock bedside",
+   "C": "wall mirror frame",
+   "D": "folded bath towel",
+   "E": "men dress shirt hanger",
+   "F": "toothbrush",
+   "G": "shower head bathroom",
+   "H": "house keys on table"
+  }
+ }
+}

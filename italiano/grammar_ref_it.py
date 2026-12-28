@@ -2748,3 +2748,26 @@ def avverbi_mente(b):
 {_dont([("Cammina lentomente.", "Cammina <b>lentamente</b>."), ("Facilemente.", "<b>Facilmente</b>."), ("Parli molto buono.", "Parli molto <b>bene</b>."),
         ("Ho visto mai la neve.", "Non ho <b>mai</b> visto la neve.")])}""",
     20, """<p>In portoghese <i>lentamente</i> e <i>rapidamente</i> sono uguali: il rischio sta in <i>-le / -re</i> (<i>facilmente</i>, non <i>facilemente</i>).</p>""")
+
+
+def riflessivi_modali(b):
+    """A2 Ponte 41: riflessivi con i modali al passato prossimo; essere o avere con cominciare, iniziare, finire."""
+    forms = [("io", "<b>mi sono</b> dovuto/a alzare", "<b>ho</b> dovuto alzar<b>mi</b>"),
+             ("tu", "<b>ti sei</b> dovuto/a alzare", "<b>hai</b> dovuto alzar<b>ti</b>"),
+             ("lui / lei / Lei", "<b>si è</b> dovuto/a alzare", "<b>ha</b> dovuto alzar<b>si</b>"),
+             ("noi", "<b>ci siamo</b> dovuti/e alzare", "<b>abbiamo</b> dovuto alzar<b>ci</b>"),
+             ("voi", "<b>vi siete</b> dovuti/e alzare", "<b>avete</b> dovuto alzar<b>vi</b>"),
+             ("loro", "<b>si sono</b> dovuti/e alzare", "<b>hanno</b> dovuto alzar<b>si</b>")]
+    cf = [("<b>avere</b>", "qualcuno fa l'azione: + oggetto, o + <i>a / di</i> + infinito", "<i><b>Ho</b> cominciato la lezione. · <b>Ho</b> iniziato <b>a</b> cucinare. · <b>Ho</b> finito <b>di</b> lavorare.</i>"),
+          ("<b>essere</b>", "la cosa comincia o finisce: non c'è un oggetto; il participio si accorda", "<i>La festa <b>è</b> cominciata. · Il film <b>è</b> iniziato tardi. · Le vacanze <b>sono</b> finite.</i>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: riflessivi e modali al passato", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Con <i>dovere, potere, volere</i> + un verbo riflessivo ci sono <b>due forme</b> con lo <b>stesso significato</b>. Cambia il posto del pronome e, con il posto, l'ausiliare.</div>
+{_h("1. LE DUE FORME")}
+{_tbl(["", "pronome prima → essere", "pronome dopo → avere"], forms, "8.6pt", ["30mm", None, "68mm"])}
+<p class="small" style="margin:.6mm 0">Lo stesso con <i>potere</i> e <i>volere</i>: <i>Non mi sono potuta lavare = Non ho potuto lavarmi.</i> · <i>Si è voluto riposare = Ha voluto riposarsi.</i></p>
+{_h("2. COMINCIARE, INIZIARE, FINIRE")}
+{_tbl(["ausiliare", "quando", "esempi"], cf, "8.6pt", ["22mm", "56mm", None])}
+<div class="msg" style="max-width:none;padding:1.5mm 3mm;font-size:8.6pt;margin-top:1mm"><b>La prova:</b> <i>Che cosa?</i> Se c'è una risposta (<i>ho finito la torta</i>) → <b>avere</b>. Se è la cosa stessa che finisce (<i>la torta è finita</i>: non ce n'è più) → <b>essere</b>.</div>
+{_dont([("Ho dovuto mi vestire.", "Ho dovuto vestir<b>mi</b>."), ("Mi ho dovuto vestire.", "Mi <b>sono</b> dovuto vestire."),
+        ("Ci siamo dovuto alzare.", "Ci siamo dovut<b>i</b> alzare."), ("Il film ha finito.", "Il film <b>è</b> finito.")])}""",
+    20, """<p>In portoghese <i>tive que me levantar</i> usa sempre <i>ter</i>: far ripetere le due forme in coppia (<i>mi sono dovuto / ho dovuto -mi</i>) finché diventano automatiche.</p>""")
