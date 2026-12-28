@@ -2824,3 +2824,25 @@ def programmi_futuro(b):
 <p class="small" style="margin:.6mm 0">Le parole del tempo: <i>stasera · domani · dopodomani · sabato prossimo · tra due giorni · l'anno prossimo</i>.</p>
 {_dont([("Vado a comprare un'auto l'anno prossimo.", "<b>Comprerò</b> un'auto."), ("Sto a uscire.", "Sto <b>per</b> uscire."), ("Mangiarò.", "<b>Mangerò</b>."), ("In due giorni parto.", "<b>Tra</b> due giorni parto.")])}""",
     20, """<p>Ripasso delle unità 07 e 15. In portoghese <i>vou fazer</i> è la forma più usata: è la fonte principale dell'errore <i>vado a fare</i>.</p>""")
+
+
+def durata_da_fa(b):
+    """A2 Ponte 45: da quanto tempo, da quando, da, fa."""
+    uso = [("<b>da</b> + periodo / data", "un'azione cominciata prima e che <b>continua</b>", "<i>Abito qui <b>da</b> due anni. · Studio <b>da</b> ottobre.</i>"),
+           ("<b>da quando</b> + frase", "il momento in cui è cominciata", "<i>Lavoro lì <b>da quando</b> ho finito l'università.</i>"),
+           ("periodo + <b>fa</b>", "un fatto <b>concluso</b> nel passato", "<i>Sono arrivata due anni <b>fa</b>.</i>")]
+    dom = [("<b>Da quanto tempo</b> studi?", "Da sei mesi."), ("<b>Da quando</b> studi?", "Da giugno. · Da quando sono in Italia."),
+           ("<b>Quanto tempo fa</b> sei arrivato? · <b>Quando</b> sei arrivato?", "Un mese fa.")]
+    prep = [("<b>da</b>", "da lunedì · da maggio · da ieri · da un'ora · da tanto tempo"),
+            ("<b>dal / dalla / dall'</b>", "dal 2025 · dal 2 gennaio · dalla settimana scorsa · dall'anno scorso")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: da, da quando, fa", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>Per parlare del tempo si guarda se l'azione <b>continua ancora</b> (presente + <i>da</i>) o è <b>finita</b> (passato prossimo + <i>fa</i>).</div>
+{_h("1. QUALE ESPRESSIONE?")}
+{_tbl(["forma", "che cosa indica", "esempi"], uso, "8.6pt", ["40mm", "50mm", None])}
+{_h("2. LE DOMANDE E LE RISPOSTE")}
+{_tbl(["domanda", "risposta"], dom, "8.6pt", ["92mm", None])}
+{_h("3. DA O DAL?")}
+{_tbl(["", "esempi"], prep, "8.6pt", ["34mm", None])}
+<p class="small" style="margin:.8mm 0">Con la negazione: <i>Non gioco <b>da</b> tre anni.</i> (= l'ultima volta è stata tre anni <b>fa</b>: <i>Ho smesso tre anni fa.</i>)<br>Il saluto <i><b>Da quanto tempo!</b></i> si usa quando si rivede qualcuno dopo molto.</p>
+{_dont([("Studio italiano fa un anno.", "Studio italiano <b>da</b> un anno."), ("Ho abitato qui da due anni. (e abito ancora)", "<b>Abito</b> qui da due anni."), ("Sono arrivato da un mese fa.", "Sono arrivato un mese <b>fa</b>."), ("Desde che sono qui…", "<b>Da quando</b> sono qui…")])}""",
+    20, """<p>In portoghese <i>há</i> e <i>faz</i> servono per tutti e due i casi: in italiano <b>da</b> (continua) e <b>fa</b> (finito) non si scambiano.</p>""")

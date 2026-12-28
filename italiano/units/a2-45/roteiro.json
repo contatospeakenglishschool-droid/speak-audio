@@ -1,0 +1,33 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Elisa": "it-IT-Chirp3-HD-Vindemiatrix",
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {
+  "45.2": 2500,
+  "45.3": 4000
+ },
+ "units": {
+  "it-a2-unita-45": {
+   "45.1 Dialoghi": "Narrator: Prima parte. Sabato 2 gennaio, a una festa a casa di Marco.\nMarco: Júlia, ti presento Elisa. Siamo amici da quando eravamo bambini.\nElisa: Piacere, Júlia! Marco mi parla sempre di te. Da quanto tempo lavorate insieme?\nJúlia: Da due anni. Sono arrivata in Italia due anni fa.\nElisa: Complimenti, parli benissimo! Da quanto tempo studi l'italiano?\nJúlia: Da più di due anni. Ho cominciato in Brasile, qualche mese prima di partire.\nMarco: All'inizio non parlava molto. Adesso parla più di me!\nJúlia: Non è vero! E tu, Elisa, che cosa fai?\nElisa: Faccio la fisioterapista da sei anni. Lavoro in una clinica vicino allo stadio da quando ho finito l'università.\nNarrator: Seconda parte. Più tardi, in cucina.\nElisa: Tu sei il fratello di Júlia, vero? Da quando sei a Bologna?\nBruno: Da più di un anno. Studio Storia all'università.\nElisa: E hai già la ragazza, immagino.\nBruno: Sì, sto con Chiara da un anno. Ci siamo conosciuti a una festa come questa.\nElisa: Che bello! E fai sport?\nBruno: Gioco a calcetto il martedì, da qualche mese. E tu?\nElisa: Io giocavo a pallavolo, ma ho smesso tre anni fa. Non gioco da troppo tempo!\nBruno: Allora vieni a giocare con noi.\nElisa: Volentieri! Júlia, mi dai il tuo numero?\nJúlia: Certo! Così ci vediamo presto.",
+   "45.2 Ripeti": "Narrator: Da quanto tempo?\nNarrator: Da un anno.\nNarrator: Da quando?\nNarrator: Da quando sono qui.\nNarrator: Quanto tempo fa?\nNarrator: Poco tempo fa.",
+   "45.3 Quale espressione": "Narrator: Numero uno. Studio l'italiano da un anno.\nNarrator: Numero due. Sono arrivato due mesi fa.\nNarrator: Numero tre. Abito qui da quando mi sono sposato.\nNarrator: Numero quattro. Aspetto l'autobus da venti minuti.\nNarrator: Numero cinque. Ho chiamato Elisa un'ora fa.\nNarrator: Numero sei. Lavoro da casa da quando ho cambiato lavoro."
+  }
+ },
+ "images": {
+  "it-a2-unita-45": {
+   "A": "wall clock",
+   "B": "appetizers party food",
+   "C": "volleyball ball",
+   "D": "sofa living room",
+   "E": "handshake",
+   "F": "panettone",
+   "G": "physiotherapist massage",
+   "H": "drinking glasses party"
+  }
+ }
+}
