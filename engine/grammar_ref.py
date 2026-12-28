@@ -3451,3 +3451,25 @@ def get_particles(b):
     ["three parts", "object at the end", "<i>She <b>got away with it</b>.</i>"]], "7.8pt")}
 {_dont([("I couldn't get over of it.", "I couldn't <b>get over</b> it."), ("They couldn't get out it.", "They couldn't <b>get it out</b>."), ("I get on well my boss.", "I <b>get on well with</b> my boss.")])}""",
     28, """<p>Give a particle; the student gives a phrasal verb and a true sentence. Then drill with track 39.2.</p>""")
+
+
+def reduced_time_clauses(b):
+    """B2 Unit 41: reduced time clauses (once boiled, after mixing, having drained)."""
+    b.page(f"""{b.sec("+", "Grammar reference: shorter time clauses", "")}
+<div class="box" style="margin-top:0"><h4>SAY IT WITH FEWER WORDS</h4>After words like <i>once, when, after, before, while</i>, we can leave out the subject and the verb <i>be</i> or change the verb.<br>
+<span class="small"><i>Once the potatoes are peeled, slice them. → <b>Once peeled</b>, slice the potatoes.</i></span></div>
+{_h("1. PAST PARTICIPLE: SOMETHING IS DONE TO IT")}
+{_tbl(["form", "meaning", "example"], [
+    ["<b>once</b> + past participle", "as soon as it is ...", "<i><b>Once boiled</b>, the eggs can be peeled.</i>"],
+    ["<b>when</b> + past participle / adjective", "when it is ...", "<i><b>When cooked</b>, they break easily.</i>"],
+    ["<b>until</b> + past participle / adjective", "up to that point", "<i>Fry <b>until golden</b>.</i>"]], "7.8pt")}
+{_h("2. -ING: SOMEBODY DOES IT")}
+{_tbl(["form", "meaning", "example"], [
+    ["<b>before</b> + -ing", "first this, then that", "<i><b>Before adding</b> them, test the oil.</i>"],
+    ["<b>after</b> + -ing", "when you have finished", "<i><b>After slicing</b> them, dry them.</i>"],
+    ["<b>while</b> + -ing", "at the same time", "<i><b>While cooking</b>, shake the pan.</i>"],
+    ["<b>having</b> + past participle", "after finishing (more formal)", "<i><b>Having drained</b> them, add the egg.</i>"]], "7.8pt")}
+{_h("3. THE SAME SUBJECT")}
+<p style="margin:.5mm 0;font-size:8.2pt">The hidden subject must be the subject of the main clause. In instructions it is usually <i>you</i> or the food you are talking about.</p>
+{_dont([("Once peel, slice them.", "Once <b>peeled</b>, slice them."), ("After to mix, add salt.", "<b>After mixing</b>, add salt."), ("While frying, the phone rang.", "<b>While I was frying</b>, the phone rang.")])}""",
+    28, """<p>Say a full sentence (<i>After you wash them, cut them</i>); the student shortens it. Then drill with track 41.2.</p>""")

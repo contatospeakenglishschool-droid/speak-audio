@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-41": {
+   "41.1 Spanish omelet night": "Narrator: May. The second car-free Sunday is in two days. Mrs. Lima is teaching Danny to make a Spanish omelet, and Bruno is watching.\nMrs. Lima: Right. Spanish omelet. Four potatoes, one onion, six eggs, olive oil and salt. That's all.\nDanny: That's all? I can do this. Can I record it for the podcast?\nMrs. Lima: Record whatever you like, but wash those potatoes first. Once washed, they need peeling.\nDanny: Peeling. Okay. Do I cut them into big pieces?\nMrs. Lima: Thin slices. After slicing them, dry them with a cloth. If they're wet, the oil jumps.\nBruno: Listen carefully. Last time he made pasta without water.\nDanny: There was water. There just wasn't enough.\nMrs. Lima: Heat the oil in a deep pan. Before adding the potatoes, test it with one slice. If you see small bubbles, it's ready.\nDanny: I see big bubbles. Very big.\nMrs. Lima: Turn it down! Potatoes like to cook slowly. After ten minutes, add the chopped onion.\nDanny: How do I know when they're done?\nMrs. Lima: When cooked, they break easily with a fork. Then drain them. Keep the oil. You can use it again.\nDanny: And the eggs?\nMrs. Lima: Beat them in a large bowl with some salt. Having drained the potatoes, put them in the bowl and let them rest for five minutes.\nBruno: Why wait?\nMrs. Lima: Because they soak up the egg. That's the secret.\nDanny: Now the pan again. And then I flip it?\nMrs. Lima: While cooking the first side, shake the pan gently. When the edges are firm, put a plate on top and turn it over. Fast.\nDanny: Fast. Okay. One, two, three!\nBruno: It's on the floor.\nDanny: Half of it is on the floor. Only half!\nMrs. Lima: Nobody gets it right the first time. Go and buy six more eggs.",
+   "41.2 Repeat: time clauses": "Narrator: Once washed, they need peeling.\nNarrator: After slicing them, dry them.\nNarrator: Before adding them, test the oil.\nNarrator: When cooked, they break easily.\nNarrator: Having drained them, add the egg.\nNarrator: While cooking, shake the pan."
+  }
+ },
+ "images": {
+  "b2-unit-41": {
+   "A": "eggs potatoes onion on kitchen table",
+   "B": "peeling potatoes hands knife",
+   "C": "spanish omelette tortilla",
+   "D": "friends cooking together kitchen",
+   "E": "food delivery boxes on table"
+  }
+ }
+}
