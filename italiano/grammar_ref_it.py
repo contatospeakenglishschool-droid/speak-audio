@@ -2800,3 +2800,27 @@ def preposizioni_auguri(b):
 {_tbl(["occasione", "che cosa dire"], aug, "8.6pt", ["32mm", None])}
 {_dont([("Vado in il parco.", "Vado <b>al</b> / <b>nel</b> parco."), ("La festa di il nonno.", "La festa <b>del</b> nonno."), ("Vado al medico.", "Vado <b>dal</b> medico.")])}""",
     20, """<p>Il portoghese ha già le contrazioni (<i>do, no, ao</i>): usare il confronto, ma insistere su <i>dal</i> (= <i>no médico</i>) e <i>sul</i>.</p>""")
+
+
+def programmi_futuro(b):
+    """A2 Ponte 44: presente per il futuro, futuro semplice, stare per (sintesi)."""
+    tre = [("<b>presente</b>", "un programma deciso, con un orario o un giorno", "<i>Sabato <b>parto</b> alle nove. · Stasera <b>ceniamo</b> fuori.</i>"),
+           ("<b>futuro</b>", "previsioni, progetti, promesse, supposizioni", "<i><b>Farà</b> freddo. · <b>Studierò</b> di più. · <b>Saranno</b> le dieci.</i>"),
+           ("<b>stare per</b> + infinito", "tra pochissimo, subito", "<i>Il film <b>sta per</b> cominciare. · <b>Sto per</b> uscire.</i>")]
+    reg = [("parl<b>are</b>", "parlerò, parlerai, parlerà, parleremo, parlerete, parleranno"), ("prend<b>ere</b>", "prenderò, prenderai, prenderà…"),
+           ("part<b>ire</b>", "partirò, partirai, partirà…")]
+    irr = [("essere → <b>sarò</b>", "avere → <b>avrò</b>", "fare → <b>farò</b>", "andare → <b>andrò</b>"),
+           ("venire → <b>verrò</b>", "vedere → <b>vedrò</b>", "volere → <b>vorrò</b>", "dovere → <b>dovrò</b>"),
+           ("potere → <b>potrò</b>", "stare → <b>starò</b>", "dare → <b>darò</b>", "sapere → <b>saprò</b>")]
+    b.page(f"""{b.sec("+", "Riferimento grammaticale: tre modi per parlare del futuro", "")}
+<div class="box" style="margin-top:0"><h4>CHE COS'È?</h4>In italiano il futuro non si dice solo con il futuro. Si sceglie secondo <b>quanto è deciso</b> e <b>quanto è vicino</b>.</div>
+{_h("1. QUALE FORMA?")}
+{_tbl(["forma", "quando", "esempi"], tre, "8.6pt", ["34mm", "52mm", None])}
+{_h("2. IL FUTURO REGOLARE")}
+{_tbl(["infinito", "forme"], reg, "8.6pt", ["28mm", None])}
+<p class="small" style="margin:.6mm 0">I verbi in <i>-are</i> cambiano la <i>a</i> in <i>e</i>. <i>-care, -gare</i>: <i>giocherò, pagherò</i>. <i>-ciare, -giare</i>: <i>comincerò, mangerò</i>.</p>
+{_h("3. I VERBI IRREGOLARI")}
+{_tbl(["", "", "", ""], irr, "8.6pt", [None] * 4)}
+<p class="small" style="margin:.6mm 0">Le parole del tempo: <i>stasera · domani · dopodomani · sabato prossimo · tra due giorni · l'anno prossimo</i>.</p>
+{_dont([("Vado a comprare un'auto l'anno prossimo.", "<b>Comprerò</b> un'auto."), ("Sto a uscire.", "Sto <b>per</b> uscire."), ("Mangiarò.", "<b>Mangerò</b>."), ("In due giorni parto.", "<b>Tra</b> due giorni parto.")])}""",
+    20, """<p>Ripasso delle unità 07 e 15. In portoghese <i>vou fazer</i> è la forma più usata: è la fonte principale dell'errore <i>vado a fare</i>.</p>""")

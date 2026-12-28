@@ -1,0 +1,35 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Narrator": "it-IT-Chirp3-HD-Kore",
+  "Franco": "it-IT-Chirp3-HD-Charon",
+  "Giulia": "it-IT-Chirp3-HD-Leda",
+  "Davide": "it-IT-Chirp3-HD-Puck"
+ },
+ "pauses": {
+  "44.2": 2500,
+  "44.3": 4000
+ },
+ "units": {
+  "it-a2-unita-44": {
+   "44.1 Dialoghi": "Narrator: Prima parte. Giovedì 31 dicembre, la mattina, al bar di Giulia.\nGiulia: Allora, ragazzi, che programmi avete per stasera?\nJúlia: Noi veniamo al cenone qui da te. Alle nove, va bene?\nGiulia: Perfetto. Preparo le lenticchie e il cotechino: portano fortuna!\nDavide: Io arrivo più tardi. Prima vado a correre: sarà l'ultima corsa dell'anno.\nBruno: E a mezzanotte che cosa fate?\nDavide: Andiamo in Piazza Maggiore a vedere il Vecchione. Lo bruciano a mezzanotte.\nJúlia: Il Vecchione? Che cos'è?\nGiulia: È un grande pupazzo. Rappresenta l'anno vecchio. Vedrai, ti piacerà!\nJúlia: Allora vengo anch'io! Ma farà freddo?\nDavide: Farà freddissimo. Mettiti i guanti.\nNarrator: Seconda parte. La sera, le undici e mezza, sulle scale.\nSignora Rossi: Ragazzi, state per uscire?\nJúlia: Sì, stiamo per andare in piazza. Lei non viene?\nSignora Rossi: No, resto a casa con Briciola. Ha paura dei botti.\nFranco: Io invece vengo. E ho messo la cravatta nuova!\nBruno: Stai benissimo, Franco. Dai, sbrighiamoci: sta per cominciare!\nFranco: E l'anno prossimo che cosa farete?\nJúlia: Lavorerò a un nuovo progetto. E in primavera arriveranno i miei genitori!\nBruno: E io farò da guida a tutti.\nSignora Rossi: Allora buon anno, ragazzi. Divertitevi!",
+   "44.2 Ripeti": "Narrator: Sarò pronto.\nNarrator: Farà freddo.\nNarrator: Verrò anch'io.\nNarrator: Faremo festa.\nNarrator: Sta per cominciare!\nNarrator: Buon anno!",
+   "44.3 Quale forma": "Narrator: Numero uno. Stasera ceniamo da Giulia.\nNarrator: Numero due. Domani farà bel tempo.\nNarrator: Numero tre. Stiamo per uscire.\nNarrator: Numero quattro. Verrò con voi in piazza.\nNarrator: Numero cinque. Domani dormo fino a mezzogiorno.\nNarrator: Numero sei. Sta per nevicare."
+  }
+ },
+ "images": {
+  "it-a2-unita-44": {
+   "A": "lentils bowl",
+   "B": "calendar page december",
+   "C": "fireworks night city",
+   "D": "winter coat",
+   "E": "confetti party",
+   "F": "italian town square evening",
+   "G": "agenda planner pen",
+   "H": "festive dinner table"
+  }
+ }
+}
