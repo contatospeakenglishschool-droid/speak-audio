@@ -1,0 +1,24 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-38": {
+   "38.1 Just in case": "Narrator: April. The first car-free Sunday of the trial is next weekend. Mrs. Lima, Fernanda and Bruno are painting signs in the hostel kitchen.\nMrs. Lima: It's going to be a wonderful day. There's every chance the whole street will come out.\nFernanda: Sorry, but I doubt it. The forecast says rain. Chances are we'll be standing there alone.\nBruno: It's April. It may well stay dry. And if it rains, it rains.\nFernanda: You're only optimistic because you're bound to be running somewhere else.\nBruno: I'll be there. I'm running in the morning, so I'm highly unlikely to miss lunch.\nMrs. Lima: And the children? There's bound to be a soccer game.\nFernanda: There's bound to be a broken window, you mean.\nMrs. Lima: The baker's on our side now. He's likely to bring bread.\nFernanda: And Mr. Nogueira? Odds are he'll count the people and write a report.\nMrs. Lima: Let him count. He might even enjoy it.\nFernanda: There's no way Mr. Nogueira will enjoy it.\nBruno: Where's Danny? He was supposed to bring the paint.\nMrs. Lima: He's recording. He thinks he may get a hundred listeners this month.\nFernanda: A hundred? The chances of that are slim.\nBruno: See, this is why nobody lets you write the invitations.\nFernanda: Somebody has to be realistic. If I expect rain and it's sunny, I get a nice surprise.\nMrs. Lima: And if I expect sun and it rains, I still had a good week. I'd rather have the good week.\nFernanda: All right. I'll bring the umbrellas. Just in case.",
+   "38.2 Repeat: probability": "Narrator: There's every chance it'll be fine.\nNarrator: Chances are we'll be alone.\nNarrator: It may well stay dry.\nNarrator: He's highly unlikely to miss lunch.\nNarrator: There's bound to be a problem.\nNarrator: The chances of that are slim."
+  }
+ },
+ "images": {
+  "b2-unit-38": {
+   "A": "glass of water half full",
+   "B": "painting protest sign with brush",
+   "C": "umbrellas rain street",
+   "D": "street closed to cars people walking bicycles",
+   "E": "empty street rainy day"
+  }
+ }
+}

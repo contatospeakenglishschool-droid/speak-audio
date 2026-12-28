@@ -3401,3 +3401,29 @@ def dependent_prep_ing(b):
     ["negative", "preposition + <b>not</b> + -ing", "<i>She apologized <b>for not preparing</b> them.</i>"]], "7.8pt")}
 {_dont([("I look forward to hear from you.", "I look forward to <b>hearing</b> from you."), ("He insisted to pay.", "He insisted <b>on paying</b>."), ("She succeeded to pass.", "She succeeded <b>in passing</b>.")])}""",
     28, """<p>Say a verb; the student gives the preposition and a sentence about their life. Then drill with track 37.2.</p>""")
+
+
+def probability_expressions(b):
+    """B2 Unit 38: probability expressions (chances are, there's bound to be, may well)."""
+    b.page(f"""{b.sec("+", "Grammar reference: how likely is it?", "")}
+<div class="box" style="margin-top:0"><h4>FROM SURE TO IMPOSSIBLE</h4>English often shows <b>how sure</b> we are instead of just saying <i>will</i> or <i>maybe</i>.<br>
+<span class="small"><i>It will rain. → It's <b>bound to</b> rain. · It <b>may well</b> rain. · It's <b>unlikely to</b> rain.</i></span></div>
+{_h("1. ALMOST CERTAIN")}
+{_tbl(["form", "pattern", "example"], [
+    ["<b>be bound to</b>", "+ verb", "<i>You're <b>bound to</b> be running.</i>"],
+    ["<b>there's bound to be</b>", "+ noun", "<i><b>There's bound to be</b> a soccer game.</i>"]], "7.8pt")}
+{_h("2. PROBABLE OR POSSIBLE")}
+{_tbl(["form", "pattern", "example"], [
+    ["<b>chances are / odds are</b>", "+ (that) clause", "<i><b>Chances are</b> we'll be alone.</i>"],
+    ["<b>there's every chance</b>", "+ (that) clause", "<i><b>There's every chance</b> people will come.</i>"],
+    ["<b>be likely to</b>", "+ verb", "<i>He's <b>likely to</b> bring bread.</i>"],
+    ["<b>may well / might well</b>", "+ verb (quite probable)", "<i>It <b>may well</b> stay dry.</i>"],
+    ["<b>may / might even</b>", "+ verb (surprising but possible)", "<i>He <b>might even</b> enjoy it.</i>"]], "7.8pt")}
+{_h("3. IMPROBABLE OR IMPOSSIBLE")}
+{_tbl(["form", "pattern", "example"], [
+    ["<b>be (highly) unlikely to</b>", "+ verb", "<i>I'm <b>highly unlikely to</b> miss lunch.</i>"],
+    ["<b>the chances of ... are slim</b>", "noun / -ing", "<i><b>The chances of</b> that <b>are slim</b>.</i>"],
+    ["<b>I doubt (if / whether / it)</b>", "+ clause", "<i><b>I doubt</b> he'll come.</i>"],
+    ["<b>there's no way</b>", "+ clause (informal)", "<i><b>There's no way</b> he'll enjoy it.</i>"]], "7.8pt")}
+{_dont([("It's probable that he comes.", "He's <b>likely to</b> come."), ("It may well to rain.", "It <b>may well rain</b>."), ("I doubt that he won't come.", "I <b>doubt he'll</b> come.")])}""",
+    28, """<p>Ask about tomorrow, next month and ten years from now. The student answers with a different expression each time. Then drill with track 38.2.</p>""")
