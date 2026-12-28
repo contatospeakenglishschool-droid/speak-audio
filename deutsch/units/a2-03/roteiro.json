@@ -1,0 +1,31 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "03.2": 2500,
+  "03.3": 3000
+ },
+ "units": {
+  "de-a2-einheit-03": {
+   "03.1 Gespräch": "Narrator: Rafaels Mutter kommt bald. Rafael und Lena planen ein Wochenende in der Natur.\nRafael: Meine Mutter liebt die Natur. Was können wir machen?\nLena: Wir können ans Meer fahren. An der Ostsee gibt es schöne Strände.\nRafael: Meine Mutter ist keine Schwimmerin. Und im Wasser ist es kalt!\nLena: Dann in die Berge. Im Harz kann man eine Wanderung machen.\nRafael: Eine Wanderung ist gut. Sie ist eine gute Wanderin.\nLena: Dort gibt es Wälder, Flüsse und Seen. Und eine Führung im Nationalpark.\nRafael: Wie lange dauert die Führung?\nLena: Zwei Stunden. Die Besucher gehen langsam, keine Angst.\nRafael: Super. Und die Übernachtung? Ist sie teuer?\nLena: Nein, es gibt kleine Pensionen. Die Buchung mache ich online.\nRafael: Danke! Dann ist die Erholung perfekt.",
+   "03.2 Wörter": "Narrator: der Berg.\nNarrator: der Fluss.\nNarrator: die Insel.\nNarrator: das Meer.\nNarrator: der See.\nNarrator: der Strand.\nNarrator: der Wald.\nNarrator: die Wiese.",
+   "03.3 Aussprache": "Narrator: die Wohnung.\nNarrator: die Wanderung.\nNarrator: die Führung.\nNarrator: die Übernachtung.\nNarrator: der Wanderer.\nNarrator: die Wanderin.\nNarrator: der Besucher.\nNarrator: Die Führung dauert lange."
+  }
+ },
+ "images": {
+  "de-a2-einheit-03": {
+   "A": "lake landscape",
+   "B": "forest path trees",
+   "C": "river valley",
+   "D": "meadow flowers",
+   "E": "small island sea aerial",
+   "F": "mountain peak",
+   "G": "sandy beach",
+   "H": "ocean waves horizon"
+  }
+ }
+}

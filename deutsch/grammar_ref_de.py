@@ -59,3 +59,23 @@ def wechselpraepositionen(b):
 {_h("3. Mehr Präpositionen")}{mehr}
 {_dont([("Das Sofa ist an die Wand.", "Das Sofa ist an der Wand."), ("Stell die Lampe neben dem Sofa.", "Stell die Lampe neben das Sofa."), ("auf der Sofa", "auf dem Sofa")])}""",
     14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>in, an, auf, unter, vor, neben</b>.</p>""")
+
+
+def nomen_er_ung(b):
+    """A2 Brücke 03: Wortbildung -er / -erin und -ung."""
+    er = _tbl(["Verb", "Person (der)", "Person (die)", "Plural"],
+              [["wandern", "der Wander<b>er</b>", "die Wander<b>erin</b>", "die Wanderer"], ["surfen", "der Surf<b>er</b>", "die Surf<b>erin</b>", "die Surfer"],
+               ["fahren", "der Fahr<b>er</b>", "die Fahr<b>erin</b>", "die Fahrer"], ["besuchen", "der Besuch<b>er</b>", "die Besuch<b>erin</b>", "die Besucher"],
+               ["verkaufen", "der Verkäuf<b>er</b>", "die Verkäuf<b>erin</b>", "die Verkäufer"]], "8.4pt")
+    ung = _tbl(["Verb", "Nomen (die)", "Plural", "Beispiel"],
+               [["wandern", "die Wander<b>ung</b>", "die Wanderungen", "Wir machen eine Wanderung."], ["führen", "die Führ<b>ung</b>", "die Führungen", "Die Führung dauert eine Stunde."],
+                ["übernachten", "die Übernacht<b>ung</b>", "die Übernachtungen", "Eine Übernachtung kostet 40 Euro."], ["buchen", "die Buch<b>ung</b>", "die Buchungen", "Ich habe die Buchung."],
+                ["erholen", "die Erhol<b>ung</b>", "–", "Ich brauche Erholung."], ["wohnen", "die Wohn<b>ung</b>", "die Wohnungen", "Die Wohnung ist neu."]], "8.4pt")
+    b.page(f"""{b.sec("+", "Grammatik-Überblick: -er und -ung", "")}
+<div class="box" style="margin-top:0"><h4>WOZU?</h4>Aus einem Verb wird ein Nomen. So verstehst du viele neue Wörter.</div>
+{_h("1. -er / -erin: eine Person")}{er}
+<p class="small" style="margin:.8mm 0">Manchmal mit <b>Umlaut</b>: verkaufen → Verkäufer. <b>-erin</b> im Plural: die Wander<b>erinnen</b>.</p>
+{_h("2. -ung: eine Aktion oder Sache")}{ung}
+<p class="small" style="margin:.8mm 0">Nomen mit <b>-ung</b> sind <b>immer die</b>. Plural immer <b>-ungen</b>.</p>
+{_dont([("der Wanderung", "die Wanderung"), ("die Wanderungs", "die Wanderungen"), ("eine Surfer (Frau)", "eine Surferin"), ("Ich mache ein Wandern.", "Ich mache eine Wanderung.")])}""",
+    14, """<p>Nur zum Nachschlagen. Aktiv üben: die Wörter aus dem Gespräch.</p>""")
