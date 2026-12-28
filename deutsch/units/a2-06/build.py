@@ -23,8 +23,8 @@ def _stall(x, y, c, items):
 
 ROOM = ('<svg viewBox="0 0 680 190" style="width:100%;display:block;margin:0 auto"><rect width="680" height="190" fill="#eeebe4"/>'
         '<g font-family="Inter" font-size="14" fill="#111">'
-        + _stall(18, 14, "#176074", [("der Schal, rot", 9), ("die Mütze, grau", 7), ("die Handschuhe, blau", 10)])
-        + _stall(240, 14, "#bc8a5f", [("die Tasse, weiß", 5), ("das Buch über Hamburg", 8), ("die Teedose, grün", 6)])
+        + _stall(18, 14, "#176074", [("der Schal, rot", 9), ("die Mütze, grau", 7), ("die Handschuhe", 10)])
+        + _stall(240, 14, "#bc8a5f", [("die Tasse, weiß", 5), ("das Stadtbuch", 8), ("die Teedose, grün", 6)])
         + _stall(462, 14, "#8a3b3b", [("die Kette, rot", 12), ("der Ring, klein", 6), ("die Uhr, schwarz", 25)])
         + '<text x="340" y="176" text-anchor="middle" font-weight="700" fill="#0f4a5a">FLOHMARKT · Du hast 30 €.</text></g></svg>')
 
