@@ -37,3 +37,25 @@ def possessiv_und_vergangenheit(b):
 <p class="small" style="margin:.8mm 0">Das Partizip steht am <b>Ende</b>: Sie <b>hat</b> dreißig Jahre in einer Schule <b>gearbeitet</b>.</p>
 {_dont([("euere Mutter", "eure Mutter"), ("Unser Mutter", "Unsere Mutter"), ("Ich habe nach Hamburg gezogen", "Ich bin nach Hamburg gezogen"), ("Er hat gewesen Koch", "Er war Koch")])}""",
     14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>unser, euer</b>.</p>""")
+
+
+def wechselpraepositionen(b):
+    """A2 Brücke 02: Wechselpräpositionen (Wo? Dativ · Wohin? Akkusativ)."""
+    art = _tbl(["", "der Tisch", "das Sofa", "die Wand", "die Stühle (Pl.)"],
+               [["<b>Wo?</b> Dativ", "auf <b>dem</b> Tisch", "auf <b>dem</b> Sofa", "an <b>der</b> Wand", "auf <b>den</b> Stühlen"],
+                ["<b>Wohin?</b> Akkusativ", "auf <b>den</b> Tisch", "auf <b>das</b> Sofa", "an <b>die</b> Wand", "auf <b>die</b> Stühle"]], "8.4pt")
+    prep = _tbl(["Präposition", "Wo? (ist / steht)", "Wohin? (kommt / stell)"],
+                [["<b>in</b> (dentro)", "im Zimmer", "ins Zimmer"], ["<b>an</b> (junto, na parede)", "am Fenster", "ans Fenster"],
+                 ["<b>auf</b> (em cima)", "auf dem Regal", "auf das Regal"], ["<b>unter</b> (embaixo)", "unter dem Tisch", "unter den Tisch"],
+                 ["<b>vor</b> (na frente)", "vor dem Sofa", "vor das Sofa"], ["<b>neben</b> (ao lado)", "neben der Tür", "neben die Tür"]], "8.4pt")
+    prep = prep.replace(" (dentro)", "").replace(" (junto, na parede)", "").replace(" (em cima)", "").replace(" (embaixo)", "").replace(" (na frente)", "").replace(" (ao lado)", "")
+    mehr = _tbl(["Auch wichtig (nur verstehen)", "Beispiel"],
+                [["<b>hinter</b>", "Die Kiste ist hinter dem Sofa."], ["<b>über</b>", "Die Lampe hängt über dem Tisch."], ["<b>zwischen</b>", "Das Regal steht zwischen dem Bett und der Tür."]], "8.4pt")
+    b.page(f"""{b.sec("+", "Grammatik-Überblick: Wo? Wohin?", "")}
+<div class="box" style="margin-top:0"><h4>WOZU?</h4>Du sagst, <b>wo</b> etwas ist (kein Weg) oder <b>wohin</b> etwas kommt (mit Weg). Die Präposition ist gleich, der <b>Fall</b> ist anders.</div>
+{_h("1. Die Artikel")}{art}
+<p class="small" style="margin:.8mm 0">in + dem = <b>im</b> · an + dem = <b>am</b> · in + das = <b>ins</b> · an + das = <b>ans</b>. Unbestimmt: in ein<b>em</b> Zimmer (Wo?) · in ein <b>Zimmer</b> (Wohin?).</p>
+{_h("2. Die Präpositionen")}{prep}
+{_h("3. Mehr Präpositionen")}{mehr}
+{_dont([("Das Sofa ist an die Wand.", "Das Sofa ist an der Wand."), ("Stell die Lampe neben dem Sofa.", "Stell die Lampe neben das Sofa."), ("in dem Zimmer (gesprochen)", "im Zimmer"), ("auf der Sofa", "auf dem Sofa")])}""",
+    14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>in, an, auf, unter, vor, neben</b>.</p>""")
