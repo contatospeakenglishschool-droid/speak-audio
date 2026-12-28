@@ -1,0 +1,33 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Thomas": "fr-FR-Chirp3-HD-Charon",
+  "Sophie": "fr-FR-Chirp3-HD-Erinome",
+  "Julien": "fr-FR-Chirp3-HD-Orus",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "02.2": 2500,
+  "02.3": 3000
+ },
+ "units": {
+  "fr-a2-unite-02": {
+   "02.1 Dialogue": "Narratrice: Dialogue un. Au musée.\nSophie: Camila ? Ça fait longtemps !\nCamila: Sophie ! Oui ! On a joué au tennis ensemble il y a un an.\nSophie: Qu'est-ce que tu fais ici ?\nCamila: Je travaille pour le musée depuis deux semaines. Je prépare une affiche. Et toi ?\nSophie: Moi, j'ai été au Canada pendant six mois.\nCamila: Au Canada ! Tu es rentrée quand ?\nSophie: Je suis rentrée il y a trois semaines.\nNarratrice: Dialogue deux. Au bureau.\nThomas: Tu travailles sur cette affiche depuis quand ?\nCamila: Depuis lundi. Hier, j'ai dessiné pendant cinq heures !\nThomas: Et tu as une idée ?\nCamila: Oui. Ça fait trois jours que je travaille avec la couleur bleue.\nNarratrice: Dialogue trois. Au téléphone.\nJulien: Allô, Camila ? Ça fait un moment !\nCamila: Julien ! Comment va Emma ?\nJulien: Très bien. Ça fait un mois qu'elle marche !\nCamila: Déjà ! Et toi, tu travailles toujours à la gare ?\nJulien: Oui, je travaille à la S N C F depuis dix ans. Et toi, tu habites à Lyon depuis combien de temps ?\nCamila: Depuis presque deux ans.\nJulien: Deux ans ! Le temps passe vite.",
+   "02.2 Les mots": "Narratrice: depuis\nNarratrice: pendant\nNarratrice: il y a\nNarratrice: ça fait\nNarratrice: longtemps\nNarratrice: un moment\nNarratrice: une semaine\nNarratrice: un an",
+   "02.3 Les phrases": "Narratrice: Ça fait longtemps !\nNarratrice: Depuis quand ?\nNarratrice: Depuis combien de temps ?\nNarratrice: Je travaille ici depuis deux semaines.\nNarratrice: Je suis rentrée il y a trois semaines.\nNarratrice: J'ai dessiné pendant cinq heures.\nNarratrice: Ça fait un mois qu'elle marche.\nNarratrice: Le temps passe vite."
+  }
+ },
+ "images": {
+  "fr-a2-unite-02": {
+   "A": "art museum gallery interior",
+   "B": "baby first steps walking",
+   "C": "hourglass sand",
+   "D": "poster advertising wall street",
+   "E": "tennis racket ball court",
+   "F": "wall calendar",
+   "G": "airplane sky flight",
+   "H": "wristwatch close up"
+  }
+ }
+}

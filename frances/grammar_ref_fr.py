@@ -23,3 +23,36 @@ def present_passe_compose(b):
 <tr><td><i>Je bois un café tous les matins.</i></td><td><i>J'ai bu un café avec Hugo hier.</i></td></tr></table>
 <div class="box sand" style="margin-top:2mm"><h4>NE DITES PAS</h4><s>J'ai allé à Marseille.</s> → Je <b>suis</b> allé(e). · <s>J'ai prendu le train.</s> → J'ai <b>pris</b>. · <s>Je n'ai vu pas Hugo.</s> → Je n'ai <b>pas</b> vu. · <s>J'ai une bonne été.</s> → J'ai <b>passé un bon été</b>.</div>""",
     21, """<p>Page à consulter quand l'élève hésite. Ne la lisez pas en entier : montrez la ligne nécessaire. <i>J'ai été en Bretagne</i> = <i>je suis allé en Bretagne</i> (à l'oral). <i>eu</i> se prononce [y], comme <i>u</i>.</p>""")
+
+
+_LIGNE = """<svg viewBox="0 0 520 74" width="100%" height="19mm" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+<line x1="20" y1="40" x2="500" y2="40" stroke="#77acb5" stroke-width="2"/><polygon points="500,40 490,35 490,45" fill="#77acb5"/>
+<line x1="440" y1="24" x2="440" y2="56" stroke="#176074" stroke-width="2"/><text x="404" y="70" font-size="11" fill="#176074" font-weight="700">maintenant</text>
+<circle cx="90" cy="40" r="6" fill="#176074"/><text x="40" y="70" font-size="11" fill="#7d858a">septembre 2025</text>
+<rect x="90" y="37" width="350" height="6" fill="#176074" opacity=".45"/><text x="190" y="18" font-size="11" fill="#176074" font-weight="700">depuis … / ça fait … que (ça continue)</text>
+<path d="M90 33 Q265 6 436 33" fill="none" stroke="#cbbca0" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="215" y="62" font-size="11" fill="#9a7b4f" font-weight="700">il y a un an</text></svg>"""
+
+
+def expressions_de_temps(b):
+    """A2 unite 02: depuis, il y a, pendant, ca fait ... que."""
+    h = 'style="color:#0f4a5a;margin:2mm 0 .7mm"'
+    t = 'style="table-layout:fixed;margin-top:0;font-size:8.8pt"'
+    b.page(f"""{b.sec("+", "Référence : depuis, il y a, pendant, ça fait … que", "")}
+<div class="box" style="margin-top:0"><h4>POURQUOI ?</h4>Pour dire <b>quand</b> une chose a commencé et <b>combien de temps</b> elle dure.{_LIGNE}</div>
+<h4 {h}>1. LES QUATRE EXPRESSIONS</h4>
+<table {t}><tr><th style="width:30mm">expression</th><th>sens</th><th style="width:30mm">temps du verbe</th><th>exemple</th></tr>
+<tr><td><b>depuis</b> + durée ou date</td><td>ça a commencé avant et ça continue</td><td><b>présent</b></td><td>Je travaille pour le musée <b>depuis</b> deux semaines.</td></tr>
+<tr><td><b>ça fait</b> + durée + <b>que</b></td><td>le même sens, très fréquent à l'oral</td><td><b>présent</b></td><td><b>Ça fait</b> dix ans <b>que</b> Julien travaille à la SNCF.</td></tr>
+<tr><td><b>il y a</b> + durée</td><td>un moment dans le passé</td><td><b>passé composé</b></td><td>Sophie est rentrée <b>il y a</b> trois semaines.</td></tr>
+<tr><td><b>pendant</b> + durée</td><td>une durée, avec un début et une fin</td><td>passé composé (ou présent : habitude)</td><td>Elle a été au Canada <b>pendant</b> six mois.</td></tr></table>
+<h4 {h}>2. LES QUESTIONS</h4>
+<table {t}><tr><th>question</th><th>réponse</th></tr>
+<tr><td><b>Depuis quand</b> tu habites ici ?</td><td>Depuis septembre. / Depuis 2025.</td></tr>
+<tr><td><b>Depuis combien de temps</b> tu habites ici ?</td><td>Depuis un an. / Ça fait un an.</td></tr>
+<tr><td><b>Pendant combien de temps</b> tu as étudié ?</td><td>Pendant quatre ans.</td></tr>
+<tr><td><b>Quand</b> est-ce que tu es arrivé(e) ?</td><td>Il y a un an.</td></tr></table>
+<h4 {h}>3. ATTENTION</h4>
+<p class="small" style="margin:.5mm 0"><i>il y a un café ici</i> (= il existe) et <i>il y a un an</i> (= un moment passé) : le contexte fait la différence.</p>
+<div class="box sand" style="margin-top:2mm"><h4>NE DITES PAS</h4><s>J'ai habité ici depuis un an.</s> → J'<b>habite</b> ici depuis un an. · <s>Il fait un an que…</s> → <b>Ça fait</b> un an que… · <s>Je suis arrivé depuis un an.</s> → Je suis arrivé <b>il y a</b> un an. · <s>Ça fait un an j'habite ici.</s> → Ça fait un an <b>que</b> j'habite ici.</div>""",
+    18, """<p>L'erreur brésilienne la plus fréquente : le passé avec <i>depuis</i>. Montrez la ligne : si la barre arrive à « maintenant », le verbe est au <b>présent</b>.</p>""")
