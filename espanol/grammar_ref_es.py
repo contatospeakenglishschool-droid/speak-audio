@@ -64,3 +64,23 @@ def desde_presente(b):
 {_dont([("Vivo aquí hace un año.", "Vivo aquí <b>desde hace</b> un año."), ("desde hace marzo", "<b>desde</b> marzo"),
         ("Hace un año que estoy aquí desde.", "<b>Hace</b> un año <b>que</b> estoy aquí.")])}""",
     16, """<p>Pregunta clave: ¿un <b>momento</b> (desde) o una <b>cantidad</b> de tiempo (desde hace)? El portugués <i>faz um ano que moro</i> corresponde a <i>hace un año que vivo</i>, siempre en presente.</p>""")
+
+def sentirse_estar(b):
+    """A2 Puente 02: estar y sentirse + adjetivo; concordancia; ser / estar."""
+    v = [("yo", "estoy", "me siento"), ("tú", "estás", "te sientes"), ("él, ella, usted", "está", "se siente"), ("nosotros/as", "estamos", "nos sentimos"), ("ustedes, ellos/as", "están", "se sienten")]
+    ag = [("-o / -a", "content<b>o</b>", "content<b>a</b>", "content<b>os</b>, content<b>as</b>"), ("-e", "trist<b>e</b>", "trist<b>e</b>", "trist<b>es</b>"), ("-z", "feli<b>z</b>", "feli<b>z</b>", "feli<b>ces</b>")]
+    se = [("<b>ser</b> = cómo es (carácter)", "<i>Lucía <b>es</b> alegre.</i>"), ("<b>estar</b> = cómo está (ahora)", "<i>Hoy Lucía <b>está</b> preocupada.</i>")]
+    p = [("¿Cómo estás? / ¿Cómo te sientes?", "Muy bien. / Más o menos. / Me siento mal."), ("¿Qué te pasa?", "Estoy triste porque extraño a mi familia.")]
+    b.page(f"""{b.sec("+", "Referencia gramatical: estar, sentirse + adjetivo", "")}
+<div class="box" style="margin-top:0"><h4>¿PARA QUÉ SIRVE?</h4>Para decir <b>cómo estás ahora</b> y <b>por qué</b>.</div>
+{_h("1. LOS VERBOS (sentirse: e → ie)")}
+{_tbl(["persona", "estar", "sentirse"], v, "8.8pt", ["50mm", None, None])}
+{_h("2. LA CONCORDANCIA")}
+{_tbl(["final", "él", "ella", "plural"], ag, "8.8pt", ["24mm", None, None, "60mm"])}
+<p class="small" style="margin:.8mm 0">Intensidad: <i><b>muy</b> nervioso · <b>bastante</b> cansado · <b>un poco</b> triste</i> (un poco: para cosas negativas).</p>
+{_h("3. ¿SER O ESTAR?")}
+{_tbl(["verbo", "ejemplo"], se, "8.8pt", ["66mm", None])}
+{_h("4. PREGUNTAR Y RESPONDER")}
+{_tbl(["pregunta", "respuesta"], p, "8.8pt")}
+{_dont([("Soy cansado.", "<b>Estoy</b> cansado."), ("Me siento de contento.", "Me siento contento."), ("Estoy enjoado.", "Estoy <b>mareado</b>.")])}""",
+    16, """<p><b>enojado</b> = irritado, bravo. <b>Estar bien / mal</b> va con <i>estar</i> o <i>sentirse</i>, nunca con <i>ser</i>.</p>""")

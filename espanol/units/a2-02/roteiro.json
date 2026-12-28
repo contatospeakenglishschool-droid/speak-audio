@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Paco": "es-US-Chirp3-HD-Puck"
+ },
+ "pauses": {
+  "02.2": 2500,
+  "02.3": 3000
+ },
+ "units": {
+  "es-a2-unidad-02": {
+   "02.1 Diálogo": "Narradora: Diálogo uno. En el café de Paco.\nPaco: ¡Buenos días, Pedro! ¿Cómo estás?\nPedro: Más o menos, Paco. Estoy un poco cansado.\nPaco: ¿Qué te pasa? ¿Mucho trabajo?\nPedro: Sí. Y hoy tengo una presentación importante. Estoy muy nervioso.\nPaco: Tranquilo. Un café de olla y listo.\nNarradora: Diálogo dos. En la oficina, después de la presentación.\nLucía: ¡Felicidades, Pedro! ¿Cómo te sientes ahora?\nPedro: ¡Muy contento! Y ya estoy tranquilo. ¿Y tú? ¿Cómo estás?\nLucía: Estoy preocupada por Javier. Está enojado conmigo.\nPedro: ¿Por qué?\nLucía: Porque nunca contesto sus mensajes.\nNarradora: Diálogo tres. En casa de Sofía.\nPedro: Sofía, ¿qué te pasa? ¿Estás triste?\nSofía: Un poco. Me siento sola. Mis padres están en Madrid y extraño mi casa.\nPedro: Te entiendo. Los domingos yo también me siento así. Extraño a mi hermana.\nSofía: Y además estoy aburrida. Todos mis amigos están ocupados.\nPedro: Yo no. Lucía y yo vamos al cine hoy. ¿Vienes con nosotros?\nSofía: ¡Claro! Ya me siento mejor.",
+   "02.2 Repite palabras": "Narradora: aburrido, aburrida.\nNarradora: cansado, cansada.\nNarradora: contento, contenta.\nNarradora: enojado, enojada.\nNarradora: nervioso, nerviosa.\nNarradora: preocupado, preocupada.\nNarradora: tranquilo, tranquila.\nNarradora: triste.",
+   "02.3 Repite frases": "Narradora: ¿Cómo te sientes?\nNarradora: ¿Qué te pasa?\nNarradora: Estoy un poco cansado.\nNarradora: Me siento muy bien.\nNarradora: Estoy preocupada por mi hermano.\nNarradora: Ya me siento mejor."
+  }
+ },
+ "images": {
+  "es-a2-unidad-02": {
+   "A": "angry man face",
+   "B": "woman relaxing calm sofa",
+   "C": "bored man desk",
+   "D": "nervous woman biting nails",
+   "E": "happy woman smiling portrait",
+   "F": "sad man sitting alone",
+   "G": "worried man thinking",
+   "H": "tired woman yawning"
+  }
+ }
+}
