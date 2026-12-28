@@ -84,3 +84,24 @@ def sentirse_estar(b):
 {_tbl(["pregunta", "respuesta"], p, "8.8pt")}
 {_dont([("Soy cansado.", "<b>Estoy</b> cansado."), ("Me siento de contento.", "Me siento contento."), ("Estoy enjoado.", "Estoy <b>mareado</b>.")])}""",
     16, """<p><b>enojado</b> = irritado, bravo. <b>Estar bien / mal</b> va con <i>estar</i> o <i>sentirse</i>, nunca con <i>ser</i>.</p>""")
+
+def costar_gustar(b):
+    """A2 Puente 03: costar y verbos como gustar."""
+    v = [("a mí", "<b>me</b>"), ("a ti", "<b>te</b>"), ("a él, ella, usted", "<b>le</b>"), ("a nosotros/as", "<b>nos</b>"), ("a ustedes, ellos/as", "<b>les</b>")]
+    f = [("infinitivo(s)", "gusta, cuesta", "<i>Me gusta <b>leer y escribir</b>.</i>"), ("nombre singular", "gusta, cuesta", "<i>Me cuesta <b>el inglés</b>.</i>"),
+         ("nombre plural", "gust<b>an</b>, cuest<b>an</b>", "<i>Me cuestan <b>los verbos</b>.</i>")]
+    o = [("encantar", "gustar muchísimo", "<i>Me encanta México.</i> (sin <i>mucho</i>)"), ("interesar", "despertar interés", "<i>Nos interesa la historia.</i>"),
+         ("aburrir", "no divertir", "<i>Le aburre la gramática.</i>"), ("molestar", "incomodar", "<i>Me molestan los ruidos.</i>")]
+    t = [("Me gusta. ¿Y a ti?", "A mí <b>también</b>. / A mí <b>no</b>."), ("No me gusta. ¿Y a ti?", "A mí <b>tampoco</b>. / A mí <b>sí</b>.")]
+    b.page(f"""{b.sec("+", "Referencia gramatical: me cuesta, me gusta", "")}
+<div class="box" style="margin-top:0"><h4>¿PARA QUÉ SIRVE?</h4>Para decir qué es <b>difícil</b> y qué te <b>gusta o molesta</b>. La cosa es el sujeto del verbo.</div>
+{_h("1. LOS PRONOMBRES")}
+{_tbl(["persona", "pronombre"], v, "8.8pt", ["70mm", None])}
+{_h("2. SINGULAR O PLURAL")}
+{_tbl(["después viene", "verbo", "ejemplo"], f, "8.8pt", ["40mm", "46mm", None])}
+{_h("3. OTROS VERBOS IGUALES")}
+{_tbl(["verbo", "significa", "ejemplo"], o, "8.8pt", ["32mm", "46mm", None])}
+{_h("4. TAMBIÉN / TAMPOCO")}
+{_tbl(["frase", "reacción"], t, "8.8pt")}
+{_dont([("Yo gusto de leer.", "<b>Me gusta</b> leer."), ("Me cuesta de escribir.", "Me cuesta escribir."), ("Lucía le gusta.", "<b>A</b> Lucía le gusta.")])}""",
+    16, """<p><b>A mí, a ti, a Lucía</b> aclara o contrasta. El pronombre <b>me, te, le</b> no se puede omitir: <i>A Pedro <b>le</b> gusta.</i></p>""")

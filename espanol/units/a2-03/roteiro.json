@@ -1,0 +1,33 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Paco": "es-US-Chirp3-HD-Puck"
+ },
+ "pauses": {
+  "03.2": 2500,
+  "03.3": 3000
+ },
+ "units": {
+  "es-a2-unidad-03": {
+   "03.1 Diálogo": "Narradora: Diálogo uno. En casa de Sofía.\nSofía: Pedro, ¿qué tal tu español? ¿Qué te cuesta?\nPedro: Me cuesta hablar por teléfono. La gente habla muy rápido.\nSofía: ¿Y los verbos?\nPedro: También me cuestan los verbos. Sobre todo los irregulares.\nSofía: ¿Y qué te gusta?\nPedro: Me encanta ver series mexicanas.\nNarradora: Diálogo dos. En la oficina.\nLucía: A mí me cuesta mucho la pronunciación del inglés.\nPedro: ¿Te gusta estudiar idiomas?\nLucía: Sí, me gusta, pero me aburre la gramática. ¿A ti te interesa?\nPedro: Sí, me interesa. Pero me molestan mis errores.\nLucía: Los errores no importan. ¡Lo importante es hablar!\nNarradora: Diálogo tres. En el café de Paco.\nPaco: ¡Pedro! Hablas muy bien. ¿Qué te cuesta ahora?\nPedro: Me cuestan las expresiones, Paco. Por ejemplo, «¡Órale!».\nPaco: ¡Órale! Significa muchas cosas. ¿Te gustan los dichos mexicanos?\nPedro: Me encantan. Y me encanta hablar con la gente del barrio.\nPaco: Pues aquí tienes un café y un maestro.",
+   "03.2 Repite palabras": "Narradora: conversar con amigos.\nNarradora: escribir un correo.\nNarradora: escuchar música.\nNarradora: hablar por teléfono.\nNarradora: leer el periódico.\nNarradora: tomar apuntes.\nNarradora: usar el diccionario.\nNarradora: ver series.",
+   "03.3 Repite frases": "Narradora: ¿Qué te cuesta?\nNarradora: Me cuesta hablar por teléfono.\nNarradora: Me cuestan los verbos.\nNarradora: Me encanta ver series.\nNarradora: A mí me aburre la gramática.\nNarradora: A mí también."
+  }
+ },
+ "images": {
+  "es-a2-unidad-03": {
+   "A": "woman talking on phone",
+   "B": "dictionary book reading hand",
+   "C": "friends talking coffee",
+   "D": "man reading newspaper",
+   "E": "man headphones listening music",
+   "F": "couple watching tv sofa",
+   "G": "student writing notes notebook",
+   "H": "hands typing laptop email"
+  }
+ }
+}
