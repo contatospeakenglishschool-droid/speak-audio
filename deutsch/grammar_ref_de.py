@@ -79,3 +79,23 @@ def nomen_er_ung(b):
 <p class="small" style="margin:.8mm 0">Nomen mit <b>-ung</b> sind <b>immer die</b>. Plural immer <b>-ungen</b>.</p>
 {_dont([("der Wanderung", "die Wanderung"), ("die Wanderungs", "die Wanderungen"), ("eine Surfer (Frau)", "eine Surferin"), ("Ich mache ein Wandern.", "Ich mache eine Wanderung.")])}""",
     14, """<p>Nur zum Nachschlagen. Aktiv üben: die Wörter aus dem Gespräch.</p>""")
+
+
+def adjektiv_nach_ein(b):
+    """A2 Brücke 04: Adjektive nach ein / eine / ein (Nominativ und Akkusativ, Plural ohne Artikel)."""
+    tab = _tbl(["", "der Käse", "das Brot", "die Gurke", "Tomaten (Pl.)"],
+               [["<b>Nominativ</b><br>Das ist …", "ein gut<b>er</b> Käse", "ein frisch<b>es</b> Brot", "eine grün<b>e</b> Gurke", "rot<b>e</b> Tomaten"],
+                ["<b>Akkusativ</b><br>Ich nehme …", "ein<b>en</b> gut<b>en</b> Käse", "ein frisch<b>es</b> Brot", "eine grün<b>e</b> Gurke", "rot<b>e</b> Tomaten"]], "8.4pt")
+    kein = _tbl(["Auch so", "Beispiel"],
+                [["<b>kein</b>", "Das ist kein frisches Brot."], ["<b>mein, dein, unser …</b>", "Mein neuer Korb ist groß."], ["Nach <b>sein</b>: keine Endung", "Der Käse ist gut. Die Tomaten sind rot."]], "8.4pt")
+    maß = _tbl(["Menge", "Beispiel"],
+               [["<b>das Kilo</b> (1000 g)", "ein Kilo Kartoffeln"], ["<b>das Pfund</b> (500 g)", "ein Pfund Tomaten"], ["<b>das Gramm</b>", "200 Gramm Käse"],
+                ["<b>der Liter</b>", "ein Liter Milch"], ["<b>die Flasche, die Dose, das Glas</b>", "eine Flasche Wasser, zwei Dosen Mais, drei Gläser Honig"]], "8.4pt")
+    b.page(f"""{b.sec("+", "Grammatik-Überblick: Adjektive und Mengen", "")}
+<div class="box" style="margin-top:0"><h4>WOZU?</h4>Du beschreibst, was du siehst oder kaufst. Das Adjektiv <b>vor</b> dem Nomen bekommt eine Endung.</div>
+{_h("1. Nach ein / eine / ein")}{tab}
+<p class="small" style="margin:.8mm 0">Die Endung zeigt das Genus: der → <b>-er</b>, das → <b>-es</b>, die → <b>-e</b>. Nur bei <b>der</b> ändert sich der Akkusativ: <b>-en</b>.</p>
+{_h("2. Andere Wörter")}{kein}
+{_h("3. Mengen (ohne von)")}{maß}
+{_dont([("ein gute Käse", "ein guter Käse"), ("ein frische Brot", "ein frisches Brot"), ("Ich nehme ein guter Käse.", "Ich nehme einen guten Käse."), ("ein Kilo von Tomaten", "ein Kilo Tomaten")])}""",
+    14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>-er, -es, -e, -en</b> nach <i>ein</i>.</p>""")

@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Aylin": "de-DE-Chirp3-HD-Kore",
+  "Verkäufer": "de-DE-Chirp3-HD-Charon",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "04.2": 2500,
+  "04.3": 3000
+ },
+ "units": {
+  "de-a2-einheit-04": {
+   "04.1 Gespräch": "Narrator: Am Freitag geht Rafael auf den Wochenmarkt. Aylin kauft dort für ihr Café ein.\nAylin: Hallo Rafael! Kaufst du für deine Mutter ein?\nRafael: Ja. Ich brauche einen guten Käse und ein frisches Brot.\nVerkäufer: Guten Morgen! Ich habe einen milden Käse aus Holland.\nRafael: Schön. Ich nehme 200 Gramm, bitte.\nAylin: Schau mal, das sind rote Tomaten. Sie sind sehr lecker.\nRafael: Gut. Ein Pfund Tomaten und eine grüne Gurke, bitte.\nVerkäufer: Möchten Sie auch ein Glas Honig? Das ist ein sehr guter Honig.\nRafael: Ja, gern. Und eine Flasche Apfelsaft.\nVerkäufer: Haben Sie eine Tüte?\nRafael: Nein, aber ich habe einen großen Korb.\nVerkäufer: Sehr gut. Das macht dann vierzehn Euro fünfzig.",
+   "04.2 Wörter": "Narrator: der Becher.\nNarrator: die Dose.\nNarrator: die Flasche.\nNarrator: das Glas.\nNarrator: die Kiste.\nNarrator: der Korb.\nNarrator: die Tüte.\nNarrator: die Waage.",
+   "04.3 Aussprache": "Narrator: die Tüte.\nNarrator: fünf Stück.\nNarrator: frisches Gemüse.\nNarrator: Ich nehme die Tüte.\nNarrator: und.\nNarrator: die Gurke.\nNarrator: die Butter.\nNarrator: Zum Schluss Kuchen."
+  }
+ },
+ "images": {
+  "de-a2-einheit-04": {
+   "A": "wooden crate vegetables",
+   "B": "paper bag groceries",
+   "C": "tin can",
+   "D": "kitchen scale",
+   "E": "glass bottle juice",
+   "F": "yogurt cup",
+   "G": "wicker basket",
+   "H": "honey jar"
+  }
+ }
+}
