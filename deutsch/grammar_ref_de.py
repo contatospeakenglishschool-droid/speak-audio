@@ -99,3 +99,23 @@ def adjektiv_nach_ein(b):
 {_h("3. Mengen (ohne von)")}{maß}
 {_dont([("ein gute Käse", "ein guter Käse"), ("ein frische Brot", "ein frisches Brot"), ("Ich nehme ein guter Käse.", "Ich nehme einen guten Käse."), ("ein Kilo von Tomaten", "ein Kilo Tomaten")])}""",
     14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>-er, -es, -e, -en</b> nach <i>ein</i>.</p>""")
+
+
+def adjektiv_nach_der(b):
+    """A2 Brücke 05: Adjektive nach der / die / das (Nominativ und Akkusativ, Plural)."""
+    tab = _tbl(["", "der Hafen", "das Rathaus", "die Kirche", "die Häuser (Pl.)"],
+               [["<b>Nominativ</b><br>Das ist …", "der groß<b>e</b> Hafen", "das alt<b>e</b> Rathaus", "die schön<b>e</b> Kirche", "die alt<b>en</b> Häuser"],
+                ["<b>Akkusativ</b><br>Ich sehe …", "d<b>en</b> groß<b>en</b> Hafen", "das alt<b>e</b> Rathaus", "die schön<b>e</b> Kirche", "die alt<b>en</b> Häuser"]], "8.4pt")
+    vergl = _tbl(["nach ein / eine", "nach der / die / das"],
+                 [["ein groß<b>er</b> Hafen", "der groß<b>e</b> Hafen"], ["ein alt<b>es</b> Rathaus", "das alt<b>e</b> Rathaus"], ["eine schön<b>e</b> Kirche", "die schön<b>e</b> Kirche"]], "8.4pt")
+    auch = _tbl(["Auch so", "Beispiel"],
+                [["<b>dieser, diese, dieses</b>", "Dieses alte Haus ist schön."], ["<b>welcher, welche, welches</b>", "Welches große Schiff?"], ["Nach <b>sein</b>: keine Endung", "Das Rathaus ist alt."]], "8.4pt")
+    b.page(f"""{b.sec("+", "Grammatik-Überblick: der große Hafen", "")}
+<div class="box" style="margin-top:0"><h4>WOZU?</h4>Du zeigst etwas Bestimmtes: <i>der</i> alte Turm, <i>das</i> neue Museum. Das Adjektiv bekommt nur <b>-e</b> oder <b>-en</b>.</div>
+{_h("1. Nach der / die / das")}{tab}
+<p class="small" style="margin:.8mm 0">Singular meistens <b>-e</b>. <b>-en</b> bei <i>den</i> (Akkusativ, der-Wörter) und im <b>Plural</b>.</p>
+{_h("2. Vergleich: ein oder der?")}{vergl}
+<p class="small" style="margin:.8mm 0">Nach <i>ein</i> zeigt das Adjektiv das Genus (-er, -es). Nach <i>der, das</i> zeigt es schon der Artikel.</p>
+{_h("3. Andere Wörter")}{auch}
+{_dont([("das alten Rathaus", "das alte Rathaus"), ("Ich sehe der große Hafen", "Ich sehe den großen Hafen"), ("die alte Häuser", "die alten Häuser"), ("der großer Turm", "der große Turm")])}""",
+    14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>-e, -en</b> nach <i>der, die, das</i>.</p>""")

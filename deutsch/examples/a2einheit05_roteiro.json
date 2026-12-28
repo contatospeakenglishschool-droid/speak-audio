@@ -1,0 +1,31 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Narrator": "de-DE-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "05.2": 2500,
+  "05.3": 3000
+ },
+ "units": {
+  "de-a2-einheit-05": {
+   "05.1 Gespräch": "Narrator: Rafaels Mutter ist in Hamburg. Am Abend telefoniert Rafael mit Lena.\nLena: Hallo Rafael! Was habt ihr heute gemacht?\nRafael: Wir haben die schöne Stadt gesehen. Meine Mutter ist begeistert.\nLena: Habt ihr den großen Hafen besucht?\nRafael: Ja. Die großen Schiffe haben ihr sehr gefallen.\nLena: Und das alte Rathaus? Und die Speicherstadt?\nRafael: Das alte Rathaus haben wir gesehen. Die roten Häuser in der Speicherstadt auch.\nLena: Wie findet deine Mutter die Elbphilharmonie?\nRafael: Sie sagt: Das neue Haus ist wunderbar. Aber der hohe Turm vom Michel gefällt ihr noch besser.\nLena: Am Sonntag gehen wir zum Fischmarkt. Kommt ihr mit?\nRafael: Gern! Der berühmte Fischmarkt ist ein Muss.\nLena: Dann um sieben Uhr an der alten Brücke. Bis Sonntag!",
+   "05.2 Wörter": "Narrator: die Brücke.\nNarrator: der Hafen.\nNarrator: die Kirche.\nNarrator: das Museum.\nNarrator: der Platz.\nNarrator: das Rathaus.\nNarrator: das Schiff.\nNarrator: der Turm.",
+   "05.3 Aussprache": "Narrator: Hamburg.\nNarrator: der Hafen.\nNarrator: das Haus.\nNarrator: Hallo, wie geht es.\nNarrator: sehen.\nNarrator: gehen.\nNarrator: wohnen.\nNarrator: Die Uhr geht vor."
+  }
+ },
+ "images": {
+  "de-a2-einheit-05": {
+   "A": "town square europe",
+   "B": "large ship sea",
+   "C": "hamburg harbour cranes",
+   "D": "television tower",
+   "E": "church building",
+   "F": "bridge over river",
+   "G": "hamburg town hall",
+   "H": "museum building facade"
+  }
+ }
+}
