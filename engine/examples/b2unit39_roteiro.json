@@ -1,0 +1,25 @@
+{
+ "material": "speak-progress",
+ "characters": {
+  "Danny": "en-US-Chirp3-HD-Puck",
+  "Fernanda": "en-US-Chirp3-HD-Laomedeia",
+  "Mrs. Lima": "en-US-Chirp3-HD-Vindemiatrix",
+  "Bruno": "en-US-Chirp3-HD-Fenrir",
+  "Narrator": "en-US-Neural2-J"
+ },
+ "units": {
+  "b2-unit-39": {
+   "39.1 Sixty-two and counting": "Danny: Sixty-two and counting.\nDanny: I got up at six on Sunday, looked out of the window and nearly got back into bed. It was pouring. Fernanda sent me a picture of an umbrella, with no message. She didn't need one. We had put up the signs, we had told everyone, and now it looked as if we would get through the whole morning without seeing a single neighbor.\nDanny: Mrs. Lima was not bothered. She has been through floods, broken boilers and three mayors, and she does not give in to weather. “Get your boots on,” she said, and carried a table out into the middle of the road.\nDanny: By nine the rain had eased off. By ten it was over. The baker came out with bread, the children got on with a game of soccer, and people who only ever nod to each other stopped to chat. I counted sixty-two, then gave up counting.\nDanny: Not everything worked out. A delivery van could not get through at the north end, and it took us twenty minutes to clear a path. One family had not got the message and could not get their car out. I apologized and they got over it, more or less, after some cake.\nDanny: Mr. Nogueira walked up and down with his notebook all day. I expected the worst. At five he came over and said that the path for emergencies was too narrow, that the signs were hard to read and that he would be bringing his own chairs next month. Then he went off without waiting for an answer.\nDanny: I have been trying to get across what the day felt like, and I am not sure I can. It was only a wet street with no cars on it. But for a few hours, nobody was in a hurry to get away.\nFernanda: I'd like to point out that it did rain. I'm still getting over how pleased I was to be wrong.\nBruno: I got out of bed for this and got through twelve kilometers on the way there.\nMrs. Lima: Two more Sundays to go. Get some rest.",
+   "39.2 Repeat: get": "Narrator: I can't get over how many people came.\nNarrator: We got through the morning somehow.\nNarrator: She got on with the job.\nNarrator: He's trying to get his idea across.\nNarrator: They couldn't get the car out.\nNarrator: Did you get away with it?"
+  }
+ },
+ "images": {
+  "b2-unit-39": {
+   "A": "alarm clock bedroom morning",
+   "B": "rainy street",
+   "C": "fresh bread basket",
+   "D": "neighbors street party",
+   "E": "traffic jam delivery van narrow street"
+  }
+ }
+}

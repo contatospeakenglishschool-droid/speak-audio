@@ -3427,3 +3427,27 @@ def probability_expressions(b):
     ["<b>there's no way</b>", "+ clause (informal)", "<i><b>There's no way</b> he'll enjoy it.</i>"]], "7.8pt")}
 {_dont([("It's probable that he comes.", "He's <b>likely to</b> come."), ("It may well to rain.", "It <b>may well rain</b>."), ("I doubt that he won't come.", "I <b>doubt he'll</b> come.")])}""",
     28, """<p>Ask about tomorrow, next month and ten years from now. The student answers with a different expression each time. Then drill with track 38.2.</p>""")
+
+
+def get_particles(b):
+    """B2 Unit 39: phrasal verbs with get and what the particles mean."""
+    b.page(f"""{b.sec("+", "Grammar reference: what do the particles mean?", "")}
+<div class="box" style="margin-top:0"><h4>A CLUE, NOT A RULE</h4><b>Get</b> often means <i>move</i> or <i>become</i>. The <b>particle</b> gives the direction.<br>
+<span class="small"><i>get <b>out</b> (leave) · get <b>over</b> (go past a problem) · get <b>through</b> (reach the other side)</i></span></div>
+{_h("1. PARTICLES AND THEIR IDEAS")}
+{_tbl(["particle", "idea", "with get and other verbs"], [
+    ["<b>up</b>", "rise · completion", "<i>get up · use up · finish up</i>"],
+    ["<b>out</b>", "leave · remove", "<i>get out · get out of (avoid)</i>"],
+    ["<b>over</b>", "cross · recover · explain", "<i>get over a cold · get an idea over</i>"],
+    ["<b>through</b>", "from start to end · survive", "<i>get through the morning</i>"],
+    ["<b>on</b>", "continue · progress", "<i>get on with a job · get on with someone</i>"],
+    ["<b>away / off</b>", "leave · escape", "<i>get away · get away with · get off</i>"],
+    ["<b>across</b>", "from one side to another", "<i>get a message across</i>"]], "7.8pt")}
+{_h("2. WORD ORDER")}
+{_tbl(["type", "rule", "example"], [
+    ["no object", "stays together", "<i>I <b>got up</b> at six.</i>"],
+    ["separable", "a pronoun goes in the middle", "<i>They couldn't <b>get it out</b>.</i>"],
+    ["inseparable", "object after the particle", "<i>He <b>got over it</b>.</i>"],
+    ["three parts", "object at the end", "<i>She <b>got away with it</b>.</i>"]], "7.8pt")}
+{_dont([("I couldn't get over of it.", "I couldn't <b>get over</b> it."), ("They couldn't get out it.", "They couldn't <b>get it out</b>."), ("I get on well my boss.", "I <b>get on well with</b> my boss.")])}""",
+    28, """<p>Give a particle; the student gives a phrasal verb and a true sentence. Then drill with track 39.2.</p>""")
