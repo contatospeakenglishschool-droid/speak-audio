@@ -56,3 +56,25 @@ def expressions_de_temps(b):
 <p class="small" style="margin:.5mm 0"><i>il y a un café ici</i> (= il existe) et <i>il y a un an</i> (= un moment passé) : le contexte fait la différence.</p>
 <div class="box sand" style="margin-top:2mm"><h4>NE DITES PAS</h4><s>J'ai habité ici depuis un an.</s> → J'<b>habite</b> ici depuis un an. · <s>Il fait un an que…</s> → <b>Ça fait</b> un an que… · <s>Je suis arrivé depuis un an.</s> → Je suis arrivé <b>il y a</b> un an. · <s>Ça fait un an j'habite ici.</s> → Ça fait un an <b>que</b> j'habite ici.</div>""",
     18, """<p>L'erreur brésilienne la plus fréquente : le passé avec <i>depuis</i>. Montrez la ligne : si la barre arrive à « maintenant », le verbe est au <b>présent</b>.</p>""")
+
+
+def pronoms_toniques_qui(b):
+    """A2 unite 03: stressed pronouns and the relative pronoun qui."""
+    h = 'style="color:#0f4a5a;margin:2mm 0 .7mm"'
+    t = 'style="table-layout:fixed;margin-top:0;font-size:8.8pt"'
+    b.page(f"""{b.sec("+", "Référence : les pronoms toniques et qui", "")}
+<div class="box" style="margin-top:0"><h4>POURQUOI ?</h4>Les <b>pronoms toniques</b> montrent une personne avec force. <b>qui</b> relie deux phrases et évite de répéter le nom.</div>
+<h4 {h}>1. LES FORMES</h4>
+<table {t}><tr><th style="width:26mm">sujet</th><td>je</td><td>tu</td><td>il</td><td>elle</td><td>nous</td><td>vous</td><td>ils</td><td>elles</td></tr>
+<tr><th>tonique</th><td><b>moi</b></td><td><b>toi</b></td><td><b>lui</b></td><td><b>elle</b></td><td><b>nous</b></td><td><b>vous</b></td><td><b>eux</b></td><td><b>elles</b></td></tr></table>
+<h4 {h}>2. QUAND LES UTILISER ?</h4>
+<table {t}><tr><th style="width:55mm">usage</th><th>exemple</th></tr>
+<tr><td>pour se présenter, insister</td><td><b>Moi</b>, c'est Karim. · <b>Lui</b>, il est photographe.</td></tr>
+<tr><td>après <i>c'est</i></td><td>C'est <b>toi</b> ? – Oui, c'est <b>moi</b>.</td></tr>
+<tr><td>après <i>avec, chez, pour, près de, à côté de</i></td><td>avec <b>elle</b> · chez <b>eux</b> · pour <b>vous</b> · près de <b>moi</b></td></tr>
+<tr><td>réponse courte</td><td>Et <b>toi</b> ? · <b>Moi aussi.</b> (phrase positive) · <b>Moi non plus.</b> (phrase négative)</td></tr></table>
+<h4 {h}>3. QUI : le sujet de la deuxième phrase</h4>
+<div class="msg" style="max-width:none;padding:2mm 4mm;font-size:9pt;line-height:1.6">J'ai un ami. <b>Cet ami</b> fait des photos. → J'ai un ami <b>qui</b> fait des photos.<br>C'est une fête. <b>La fête</b> commence à 19 h. → C'est une fête <b>qui</b> commence à 19 h.</div>
+<p class="small" style="margin:1mm 0"><i>qui</i> = une personne ou une chose. Le verbe vient juste après. <i>qui</i> ne perd jamais son <i>i</i>. · <i>C'est moi <b>qui</b> fais le gâteau.</i> (le verbe s'accorde avec <i>moi</i>)</p>
+<div class="box sand" style="margin-top:2mm"><h4>NE DITES PAS</h4><s>avec je</s> → avec <b>moi</b> · <s>Je aussi.</s> → <b>Moi</b> aussi. · <s>la femme qui elle danse</s> → la femme <b>qui danse</b> · <s>un ami qu'habite ici</s> → un ami <b>qui habite</b> ici.</div>""",
+    18, """<p>En portugais : <i>comigo</i> = <b>avec moi</b>, <i>eu também</i> = <b>moi aussi</b>, <i>eu também não</i> = <b>moi non plus</b>. Montrez les personnes du doigt pour pratiquer <i>lui, elle, eux</i>.</p>""")

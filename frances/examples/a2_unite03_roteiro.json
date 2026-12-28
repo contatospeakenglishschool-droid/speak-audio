@@ -1,0 +1,34 @@
+{
+ "material": "speak-essentiel",
+ "characters": {
+  "Camila": "fr-FR-Chirp3-HD-Autonoe",
+  "Karim": "fr-FR-Chirp3-HD-Iapetus",
+  "Léa": "fr-FR-Chirp3-HD-Zephyr",
+  "Hugo": "fr-FR-Chirp3-HD-Puck",
+  "Nadia": "fr-FR-Chirp3-HD-Kore",
+  "Narratrice": "fr-FR-Chirp3-HD-Aoede"
+ },
+ "pauses": {
+  "03.2": 2500,
+  "03.3": 3000
+ },
+ "units": {
+  "fr-a2-unite-03": {
+   "03.1 Dialogue": "Narratrice: Dialogue un. Une fête au café de Nadia.\nKarim: Excusez-moi, on se connaît ?\nCamila: Non, je ne crois pas. Moi, c'est Camila.\nKarim: Moi, c'est Karim. Je suis le cousin de Nadia.\nCamila: Ah ! C'est toi qui fais des photos ?\nKarim: Oui, c'est moi. Et toi, tu es la designer qui prépare l'affiche du musée ?\nCamila: Oui, c'est moi !\nNarratrice: Dialogue deux. Près de la porte.\nLéa: Camila, tu connais le garçon qui parle avec Hugo ?\nCamila: Lui ? C'est Karim.\nLéa: Et la femme qui danse ?\nCamila: Elle, c'est Sophie. Je joue au tennis avec elle.\nLéa: Et les deux personnes qui mangent là-bas ?\nCamila: Eux ? Ce sont des voisins de Nadia.\nNarratrice: Dialogue trois. À la fin de la soirée.\nHugo: Moi, j'adore cette fête !\nCamila: Moi aussi !\nHugo: Je ne veux pas rentrer.\nCamila: Moi non plus.\nNadia: Regardez le gâteau ! C'est pour vous, les amis. Le café a sept ans aujourd'hui.\nKarim: Camila, Hugo, venez près de moi. Je fais une photo !",
+   "03.2 Les pronoms": "Narratrice: moi.\nNarratrice: toi.\nNarratrice: lui.\nNarratrice: elle.\nNarratrice: nous.\nNarratrice: vous.\nNarratrice: eux.\nNarratrice: elles.",
+   "03.3 Les phrases": "Narratrice: On se connaît ?\nNarratrice: Moi, c'est Camila.\nNarratrice: C'est toi qui fais des photos ?\nNarratrice: Oui, c'est moi.\nNarratrice: Je joue au tennis avec elle.\nNarratrice: La femme qui danse, c'est Sophie.\nNarratrice: Moi aussi !\nNarratrice: Moi non plus."
+  }
+ },
+ "images": {
+  "fr-a2-unite-03": {
+   "A": "birthday cake with candles table",
+   "B": "single lit candle",
+   "C": "glass of juice drink table",
+   "D": "photo camera vintage",
+   "E": "adults party friends celebrating",
+   "F": "wrapped gift box ribbon",
+   "G": "colorful balloons",
+   "H": "couple dancing party adults"
+  }
+ }
+}
