@@ -125,3 +125,23 @@ def consejos(b):
 <p class="small" style="margin:.8mm 0"><i><b>Debes</b> descansar</i> (presente: más fuerte, casi una orden) · <i><b>Deberías</b> descansar</i> (consejo amable).</p>
 {_dont([("Deberías de descansar.", "Deberías descansar."), ("Poderías venir.", "<b>Podrías</b> venir."), ("Usted deberías.", "Usted <b>debería</b>.")])}""",
     16, """<p><i>Deber de</i> + infinitivo expresa suposición (<i>deben de ser las tres</i>): no sirve para aconsejar. No explicarlo si el alumno no pregunta.</p>""")
+
+def indefinido_regular(b):
+    """A2 Puente 05: pretérito indefinido regular."""
+    v = [("yo", "habl<b>é</b>", "com<b>í</b>", "viv<b>í</b>"), ("tú", "habl<b>aste</b>", "com<b>iste</b>", "viv<b>iste</b>"), ("él, ella, usted", "habl<b>ó</b>", "com<b>ió</b>", "viv<b>ió</b>"),
+         ("nosotros/as", "habl<b>amos</b>", "com<b>imos</b>", "viv<b>imos</b>"), ("ustedes, ellos/as", "habl<b>aron</b>", "com<b>ieron</b>", "viv<b>ieron</b>")]
+    u = [("acción terminada", "<i>Ayer <b>lavé</b> la ropa.</i>"), ("acciones en serie", "<i><b>Cené</b>, <b>llamé</b> a mi madre y <b>estudié</b>.</i>"), ("una duración cerrada", "<i><b>Hablamos</b> dos horas.</i>")]
+    m = [("ayer · anteayer", "anoche"), ("el sábado · el fin de semana pasado", "la semana pasada · el mes pasado"), ("el año pasado · en 2025", "hace dos días")]
+    b.page(f"""{b.sec("+", "Referencia gramatical: el pretérito indefinido", "")}
+<div class="box" style="margin-top:0"><h4>¿PARA QUÉ SIRVE?</h4>Para contar lo que pasó en un <b>momento terminado</b>.</div>
+{_h("1. LOS VERBOS REGULARES")}
+{_tbl(["persona", "hablar", "comer", "vivir"], v, "8.8pt", ["40mm", None, None, None])}
+{_h("2. LOS USOS")}
+{_tbl(["uso", "ejemplo"], u, "8.8pt", ["52mm", None])}
+{_h("3. LAS MARCAS DE TIEMPO")}
+{_tbl(["cuándo", "cuándo"], m, "8.8pt")}
+{_h("4. COMPARA")}
+<p class="small" style="margin:.8mm 0"><i>Todos los días <b>camino</b></i> (presente: costumbre) · <i>Ayer <b>caminé</b></i> (indefinido: terminado) · <i>¿Alguna vez <b>has probado</b> el mole?</i> (experiencia).</p>
+<p class="small" style="margin:.8mm 0">Preguntas útiles: <i><b>¿Qué hiciste?</b> (tú) · <b>¿Qué hizo?</b> (usted)</i>. Reflexivos: <i><b>me</b> levanté, <b>se</b> levantó.</i></p>
+{_dont([("Ayer hablo con Paco.", "Ayer <b>hablé</b> con Paco."), ("Tú comeste.", "<b>Comiste</b>."), ("Nosotros hablemos.", "<b>Hablamos</b>.")])}""",
+    16, """<p><i>-ar</i> y <i>-ir</i> mantienen la forma de <i>nosotros</i> del presente (<i>hablamos, vivimos</i>); <i>-er</i> cambia: <i>comemos → comimos</i>.</p>""")

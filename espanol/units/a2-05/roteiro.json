@@ -1,0 +1,34 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Paco": "es-US-Chirp3-HD-Puck",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux"
+ },
+ "pauses": {
+  "05.2": 2500,
+  "05.3": 3000
+ },
+ "units": {
+  "es-a2-unidad-05": {
+   "05.1 Diálogo": "Narradora: Diálogo uno. Lunes, en la oficina.\nLucía: Pedro, ¿qué hiciste el fin de semana?\nPedro: El sábado limpié mi departamento y lavé la ropa. Por la noche salí con Sofía y bailamos salsa.\nLucía: ¿Y ayer comiste bien en mi casa?\nPedro: ¡El mole de tu mamá! Me encantó.\nLucía: Comiste dos platos. ¿A qué hora regresaste?\nPedro: Regresé a las ocho. ¿Y tu sábado?\nLucía: Yo dormí hasta las doce.\nNarradora: Diálogo dos. En el café de Paco.\nPaco: ¿Conociste al estudiante del intercambio?\nPedro: Sí, lo conocí el viernes. Se llama Diego.\nPaco: ¿Y hablaron mucho?\nPedro: Sí, hablamos dos horas: una en español y una en portugués.\nNarradora: Diálogo tres. En casa de Doña Carmen.\nPedro: Doña Carmen, ¿cómo pasó el fin de semana?\nDoña Carmen: Muy bien. Cociné para mis nietos y comimos en el patio. Mi hijo Raúl tomó muchas fotos.\nPedro: ¿Y los niños?\nDoña Carmen: Bailaron toda la tarde.\nPedro: ¿Y usted? ¿Bailó también?\nDoña Carmen: ¡Claro que bailé!",
+   "05.2 Repite palabras": "Narradora: hablo, hablé.\nNarradora: habla, habló.\nNarradora: bailo, bailé.\nNarradora: cocina, cocinó.\nNarradora: como, comí.\nNarradora: come, comió.\nNarradora: salgo, salí.\nNarradora: sale, salió.",
+   "05.3 Repite frases": "Narradora: ¿Qué hiciste ayer?\nNarradora: Ayer trabajé mucho.\nNarradora: Anoche comí en casa.\nNarradora: El sábado salí con Sofía.\nNarradora: ¿A qué hora regresaste?\nNarradora: Lo conocí el viernes."
+  }
+ },
+ "images": {
+  "es-a2-unidad-05": {
+   "A": "family dinner together adults",
+   "B": "woman cleaning house mop",
+   "C": "couple dancing salsa",
+   "D": "people shopping vegetable market stall",
+   "E": "man cooking kitchen pan",
+   "F": "tourist taking photo camera",
+   "G": "washing machine laundry woman",
+   "H": "man walking park path"
+  }
+ }
+}
