@@ -1,0 +1,23 @@
+{
+ "material": "speak-essenziale",
+ "characters": {
+  "Júlia": "it-IT-Chirp3-HD-Aoede",
+  "Marco": "it-IT-Chirp3-HD-Orus",
+  "Davide": "it-IT-Chirp3-HD-Puck",
+  "Bruno": "it-IT-Chirp3-HD-Iapetus",
+  "Camila": "it-IT-Chirp3-HD-Despina",
+  "Signora Rossi": "it-IT-Chirp3-HD-Gacrux",
+  "Narrator": "it-IT-Chirp3-HD-Kore"
+ },
+ "pauses": {
+  "R5.2": 5500
+ },
+ "units": {
+  "it-a2-ripasso-5": {
+   "R5.1 Conversazione": "Narrator: Lunedì 28 dicembre. Júlia e Bruno fanno una videochiamata a Camila, a Recife.\nCamila: Ciao ragazzi! Raccontatemi tutto: com'è andato il Natale?\nJúlia: Benissimo. Per la vigilia abbiamo comprato otto etti di tortellini, e ne abbiamo ancora!\nBruno: A Natale abbiamo pranzato dalla signora Rossi. Júlia si è bruciata un dito.\nCamila: Ahi! Mia nonna dice sempre: non toccare la pentola!\nJúlia: Poi è arrivata la neve. Abbiamo camminato lentamente fino a Piazza Maggiore.\nCamila: Lo so! Pietro mi ha mandato una foto della piazza.\nBruno: Pietro, eh? E vi sentite spesso?\nCamila: Abbastanza. E ieri, che cosa avete fatto?\nJúlia: Era il compleanno di Franco. Mi sono dovuta alzare alle sette per fare la torta.\nCamila: La torta di tua nonna?\nJúlia: Sì, la sua torta di carote. Franco ne ha mangiate tre fette.\nBruno: Poi i regali: la signora Rossi gli ha regalato una cravatta, io un libro e Júlia una foto.\nCamila: Che belle idee! Il mio regalo per voi arriva con me: è nella valigia.\nJúlia: Non dirmi che cos'è!\nCamila: Tranquilla. E buon anno in anticipo!",
+   "R5.2 Dettato": "Narrator: Ascolta e scrivi le frasi.\nNarrator: Uno. Ne compriamo otto etti.\nNarrator: Due. Mia nonna ha ottantadue anni.\nNarrator: Tre. Ragazzi, non toccate il dolce!\nNarrator: Quattro. Cammina lentamente, c'è il ghiaccio.\nNarrator: Cinque. Mi sono dovuta alzare presto.\nNarrator: Sei. Lo spumante è nel frigorifero.",
+   "R5.3 Dialoghi": "Narrator: Dialogo uno. Sulle scale.\nSignora Rossi: Júlia, sono rimasti dei tortellini?\nJúlia: Sì, ne ho ancora due etti.\nSignora Rossi: Allora li mangiamo stasera. Ti ha chiamata qualcuno dal Brasile?\nJúlia: Sì, mia zia Regina.\nSignora Rossi: Che cara! Attenta, la pentola scotta: non toccare!\nJúlia: Grazie! Aspetti, Le do i piatti.\nNarrator: Dialogo due. Al bar.\nMarco: Com'è andata la domenica?\nBruno: Di corsa. Júlia si è dovuta alzare alle sette.\nMarco: E la festa?\nBruno: Benissimo. È cominciata all'una.\nMarco: E il vostro regalo?\nBruno: La foto è già sul comodino di Franco."
+  }
+ },
+ "images": {}
+}
