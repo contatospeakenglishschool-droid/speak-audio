@@ -1,0 +1,34 @@
+{
+ "material": "speak-esencial",
+ "characters": {
+  "Narradora": "es-US-Chirp3-HD-Aoede",
+  "Pedro": "es-US-Chirp3-HD-Charon",
+  "Sofía": "es-ES-Chirp3-HD-Despina",
+  "Lucía": "es-US-Chirp3-HD-Kore",
+  "Paco": "es-US-Chirp3-HD-Puck",
+  "Doña Carmen": "es-US-Chirp3-HD-Gacrux"
+ },
+ "pauses": {
+  "04.2": 2500,
+  "04.3": 3000
+ },
+ "units": {
+  "es-a2-unidad-04": {
+   "04.1 Diálogo": "Narradora: Diálogo uno. En el café de Paco.\nPedro: Paco, quiero hablar mejor español. ¿Qué me recomiendas?\nPaco: Deberías hablar con más gente. Podrías hacer un intercambio.\nPedro: ¿Un intercambio?\nPaco: Sí. Un estudiante de la universidad habla contigo en español y tú con él en portugués.\nPedro: ¡Buena idea!\nNarradora: Diálogo dos. En la oficina.\nLucía: ¿Has probado el mole?\nPedro: No, nunca.\nLucía: ¡No puede ser! Deberías probar el mole de mi mamá. Podrías venir a comer el domingo.\nPedro: Me encantaría. ¿Qué debería llevar?\nLucía: Podrías llevar un postre.\nNarradora: Diálogo tres. En casa de Doña Carmen.\nDoña Carmen: Pedro, usted trabaja demasiado. Debería descansar y dormir más.\nPedro: Es que me gusta mi trabajo.\nDoña Carmen: También debería conocer el país. Podría viajar a Oaxaca.\nPedro: ¿A Oaxaca? No sé, no conozco a nadie allí.\nDoña Carmen: Javier es guía, ¿no? Él conoce Oaxaca muy bien.\nPedro: ¡Es verdad! Gracias, Doña Carmen.",
+   "04.2 Repite palabras": "Narradora: cantar canciones.\nNarradora: dormir más.\nNarradora: hacer un intercambio.\nNarradora: ir al museo.\nNarradora: pasear por el centro.\nNarradora: probar comida típica.\nNarradora: tomar un descanso.\nNarradora: viajar a Oaxaca.",
+   "04.3 Repite frases": "Narradora: ¿Qué me recomiendas?\nNarradora: Deberías hablar con más gente.\nNarradora: Podrías hacer un intercambio.\nNarradora: Usted debería descansar.\nNarradora: ¡Buena idea!\nNarradora: No sé, es que tengo mucho trabajo."
+  }
+ },
+ "images": {
+  "es-a2-unidad-04": {
+   "A": "museum visitor looking paintings",
+   "B": "office break coffee relax",
+   "C": "woman singing microphone",
+   "D": "walking mexico city historic center",
+   "E": "two friends conversation coffee shop",
+   "F": "oaxaca mexico street",
+   "G": "quesadillas plate",
+   "H": "adult sleeping bed"
+  }
+ }
+}

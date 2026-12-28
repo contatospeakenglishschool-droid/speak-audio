@@ -105,3 +105,23 @@ def costar_gustar(b):
 {_tbl(["frase", "reacción"], t, "8.8pt")}
 {_dont([("Yo gusto de leer.", "<b>Me gusta</b> leer."), ("Me cuesta de escribir.", "Me cuesta escribir."), ("Lucía le gusta.", "<b>A</b> Lucía le gusta.")])}""",
     16, """<p><b>A mí, a ti, a Lucía</b> aclara o contrasta. El pronombre <b>me, te, le</b> no se puede omitir: <i>A Pedro <b>le</b> gusta.</i></p>""")
+
+def consejos(b):
+    """A2 Puente 04: condicional de consejo (deberías, podrías)."""
+    v = [("yo", "deber<b>ía</b>", "podr<b>ía</b>"), ("tú", "deber<b>ías</b>", "podr<b>ías</b>"), ("él, ella, usted", "deber<b>ía</b>", "podr<b>ía</b>"),
+         ("nosotros/as", "deber<b>íamos</b>", "podr<b>íamos</b>"), ("ustedes, ellos/as", "deber<b>ían</b>", "podr<b>ían</b>")]
+    u = [("<b>deberías</b> + infinitivo", "consejo", "<i>Deberías descansar.</i>"), ("<b>podrías</b> + infinitivo", "idea, sugerencia", "<i>Podrías viajar a Oaxaca.</i>"),
+         ("<b>¿Por qué no</b> + presente?", "propuesta suave", "<i>¿Por qué no haces un intercambio?</i>")]
+    p = [("pedir consejo", "¿Qué me recomiendas? · ¿Qué puedo hacer? · ¿Qué debería llevar?"), ("aceptar", "¡Buena idea! · Sí, tienes razón."), ("rechazar", "No sé, es que… · Es difícil porque…")]
+    b.page(f"""{b.sec("+", "Referencia gramatical: deberías, podrías", "")}
+<div class="box" style="margin-top:0"><h4>¿PARA QUÉ SIRVE?</h4>Para <b>aconsejar y sugerir</b> de forma amable.</div>
+{_h("1. LAS FORMAS")}
+{_tbl(["persona", "deber", "poder (podr-)"], v, "8.8pt", ["50mm", None, None])}
+{_h("2. LOS USOS")}
+{_tbl(["forma", "indica", "ejemplo"], u, "8.8pt", ["50mm", "34mm", None])}
+{_h("3. PEDIR, ACEPTAR, RECHAZAR")}
+{_tbl(["para", "frases"], p, "8.8pt", ["36mm", None])}
+{_h("4. COMPARA")}
+<p class="small" style="margin:.8mm 0"><i><b>Debes</b> descansar</i> (presente: más fuerte, casi una orden) · <i><b>Deberías</b> descansar</i> (consejo amable).</p>
+{_dont([("Deberías de descansar.", "Deberías descansar."), ("Poderías venir.", "<b>Podrías</b> venir."), ("Usted deberías.", "Usted <b>debería</b>.")])}""",
+    16, """<p><i>Deber de</i> + infinitivo expresa suposición (<i>deben de ser las tres</i>): no sirve para aconsejar. No explicarlo si el alumno no pregunta.</p>""")
