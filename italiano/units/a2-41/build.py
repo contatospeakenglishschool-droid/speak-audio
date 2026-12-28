@@ -37,10 +37,10 @@ def build(teacher):
 {photo_grid(T, PHOTOS)}
 {sub("B", "Parla con l'insegnante.", "4 min")}
 <ol><li>A che ora ti svegli di solito?</li><li>Che cosa fai prima di uscire di casa?</li><li>La mattina sei calmo/a o sempre di corsa?</li></ol>""",
-    28, \"\"\"<ol><li>A: <i>la sveglia</i> = o despertador; <i>lo spazzolino</i> = a escova de dentes; <i>le chiavi</i> = as chaves; <i>la camicia</i> = a camisa.</li>
-<li>B: annotare i verbi riflessivi che lo studente usa già.</li></ol>\"\"\", cover=cover)
+    28, """<ol><li>A: <i>la sveglia</i> = o despertador; <i>lo spazzolino</i> = a escova de dentes; <i>le chiavi</i> = as chaves; <i>la camicia</i> = a camisa.</li>
+<li>B: annotare i verbi riflessivi che lo studente usa già.</li></ol>""", cover=cover)
 
-    b.extra("Panoramica della lezione · 55 min", \"\"\"
+    b.extra("Panoramica della lezione · 55 min", """
 <table><tr><th>Fase</th><th>Tempo</th><th>Obiettivo</th><th>Pagina</th></tr>
 <tr><td>1 Riscaldamento</td><td>8 min</td><td>8 foto: la mattina</td><td>1</td></tr>
 <tr><td>2 Ascolto</td><td>10 min</td><td>La torta per Franco · È tardi!</td><td>2</td></tr>
@@ -53,7 +53,7 @@ def build(teacher):
 <div class="box sand"><h4>LA STORIA CONTINUA</h4>Domenica 27 dicembre 2026. È il compleanno di Franco, il fratello della signora Rossi, che prepara una festa a sorpresa. Júlia si alza alle sette per fare una torta di carote con il cioccolato (un dolce brasiliano); Bruno compra le candeline. Franco arriva alle dodici e mezza. Gli auguri e i regali sono nell'unità 42.</div>
 <div class="box"><h4>IL PROBLEMA PER I BRASILIANI</h4>Il portoghese usa <i>ter</i> con tutti: <i>tive que levantar</i>. In italiano: <b>mi sono dovuto alzare</b> (essere) o <b>ho dovuto alzarmi</b> (avere), mai <i>ho dovuto mi alzare</i>. <i>A aula começou</i> = <b>La lezione è cominciata</b>.</div>
 <div class="box"><h4>LA REALTÀ ITALIANA</h4>Alla festa di compleanno si cantano gli auguri (<i>Tanti auguri a te</i>) davanti alla torta con le candeline. Spesso è il festeggiato che offre.</div>
-<div class="box"><h4>AUDIO</h4>Traccia 41.1 I due dialoghi (lento e naturale) · Traccia 41.2 Ascolta e ripeti · Traccia 41.3 Quale ausiliare?</div>\"\"\")
+<div class="box"><h4>AUDIO</h4>Traccia 41.1 I due dialoghi (lento e naturale) · Traccia 41.2 Ascolta e ripeti · Traccia 41.3 Quale ausiliare?</div>""")
 
     p1 = [("Júlia si è dovuta alzare alle", "sette"), ("Vuole fare una torta di", "carote"), ("Bruno è andato a comprare le", "candeline"),
           ("Franco arriva alle", "dodici e mezza"), ("La festa comincia", "all'una")]
@@ -61,16 +61,16 @@ def build(teacher):
     vf = [("Júlia si è già fatta la doccia.", "F"), ("Júlia ha dovuto pulire la cucina.", "V"), ("Bruno si è già vestito.", "V"),
           ("L'asciugamano è in camera.", "F"), ("Bruno sa quante candeline servono.", "F")]
     vfr = "".join(f"<tr><td>{i+1}. {s}</td><td style='width:16mm;text-align:center'>{ch(['V', 'F'], a)}</td></tr>" for i, (s, a) in enumerate(vf))
-    b.page(f\"\"\"{sec(2, "Ascolto: una torta per Franco", "10 min")}
+    b.page(f"""{sec(2, "Ascolto: una torta per Franco", "10 min")}
 {audiocard(["41.1 · SLOW", "41.1 · NATURAL"])}
 {sub("A", "Prima parte. Alla porta. Completa.", "4 min", "41.1 · SLOW")}
 <table style="margin:0;width:94%">{p1l}</table>
 {sub("B", "Seconda parte. Mezzogiorno. Vero (V) o falso (F)?", "4 min", "41.1 · NATURAL")}
 <table style="margin:0">{vfr}</table>
 {sub("C", "Secondo te, Júlia è pronta in cinque minuti? Perché?", "2 min")}
-<div class="wline">{R("Risposta libera: Secondo me no, perché deve fare la doccia, vestirsi e pettinarsi.")}</div>\"\"\",
-    22, \"\"\"<ol><li>A: prima versione <b>lenta</b>. Chiedere: perché Franco non sa niente? (è una sorpresa).</li>
-<li>B: frase 5: Bruno non ha voluto chiedere quanti anni ha Franco.</li></ol>\"\"\")
+<div class="wline">{R("Risposta libera: Secondo me no, perché deve fare la doccia, vestirsi e pettinarsi.")}</div>""",
+    22, """<ol><li>A: prima versione <b>lenta</b>. Chiedere: perché Franco non sa niente? (è una sorpresa).</li>
+<li>B: frase 5: Bruno non ha voluto chiedere quanti anni ha Franco.</li></ol>""")
 
     rules = [("<i><b>Mi</b> sono dovuta alzare</i>: con il pronome prima, l'ausiliare è", ["essere", "avere"], "essere"),
              ("<i>Ho dovuto alzar<b>mi</b></i>: con il pronome dopo l'infinito, l'ausiliare è", ["essere", "avere"], "avere"),
@@ -81,7 +81,7 @@ def build(teacher):
     cc = [("Júlia: «Mi sono", ["dovuta", "dovuto"], "dovuta", "alzare»."), ("Júlia: «Ho", ["dovuto", "dovuta"], "dovuto", "alzarmi»."),
           ("Il film", ["è", "ha"], "è", "finito alle undici."), ("", ["Ho", "Sono"], "Ho", "finito di mangiare.")]
     ccl = "".join(f"<li>{a} {ch(o, r)} {z}</li>" for a, o, r, z in cc)
-    b.page(f\"\"\"{sec(3, "Grammatica: mi sono dovuta alzare", "10 min")}
+    b.page(f"""{sec(3, "Grammatica: mi sono dovuta alzare", "10 min")}
 {sub("A", "Studia le frasi dei dialoghi.", "2 min")}
 <div class="box" style="margin-top:1mm;font-size:9pt;line-height:1.6">1. <b>Mi sono dovuta alzare</b> alle sette. · Non <b>mi sono potuta lavare</b>.<br>
 2. Bruno <b>ha dovuto alzarsi</b> anche lui.<br>
@@ -91,15 +91,15 @@ def build(teacher):
 <ol style="line-height:1.6">{rl}</ol>
 {sub("C", "Scegli l'opzione corretta.", "3 min")}
 <ol style="line-height:1.6">{ccl}</ol>
-<div class="box sand"><h4>REGOLA</h4><b>Mi sono</b> dovuto/a alzare = <b>Ho</b> dovuto alzar<b>mi</b>. · <i>Cominciare, iniziare, finire</i>: <b>avere</b> se qualcuno fa qualcosa; <b>essere</b> se la cosa comincia o finisce. Tutto: pagina 4.</div>\"\"\",
-    22, \"\"\"<ol><li>A: frase 2: chiedere l'altra forma (<i>si è dovuto alzare</i>).</li>
-<li>C: frase 2: con <i>avere</i> il participio resta <i>dovuto</i>, anche per una donna.</li></ol>\"\"\")
+<div class="box sand"><h4>REGOLA</h4><b>Mi sono</b> dovuto/a alzare = <b>Ho</b> dovuto alzar<b>mi</b>. · <i>Cominciare, iniziare, finire</i>: <b>avere</b> se qualcuno fa qualcosa; <b>essere</b> se la cosa comincia o finisce. Tutto: pagina 4.</div>""",
+    22, """<ol><li>A: frase 2: chiedere l'altra forma (<i>si è dovuto alzare</i>).</li>
+<li>C: frase 2: con <i>avere</i> il participio resta <i>dovuto</i>, anche per una donna.</li></ol>""")
 
     grammar_ref_it.riflessivi_modali(b)
 
     q = ["avere", "essere", "avere", "essere", "essere", "avere"]
     ql = [f'<li value="{i+1}">{ch(["essere", "avere"], a)}</li>' for i, a in enumerate(q)]
-    b.page(f\"\"\"{sub("D", "Errori comuni dei brasiliani", "2 min")}
+    b.page(f"""{sub("D", "Errori comuni dei brasiliani", "2 min")}
 <div class="box sand"><h4>ATTENZIONE: ERRORI COMUNI</h4>
 <table style="margin:0"><tr><th>Non dire</th><th>Di'</th><th>Perché?</th></tr>
 <tr><td>Ho dovuto mi alzare.</td><td><b>Ho dovuto alzarmi.</b></td><td>Il pronome si attacca.</td></tr>
@@ -113,9 +113,9 @@ def build(teacher):
 {sub("A", "Ascolta e ripeti. Attenzione a gli (sveglia) e sci (asciugamano).", "2 min", "41.2")}
 <div class="bank" style="font-weight:600;background:#fff">{" &nbsp;·&nbsp; ".join(S402)}</div>
 {sub("B", "Quale ausiliare senti? Ascolta e scegli.", "2 min", "41.3")}
-{twocol(ql, 4)}\"\"\",
-    28, \"\"\"<ol><li>4A: <i>gli</i> ≈ <i>lh</i> di <i>filha</i>; <i>sci</i> ≈ <i>x</i> di <i>xícara</i>.</li>
-<li>4B: 1 avere · 2 essere · 3 avere · 4 essere · 5 essere · 6 avere.</li></ol>\"\"\")
+{twocol(ql, 4)}""",
+    28, """<ol><li>4A: <i>gli</i> ≈ <i>lh</i> di <i>filha</i>; <i>sci</i> ≈ <i>x</i> di <i>xícara</i>.</li>
+<li>4B: 1 avere · 2 essere · 3 avere · 4 essere · 5 essere · 6 avere.</li></ol>""")
 
     tr = [("Mi sono dovuto alzare presto.", "Ho dovuto alzarmi presto."), ("Ho voluto riposarmi.", "Mi sono voluto/a riposare."),
           ("Ci siamo potuti sedere.", "Abbiamo potuto sederci."), ("Hanno dovuto vestirsi in fretta.", "Si sono dovuti vestire in fretta."),
@@ -126,23 +126,23 @@ def build(teacher):
     eal = "".join(f"<li>{a} {A(x, 'min-width:22mm')} {z}</li>" for a, x, z in ea)
     wb = [("svegliarsi", "la sveglia"), ("vestirsi", "il vestito"), ("pettinarsi", "il pettine"), ("preparare", "la preparazione")]
     wbl = [f'<li value="{i+1}">{v} → {A(n, "min-width:30mm")}</li>' for i, (v, n) in enumerate(wb)]
-    b.page(f\"\"\"{sec(5, "Pratica", "9 min")}
+    b.page(f"""{sec(5, "Pratica", "9 min")}
 {sub("A", "Scrivi la frase nell'altra forma.", "4 min")}
 <ol style="line-height:1.7">{trl}</ol>
 {sub("B", "Completa con essere o avere.", "3 min")}
 <ol style="line-height:1.7">{eal}</ol>
 {sub("C", "Costruisci le parole. Dal verbo al nome.", "2 min")}
-{twocol(wbl, 3)}\"\"\",
-    22, \"\"\"<ol><li>A: frase 2: l'accordo dipende da chi parla. C: accettare anche <i>i preparativi</i>.</li></ol>\"\"\")
+{twocol(wbl, 3)}""",
+    22, """<ol><li>A: frase 2: l'accordo dipende da chi parla. C: accettare anche <i>i preparativi</i>.</li></ol>""")
 
-    b.page(f\"\"\"{sec(6, "Parlare", "12 min")}
+    b.page(f"""{sec(6, "Parlare", "12 min")}
 {sub("A", "Sei in ritardo! L'insegnante telefona: Dove sei? Spiega la tua mattina con almeno tre problemi. Poi cambiate ruolo.", "6 min")}
 <div class="box" style="font-size:9pt;margin-top:1.5mm"><h4>I PROBLEMI</h4>la sveglia non ha suonato · non c'era acqua calda · le chiavi erano sparite · l'autobus non è passato · dovevi stirare la camicia · il telefono era scarico</div>
 <div class="box" style="font-size:9pt"><h4>TI SERVONO</h4>Mi sono dovuto/a… · Non mi sono potuto/a… · Ho dovuto… · Ho cominciato a… · Quando ho finito di…</div>
 {sub("B", "Parla con l'insegnante.", "6 min")}
 <ol style="line-height:1.55"><li>Che cosa ti sei dovuto/a ricordare questa settimana?</li><li>Che cosa non hai potuto fare ieri? Perché?</li><li>A che ora è cominciata la tua giornata? E a che ora è finita?</li><li>Racconta l'ultima volta che hai preparato una festa.</li></ol>
-<div class="wline"></div><div class="wline"></div>\"\"\",
-    22, \"\"\"<ol><li>A: l'insegnante reagisce (<i>Ancora? Davvero?</i>) e chiede: <i>E poi?</i></li></ol>\"\"\")
+<div class="wline"></div><div class="wline"></div>""",
+    22, """<ol><li>A: l'insegnante reagisce (<i>Ancora? Davvero?</i>) e chiede: <i>E poi?</i></li></ol>""")
 
     pc = [("A2 · 40", "So dire come si fa una cosa."), ("A2 · 41", "So usare i riflessivi con i modali al passato."), ("A2 · 41", "So scegliere essere o avere con cominciare e finire."),
           ("A2 · 41", "So raccontare una mattina di corsa."), ("A2 · 41", "So giustificare un ritardo.")]
@@ -150,23 +150,23 @@ def build(teacher):
     hw = [("Ho dovuto mi svegliare alle sei.", "Ho dovuto svegliarmi…"), ("Ci siamo voluti fermare.", "✓"), ("Il corso ha finito ieri.", "…è finito…"),
           ("Sono cominciato a lavorare.", "Ho cominciato…"), ("Non ho potuto riposarmi.", "✓"), ("Marta si è dovuto cambiare.", "…dovuta…")]
     hwl = "".join(f"<li>{a} {A(c, 'min-width:42mm')}</li>" for a, c in hw)
-    b.page(f\"\"\"{sec(7, "Conclusione e compiti", "2 min")}
+    b.page(f"""{sec(7, "Conclusione e compiti", "2 min")}
 {sub("A", "Autovalutazione", "1 min")}
 <table class="ck"><tr><th style="width:20mm"></th><th>In italiano…</th><th style="width:18mm">Facile!</th><th style="width:18mm">A volte</th><th style="width:18mm">Non ancora</th></tr>{pcr}</table>
 {sub("B", "Compiti", "1 min")}
 <p><b>1. Correggi gli errori. Due frasi sono corrette.</b></p>
 <ol style="line-height:1.6">{hwl}</ol>
 <p style="margin-top:2mm"><b>2. Una mattina di corsa (50–75 parole).</b> Racconta una mattina in cui era tutto in ritardo. Che cosa hai dovuto fare? Che cosa non hai potuto fare? Come è finita?</p>
-<div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div>\"\"\",
-    22, \"\"\"<p>Prossima lezione: unità 42, <i>Tanti auguri!</i> (la festa di Franco: auguri e regali).</p>\"\"\")
+<div class="wline"></div><div class="wline"></div><div class="wline"></div><div class="wline"></div>""",
+    22, """<p>Prossima lezione: unità 42, <i>Tanti auguri!</i> (la festa di Franco: auguri e regali).</p>""")
 
-    b.extra("Trascrizioni audio", f\"\"\"
+    b.extra("Trascrizioni audio", f"""
 {sub("41.1", "I due dialoghi (lento e naturale)")}
 <p style="line-height:1.4">{"<br>".join(f"<b>{n}:</b> {t}" for n, t in SCRIPT)}</p>
 {sub("41.2", "Ascolta e ripeti")}
 <p>{" · ".join(S402)}</p>
 {sub("41.3", "Quale ausiliare?")}
-<p>{" · ".join(f"{i+1}. {s}" for i, s in enumerate(S403))}</p>\"\"\")
+<p>{" · ".join(f"{i+1}. {s}" for i, s in enumerate(S403))}</p>""")
     return b.html()
 
 
