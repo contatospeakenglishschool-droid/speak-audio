@@ -119,3 +119,22 @@ def adjektiv_nach_der(b):
 {_h("3. Andere Wörter")}{auch}
 {_dont([("das alten Rathaus", "das alte Rathaus"), ("Ich sehe der große Hafen", "Ich sehe den großen Hafen"), ("die alte Häuser", "die alten Häuser"), ("der großer Turm", "der große Turm")])}""",
     14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>-e, -en</b> nach <i>der, die, das</i>.</p>""")
+
+
+def verben_mit_dativ(b):
+    """A2 Brücke 06: Verben mit Dativ (gefallen, gehören, passen)."""
+    pron = _tbl(["Nominativ", "ich", "du", "er / es", "sie", "Sie"],
+                [["<b>Dativ</b>", "mir", "dir", "ihm", "ihr", "Ihnen"]], "8.4pt")
+    verben = _tbl(["Verb", "Beispiel", "Bedeutung"],
+                  [["<b>gefallen</b>", "Der Schal gefäll<b>t</b> mir.", "Ich finde ihn schön."], ["<b>gehören</b>", "Die Tasche gehör<b>t</b> ihm.", "Es ist seine Tasche."],
+                   ["<b>passen</b>", "Die Jacke pass<b>t</b> ihr.", "Die Größe ist richtig."], ["<b>schmecken</b>", "Der Fisch schmeck<b>t</b> uns.", "Er ist lecker."],
+                   ["<b>helfen</b>", "Ich helfe dir.", "–"], ["<b>danken</b>", "Ich danke Ihnen.", "–"]], "8.4pt")
+    zahl = _tbl(["Eine Sache → <b>gefällt</b>", "Viele Sachen → <b>gefallen</b>"],
+                [["Der Ring gefällt mir.", "Die Ringe gefallen mir."], ["Die Mütze passt dir.", "Die Handschuhe passen dir."], ["Gefällt dir die Uhr?", "Gefallen dir die Uhren?"]], "8.4pt")
+    b.page(f"""{b.sec("+", "Grammatik-Überblick: Gefällt dir das?", "")}
+<div class="box" style="margin-top:0"><h4>WOZU?</h4>Du sagst deine Meinung. Die <b>Sache</b> ist das Subjekt, die <b>Person</b> steht im Dativ.</div>
+{_h("1. Personalpronomen im Dativ")}{pron}
+{_h("2. Verben mit Dativ")}{verben}
+{_h("3. Singular oder Plural?")}{zahl}
+{_dont([("Ich gefalle den Schal", "Der Schal gefällt mir"), ("Die Schuhe gefällt mir", "Die Schuhe gefallen mir"), ("Die Tasche gehört ich", "Die Tasche gehört mir"), ("Gefällt du das?", "Gefällt dir das?")])}""",
+    14, """<p>Nur zum Nachschlagen. Aktiv üben: <b>mir, dir, ihm, ihr</b> mit <i>gefallen, gehören, passen</i>. Alle Pronomen: Einheit 07.</p>""")

@@ -1,0 +1,32 @@
+{
+ "material": "speak-essenziell",
+ "characters": {
+  "Rafael": "de-DE-Chirp3-HD-Iapetus",
+  "Lena": "de-DE-Chirp3-HD-Achernar",
+  "Narrator": "de-DE-Chirp3-HD-Aoede",
+  "Verkäufer": "de-DE-Chirp3-HD-Charon"
+ },
+ "pauses": {
+  "06.2": 2500,
+  "06.3": 3000
+ },
+ "units": {
+  "de-a2-einheit-06": {
+   "06.1 Gespräch": "Narrator: Es ist Sonntag auf dem Fischmarkt. Rafael sucht ein Geschenk für seine Mutter. Sie fliegt am Freitag zurück.\nLena: Schau mal, der blaue Schal! Gefällt er dir?\nRafael: Ja, der gefällt mir sehr. Aber meiner Mutter gefällt Blau nicht.\nLena: Und die Tasse mit dem Hafen? Gefällt sie ihr?\nRafael: Vielleicht. Aber sie hat schon so viele Tassen.\nVerkäufer: Guten Morgen! Die Mützen sind aus Wolle. Sehr warm!\nRafael: Danke, aber in Brasilien ist es zu warm für eine Mütze.\nLena: Sieh mal, die Kette hier. Die ist schön!\nRafael: Oh ja! Die passt sehr gut zu ihr. Was kostet sie?\nVerkäufer: Zwölf Euro. Sie ist aus Glas.\nRafael: Gut, die nehme ich.\nVerkäufer: Entschuldigung, gehört Ihnen die Tasche da?\nRafael: Oh! Ja, die gehört mir. Vielen Dank!",
+   "06.2 Wörter": "Narrator: die Handschuhe.\nNarrator: die Kette.\nNarrator: die Mütze.\nNarrator: der Ring.\nNarrator: der Schal.\nNarrator: die Tasche.\nNarrator: die Tasse.\nNarrator: die Uhr.",
+   "06.3 Aussprache": "Narrator: gefällt.\nNarrator: der Käse.\nNarrator: das Mädchen.\nNarrator: spät.\nNarrator: die Männer.\nNarrator: er fährt.\nNarrator: die Äpfel.\nNarrator: Das gefällt mir später."
+  }
+ },
+ "images": {
+  "de-a2-einheit-06": {
+   "A": "wool scarf",
+   "B": "coffee mug",
+   "C": "necklace jewelry",
+   "D": "wrist watch",
+   "E": "knitted beanie hat",
+   "F": "winter gloves",
+   "G": "handbag leather",
+   "H": "gold ring jewelry"
+  }
+ }
+}
