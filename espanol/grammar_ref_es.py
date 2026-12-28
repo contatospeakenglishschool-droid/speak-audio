@@ -145,3 +145,24 @@ def indefinido_regular(b):
 <p class="small" style="margin:.8mm 0">Preguntas útiles: <i><b>¿Qué hiciste?</b> (tú) · <b>¿Qué hizo?</b> (usted)</i>. Reflexivos: <i><b>me</b> levanté, <b>se</b> levantó.</i></p>
 {_dont([("Ayer hablo con Paco.", "Ayer <b>hablé</b> con Paco."), ("Tú comeste.", "<b>Comiste</b>."), ("Nosotros hablemos.", "<b>Hablamos</b>.")])}""",
     16, """<p><i>-ar</i> y <i>-ir</i> mantienen la forma de <i>nosotros</i> del presente (<i>hablamos, vivimos</i>); <i>-er</i> cambia: <i>comemos → comimos</i>.</p>""")
+
+def ser_ir_dar_ver(b):
+    """A2 Puente 06: indefinido de ser, ir, dar y ver."""
+    v = [("yo", "<b>fui</b>", "<b>di</b>", "<b>vi</b>"), ("tú", "<b>fuiste</b>", "<b>diste</b>", "<b>viste</b>"), ("él, ella, usted", "<b>fue</b>", "<b>dio</b>", "<b>vio</b>"),
+         ("nosotros/as", "<b>fuimos</b>", "<b>dimos</b>", "<b>vimos</b>"), ("ustedes, ellos/as", "<b>fueron</b>", "<b>dieron</b>", "<b>vieron</b>")]
+    u = [("<b>ir</b> + a / al: destino", "<i><b>Fui</b> al mercado.</i>"), ("<b>ir</b> + en: transporte", "<i><b>Fuimos</b> en autobús.</i>"),
+         ("<b>ser</b> + adjetivo: opinión", "<i>El viaje <b>fue</b> increíble.</i>"), ("<b>dar</b>", "<i>dar una vuelta · dar un paseo · me <b>dio</b> miedo</i>"),
+         ("<b>ver</b>", "<i><b>Vimos</b> las pirámides. · ¿<b>Viste</b> el partido?</i>")]
+    p = [("¿Adónde fuiste?", "¿Adónde fue?"), ("¿Cómo fue el viaje?", "¿Cómo fue su viaje?"), ("¿Qué viste?", "¿Qué vio?")]
+    b.page(f"""{b.sec("+", "Referencia gramatical: ser, ir, dar y ver", "")}
+<div class="box" style="margin-top:0"><h4>¿POR QUÉ SON ESPECIALES?</h4>Se usan muchísimo para contar viajes y <b>no llevan acento</b>.</div>
+{_h("1. LAS FORMAS")}
+{_tbl(["persona", "ser / ir", "dar", "ver"], v, "8.8pt", ["40mm", None, None, None])}
+{_h("2. LOS USOS")}
+{_tbl(["verbo", "ejemplo"], u, "8.8pt", ["58mm", None])}
+{_h("3. PREGUNTAS ÚTILES")}
+{_tbl(["tú", "usted"], p, "8.8pt")}
+{_h("4. REPASA LOS REGULARES")}
+<p class="small" style="margin:.8mm 0"><i>habl<b>é</b>, habl<b>ó</b> · com<b>í</b>, com<b>ió</b> · sal<b>í</b>, sal<b>ió</b></i> (con acento).</p>
+{_dont([("Fuí a casa.", "<b>Fui</b> a casa."), ("Fui en el cine.", "Fui <b>al</b> cine."), ("Ella deu una vuelta.", "Ella <b>dio</b> una vuelta.")])}""",
+    16, """<p><i>Fue</i> puede ser <i>ser</i> o <i>ir</i>: el contexto lo indica. En portugués pasa lo mismo con <i>foi</i>.</p>""")
